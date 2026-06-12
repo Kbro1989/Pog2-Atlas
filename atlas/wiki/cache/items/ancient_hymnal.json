@@ -1,0 +1,40 @@
+{
+  "title": "ancient hymnal",
+  "fetchedAt": 1779934638727,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancient hymnal",
+    "examine": "A tome of Zarosian curses.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Temple at Senntisten",
+    "release": "3 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancient hymnal",
+    "image": "File:Ancient hymnal.png",
+    "release": "3 December 2009",
+    "update": "The Temple at Senntisten",
+    "members": "Yes",
+    "quest": "The Temple at Senntisten",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "I can get it back from Azzanadra at the temple under the Digsite.",
+    "kept": "never",
+    "examine": "A tome of Zarosian curses.",
+    "weight": "1",
+    "id": "15391"
+  },
+  "_cachedAt": 1779934638727
+}

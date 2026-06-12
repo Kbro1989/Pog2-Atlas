@@ -1,0 +1,12 @@
+{
+  "title": "steel range",
+  "fetchedAt": 1779926314980,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>steel range</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill. \nPlayers can prepare most food on the range using the Cooking skill.\n</p><p>Building a steel range requires at least 34 Construction. When made, it gives 120 experience.\n</p><p>This is not a complete range, and offers a limit to food player can cook on it. Foods, such as gnome cooking, cannot be done and can only be cooked on the fancy range.\n</p>",
+  "_cachedAt": 1779926316472
+}

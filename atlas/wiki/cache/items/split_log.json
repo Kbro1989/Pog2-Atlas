@@ -1,0 +1,43 @@
+{
+  "title": "split log",
+  "fetchedAt": 1779929705358,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Split log",
+    "examine": "Used to repair bridges.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1449,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929705358
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Split log",
+    "image": "File:Split log.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "90",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used to repair bridges.",
+    "weight": "1.814",
+    "id": "10812"
+  },
+  "_cachedAt": 1779929705358
+}

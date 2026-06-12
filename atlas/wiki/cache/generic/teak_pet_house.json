@@ -1,0 +1,12 @@
+{
+  "title": "teak pet house",
+  "fetchedAt": 1779934316929,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak pet house</b> is built in the menagerie of a player-owned house. It can hold up to 10 adult pets provided a teak pet feeder or mahogany pet feeder is also present. If the player only has an oak pet feeder, then the teak pet house will only store 6 pets. If no pet feeder is present, then no pets can be stored in the pet house. The teak pet house is built by upgrading an existing oak pet house with 4 teak planks and level 52 Construction. This is done by using the right-click \"Upgrade\" option while in building mode. Thus, the total materials to make this pet house are 4 oak planks and 4 teak planks if building it from scratch.\n</p>",
+  "_cachedAt": 1779934318434
+}

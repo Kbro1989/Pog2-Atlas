@@ -1,0 +1,53 @@
+{
+  "title": "smelting gauntlets",
+  "fetchedAt": 1779919363234,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "None",
+    "style": "N/A",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Smelting gauntlets",
+    "examine": "These gauntlets allow for smelting directly to the metal bank (These work with superheat item when inside the Artisans' Workshop).",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Family Crest",
+    "release": "7 January 2019"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smelting gauntlets",
+    "image": "File:Smelting gauntlets.png",
+    "release": "7 January 2019",
+    "update": "Mining and Smithing Rework",
+    "members": "Yes",
+    "quest": "Family Crest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Switch, Destroy",
+    "actions_equipped": "Switch",
+    "value": "1",
+    "destroy": "You can obtain another set of Smelting gauntlets from Dimintheis.",
+    "kept": "reclaimable",
+    "examine": "These gauntlets allow for smelting directly to the metal bank (These work with superheat item when inside the Artisans' Workshop).",
+    "weight": "0.226",
+    "id": "776"
+  },
+  "_cachedAt": 1779919363234
+}

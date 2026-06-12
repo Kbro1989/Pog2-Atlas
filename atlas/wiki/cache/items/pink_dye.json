@@ -1,0 +1,41 @@
+{
+  "title": "pink dye",
+  "fetchedAt": 1779924712956,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pink dye",
+    "examine": "A vial of pink dye.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand, While Guthix Sleeps",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pink dye",
+    "image": "File:Pink dye.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand, While Guthix Sleeps",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "Speak to Betty in Port Sarim to make more pink dye.",
+    "kept": "always",
+    "examine": "A vial of pink dye.",
+    "weight": "0.05",
+    "id": "6955"
+  },
+  "_cachedAt": 1779924712957
+}

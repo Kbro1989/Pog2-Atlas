@@ -1,0 +1,41 @@
+{
+  "title": "translated notes",
+  "fetchedAt": 1779929507695,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Translated notes",
+    "examine": "They still make no sense, but look more meaningful now.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Translated notes",
+    "image": "File:Translated notes.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "2",
+    "destroy": "I can translate these notes from a set of garbled notes. Ava in Draynor Manor will supply the garbled notes.",
+    "kept": "always",
+    "examine": "They still make no sense, but look more meaningful now.",
+    "weight": "0.2",
+    "id": "10493"
+  },
+  "_cachedAt": 1779929507695
+}

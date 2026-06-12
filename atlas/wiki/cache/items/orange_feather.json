@@ -1,0 +1,42 @@
+{
+  "title": "orange feather",
+  "fetchedAt": 1779929137762,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orange feather",
+    "examine": "A fairly plain feather.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 98,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929137762
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orange feather",
+    "image": "File:Orange feather.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A fairly plain feather.",
+    "weight": "0",
+    "id": "10091"
+  },
+  "_cachedAt": 1779929137762
+}

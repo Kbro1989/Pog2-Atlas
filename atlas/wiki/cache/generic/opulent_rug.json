@@ -1,0 +1,12 @@
+{
+  "title": "opulent rug",
+  "fetchedAt": 1779926526778,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>opulent rug</b> is the highest level rug that can be built in a player-owned house. To build one, a player must have 65 Construction, 1 gold leaf, and 4 bolts of cloth. They give 360 experience each.\n</p>",
+  "_cachedAt": 1779926528296
+}

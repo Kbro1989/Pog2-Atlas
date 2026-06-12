@@ -1,0 +1,40 @@
+{
+  "title": "raw turkey",
+  "fetchedAt": 1779933715557,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw turkey",
+    "examine": "A raw turkey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.255,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw turkey",
+    "image": "File:Raw turkey.png",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "9",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A raw turkey.",
+    "weight": "0.255",
+    "restriction": "limited",
+    "id": "14539"
+  },
+  "_cachedAt": 1779933715557
+}

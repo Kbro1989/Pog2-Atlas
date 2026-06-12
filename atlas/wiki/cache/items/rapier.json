@@ -1,0 +1,52 @@
+{
+  "title": "rapier",
+  "fetchedAt": 1779924872147,
+  "bonuses": {
+    "tier": 40,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 490,
+    "accuracy": 628,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Rapier",
+    "examine": "The very butcher of a silk button.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 25600,
+    "quest": "No",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rapier",
+    "image": "File:Rapier.png",
+    "aka": "Gentleman Mallard's Rapier",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "25600",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The very butcher of a silk button.",
+    "weight": "1.814",
+    "id": "7142"
+  },
+  "_cachedAt": 1779924872147
+}

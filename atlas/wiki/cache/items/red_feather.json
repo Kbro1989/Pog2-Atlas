@@ -1,0 +1,43 @@
+{
+  "title": "red feather",
+  "fetchedAt": 1779929133255,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red feather",
+    "examine": "A vivid red feather.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 105,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929133254
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red feather",
+    "image": "File:Red feather.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "store": "3 to 12",
+    "exchange": "gemw",
+    "examine": "A vivid red feather.",
+    "weight": "0",
+    "id": "10088"
+  },
+  "_cachedAt": 1779929133255
+}

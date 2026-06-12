@@ -1,0 +1,232 @@
+{
+  "title": "desert strykewyrm",
+  "fetchedAt": 1779934827352,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Desert strykewyrm",
+    "combatLevel": 103,
+    "lifePoints": 10000,
+    "maxHit": 0,
+    "weakness": "Stabbing",
+    "slayerLevel": 77,
+    "slayerCategory": "Desert strykewyrms",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 500,
+    "defence": 74,
+    "armour": 1526,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Focus sight",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/256 when on a Slayer assignment and 1/512 otherwise. Both rates are improved by 1% with tier 2 or higher luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "15",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy toadflax",
+          "quantity": "1 (noted)",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cadantine seed",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super defence (2)",
+          "quantity": "1",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swordfish",
+          "quantity": "2",
+          "rarity": "1/101",
+          "isMembers": false,
+          "notes": "{{DropNote|name=waterskin|Waterskins and swordfish are sometimes dropped together.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Adamantite stone spirit",
+          "quantity": "3",
+          "rarity": "4/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Yew wood spirit",
+          "quantity": "6",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "{{DropNote|Yew wood spirits are always dropped alongside 200 coins.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "200",
+          "rarity": "11/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "440",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2100-4199",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Waterskin (4)",
+          "quantity": "2",
+          "rarity": "14/101",
+          "isMembers": false,
+          "notes": "{{DropNote|name=waterskin}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Goat horn dust",
+          "quantity": "3 (noted)",
+          "rarity": "5/101",
+          "isMembers": false,
+          "notes": "{{DropNote|Goat horn dust is dropped alongside a seed.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Potato cactus",
+          "quantity": "5-9 (noted)",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed rune salvage",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spirit weed seed",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "10/1280",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (elite)",
+          "quantity": "1",
+          "rarity": "297/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite|There's a 1% chance an elite clue scroll will be upgraded to a master clue scroll.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (master)",
+          "quantity": "1",
+          "rarity": "3/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Desert strykewyrm",
+    "image": "250px",
+    "release": "8 February 2010",
+    "update": "Strykewyrms",
+    "members": "Yes",
+    "options": "Investigate, Attack",
+    "examine": "Burrowed: I'm pretty sure there's something under there. Above ground: I dread to think of how many of these are in the sand.",
+    "level": "103",
+    "lifepoints": "10000",
+    "experience": "500.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "77",
+    "slayxp": "376.6",
+    "slayercat": "Desert strykewyrms, Strykewyrms",
+    "assigned_by": "Duradel, Sumona, Kuradal, Morvran",
+    "max_melee": "710",
+    "max_ranged": "710",
+    "max_magic": "710",
+    "max_necromancy": "0",
+    "max_spec": "2000",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "74",
+    "ranged": "74",
+    "magic": "74",
+    "necromancy": "1",
+    "acc_melee": "2023",
+    "acc_ranged": "2023",
+    "acc_magic": "1650",
+    "acc_necromancy": "0",
+    "armour": "1526",
+    "defence": "74",
+    "weakness": "Stab",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "9465"
+  },
+  "_cachedAt": 1779934827352
+}

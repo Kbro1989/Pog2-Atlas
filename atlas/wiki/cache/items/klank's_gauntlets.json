@@ -1,0 +1,52 @@
+{
+  "title": "klank's gauntlets",
+  "fetchedAt": 1779920010254,
+  "bonuses": {
+    "tier": 16,
+    "slot": "hands",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 5,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Klank's gauntlets",
+    "examine": "Strong dwarvish gloves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Klank's gauntlets",
+    "image": "File:Klank's gauntlets.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Strong dwarvish gloves.",
+    "weight": "0.226",
+    "id": "1495"
+  },
+  "_cachedAt": 1779920010254
+}

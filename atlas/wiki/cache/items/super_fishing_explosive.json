@@ -1,0 +1,39 @@
+{
+  "title": "super fishing explosive",
+  "fetchedAt": 1779931952474,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Super fishing explosive",
+    "examine": "The jar is shaking violently!",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "No",
+    "release": "11 March 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Super fishing explosive",
+    "image": "File:Super fishing explosive.png",
+    "release": "11 March 2008",
+    "update": "Kennith's Concerns",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The jar is shaking violently!",
+    "weight": "0",
+    "id": "12633"
+  },
+  "_cachedAt": 1779931952474
+}

@@ -1,0 +1,42 @@
+{
+  "title": "sapphire",
+  "fetchedAt": 1779920108745,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sapphire",
+    "examine": "This looks valuable.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sapphire",
+    "image": "File:Sapphire.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This looks valuable.",
+    "weight": "0.002",
+    "id": "1607"
+  },
+  "_cachedAt": 1779920108745
+}

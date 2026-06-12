@@ -1,0 +1,42 @@
+{
+  "title": "black wool",
+  "fetchedAt": 1779934687310,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black wool",
+    "examine": "This probably came from a black sheep. You can spin it into a ball of black wool at a spinning wheel.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 354,
+    "quest": "No",
+    "release": "15 December 2009",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779934687309
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black wool",
+    "image": "File:Black wool.png",
+    "release": "15 December 2009",
+    "update": "Patch Notes (15 December 2009)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "yes",
+    "equipable": "No",
+    "stackable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "value": "1",
+    "exchange": "gemw",
+    "examine": "This probably came from a black sheep. You can spin it into a ball of black wool at a spinning wheel.",
+    "weight": "0.003",
+    "id": "15415",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779934687310
+}

@@ -1,0 +1,42 @@
+{
+  "title": "maple sapling",
+  "fetchedAt": 1779923095502,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Maple sapling",
+    "examine": "This sapling is ready to be replanted in a tree patch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Maple sapling",
+    "image": "File:Maple sapling.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Salvage seed",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This sapling is ready to be replanted in a tree patch.",
+    "weight": "0.907",
+    "id": "5372"
+  },
+  "_cachedAt": 1779923095502
+}

@@ -1,0 +1,53 @@
+{
+  "title": "mouse toy",
+  "fetchedAt": 1779924268211,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Mouse toy",
+    "examine": "An Advanced Combat Training Device.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Tail of Two Cats",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mouse toy",
+    "image": "File:Mouse toy.png",
+    "release": "26 September 2005",
+    "update": "A Tail of Two Cats",
+    "members": "Yes",
+    "quest": "A Tail of Two Cats",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "actions_equipped": "Play",
+    "value": "1",
+    "destroy": "You can get a replacement mouse toy by speaking to Bob, the Jagex cat. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "An Advanced Combat Training Device.",
+    "weight": "0.1",
+    "id": "6541"
+  },
+  "_cachedAt": 1779924268211
+}

@@ -1,0 +1,41 @@
+{
+  "title": "raw tuna",
+  "fetchedAt": 1779918983593,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw tuna",
+    "examine": "I should try cooking this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw tuna",
+    "image": "File:Raw tuna.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "120",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I should try cooking this.",
+    "weight": "0.45",
+    "id": "359"
+  },
+  "_cachedAt": 1779918983593
+}

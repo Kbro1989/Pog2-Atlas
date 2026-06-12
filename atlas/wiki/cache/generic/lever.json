@@ -1,0 +1,12 @@
+{
+  "title": "lever",
+  "fetchedAt": 1779917407412,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>lever</b> can be found in either the west section of East Ardougne or south of Edgeville. Pulling them will teleport the user to the Deserted Keep, deep in the Wilderness, where another lever is located. It is used to reach the deep Wilderness for purposes such as Treasure Trails and access to places such as the Mage Arena, Wilderness Agility Course, and Chaos Elemental. If players attempt to pull the lever to enter the Wilderness while opted into PvP, they will receive a warning prompt about it before they can continue.\n</p><p>When players pull the lever in the Deserted Keep in a members' world, they will be teleported from the Wilderness back to Ardougne, unless the player has been teleblocked. If a player pulls the lever in free-to-play world, however, they will be teleported back to the centre of Edgeville.\n</p><p>There is also a bank reachable from the house to the north-west of the lever by pulling another lever, right next to the Mage Arena.\n</p>",
+  "_cachedAt": 1779917408949
+}

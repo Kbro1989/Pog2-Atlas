@@ -1,0 +1,43 @@
+{
+  "title": "casket (hard)",
+  "fetchedAt": 1779921037520,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Casket (hard)",
+    "examine": "I hope there's treasure in it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 30,
+    "lowAlch": 20,
+    "geValue": 50,
+    "quest": "No",
+    "release": "4 August 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Casket (hard)",
+    "image": "File:Casket (hard).png",
+    "release": "4 August 2010",
+    "update": "Elite Treasure Trails and New Rewards",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "high": "30",
+    "low": "20",
+    "actions": "Convert, Destroy",
+    "value": "50",
+    "destroy": "Destroy",
+    "kept": "always",
+    "examine": "I hope there's treasure in it.",
+    "id": "2724,2726,2728,2730,2732,2734,2736,2738,2740,2742,2744,2746,2748,2775,2777,2779,2781,2784,2787,2789,2791,3521,3523,3527,3529,3531,3533,3535,3537,3539,3541,3543,3545,3547,3549,3551,3553,3555,3557,3559,3561,3563,3581,7240,7242,7244,7246,7257,7259,7261,7263,7265,7267,10235,10237,10239,10241,10243,10245,10247,10249,10251,10253,13037,13039,13043,13045,13047",
+    "exchange": "",
+    "weight": "5"
+  },
+  "_cachedAt": 1779921037520
+}

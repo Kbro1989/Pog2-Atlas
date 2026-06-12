@@ -1,0 +1,53 @@
+{
+  "title": "red flowers",
+  "fetchedAt": 1779920761454,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "crush",
+    "damage": 14,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Red flowers",
+    "examine": "A posy of red flowers.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red flowers",
+    "image": "File:Red flowers.png",
+    "release": "15 March 2004",
+    "update": "RS2 Music player and fixes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "noteable": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A posy of red flowers.",
+    "weight": "0.028",
+    "id": "2462",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779920761454
+}

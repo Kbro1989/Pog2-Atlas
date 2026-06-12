@@ -1,0 +1,42 @@
+{
+  "title": "fresh monkfish",
+  "fetchedAt": 1779925585826,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fresh monkfish",
+    "examine": "Freshly caught and cooked - perfect for storing. Not so good for eating.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Swan Song",
+    "release": "2 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fresh monkfish",
+    "image": "File:Fresh monkfish.png",
+    "release": "2 May 2006",
+    "update": "Return of the Wise Old Man!",
+    "members": "Yes",
+    "quest": "Swan Song",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Freshly caught and cooked - perfect for storing. Not so good for eating.",
+    "weight": "0.4",
+    "id": "7943"
+  },
+  "_cachedAt": 1779925585826
+}

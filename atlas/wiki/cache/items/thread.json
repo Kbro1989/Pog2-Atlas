@@ -1,0 +1,40 @@
+{
+  "title": "thread",
+  "fetchedAt": 1779920191287,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Thread",
+    "examine": "Used with a needle to make clothes.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "23 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Thread",
+    "image": "File:Thread.png",
+    "release": "23 June 2001",
+    "update": "New tailoring ability",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Used with a needle to make clothes.",
+    "weight": "0",
+    "id": "1734"
+  },
+  "_cachedAt": 1779920191287
+}

@@ -1,0 +1,52 @@
+{
+  "title": "silly jester hat",
+  "fetchedAt": 1779929730918,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silly jester hat",
+    "examine": "A silly hat with bells.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silly jester hat",
+    "image": "File:Silly jester hat.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "Fremennik Isles",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "Are you sure? You can find another in King Sorvott's chest.",
+    "kept": "always",
+    "examine": "A silly hat with bells.",
+    "weight": "2.721",
+    "id": "10836"
+  },
+  "_cachedAt": 1779929730918
+}

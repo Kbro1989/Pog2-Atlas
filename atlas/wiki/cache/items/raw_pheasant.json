@@ -1,0 +1,42 @@
+{
+  "title": "raw pheasant",
+  "fetchedAt": 1779923998897,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw pheasant",
+    "examine": "I need to cook this first.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "No",
+    "release": "1 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw pheasant",
+    "image": "File:Raw pheasant.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "value": "5",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "I need to cook this first.",
+    "weight": "10",
+    "restriction": "removed",
+    "id": "6178"
+  },
+  "_cachedAt": 1779923998897
+}

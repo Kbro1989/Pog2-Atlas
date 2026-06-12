@@ -1,0 +1,40 @@
+{
+  "title": "brain tongs",
+  "fetchedAt": 1779929813559,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Brain tongs",
+    "examine": "Some tongs for use with brains.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Brain tongs",
+    "image": "File:Brain tongs.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Some tongs for use with brains.",
+    "weight": "0.02",
+    "id": "10894",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779929813559
+}

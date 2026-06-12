@@ -1,0 +1,42 @@
+{
+  "title": "casket",
+  "fetchedAt": 1779919015957,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Casket",
+    "examine": "I hope there's treasure in it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Casket",
+    "image": "File:Casket.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Open",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I hope there's treasure in it.",
+    "weight": "5",
+    "id": "405"
+  },
+  "_cachedAt": 1779919015957
+}

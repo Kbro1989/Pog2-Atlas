@@ -1,0 +1,52 @@
+{
+  "title": "easter carrot",
+  "fetchedAt": 1779933862997,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Easter carrot",
+    "examine": "Spreading carroty goodness since 2009.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Easter carrot",
+    "image": "File:Easter carrot.png",
+    "release": "8 April 2009",
+    "update": "Easter 2009",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "0",
+    "destroy": "You can claim this item from Diango.",
+    "kept": "always",
+    "examine": "Spreading carroty goodness since 2009.",
+    "weight": "0.453",
+    "restriction": "limited",
+    "id": "14728"
+  },
+  "_cachedAt": 1779933862997
+}

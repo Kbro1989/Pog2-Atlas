@@ -1,0 +1,41 @@
+{
+  "title": "exquisite clothes",
+  "fetchedAt": 1779922929931,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Exquisite clothes",
+    "examine": "Clothes for the sculptor's model.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Giant Dwarf",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Exquisite clothes",
+    "image": "File:Exquisite clothes.png",
+    "release": "31 May 2005",
+    "update": "Keldagrim - The Dwarven City",
+    "members": "Yes",
+    "quest": "The Giant Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Clothes for the sculptor's model.",
+    "weight": "0.05",
+    "id": "5067"
+  },
+  "_cachedAt": 1779922929931
+}

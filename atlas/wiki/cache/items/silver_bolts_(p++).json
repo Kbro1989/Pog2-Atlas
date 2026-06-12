@@ -1,0 +1,52 @@
+{
+  "title": "silver bolts (p++)",
+  "fetchedAt": 1779927764429,
+  "bonuses": {
+    "tier": 25,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 240,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silver bolts",
+    "examine": "Silver crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver bolts",
+    "image": "File:Silver bolts 1.png File:Silver bolts 2.png File:Silver bolts 3.png File:Silver bolts 4.png File:Silver bolts 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Silver crossbow bolts.",
+    "weight": "0",
+    "id": "9145"
+  },
+  "_cachedAt": 1779927764429
+}

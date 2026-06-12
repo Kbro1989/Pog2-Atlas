@@ -1,0 +1,39 @@
+{
+  "title": "flour",
+  "fetchedAt": 1779920406693,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Flour",
+    "examine": "A little heap of flour.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flour",
+    "image": "File:Flour.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A little heap of flour.",
+    "weight": "0.5",
+    "id": "1946"
+  },
+  "_cachedAt": 1779920406693
+}

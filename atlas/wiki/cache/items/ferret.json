@@ -1,0 +1,40 @@
+{
+  "title": "ferret",
+  "fetchedAt": 1779929139203,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ferret",
+    "examine": "It likes ferreting around.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 40,
+    "quest": "No",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ferret",
+    "image": "File:Ferret.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Release",
+    "value": "40",
+    "destroy": "Release",
+    "kept": "reclaimable",
+    "examine": "It likes ferreting around.",
+    "weight": "1.5",
+    "id": "10092"
+  },
+  "_cachedAt": 1779929139203
+}

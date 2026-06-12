@@ -1,0 +1,40 @@
+{
+  "title": "broken device",
+  "fetchedAt": 1779923882845,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken device",
+    "examine": "A strange broken device of gnomic design.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken device",
+    "image": "File:Broken device.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A strange broken device of gnomic design.",
+    "weight": "4",
+    "id": "6081",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779923882845
+}

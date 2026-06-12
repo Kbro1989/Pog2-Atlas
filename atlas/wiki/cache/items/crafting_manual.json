@@ -1,0 +1,40 @@
+{
+  "title": "crafting manual",
+  "fetchedAt": 1779921406816,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crafting manual",
+    "examine": "A set of instructions explaining how to construct a Karambwan vessel.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crafting manual",
+    "image": "File:Crafting manual.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A set of instructions explaining how to construct a Karambwan vessel.",
+    "weight": "0.05",
+    "id": "3161"
+  },
+  "_cachedAt": 1779921406816
+}

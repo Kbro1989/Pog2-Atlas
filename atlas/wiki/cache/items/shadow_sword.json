@@ -1,0 +1,52 @@
+{
+  "title": "shadow sword",
+  "fetchedAt": 1779929774723,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Shadow sword",
+    "examine": "A shadow sword.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "The General's Shadow (miniquest)",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shadow sword",
+    "image": "File:Shadow sword.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "The General's Shadow (miniquest)",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "0",
+    "destroy": "You can get another one by visiting the cave near the Fishing Guild. A friendly ghost will replace it for you. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "A shadow sword.",
+    "weight": "3.628",
+    "id": "10858"
+  },
+  "_cachedAt": 1779929774723
+}

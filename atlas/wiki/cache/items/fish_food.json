@@ -1,0 +1,40 @@
+{
+  "title": "fish food",
+  "fetchedAt": 1779918888594,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fish food",
+    "examine": "Keeps pet fish strong and healthy.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Ernest the Chicken",
+    "release": "21 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fish food",
+    "image": "File:Fish food.png",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "No",
+    "quest": "Ernest the Chicken",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Hopefully, there is some more in Draynor Manor.",
+    "kept": "always",
+    "examine": "Keeps pet fish strong and healthy.",
+    "weight": "0.028",
+    "id": "272"
+  },
+  "_cachedAt": 1779918888594
+}

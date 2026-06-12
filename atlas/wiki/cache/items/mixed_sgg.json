@@ -1,0 +1,41 @@
+{
+  "title": "mixed sgg",
+  "fetchedAt": 1779927871572,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mixed sgg",
+    "examine": "This Short Green Guy cocktail needs pouring, a lime slice and equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mixed sgg",
+    "image": "File:Mixed sgg.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Pour",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This Short Green Guy cocktail needs pouring, a lime slice and equa leaves.",
+    "weight": "0.15",
+    "calcvalue": "{GETotalqty¦name1=Vodka¦qty1=1¦name2=Lime¦qty2=3}",
+    "id": "9567"
+  },
+  "_cachedAt": 1779927871572
+}

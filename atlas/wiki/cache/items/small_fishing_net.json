@@ -1,0 +1,42 @@
+{
+  "title": "small fishing net",
+  "fetchedAt": 1779918939821,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Small fishing net",
+    "examine": "Useful for catching small fish.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 4.535,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Small fishing net",
+    "image": "File:Small fishing net.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Add to tool belt",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "Useful for catching small fish.",
+    "weight": "4.535",
+    "id": "303"
+  },
+  "_cachedAt": 1779918939821
+}

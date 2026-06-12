@@ -1,0 +1,42 @@
+{
+  "title": "royal decree",
+  "fetchedAt": 1779929721349,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Royal decree",
+    "examine": "The document is stamped with King Gjuki Sorvott IV's royal seal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Royal decree",
+    "image": "File:Royal decree.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open, Destroy",
+    "value": "1",
+    "destroy": "King Sorvott of Jatizso will give you another one, grudgingly.",
+    "kept": "always",
+    "examine": "The document is stamped with King Gjuki Sorvott IV's royal seal.",
+    "weight": "0.453",
+    "id": "10830"
+  },
+  "_cachedAt": 1779929721349
+}

@@ -1,0 +1,12 @@
+{
+  "title": "floor decoration",
+  "fetchedAt": 1779926685321,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>floor decoration</b> can be built in a player-owned house. It is found in the throne room in the floor hotspot. Unlike the other things that can be built in the floor hotspot, this is purely for decoration. Pulling the lever will not cause the floor decoration to do anything.\n</p>",
+  "_cachedAt": 1779926686804
+}

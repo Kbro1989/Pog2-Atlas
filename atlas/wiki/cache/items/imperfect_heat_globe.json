@@ -1,0 +1,43 @@
+{
+  "title": "imperfect heat globe",
+  "fetchedAt": 1779934629431,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Imperfect heat globe",
+    "examine": "This globe seems to have chunks of rock attached to it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Temple at Senntisten",
+    "release": "3 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Imperfect heat globe",
+    "image": "File:Imperfect heat globe.png",
+    "release": "3 December 2009",
+    "update": "The Temple at Senntisten",
+    "members": "Yes",
+    "quest": "The Temple at Senntisten",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "I can find more heat globes in the frozen fortress, on the coast west of the Wilderness.",
+    "kept": "never",
+    "examine": "This globe seems to have chunks of rock attached to it.",
+    "weight": "0.5",
+    "id": "15383"
+  },
+  "_cachedAt": 1779934629431
+}

@@ -1,0 +1,41 @@
+{
+  "title": "music scroll",
+  "fetchedAt": 1779924502571,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Music scroll",
+    "examine": "Charming.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rat Catchers",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Music scroll",
+    "image": "File:Music scroll.png",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "Rat Catchers",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can obtain another sheet of music by talking to the snakecharmer of Pollnivneach.",
+    "kept": "always",
+    "examine": "Charming.",
+    "weight": "0.02",
+    "id": "6769"
+  },
+  "_cachedAt": 1779924502571
+}

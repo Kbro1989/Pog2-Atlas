@@ -1,0 +1,12 @@
+{
+  "title": "runecrafter robe",
+  "fetchedAt": 1779932604796,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Runecrafter robe</b> can be bought from the Runecrafting Guild for 1000 Runecrafting guild tokens. It offers no combat bonuses and is purely cosmetic. It comes in three different colours:\n</p>\n<ul><li><span><span typeof=\"mw:File\"></span></span>Runecrafter robe (yellow)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Runecrafter robe (green)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Runecrafter robe (blue)</li></ul>",
+  "_cachedAt": 1779932606316
+}

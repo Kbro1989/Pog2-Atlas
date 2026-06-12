@@ -1,0 +1,41 @@
+{
+  "title": "sandstone body",
+  "fetchedAt": 1779924767635,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sandstone body",
+    "examine": "The body of a sandstone statue.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enakhra's Lament",
+    "release": "23 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sandstone body",
+    "image": "File:Sandstone body.png",
+    "release": "23 January 2006",
+    "update": "Enakhra's Lament",
+    "members": "Yes",
+    "quest": "Enakhra's Lament",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can make another statue body by giving Lazim 20 kg of stone and then crafting it.",
+    "kept": "always",
+    "examine": "The body of a sandstone statue.",
+    "weight": "30",
+    "id": "6987"
+  },
+  "_cachedAt": 1779924767635
+}

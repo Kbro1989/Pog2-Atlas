@@ -1,0 +1,42 @@
+{
+  "title": "order",
+  "fetchedAt": 1779932531079,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Order",
+    "examine": "An order simply for 'rum'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Order",
+    "image": "File:Order.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this order for 'rum' you will need to speak to the Rusty Anchor barman to get another.",
+    "kept": "always",
+    "examine": "An order simply for 'rum'.",
+    "weight": "0.005",
+    "id": "13401"
+  },
+  "_cachedAt": 1779932531079
+}

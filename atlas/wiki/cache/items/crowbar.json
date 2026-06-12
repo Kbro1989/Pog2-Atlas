@@ -1,0 +1,43 @@
+{
+  "title": "crowbar",
+  "fetchedAt": 1779932441915,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crowbar",
+    "examine": "This could be useful.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crowbar",
+    "image": "File:Crowbar.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you drop this crowbar, you will need to get another from the chest on the sunken ship.",
+    "kept": "never",
+    "examine": "This could be useful.",
+    "weight": "3",
+    "id": "13305"
+  },
+  "_cachedAt": 1779932441915
+}

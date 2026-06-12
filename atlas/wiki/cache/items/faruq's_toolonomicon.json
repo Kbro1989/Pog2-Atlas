@@ -1,0 +1,42 @@
+{
+  "title": "faruq's toolonomicon",
+  "fetchedAt": 1779934155178,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Faruq's toolonomicon",
+    "examine": "The book of the Tools for Games.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Faruq's toolonomicon",
+    "image": "File:Faruq's toolonomicon.png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "The book of the Tools for Games.",
+    "weight": "0.51",
+    "id": "15077"
+  },
+  "_cachedAt": 1779934155178
+}

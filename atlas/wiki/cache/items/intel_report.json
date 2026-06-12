@@ -1,0 +1,42 @@
+{
+  "title": "intel report",
+  "fetchedAt": 1779919350698,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Intel report",
+    "examine": "An intelligence report. (Shield of Arrav)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Shield of Arrav",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Intel report",
+    "image": "File:Intel report.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "Shield of Arrav",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Read, Destroy",
+    "value": "5",
+    "alchable": "No",
+    "destroy": "You'll have to kill Jonny the beard to get another.",
+    "kept": "always",
+    "examine": "An intelligence report. (Shield of Arrav)",
+    "weight": "0.02",
+    "id": "761"
+  },
+  "_cachedAt": 1779919350698
+}

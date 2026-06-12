@@ -1,0 +1,42 @@
+{
+  "title": "quill",
+  "fetchedAt": 1779932468969,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Quill",
+    "examine": "From a bird - can be used for writing.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Quill",
+    "image": "File:Quill.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this quill, you will need to talk to the guard for a replacement.",
+    "kept": "always",
+    "examine": "From a bird - can be used for writing.",
+    "weight": "0.001",
+    "id": "13327"
+  },
+  "_cachedAt": 1779932468969
+}

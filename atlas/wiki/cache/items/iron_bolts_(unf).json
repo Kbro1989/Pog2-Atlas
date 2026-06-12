@@ -1,0 +1,43 @@
+{
+  "title": "iron bolts (unf)",
+  "fetchedAt": 1779927780472,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iron bolts (unf)",
+    "examine": "Unfeathered iron crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 33,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927780472
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron bolts (unf)",
+    "image": "File:Iron bolts (unf) 1.png File:Iron bolts (unf) 2.png File:Iron bolts (unf) 3.png File:Iron bolts (unf) 4.png File:Iron bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Unfeathered iron crossbow bolts.",
+    "weight": "0",
+    "id": "9377"
+  },
+  "_cachedAt": 1779927780472
+}

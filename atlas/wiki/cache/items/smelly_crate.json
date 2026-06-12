@@ -1,0 +1,42 @@
+{
+  "title": "smelly crate",
+  "fetchedAt": 1779930914321,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Smelly crate",
+    "examine": "A crate full of distressed gear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smelly crate",
+    "image": "File:Smelly crate.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "I can obtain and fill another one from the archaeologists near Sophanem.",
+    "kept": "always",
+    "examine": "A crate full of distressed gear.",
+    "weight": "30",
+    "id": "11970"
+  },
+  "_cachedAt": 1779930914321
+}

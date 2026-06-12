@@ -1,0 +1,52 @@
+{
+  "title": "blessed hatchet",
+  "fetchedAt": 1779929503270,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Blessed hatchet",
+    "examine": "It radiates purity but can still lop off heads.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.162,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blessed hatchet",
+    "image": "File:Blessed hatchet.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield, Destroy",
+    "value": "20",
+    "destroy": "I can obtain a replacement hatchet from Turael or Spria in Burthorpe.",
+    "kept": "always",
+    "examine": "It radiates purity but can still lop off heads.",
+    "weight": "1.162",
+    "id": "10491"
+  },
+  "_cachedAt": 1779929503270
+}

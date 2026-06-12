@@ -1,0 +1,39 @@
+{
+  "title": "broken pole",
+  "fetchedAt": 1779922508858,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken pole",
+    "examine": "Splintered into pieces, it has become completely useless to you.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken pole",
+    "image": "File:Broken pole.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Splintered into pieces, it has become completely useless to you.",
+    "weight": "0.01",
+    "id": "4496",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922508858
+}

@@ -1,0 +1,41 @@
+{
+  "title": "chameleon egg",
+  "fetchedAt": 1779931817175,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chameleon egg",
+    "examine": "A lizard's egg.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chameleon egg",
+    "image": "File:Chameleon egg.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A lizard's egg.",
+    "weight": "0.015",
+    "id": "12494"
+  },
+  "_cachedAt": 1779931817175
+}

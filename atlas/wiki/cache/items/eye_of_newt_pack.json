@@ -1,0 +1,40 @@
+{
+  "title": "eye of newt pack",
+  "fetchedAt": 1779934615642,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Eye of newt pack",
+    "examine": "A pack of 50 noted eyes of newt.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Eye of newt pack",
+    "image": "File:Eye of newt pack.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pack of 50 noted eyes of newt.",
+    "weight": "0",
+    "id": "15364"
+  },
+  "_cachedAt": 1779934615642
+}

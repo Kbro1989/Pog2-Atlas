@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Item\n|name = Mummy with no hand\n|image = [[File:Mummy with no hand.png]]\n|release = [[19 May]] [[2009]]\n|update = Missing My Mummy\n|members = Yes\n|quest = [[Missing My Mummy]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|disassembly = Yes\n|options = Destroy\n|value = 1\n|destroy = I can obtain this again from the pyramid near Uzer.\n|kept = always\n|examine = Give her a hand.\n|weight = 0.453\n|id = 14811\n}}\n[[File:Mummy with no hand detail.png|left|x100px]]\nA '''mummy with no hand''' is an item used in the quest [[Missing My Mummy]].\n\n==Products==\n{{Uses material list}}\n\n==Disassembly==\n{{Disassembly|level=1|category=default}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Missing My Mummy|date=19 May 2009}}\n** Added to game.\n}}\n\n==Trivia==\n* The examine text is a pun on aiding somebody, or lending them a hand.\n{{Missing My Mummy}}",
+  "_cachedAt": 1779933950201
+}

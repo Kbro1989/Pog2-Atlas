@@ -1,0 +1,40 @@
+{
+  "title": "pile of salt",
+  "fetchedAt": 1779922712966,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pile of salt",
+    "examine": "A little heap of salt.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Icthlarin's Little Helper",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pile of salt",
+    "image": "File:Pile of salt.png",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A little heap of salt.",
+    "weight": "0.5",
+    "id": "4689"
+  },
+  "_cachedAt": 1779922712966
+}

@@ -1,0 +1,42 @@
+{
+  "title": "guardian statue",
+  "fetchedAt": 1779924665461,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guardian statue",
+    "examine": "The statue looks like he can be moved.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guardian statue",
+    "image": "File:Guardian statue.png",
+    "release": "4 January 2006",
+    "update": "Mage Training Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "No",
+    "actions_ground": "Observe, Reset, Examine",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "safe",
+    "disassembly": "No",
+    "examine": "The statue looks like he can be moved.",
+    "weight": "5",
+    "id": "6888"
+  },
+  "_cachedAt": 1779924665461
+}

@@ -1,0 +1,41 @@
+{
+  "title": "cadavaberry seed",
+  "fetchedAt": 1779922957965,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cadavaberry seed",
+    "examine": "A cadavaberry bush seed - plant in a bush patch. Used in Farming (22).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cadavaberry seed",
+    "image": "File:Cadavaberry seed 1.png File:Cadavaberry seed 2.png File:Cadavaberry seed 3.png File:Cadavaberry seed 4.png File:Cadavaberry seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "7",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "store": "",
+    "exchange": "gemw",
+    "examine": "A cadavaberry bush seed - plant in a bush patch. Used in Farming (22).",
+    "weight": "0",
+    "id": "5102"
+  },
+  "_cachedAt": 1779922957965
+}

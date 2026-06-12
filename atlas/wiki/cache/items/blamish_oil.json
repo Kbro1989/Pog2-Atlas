@@ -1,0 +1,42 @@
+{
+  "title": "blamish oil",
+  "fetchedAt": 1779920088893,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blamish oil",
+    "examine": "Made from the finest snail slime.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blamish oil",
+    "image": "File:Blamish oil.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Made from the finest snail slime.",
+    "weight": "0.025",
+    "id": "1582",
+    "calcvalue": "{#expr: {GEP¦Harralander potion (unfinished)} + {CVP¦Blamish snail slime} - {GEP¦Sample bottle} }"
+  },
+  "_cachedAt": 1779920088893
+}

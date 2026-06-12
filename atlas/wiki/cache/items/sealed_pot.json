@@ -1,0 +1,41 @@
+{
+  "title": "sealed pot",
+  "fetchedAt": 1779930744807,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sealed pot",
+    "examine": "This sealed pot contains your vine cutting - hopefully still alive.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Back to my Roots",
+    "release": "9 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sealed pot",
+    "image": "File:Sealed pot.png",
+    "release": "9 October 2007",
+    "update": "Back to my Roots quest",
+    "members": "Yes",
+    "quest": "Back to my Roots",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get the sealed pot back by visiting Garth, the farmer on Karamja.",
+    "kept": "always",
+    "examine": "This sealed pot contains your vine cutting - hopefully still alive.",
+    "weight": "2.267",
+    "id": "11777"
+  },
+  "_cachedAt": 1779930744807
+}

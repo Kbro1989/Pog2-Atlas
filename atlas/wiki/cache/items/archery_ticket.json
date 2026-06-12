@@ -1,0 +1,42 @@
+{
+  "title": "archery ticket",
+  "fetchedAt": 1779919979234,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Archery ticket",
+    "examine": "I can exchange this for equipment.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 420,
+    "quest": "No",
+    "release": "29 March 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919979234
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Archery ticket",
+    "image": "File:Archery ticket.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I can exchange this for equipment.",
+    "weight": "0",
+    "id": "1464"
+  },
+  "_cachedAt": 1779919979235
+}

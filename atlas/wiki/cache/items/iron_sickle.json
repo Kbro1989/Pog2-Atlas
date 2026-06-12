@@ -1,0 +1,52 @@
+{
+  "title": "iron sickle",
+  "fetchedAt": 1779921980829,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 9,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Iron sickle",
+    "examine": "Not as good as a pet frog.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.587,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "No",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron sickle",
+    "image": "File:Iron sickle.png",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Not as good as a pet frog.",
+    "weight": "1.587",
+    "id": "3899",
+    "calcvalue": "15"
+  },
+  "_cachedAt": 1779921980829
+}

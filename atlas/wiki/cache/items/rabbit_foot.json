@@ -1,0 +1,43 @@
+{
+  "title": "rabbit foot",
+  "fetchedAt": 1779929170970,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rabbit foot",
+    "examine": "This could be put on a string and worn for luck.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 28620,
+    "quest": "No",
+    "release": "28 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929170970
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rabbit foot",
+    "image": "File:Rabbit foot.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This could be put on a string and worn for luck.",
+    "weight": "0.03",
+    "id": "10134"
+  },
+  "_cachedAt": 1779929170970
+}

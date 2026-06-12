@@ -1,0 +1,41 @@
+{
+  "title": "golden goblin",
+  "fetchedAt": 1779930175614,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Golden goblin",
+    "examine": "A shiny golden goblin. Strange!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golden goblin",
+    "image": "File:Golden goblin.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You will need to get another Golden Goblin from the cloud area if you destroy this.",
+    "kept": "always",
+    "examine": "A shiny golden goblin. Strange!",
+    "weight": "30",
+    "id": "11210"
+  },
+  "_cachedAt": 1779930175614
+}

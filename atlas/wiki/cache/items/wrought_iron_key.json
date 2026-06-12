@@ -1,0 +1,41 @@
+{
+  "title": "wrought iron key",
+  "fetchedAt": 1779920298037,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wrought iron key",
+    "examine": "This key unlocks a very sturdy gate. Ana gave me this key. (Tourist Trap)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wrought iron key",
+    "image": "File:Wrought iron key.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This key unlocks a very sturdy gate. Ana gave me this key. (Tourist Trap)",
+    "weight": "0.01",
+    "id": "1843"
+  },
+  "_cachedAt": 1779920298037
+}

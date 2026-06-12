@@ -1,0 +1,12 @@
+{
+  "title": "alchemical chart",
+  "fetchedAt": 1779926643016,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>alchemical chart</b> can be built in the wall chart hotspot of the study in a player-owned house.\n</p>",
+  "_cachedAt": 1779926644544
+}

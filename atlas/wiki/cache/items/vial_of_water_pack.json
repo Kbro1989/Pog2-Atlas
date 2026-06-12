@@ -1,0 +1,40 @@
+{
+  "title": "vial of water pack",
+  "fetchedAt": 1779934613556,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vial of water pack",
+    "examine": "A pack of 50 noted vials of water.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vial of water pack",
+    "image": "File:Vial of water pack.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pack of 50 noted vials of water.",
+    "weight": "0",
+    "id": "15363"
+  },
+  "_cachedAt": 1779934613556
+}

@@ -1,0 +1,41 @@
+{
+  "title": "energy projectors",
+  "fetchedAt": 1779933831462,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Energy projectors",
+    "examine": "Some magical equipment for Oldak's plan.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Energy projectors",
+    "image": "File:Energy projectors.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another one from the Dorgesh-Kaan power station.",
+    "kept": "always",
+    "examine": "Some magical equipment for Oldak's plan.",
+    "weight": "0.001",
+    "id": "14687"
+  },
+  "_cachedAt": 1779933831462
+}

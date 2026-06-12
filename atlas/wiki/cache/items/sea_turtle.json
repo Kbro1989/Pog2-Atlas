@@ -1,0 +1,43 @@
+{
+  "title": "sea turtle",
+  "fetchedAt": 1779919009917,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sea turtle",
+    "examine": "Tasty!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sea turtle",
+    "image": "File:Sea turtle.png",
+    "release": "28 July 2003",
+    "update": "Trawler mini game",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Tasty!",
+    "weight": "0.35",
+    "id": "397"
+  },
+  "_cachedAt": 1779919009917
+}

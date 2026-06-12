@@ -1,0 +1,53 @@
+{
+  "title": "zanik's crossbow",
+  "fetchedAt": 1779933828958,
+  "bonuses": {
+    "tier": 48,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 0,
+    "accuracy": 801,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Zanik's crossbow",
+    "examine": "The crossbow that defeated the avatar of Bandos.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zanik's crossbow",
+    "image": "File:Zanik's crossbow.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The crossbow that defeated the avatar of Bandos.",
+    "weight": "0.001",
+    "id": "14684",
+    "calcvalue": "{GEP¦Adamant crossbow}"
+  },
+  "_cachedAt": 1779933828958
+}

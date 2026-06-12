@@ -1,0 +1,40 @@
+{
+  "title": "manual",
+  "fetchedAt": 1779921916220,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Manual",
+    "examine": "Looks like some kind of manual.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Horror from the Deep",
+    "release": "17 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Manual",
+    "image": "File:Manual.png",
+    "release": "17 November 2004",
+    "update": "Horror From The Deep",
+    "members": "Yes",
+    "quest": "Horror from the Deep",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Looks like some kind of manual.",
+    "weight": "0.51",
+    "id": "3847"
+  },
+  "_cachedAt": 1779921916220
+}

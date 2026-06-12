@@ -1,0 +1,41 @@
+{
+  "title": "copied name papyrus",
+  "fetchedAt": 1779933954250,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Copied name papyrus",
+    "examine": "Is a modern copy.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Copied name papyrus",
+    "image": "File:Copied name papyrus.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "I can obtain another of these from Ali Morrisane.",
+    "kept": "always",
+    "disassembly": "Yes",
+    "examine": "Is a modern copy.",
+    "weight": "0.005",
+    "id": "14813"
+  },
+  "_cachedAt": 1779933954250
+}

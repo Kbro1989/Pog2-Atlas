@@ -1,0 +1,53 @@
+{
+  "title": "penance master trident",
+  "fetchedAt": 1779934818903,
+  "bonuses": {
+    "tier": 70,
+    "slot": "2h",
+    "class": "magic",
+    "style": "spell",
+    "damage": 0,
+    "accuracy": 1486,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Penance master trident",
+    "examine": "A mage weapon made from the carcasses of Penance creatures (upgraded).",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "1 February 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Penance master trident",
+    "image": "File:Penance master trident.png",
+    "release": "1 February 2010",
+    "update": "Rune Mechanics",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "130000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A mage weapon made from the carcasses of Penance creatures (upgraded).",
+    "weight": "3.175",
+    "id": "15485",
+    "ikod": "1561000"
+  },
+  "_cachedAt": 1779934818903
+}

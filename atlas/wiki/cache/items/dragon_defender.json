@@ -1,0 +1,52 @@
+{
+  "title": "dragon defender",
+  "fetchedAt": 1779910392593,
+  "bonuses": {
+    "tier": 60,
+    "slot": "off-hand weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 144,
+    "accuracy": 1132,
+    "armour": 113,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Dragon defender",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "7 December 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon defender",
+    "image": "File:Dragon defender.png",
+    "release": "7 December 2010",
+    "update": "Warriors' Guild and Dragon Defender",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "weight": "0.453",
+    "id": "20072"
+  },
+  "_cachedAt": 1779910392593
+}

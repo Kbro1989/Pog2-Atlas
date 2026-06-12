@@ -1,0 +1,43 @@
+{
+  "title": "willow logs",
+  "fetchedAt": 1779920042642,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Willow logs",
+    "examine": "Logs cut from a willow tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Willow logs",
+    "image": "File:Willow logs.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Craft, Light",
+    "options_ground": "Take, Light, Examine",
+    "noteable": "Yes",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Logs cut from a willow tree.",
+    "weight": "2",
+    "id": "1519"
+  },
+  "_cachedAt": 1779920042642
+}

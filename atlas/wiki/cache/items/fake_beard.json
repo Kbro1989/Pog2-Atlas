@@ -1,0 +1,39 @@
+{
+  "title": "fake beard",
+  "fetchedAt": 1779922586846,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fake beard",
+    "examine": "Makes me itch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Feud   Wanted!",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fake beard",
+    "image": "File:Fake beard.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "The Feud   Wanted!",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Makes me itch.",
+    "weight": "0.03",
+    "id": "4593"
+  },
+  "_cachedAt": 1779922586846
+}

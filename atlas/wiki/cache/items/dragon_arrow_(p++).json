@@ -1,0 +1,52 @@
+{
+  "title": "dragon arrow (p++)",
+  "fetchedAt": 1779930189565,
+  "bonuses": {
+    "tier": 60,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 576,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dragon arrow",
+    "examine": "An arrow made using a dragon's talon.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon arrow",
+    "image": "File:Dragon arrow 1.png File:Dragon arrow 2.png File:Dragon arrow 3.png File:Dragon arrow 4.png File:Dragon arrow 5.png",
+    "release": "11 June 2007",
+    "update": "Impetuous Impulses",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "800",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An arrow made using a dragon's talon.",
+    "weight": "0",
+    "id": "11212"
+  },
+  "_cachedAt": 1779930189565
+}

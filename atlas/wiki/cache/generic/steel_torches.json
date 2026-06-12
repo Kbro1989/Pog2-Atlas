@@ -1,0 +1,12 @@
+{
+  "title": "steel torches",
+  "fetchedAt": 1779925843772,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Steel torches</b> are pieces of furniture that can be built in the chapel of a player-owned house with the Construction skill.\n</p><p>Steel torches do not improve Prayer experience gained and are purely cosmetic.\n</p><p>Building steel torches requires at least 45 Construction, and gives 80 Construction experience.\n</p>",
+  "_cachedAt": 1779925845283
+}

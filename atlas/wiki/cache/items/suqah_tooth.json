@@ -1,0 +1,41 @@
+{
+  "title": "suqah tooth",
+  "fetchedAt": 1779927600696,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Suqah tooth",
+    "examine": "The tooth, the whole tooth, and nothing but the tooth.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Suqah tooth",
+    "image": "File:Suqah tooth.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Grind",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The tooth, the whole tooth, and nothing but the tooth.",
+    "weight": "0.01",
+    "id": "9079"
+  },
+  "_cachedAt": 1779927600696
+}

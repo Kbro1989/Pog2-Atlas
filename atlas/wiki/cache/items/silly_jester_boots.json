@@ -1,0 +1,53 @@
+{
+  "title": "silly jester boots",
+  "fetchedAt": 1779929734824,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silly jester boots",
+    "examine": "Silly jester boots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silly jester boots",
+    "image": "File:Silly jester boots.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "Are you sure? You can find another in King Sorvott's chest.",
+    "kept": "always",
+    "examine": "Silly jester boots.",
+    "weight": "1.36",
+    "id": "10839"
+  },
+  "_cachedAt": 1779929734824
+}

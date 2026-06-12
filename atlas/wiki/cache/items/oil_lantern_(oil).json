@@ -1,0 +1,42 @@
+{
+  "title": "oil lantern (oil)",
+  "fetchedAt": 1779922548912,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oil lantern (oil)",
+    "examine": "An unlit oil lantern.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oil lantern (oil)",
+    "image": "File:Oil lantern (oil).png",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Light",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "125",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "An unlit oil lantern.",
+    "weight": "0.907",
+    "id": "4537"
+  },
+  "_cachedAt": 1779922548912
+}

@@ -1,0 +1,41 @@
+{
+  "title": "scorpion cage",
+  "fetchedAt": 1779919071196,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scorpion cage",
+    "examine": "It's empty!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Scorpion Catcher",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scorpion cage",
+    "image": "File:Scorpion cage.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "Yes",
+    "quest": "Scorpion Catcher",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "10",
+    "destroy": "You will need to speak to Thormac to get another cage.",
+    "kept": "always",
+    "examine": "It's empty!",
+    "weight": "0.15",
+    "id": "456"
+  },
+  "_cachedAt": 1779919071196
+}

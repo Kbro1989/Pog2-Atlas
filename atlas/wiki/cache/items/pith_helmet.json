@@ -1,0 +1,53 @@
+{
+  "title": "pith helmet",
+  "fetchedAt": 1779932330151,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Pith helmet",
+    "examine": "Official explorer headgear.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pith helmet",
+    "image": "File:Pith helmet.png",
+    "release": "15 April 2008",
+    "update": "Treasure Trail Expansion",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Official explorer headgear.",
+    "weight": "0.5",
+    "id": "13103"
+  },
+  "_cachedAt": 1779932330151
+}

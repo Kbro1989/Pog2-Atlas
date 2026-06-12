@@ -1,0 +1,42 @@
+{
+  "title": "leaping salmon",
+  "fetchedAt": 1779930250182,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Leaping salmon",
+    "examine": "Some non-tasty salmon.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Leaping salmon",
+    "image": "File:Leaping salmon.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Drop, Use, Gut",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Some non-tasty salmon.",
+    "weight": "0.5",
+    "id": "11330"
+  },
+  "_cachedAt": 1779930250182
+}

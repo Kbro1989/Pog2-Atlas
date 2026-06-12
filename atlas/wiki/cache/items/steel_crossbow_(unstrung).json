@@ -1,0 +1,43 @@
+{
+  "title": "steel crossbow (unstrung)",
+  "fetchedAt": 1779927827223,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel crossbow (unstrung)",
+    "examine": "An unstrung steel crossbow.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 308,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927827222
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel crossbow (unstrung)",
+    "image": "File:Steel crossbow (unstrung).png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "327",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "An unstrung steel crossbow.",
+    "weight": "8",
+    "id": "9459"
+  },
+  "_cachedAt": 1779927827223
+}

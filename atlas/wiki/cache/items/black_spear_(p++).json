@@ -1,0 +1,53 @@
+{
+  "title": "black spear (p++)",
+  "fetchedAt": 1779923514633,
+  "bonuses": {
+    "tier": 25,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 558,
+    "accuracy": 381,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Black spear",
+    "examine": "A black tipped spear.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 - 29 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black spear",
+    "image": "File:Black spear.png",
+    "release": "21 - 29 March 2005",
+    "update": "",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "650",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A black tipped spear.",
+    "weight": "2.267",
+    "id": "4580"
+  },
+  "_cachedAt": 1779923514633
+}

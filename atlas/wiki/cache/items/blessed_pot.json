@@ -1,0 +1,40 @@
+{
+  "title": "blessed pot",
+  "fetchedAt": 1779922652490,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blessed pot",
+    "examine": "A silver pot made by Ruantun and blessed on Entrana.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "Desert Treasure",
+    "release": "18 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blessed pot",
+    "image": "File:Blessed pot (empty).png",
+    "release": "18 April 2005",
+    "update": "Desert Treasure",
+    "members": "Yes",
+    "quest": "Desert Treasure",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A silver pot made by Ruantun and blessed on Entrana.",
+    "weight": "0.453",
+    "id": "4659",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779922652490
+}

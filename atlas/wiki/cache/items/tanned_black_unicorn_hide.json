@@ -1,0 +1,40 @@
+{
+  "title": "tanned black unicorn hide",
+  "fetchedAt": 1779934262483,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tanned black unicorn hide",
+    "examine": "This hide is ready to be turned into a stuffed animal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tanned black unicorn hide",
+    "image": "File:Tanned black unicorn hide.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This hide is ready to be turned into a stuffed animal.",
+    "weight": "0.6",
+    "id": "15198"
+  },
+  "_cachedAt": 1779934262483
+}

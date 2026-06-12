@@ -1,0 +1,51 @@
+{
+  "title": "zombie mask",
+  "fetchedAt": 1779925274016,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Zombie mask",
+    "examine": "I look 40,000 years old in this...",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zombie mask",
+    "image": "File:Zombie mask.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I look 40,000 years old in this...",
+    "weight": "0.003",
+    "id": "7594"
+  },
+  "_cachedAt": 1779925274016
+}

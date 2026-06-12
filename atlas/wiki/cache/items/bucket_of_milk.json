@@ -1,0 +1,42 @@
+{
+  "title": "bucket of milk",
+  "fetchedAt": 1779920388897,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of milk",
+    "examine": "It's a bucket of milk.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of milk",
+    "image": "File:Bucket of milk.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Empty",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "It's a bucket of milk.",
+    "weight": "2.2",
+    "id": "1927"
+  },
+  "_cachedAt": 1779920388897
+}

@@ -1,0 +1,41 @@
+{
+  "title": "documents",
+  "fetchedAt": 1779929719839,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Documents",
+    "examine": "To Ali Morrisane of Al Kharid",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Documents",
+    "image": "File:Documents.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open note, Destroy",
+    "value": "1",
+    "destroy": "N/A",
+    "kept": "always",
+    "examine": "To Ali Morrisane of Al Kharid",
+    "weight": "0.453",
+    "id": "10829"
+  },
+  "_cachedAt": 1779929719839
+}

@@ -1,0 +1,41 @@
+{
+  "title": "zealot's key",
+  "fetchedAt": 1779922147155,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zealot's key",
+    "examine": "I stole this from a Saradominist I met South of Mort'ton.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Haunted Mine",
+    "release": "21 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zealot's key",
+    "image": "File:Zealot's key.png",
+    "release": "21 December 2004",
+    "update": "The Haunted Mine",
+    "members": "Yes",
+    "quest": "Haunted Mine",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I stole this from a Saradominist I met South of Mort'ton.",
+    "weight": "0.01",
+    "id": "4078"
+  },
+  "_cachedAt": 1779922147155
+}

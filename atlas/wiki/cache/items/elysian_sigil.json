@@ -1,0 +1,43 @@
+{
+  "title": "elysian sigil",
+  "fetchedAt": 1779932839927,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elysian sigil",
+    "examine": "A sigil marked with elysian signs.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15831475,
+    "quest": "No",
+    "release": "15 September 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779932839927
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elysian sigil",
+    "image": "File:Elysian sigil.png",
+    "release": "15 September 2008",
+    "update": "Summer's End",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A sigil marked with elysian signs.",
+    "weight": "0.2",
+    "id": "13750"
+  },
+  "_cachedAt": 1779932839927
+}

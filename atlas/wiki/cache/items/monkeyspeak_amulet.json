@@ -1,0 +1,53 @@
+{
+  "title": "monkeyspeak amulet",
+  "fetchedAt": 1779922084931,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Monkeyspeak amulet",
+    "examine": "It's an amulet of monkeyspeak. It makes vague chattering noises.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 550,
+    "quest": "Monkey Madness",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkeyspeak amulet",
+    "image": "File:Monkeyspeak amulet.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "no",
+    "actions": "Wear",
+    "value": "550",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's an amulet of monkeyspeak. It makes vague chattering noises.",
+    "weight": "1.36",
+    "id": "4021"
+  },
+  "_cachedAt": 1779922084931
+}

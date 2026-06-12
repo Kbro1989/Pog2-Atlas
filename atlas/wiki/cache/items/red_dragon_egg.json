@@ -1,0 +1,41 @@
+{
+  "title": "red dragon egg",
+  "fetchedAt": 1779931788512,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red dragon egg",
+    "examine": "This will hatch into a mighty dragon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red dragon egg",
+    "image": "File:Red dragon egg.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "options": "Use, Drop, Examine",
+    "kept": "always",
+    "examine": "This will hatch into a mighty dragon.",
+    "weight": "0.025",
+    "id": "12477"
+  },
+  "_cachedAt": 1779931788512
+}

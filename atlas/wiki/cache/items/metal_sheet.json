@@ -1,0 +1,40 @@
+{
+  "title": "metal sheet",
+  "fetchedAt": 1779929788878,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Metal sheet",
+    "examine": "A sheet of metal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Metal sheet",
+    "image": "File:Metal sheet.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sheet of metal.",
+    "weight": "0.6",
+    "id": "10873"
+  },
+  "_cachedAt": 1779929788878
+}

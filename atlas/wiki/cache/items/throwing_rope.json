@@ -1,0 +1,42 @@
+{
+  "title": "throwing rope",
+  "fetchedAt": 1779919508953,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Throwing rope",
+    "examine": "A rope.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Throwing rope",
+    "image": "File:Throwing rope.png",
+    "release": "15 April 2004",
+    "update": "The Underground Pass",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "No",
+    "value": "",
+    "alchable": "No",
+    "destroy": "Drop",
+    "options": "Use, Drop, Examine",
+    "kept": "",
+    "examine": "A rope.",
+    "weight": "0.907",
+    "id": "945"
+  },
+  "_cachedAt": 1779919508953
+}

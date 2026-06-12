@@ -1,0 +1,40 @@
+{
+  "title": "stuffed monkey",
+  "fetchedAt": 1779921415087,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stuffed monkey",
+    "examine": "A body of a dead monkey, tastefully stuffed with seaweed.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stuffed monkey",
+    "image": "File:Stuffed monkey.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A body of a dead monkey, tastefully stuffed with seaweed.",
+    "weight": "1.2",
+    "id": "3169"
+  },
+  "_cachedAt": 1779921415087
+}

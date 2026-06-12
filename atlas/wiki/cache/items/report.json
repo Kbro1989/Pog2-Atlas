@@ -1,0 +1,42 @@
+{
+  "title": "report",
+  "fetchedAt": 1779934548631,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Report",
+    "examine": "It looks about ready to fall apart.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Within the Light",
+    "release": "13 October 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Report",
+    "image": "File:Report.png",
+    "release": "13 October 2009",
+    "update": "Within the Light",
+    "members": "Yes",
+    "quest": "Within the Light",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "I found this in the Temple of Light on a dead elf.",
+    "kept": "always",
+    "examine": "It looks about ready to fall apart.",
+    "weight": "0.453",
+    "id": "15344"
+  },
+  "_cachedAt": 1779934548631
+}

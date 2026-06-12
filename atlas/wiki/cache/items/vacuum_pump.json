@@ -1,0 +1,42 @@
+{
+  "title": "vacuum pump",
+  "fetchedAt": 1779932466712,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vacuum pump",
+    "examine": "A very crude vacuum pump.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vacuum pump",
+    "image": "File:Vacuum pump.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Play, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this accordion, pipe and inky paper, it will all be destroyed and you will need to get all the items back again.",
+    "kept": "always",
+    "examine": "A very crude vacuum pump.",
+    "weight": "4",
+    "id": "13325"
+  },
+  "_cachedAt": 1779932466712
+}

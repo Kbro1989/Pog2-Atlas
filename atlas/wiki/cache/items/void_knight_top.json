@@ -1,0 +1,52 @@
+{
+  "title": "void knight top",
+  "fetchedAt": 1779927317326,
+  "bonuses": {
+    "tier": 42,
+    "slot": "body",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 94,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Void knight top",
+    "examine": "Torso armour from the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 6.803,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 48000,
+    "quest": "No",
+    "release": "6 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight top",
+    "image": "File:Void knight top.png",
+    "release": "6 June 2006",
+    "update": "Pest Control update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "48000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "2500000",
+    "examine": "Torso armour from the order of the Void Knights.",
+    "weight": "6.803",
+    "id": "8839"
+  },
+  "_cachedAt": 1779927317326
+}

@@ -1,0 +1,43 @@
+{
+  "title": "steel key ring",
+  "fetchedAt": 1779922487087,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel key ring",
+    "examine": "I can store my keys here.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel key ring",
+    "image": "File:Steel key ring.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Check-keys, Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another key ring from Yanni Salika in Shilo Village.",
+    "kept": "always",
+    "examine": "I can store my keys here.",
+    "exchange": "",
+    "weight": "0.001",
+    "id": "4446"
+  },
+  "_cachedAt": 1779922487087
+}

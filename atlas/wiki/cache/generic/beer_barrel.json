@@ -1,0 +1,12 @@
+{
+  "title": "beer barrel",
+  "fetchedAt": 1779926357241,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>beer barrel</b> is a piece of furniture that can be built in the kitchen of a player-owned house. It requires level 7 Construction and level 1 Cooking, 3 planks, and 3 nails to build. When built it earns the player 87 Construction experience.\n</p><p>The barrel, used with an empty beer glass, supplies the player with an unlimited amount of beer. The beer cannot be taken outside of a player-owned house.\n</p>",
+  "_cachedAt": 1779926358728
+}

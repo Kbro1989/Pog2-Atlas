@@ -1,0 +1,40 @@
+{
+  "title": "unfinished fruit batta",
+  "fetchedAt": 1779927846162,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished fruit batta",
+    "examine": "This fruit batta needs garnishing with spice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished fruit batta",
+    "image": "File:Unfinished fruit batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This fruit batta needs garnishing with spice.",
+    "weight": "0.25",
+    "calcvalue": "{Calcvalue¦Half made fruit batta}",
+    "id": "9479"
+  },
+  "_cachedAt": 1779927846162
+}

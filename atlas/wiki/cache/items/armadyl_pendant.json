@@ -1,0 +1,53 @@
+{
+  "title": "armadyl pendant",
+  "fetchedAt": 1779917415675,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Armadyl pendant",
+    "examine": "Yet another amulet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12,
+    "quest": "Temple of Ikov",
+    "release": "17 June 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Armadyl pendant",
+    "image": "File:Armadyl pendant.png",
+    "release": "17 June 2002",
+    "update": "Latest RuneScape News (17 June 2002)",
+    "members": "Yes",
+    "quest": "Temple of Ikov",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "12",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Yet another amulet.",
+    "weight": "0.01",
+    "id": "87"
+  },
+  "_cachedAt": 1779917415675
+}

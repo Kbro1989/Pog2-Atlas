@@ -1,0 +1,41 @@
+{
+  "title": "raw stuffed snake",
+  "fetchedAt": 1779925257461,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw stuffed snake",
+    "examine": "This snake is stuffed right up.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw stuffed snake",
+    "image": "File:Raw stuffed snake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "disassembly": "Yes",
+    "kept": "always",
+    "examine": "This snake is stuffed right up.",
+    "weight": "3",
+    "id": "7577"
+  },
+  "_cachedAt": 1779925257461
+}

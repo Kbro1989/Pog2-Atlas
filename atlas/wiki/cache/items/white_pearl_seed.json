@@ -1,0 +1,40 @@
+{
+  "title": "white pearl seed",
+  "fetchedAt": 1779922499086,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White pearl seed",
+    "examine": "You can grow this seed even in cold mountain ranges!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White pearl seed",
+    "image": "File:White pearl seed.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "You can grow this seed even in cold mountain ranges!",
+    "weight": "0.025",
+    "id": "4486"
+  },
+  "_cachedAt": 1779922499086
+}

@@ -1,0 +1,53 @@
+{
+  "title": "crossbow",
+  "fetchedAt": 1779919442583,
+  "bonuses": {
+    "tier": 5,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Bolts",
+    "damage": 0,
+    "accuracy": 150,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Crossbow",
+    "examine": "This fires crossbow bolts.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crossbow",
+    "image": "File:Crossbow.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "70",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This fires crossbow bolts.",
+    "weight": "2",
+    "id": "837"
+  },
+  "_cachedAt": 1779919442583
+}

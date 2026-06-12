@@ -1,0 +1,42 @@
+{
+  "title": "nulodion's notes",
+  "fetchedAt": 1779917319863,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nulodion's notes",
+    "examine": "Construction notes for Dwarf cannon ammo.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nulodion's notes",
+    "image": "File:Nulodion's notes.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "I hope Nulodion has copies of these notes.",
+    "kept": "always",
+    "examine": "Construction notes for Dwarf cannon ammo.",
+    "exchange": "",
+    "weight": "0.028",
+    "id": "3"
+  },
+  "_cachedAt": 1779917319863
+}

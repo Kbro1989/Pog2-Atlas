@@ -1,0 +1,40 @@
+{
+  "title": "blood tithe pouch",
+  "fetchedAt": 1779927969943,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blood tithe pouch",
+    "examine": "A pouch filled with blood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blood tithe pouch",
+    "image": "File:Blood tithe pouch.png",
+    "release": "4 September 2006",
+    "update": "Myreque Pt III - Darkness of Hallowvale",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "A pouch filled with blood.",
+    "weight": "0.001",
+    "id": "9650"
+  },
+  "_cachedAt": 1779927969943
+}

@@ -1,0 +1,41 @@
+{
+  "title": "guthixian brazier",
+  "fetchedAt": 1779934051421,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guthixian brazier",
+    "examine": "A bronze ritual brazier, trimmed with jade and emeralds.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guthixian brazier",
+    "image": "File:Guthixian brazier.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "200000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A bronze ritual brazier, trimmed with jade and emeralds.",
+    "weight": "1.4",
+    "id": "14883"
+  },
+  "_cachedAt": 1779934051421
+}

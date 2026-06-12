@@ -1,0 +1,183 @@
+{
+  "title": "killerwatt",
+  "fetchedAt": 1779924907370,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Killerwatt",
+    "combatLevel": 55,
+    "lifePoints": 3600,
+    "maxHit": 0,
+    "weakness": "Crushing",
+    "slayerLevel": 37,
+    "slayerCategory": "Killerwatts",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 0,
+    "defence": 44,
+    "armour": 710,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Impious ashes",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Killerwatt energy",
+          "quantity": "10",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during Back to the Freezer.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mystic fire staff",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/496 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Staff of fire",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Staff of air",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air battlestaff",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air rune",
+          "quantity": "5",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "5",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cannonball",
+          "quantity": "3",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "300",
+          "rarity": "22/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "600",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soda ash",
+          "quantity": "2 (noted)",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron stone spirit",
+          "quantity": "2",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Killerwatt",
+    "image": "170px",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "Idle: A ball of electrical energy. \nIn combat: An angry electrical shock!",
+    "level": "55",
+    "lifepoints": "3600",
+    "experience": "",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "37",
+    "slayxp": "32.6",
+    "slayercat": "Killerwatts",
+    "max_melee": "450",
+    "max_ranged": "510",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "3",
+    "attack": "30",
+    "ranged": "34",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "354",
+    "acc_ranged": "419",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "710",
+    "defence": "44",
+    "weakness": "Crush",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "3201, 3202"
+  },
+  "_cachedAt": 1779924907370
+}

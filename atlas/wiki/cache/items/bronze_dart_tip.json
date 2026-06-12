@@ -1,0 +1,43 @@
+{
+  "title": "bronze dart tip",
+  "fetchedAt": 1779919416454,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bronze dart tip",
+    "examine": "A deadly looking dart tip made of bronze - needs feathers for flight.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 105,
+    "quest": "No",
+    "release": "14 April 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919416454
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze dart tip",
+    "image": "File:Bronze dart tip.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A deadly looking dart tip made of bronze - needs feathers for flight.",
+    "weight": "0",
+    "id": "819"
+  },
+  "_cachedAt": 1779919416455
+}

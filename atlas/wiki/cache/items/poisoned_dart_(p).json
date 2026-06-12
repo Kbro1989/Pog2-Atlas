@@ -1,0 +1,51 @@
+{
+  "title": "poisoned dart (p)",
+  "fetchedAt": 1779919416513,
+  "bonuses": {
+    "tier": 0,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 0,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Poisoned dart (p)",
+    "examine": "A deadly throwing dart with a poisoned tip.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Poisoned dart (p)",
+    "image": "File:Poisoned dart (p).png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "n/a",
+    "noteable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "options": "Wield, Use, Drop, Examine",
+    "examine": "A deadly throwing dart with a poisoned tip.",
+    "weight": "",
+    "id": "818"
+  },
+  "_cachedAt": 1779919416513
+}

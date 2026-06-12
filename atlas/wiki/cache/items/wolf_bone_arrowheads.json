@@ -1,0 +1,43 @@
+{
+  "title": "wolf bone arrowheads",
+  "fetchedAt": 1779921110256,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wolf bone arrowheads",
+    "examine": "I can make an ogre arrow with these.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "Big Chompy Bird Hunting",
+    "release": "18 May 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921110256
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wolf bone arrowheads",
+    "image": "File:Wolf bone arrowheads 1.png File:Wolf bone arrowheads 2.png File:Wolf bone arrowheads 3.png File:Wolf bone arrowheads 4.png File:Wolf bone arrowheads 5.png",
+    "release": "18 May 2004",
+    "update": "Big Chompy Bird Hunting",
+    "members": "Yes",
+    "quest": "Big Chompy Bird Hunting",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Tip",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "I can make an ogre arrow with these.",
+    "weight": "0",
+    "id": "2861"
+  },
+  "_cachedAt": 1779921110256
+}

@@ -1,0 +1,41 @@
+{
+  "title": "left boot",
+  "fetchedAt": 1779922922470,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Left boot",
+    "examine": "One of a pair I assume.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Giant Dwarf",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Left boot",
+    "image": "File:Left boot.png",
+    "release": "31 May 2005",
+    "update": "Keldagrim - The Dwarven City",
+    "members": "Yes",
+    "quest": "The Giant Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "You drop the boot on the ground and lose sight of it.",
+    "kept": "always",
+    "examine": "One of a pair I assume.",
+    "weight": "0.5",
+    "id": "5062"
+  },
+  "_cachedAt": 1779922922470
+}

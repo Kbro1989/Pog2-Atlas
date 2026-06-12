@@ -1,0 +1,40 @@
+{
+  "title": "ruby demon statuette",
+  "fetchedAt": 1779935030569,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ruby demon statuette",
+    "examine": "An ornate statuette of a demon holding a large ruby.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruby demon statuette",
+    "image": "File:Ruby demon statuette.png",
+    "release": "15 March 2010",
+    "update": "The Blood Pact and Lumbridge Catacombs",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another one from the Lumbridge Catacombs dungeon",
+    "kept": "never",
+    "examine": "An ornate statuette of a demon holding a large ruby.",
+    "weight": "0.5",
+    "id": "15588"
+  },
+  "_cachedAt": 1779935030569
+}

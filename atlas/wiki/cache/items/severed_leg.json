@@ -1,0 +1,40 @@
+{
+  "title": "severed leg",
+  "fetchedAt": 1779929773304,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Severed leg",
+    "examine": "A severed human leg.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Severed leg",
+    "image": "File:Severed leg.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "destroy": "You will need to speak to General Khazard, near the Fremennik Province, to get another.",
+    "kept": "always",
+    "examine": "A severed human leg.",
+    "weight": "1.814",
+    "id": "10857"
+  },
+  "_cachedAt": 1779929773304
+}

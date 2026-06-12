@@ -1,0 +1,12 @@
+{
+  "title": "elemental sphere",
+  "fetchedAt": 1779926636970,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>elemental sphere</b> is built in the study of a player-owned house. An elemental sphere can change the element of basic elemental staves for free, or an elemental battlestaff for the price of 100 runes of the new element (air, water, fire, earth).\n</p>",
+  "_cachedAt": 1779926638475
+}

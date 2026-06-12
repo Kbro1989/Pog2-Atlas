@@ -1,0 +1,41 @@
+{
+  "title": "consecration seed",
+  "fetchedAt": 1779922266915,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Consecration seed",
+    "examine": "This consecration seed looks grey and dead.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.014,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Roving Elves",
+    "release": "7 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Consecration seed",
+    "image": "File:Consecration seed.png",
+    "release": "7 February 2005",
+    "update": "Roving Elves",
+    "members": "Yes",
+    "quest": "Roving Elves",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This consecration seed looks grey and dead.",
+    "weight": "0.014",
+    "disassembly": "No",
+    "id": "4205"
+  },
+  "_cachedAt": 1779922266915
+}

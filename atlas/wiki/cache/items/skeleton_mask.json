@@ -1,0 +1,52 @@
+{
+  "title": "skeleton mask",
+  "fetchedAt": 1779928325863,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Skeleton mask",
+    "examine": "A scary skeleton mask.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "30 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Skeleton mask",
+    "image": "File:Skeleton mask.png",
+    "release": "30 October 2006",
+    "update": "Hallowe'en Event - For ALL Players!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "The mask will be destroyed if you put it here, and you will have to get another from Diango when it is gone.",
+    "kept": "always",
+    "examine": "A scary skeleton mask.",
+    "weight": "2.267",
+    "restriction": "limited",
+    "id": "9925"
+  },
+  "_cachedAt": 1779928325863
+}

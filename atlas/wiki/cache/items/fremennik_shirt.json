@@ -1,0 +1,27 @@
+{
+  "title": "fremennik shirt",
+  "fetchedAt": 1779921889013,
+  "bonuses": {
+    "tier": 0,
+    "slot": "torso",
+    "class": "None",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "tier": "n/a",
+    "requirements": "None",
+    "class": "None",
+    "slot": "torso",
+    "image": "Fremennik shirt (grey) equipped (male).png"
+  },
+  "_cachedAt": 1779921889013
+}

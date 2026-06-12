@@ -1,0 +1,42 @@
+{
+  "title": "ugthanki dung",
+  "fetchedAt": 1779922605747,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ugthanki dung",
+    "examine": "Dung of the Camelus Horribleus variety.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Feud, Dealing with Scabaras, My Arm's Big Adventure",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ugthanki dung",
+    "image": "File:Ugthanki dung.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "The Feud, Dealing with Scabaras, My Arm's Big Adventure",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Empty",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Dung of the Camelus Horribleus variety.",
+    "exchange": "",
+    "weight": "0.4",
+    "id": "4601"
+  },
+  "_cachedAt": 1779922605747
+}

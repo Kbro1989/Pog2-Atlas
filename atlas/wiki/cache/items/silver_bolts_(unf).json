@@ -1,0 +1,43 @@
+{
+  "title": "silver bolts (unf)",
+  "fetchedAt": 1779927788011,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver bolts (unf)",
+    "examine": "Unfeathered silver crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927788010
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver bolts (unf)",
+    "image": "File:Silver bolts (unf) 1.png File:Silver bolts (unf) 2.png File:Silver bolts (unf) 3.png File:Silver bolts (unf) 4.png File:Silver bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Unfeathered silver crossbow bolts.",
+    "weight": "0",
+    "id": "9382"
+  },
+  "_cachedAt": 1779927788011
+}

@@ -1,0 +1,53 @@
+{
+  "title": "gnomeball",
+  "fetchedAt": 1779919335782,
+  "bonuses": {
+    "tier": 0,
+    "slot": "weapon",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Gnomeball",
+    "examine": "A common gnomeball, obtained by playing gnomeball.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gnomeball",
+    "image": "File:Gnomeball.png",
+    "release": "28 January 2003",
+    "update": "Gnomeball",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Hold, Use, Drop, Examine",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A common gnomeball, obtained by playing gnomeball.",
+    "weight": "0.5",
+    "id": "751"
+  },
+  "_cachedAt": 1779919335782
+}

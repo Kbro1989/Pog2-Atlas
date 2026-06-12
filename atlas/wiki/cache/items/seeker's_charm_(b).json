@@ -1,0 +1,40 @@
+{
+  "title": "seeker's charm (b)",
+  "fetchedAt": 1779935369128,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seeker's charm",
+    "examine": "A pulsating eye. Throwing this into the stalker homeworld portal significantly increases the chance for a more powerful Soulgazer to spawn.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 January 2018"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seeker's charm",
+    "image": "File:Seeker's charm.png",
+    "release": "8 January 2018",
+    "update": "Stalker Creatures - RuneScape’s Birthday",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "15000",
+    "exchange": "gemw",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pulsating eye. Throwing this into the stalker homeworld portal significantly increases the chance for a more powerful Soulgazer to spawn.",
+    "weight": "0",
+    "id": "41580"
+  },
+  "_cachedAt": 1779935369128
+}

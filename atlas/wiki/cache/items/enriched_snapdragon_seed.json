@@ -1,0 +1,41 @@
+{
+  "title": "enriched snapdragon seed",
+  "fetchedAt": 1779933695219,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enriched snapdragon seed",
+    "examine": "An enriched snapdragon seed. The herb that grows from this seed will be extra potent!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enriched snapdragon seed",
+    "image": "File:Enriched snapdragon seed.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You created this by focusing the light onto a snapdragon seed from a rose tinted lens while in Betty's shop.",
+    "kept": "always",
+    "examine": "An enriched snapdragon seed. The herb that grows from this seed will be extra potent!",
+    "weight": "0.005",
+    "id": "14506"
+  },
+  "_cachedAt": 1779933695219
+}

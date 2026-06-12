@@ -1,0 +1,12 @@
+{
+  "title": "fractured crystal",
+  "fetchedAt": 1779924369518,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Fractured crystals</b> are items used in Mourning's End Part II. They are obtained by solving part of the light puzzle in the Temple of Light and are needed in order to progress further through the puzzle. The fractured crystals act like <span title=\"Beam splitter on Wikipedia\">beam splitters</span> and allow a beam of light to be split into two separate beams. Each crystal splits the light in different directions and must be used in a specific combination in order to be able to solve the puzzle.\n</p>\n<ul><li><span><span typeof=\"mw:File\"></span></span>Fractured crystal (horizontal)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Fractured crystal (vertical)</li></ul>",
+  "_cachedAt": 1779924371023
+}

@@ -1,0 +1,43 @@
+{
+  "title": "lantern lens",
+  "fetchedAt": 1779922553482,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lantern lens",
+    "examine": "A roughly circular disc of glass.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 443,
+    "quest": "No",
+    "release": "14 March 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922553482
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lantern lens",
+    "image": "File:Lantern lens.png",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "70",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A roughly circular disc of glass.",
+    "weight": "0.028",
+    "id": "4542"
+  },
+  "_cachedAt": 1779922553482
+}

@@ -1,0 +1,43 @@
+{
+  "title": "bucket of slime",
+  "fetchedAt": 1779922330120,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of slime",
+    "examine": "It's a bucket of ectoplasm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of slime",
+    "image": "File:Bucket of slime.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "actions": "Empty",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a bucket of ectoplasm.",
+    "exchange": "",
+    "weight": "3",
+    "id": "4286"
+  },
+  "_cachedAt": 1779922330120
+}

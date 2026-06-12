@@ -1,0 +1,43 @@
+{
+  "title": "shield right half",
+  "fetchedAt": 1779920663563,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shield right half",
+    "examine": "The right half of a dragon square shield.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 773913,
+    "quest": "No",
+    "release": "20 August 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920663560
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shield right half",
+    "image": "File:Shield right half.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The right half of a dragon square shield.",
+    "weight": "2.721",
+    "id": "2368"
+  },
+  "_cachedAt": 1779920663563
+}

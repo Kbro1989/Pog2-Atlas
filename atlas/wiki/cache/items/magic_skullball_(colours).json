@@ -1,0 +1,43 @@
+{
+  "title": "magic skullball (colours)",
+  "fetchedAt": 1779934138076,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic skullball (colours)",
+    "examine": "A magic skull, able to choose random colours.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic skullball (colours)",
+    "image": "File:Magic skullball (colours).png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Private-check, Choose-answers, Reset",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "A magic skull, able to choose random colours.",
+    "weight": "0.2",
+    "id": "15054"
+  },
+  "_cachedAt": 1779934138076
+}

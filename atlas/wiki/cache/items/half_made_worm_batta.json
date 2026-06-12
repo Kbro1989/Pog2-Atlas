@@ -1,0 +1,40 @@
+{
+  "title": "half made worm batta",
+  "fetchedAt": 1779927847516,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made worm batta",
+    "examine": "This worm batta needs baking and garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made worm batta",
+    "image": "File:Half made worm batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This worm batta needs baking and garnishing with equa leaves.",
+    "weight": "0.25",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked batta} + {GETotal¦King worm¦Cheese} }",
+    "id": "9480"
+  },
+  "_cachedAt": 1779927847516
+}

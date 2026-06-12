@@ -1,0 +1,43 @@
+{
+  "title": "iron bar",
+  "fetchedAt": 1779920649975,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iron bar",
+    "examine": "Used in Smithing (10).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2147,
+    "quest": "No",
+    "release": "4 January 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920649974
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron bar",
+    "image": "File:Iron bar.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "59",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "Used in Smithing (10).",
+    "weight": "1.814",
+    "id": "2351"
+  },
+  "_cachedAt": 1779920649975
+}

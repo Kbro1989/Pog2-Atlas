@@ -1,0 +1,40 @@
+{
+  "title": "insect repellent",
+  "fetchedAt": 1779917355006,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Insect repellent",
+    "examine": "Drives away all known 6 legged creatures.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Insect repellent",
+    "image": "File:Insect repellent.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Add to tool belt",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Drives away all known 6 legged creatures.",
+    "weight": "0.028",
+    "id": "28"
+  },
+  "_cachedAt": 1779917355006
+}

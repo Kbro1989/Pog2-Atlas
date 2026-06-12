@@ -1,0 +1,42 @@
+{
+  "title": "poisoned meat",
+  "fetchedAt": 1779929550828,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Poisoned meat",
+    "examine": "A poisoned leg of meat.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Poisoned meat",
+    "image": "File:Poisoned meat.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Restricted",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "N/A (Automatically destroyed)",
+    "kept": "reclaimable",
+    "examine": "A poisoned leg of meat.",
+    "weight": "0",
+    "id": "10541"
+  },
+  "_cachedAt": 1779929550828
+}

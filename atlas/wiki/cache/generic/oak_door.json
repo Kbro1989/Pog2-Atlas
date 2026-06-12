@@ -1,0 +1,12 @@
+{
+  "title": "oak door",
+  "fetchedAt": 1779926041550,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak door</b> is a door that can be made in the dungeon of a player-owned house with the Construction skill. Constructing these is recommended for training instead of oak larders once the level requirement is reached. When made with the butler it is possible to make 360k experience per hour.\n</p><p>At current Grand Exchange prices, it costs 14,130 coins to build an Oak door. This is 23.55 coins/XP (without bonus experience). With the use of a butler and bonus experience, training with oak doors costs 12.04 coins/XP or 11.97 coins/XP after completing Love Story.\n</p>",
+  "_cachedAt": 1779926043063
+}

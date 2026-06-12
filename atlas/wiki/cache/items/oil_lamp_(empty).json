@@ -1,0 +1,43 @@
+{
+  "title": "oil lamp (empty)",
+  "fetchedAt": 1779922542964,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oil lamp (empty)",
+    "examine": "An oil lamp with no oil in it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 21,
+    "quest": "No",
+    "release": "14 March 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922542963
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oil lamp (empty)",
+    "image": "File:Oil lamp (empty).png",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "An oil lamp with no oil in it.",
+    "weight": "0.453",
+    "id": "4525"
+  },
+  "_cachedAt": 1779922542964
+}

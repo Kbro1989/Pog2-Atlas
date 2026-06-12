@@ -1,0 +1,40 @@
+{
+  "title": "antipoison+ (unfinished)",
+  "fetchedAt": 1779923736995,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Antipoison+ (unfinished)",
+    "examine": "A vial of coconut milk and a toadflax.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 14,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Antipoison+ (unfinished)",
+    "image": "File:Antipoison+ (unfinished).png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty",
+    "value": "14",
+    "destroy": "Drop",
+    "disassembly": "Yes",
+    "kept": "reclaimable",
+    "examine": "A vial of coconut milk and a toadflax.",
+    "weight": "0.035",
+    "id": "5942"
+  },
+  "_cachedAt": 1779923736995
+}

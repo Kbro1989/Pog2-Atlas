@@ -1,0 +1,51 @@
+{
+  "title": "smouldering fever grass",
+  "fetchedAt": 1779931902475,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Smouldering fever grass",
+    "examine": "A slowly-burning, acrid-smelling fever grass.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "As a First Resort",
+    "release": "29 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smouldering fever grass",
+    "image": "File:Smouldering fever grass.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "As a First Resort",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "options": "Wield, Extinguish",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A slowly-burning, acrid-smelling fever grass.",
+    "weight": "0.01",
+    "id": "12578"
+  },
+  "_cachedAt": 1779931902475
+}

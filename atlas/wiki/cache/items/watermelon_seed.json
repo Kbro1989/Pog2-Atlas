@@ -1,0 +1,40 @@
+{
+  "title": "watermelon seed",
+  "fetchedAt": 1779923030399,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Watermelon seed",
+    "examine": "A watermelon seed - plant in an allotment.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Watermelon seed",
+    "image": "File:Watermelon seed 1.png File:Watermelon seed 2.png File:Watermelon seed 3.png File:Watermelon seed 4.png File:Watermelon seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "56",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A watermelon seed - plant in an allotment.",
+    "weight": "0",
+    "id": "5321"
+  },
+  "_cachedAt": 1779923030399
+}

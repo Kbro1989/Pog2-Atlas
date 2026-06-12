@@ -1,0 +1,40 @@
+{
+  "title": "half made fruit batta",
+  "fetchedAt": 1779927844668,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made fruit batta",
+    "examine": "This fruit batta needs baking and garnishing with spice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made fruit batta",
+    "image": "File:Half made fruit batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This fruit batta needs baking and garnishing with spice.",
+    "weight": "0.25",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked batta} + {GETotalqty¦name1=Lime chunks¦qty1=1¦name2=Orange chunks¦qty2=1¦name3=Pineapple chunks¦qty3=1¦name4=Equa leaves¦qty4=4} }",
+    "id": "9478"
+  },
+  "_cachedAt": 1779927844668
+}

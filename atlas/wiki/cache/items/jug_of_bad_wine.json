@@ -1,0 +1,42 @@
+{
+  "title": "jug of bad wine",
+  "fetchedAt": 1779920437574,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jug of bad wine",
+    "examine": "Oh dear, this wine is terrible!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jug of bad wine",
+    "image": "File:Jug of bad wine.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "No",
+    "edible": "Yes",
+    "actions": "Empty, Drink",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Oh dear, this wine is terrible!",
+    "weight": "1.5",
+    "id": "1991"
+  },
+  "_cachedAt": 1779920437574
+}

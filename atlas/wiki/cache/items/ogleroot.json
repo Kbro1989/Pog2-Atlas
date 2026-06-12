@@ -1,0 +1,41 @@
+{
+  "title": "ogleroot",
+  "fetchedAt": 1779931942660,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ogleroot",
+    "examine": "An ogleroot. How odd.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "19 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ogleroot",
+    "image": "File:Ogleroot 1.png File:Ogleroot 2.png File:Ogleroot 3.png File:Ogleroot 4.png File:Ogleroot 5.png",
+    "release": "19 February 2008",
+    "update": "Vinesweeper and Amulet of Nature Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "An ogleroot. How odd.",
+    "weight": "0",
+    "id": "12624"
+  },
+  "_cachedAt": 1779931942660
+}

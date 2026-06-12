@@ -1,0 +1,40 @@
+{
+  "title": "farmer's fork",
+  "fetchedAt": 1779919931730,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Farmer's fork",
+    "examine": "A farmer's fork.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "13 May 2019"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Farmer's fork",
+    "image": "File:Farmer's fork.png",
+    "release": "13 May 2019",
+    "update": "Quest: Desperate Times",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A farmer's fork.",
+    "weight": "2.267",
+    "id": "1411"
+  },
+  "_cachedAt": 1779919931730
+}

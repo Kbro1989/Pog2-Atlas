@@ -1,0 +1,41 @@
+{
+  "title": "book of folklore",
+  "fetchedAt": 1779923282989,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Book of folklore",
+    "examine": "A tatty old book belonging to the Wise Old Man of Draynor Village.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.07,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Book of folklore",
+    "image": "File:Book of folklore.png",
+    "aka": "The Myth of the Elder-dragons",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tatty old book belonging to the Wise Old Man of Draynor Village.",
+    "weight": "0.07",
+    "id": "5508"
+  },
+  "_cachedAt": 1779923282989
+}

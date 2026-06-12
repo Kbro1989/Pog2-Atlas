@@ -1,0 +1,271 @@
+{
+  "title": "brine rat",
+  "fetchedAt": 1779929981819,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Brine rat",
+    "combatLevel": 43,
+    "lifePoints": 4800,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "slayerLevel": 47,
+    "slayerCategory": "Brine rats",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 30,
+    "armour": 454,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rat meat",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Brine sabre",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/496 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "7",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "10",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "10",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "18",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "18",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air rune",
+          "quantity": "18",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blood rune",
+          "quantity": "4",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw lobster",
+          "quantity": "10 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw shark",
+          "quantity": "3 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rat meat",
+          "quantity": "18 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw pike",
+          "quantity": "18 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw swordfish",
+          "quantity": "9 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw shark",
+          "quantity": "8 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw shark",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|One raw shark and black gauntlets are dropped together}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black gauntlets",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Black gauntlets and one raw shark are dropped together}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1",
+          "rarity": "21/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "4",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "29",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water talisman",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Brine rat",
+    "image": "230px|A brine rat.",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "Eww, a bald rat!",
+    "level": "43",
+    "lifepoints": "4800",
+    "experience": "",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "47",
+    "slayxp": "43.2",
+    "slayercat": "Rats, Brine rats",
+    "max_melee": "640",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "32",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "386",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "454",
+    "defence": "30",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "3707"
+  },
+  "_cachedAt": 1779929981819
+}

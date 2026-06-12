@@ -1,0 +1,41 @@
+{
+  "title": "mourner letter",
+  "fetchedAt": 1779923874599,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mourner letter",
+    "examine": "A letter of recommendation.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mourner letter",
+    "image": "File:Mourner letter.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A letter of recommendation.",
+    "weight": "0.01",
+    "id": "6071"
+  },
+  "_cachedAt": 1779923874599
+}

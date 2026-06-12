@@ -1,0 +1,53 @@
+{
+  "title": "witch top",
+  "fetchedAt": 1779933102229,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Witch top",
+    "examine": "The height of witchly fashion.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "No",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Witch top",
+    "image": "File:Witch top.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "value": "15",
+    "destroy": "You can get another witch top from Diango in Draynor.",
+    "disassembly": "no",
+    "kept": "never",
+    "examine": "The height of witchly fashion.",
+    "exchange": "",
+    "weight": "0.907",
+    "restriction": "limited",
+    "id": "14078"
+  },
+  "_cachedAt": 1779933102229
+}

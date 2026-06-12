@@ -1,0 +1,52 @@
+{
+  "title": "doctors hat",
+  "fetchedAt": 1779924273233,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Doctors hat",
+    "examine": "A mirror helps reflect light on the subject.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Tail of Two Cats",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Doctors hat",
+    "image": "File:Doctors hat.png",
+    "release": "26 September 2005",
+    "update": "A Tail of Two Cats",
+    "members": "Yes",
+    "quest": "A Tail of Two Cats",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You can get another Doctor's hat from the Apothecary in Varrock.",
+    "kept": "never",
+    "examine": "A mirror helps reflect light on the subject.",
+    "weight": "0.3",
+    "id": "6547"
+  },
+  "_cachedAt": 1779924273233
+}

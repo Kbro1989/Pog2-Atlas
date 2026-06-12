@@ -1,0 +1,41 @@
+{
+  "title": "sodium chloride",
+  "fetchedAt": 1779923342665,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sodium chloride",
+    "examine": "A vial of something labelled 'Sodium Chloride'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sodium chloride",
+    "image": "File:Sodium chloride.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A vial of something labelled 'Sodium Chloride'.",
+    "weight": "0.056",
+    "id": "5580"
+  },
+  "_cachedAt": 1779923342665
+}

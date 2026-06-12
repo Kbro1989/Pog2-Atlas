@@ -1,0 +1,40 @@
+{
+  "title": "golden needle",
+  "fetchedAt": 1779921179469,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Golden needle",
+    "examine": "A replica needle made of solid gold.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "Priest in Peril",
+    "release": "29 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golden needle",
+    "image": "File:Golden needle.png",
+    "release": "29 June 2004",
+    "update": "Priest In Peril Quest",
+    "members": "No",
+    "quest": "Priest in Peril",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A replica needle made of solid gold.",
+    "weight": "0.001",
+    "id": "2951"
+  },
+  "_cachedAt": 1779921179469
+}

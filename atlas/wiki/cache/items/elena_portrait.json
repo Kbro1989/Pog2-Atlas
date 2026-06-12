@@ -1,0 +1,40 @@
+{
+  "title": "elena portrait",
+  "fetchedAt": 1779925634063,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elena portrait",
+    "examine": "A portrait of Elena.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elena portrait",
+    "image": "File:Elena portrait.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A portrait of Elena.",
+    "weight": "1",
+    "calcvalue": "1000",
+    "id": "7996"
+  },
+  "_cachedAt": 1779925634063
+}

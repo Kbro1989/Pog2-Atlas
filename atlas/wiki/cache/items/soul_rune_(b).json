@@ -1,0 +1,41 @@
+{
+  "title": "soul rune (b)",
+  "fetchedAt": 1779936018257,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soul rune",
+    "examine": "Used for powerful curse spells.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soul rune",
+    "image": "File:Soul rune.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "410",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for powerful curse spells.",
+    "weight": "0",
+    "id": "566"
+  },
+  "_cachedAt": 1779936018257
+}

@@ -1,0 +1,42 @@
+{
+  "title": "flail dust",
+  "fetchedAt": 1779932342793,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Flail dust",
+    "examine": "Flail of Ivandis dust.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flail dust",
+    "image": "File:Flail dust.png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "removal": "20 November 2012",
+    "removalupdate": "Evolution_of_Combat:_Now_Live!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Flail of Ivandis dust.",
+    "weight": "0.05",
+    "restriction": "limited",
+    "id": "13147"
+  },
+  "_cachedAt": 1779932342793
+}

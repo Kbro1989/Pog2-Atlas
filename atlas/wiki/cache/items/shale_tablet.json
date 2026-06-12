@@ -1,0 +1,41 @@
+{
+  "title": "shale tablet",
+  "fetchedAt": 1779934162043,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shale tablet",
+    "examine": "An old chipped shale tablet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shale tablet",
+    "image": "File:Shale tablet.png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You'll have to go to Lamistard's Tunnels to find a new one.",
+    "kept": "always",
+    "examine": "An old chipped shale tablet.",
+    "weight": "3.628",
+    "id": "15106"
+  },
+  "_cachedAt": 1779934162043
+}

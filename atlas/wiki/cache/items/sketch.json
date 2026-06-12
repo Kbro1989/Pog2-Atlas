@@ -1,0 +1,41 @@
+{
+  "title": "sketch",
+  "fetchedAt": 1779919293460,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sketch",
+    "examine": "A rough sketch of a bowl shaped vessel given to you by Gujuo.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sketch",
+    "image": "File:Sketch.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Look",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A rough sketch of a bowl shaped vessel given to you by Gujuo.",
+    "weight": "0.02",
+    "id": "720"
+  },
+  "_cachedAt": 1779919293460
+}

@@ -1,0 +1,52 @@
+{
+  "title": "iron arrow (p+)",
+  "fetchedAt": 1779923374113,
+  "bonuses": {
+    "tier": 10,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 96,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Iron arrow",
+    "examine": "Ammunition for shieldbows and shortbows. Used with the Ranged skill (10).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron arrow",
+    "image": "File:Iron arrow 1.png File:Iron arrow 2.png File:Iron arrow 3.png File:Iron arrow 4.png File:Iron arrow 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Ammunition for shieldbows and shortbows. Used with the Ranged skill (10).",
+    "weight": "0",
+    "id": "884"
+  },
+  "_cachedAt": 1779923374113
+}

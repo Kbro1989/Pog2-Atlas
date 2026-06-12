@@ -1,0 +1,43 @@
+{
+  "title": "scrapey bark",
+  "fetchedAt": 1779927482358,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scrapey bark",
+    "examine": "Greasy bark from the Scrapey Tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scrapey bark",
+    "image": "File:Scrapey bark.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "Greasy bark from the Scrapey Tree.",
+    "weight": "0.003",
+    "id": "8977"
+  },
+  "_cachedAt": 1779927482358
+}

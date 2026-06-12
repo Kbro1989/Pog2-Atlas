@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Item\n|name = Yellow stone\n|image = [[File:Yellow stone.png]]\n|release = [[9 September]] [[2009]]\n|update = Forgiveness of a Chaos Dwarf\n|members = Yes\n|quest = [[Forgiveness of a Chaos Dwarf]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = Yes\n|disassembly = No\n|actions = Destroy\n|value = 1\n|alchable = No\n|destroy = You can get it back from the package.\n|kept = always\n|examine = There is a strange yellow marking on this stone.\n|weight = 0\n|id = 15250\n}}\n[[File:Yellow stone detail.png|left|100px]]\n'''Yellow stone''' is an item used in the [[Forgiveness of a Chaos Dwarf]] quest. It is obtained from the [[Package]].\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Forgiveness of a Chaos Dwarf|date=9 September 2009}}\n** Added to game.\n}}\n\n{{Forgiveness of a Chaos Dwarf}}",
+  "_cachedAt": 1779934362253
+}

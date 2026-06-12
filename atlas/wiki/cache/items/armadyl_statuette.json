@@ -1,0 +1,41 @@
+{
+  "title": "armadyl statuette",
+  "fetchedAt": 1779934044316,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Armadyl statuette",
+    "examine": "A dedication to Armadyl, carved from the wing bones of his fallen warriors.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Armadyl statuette",
+    "image": "File:Armadyl statuette.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A dedication to Armadyl, carved from the wing bones of his fallen warriors.",
+    "weight": "0.8",
+    "id": "14878"
+  },
+  "_cachedAt": 1779934044316
+}

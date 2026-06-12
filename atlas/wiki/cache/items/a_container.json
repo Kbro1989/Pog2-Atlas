@@ -1,0 +1,41 @@
+{
+  "title": "a container",
+  "fetchedAt": 1779929511349,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A container",
+    "examine": "A desirable residence for discerning, undead chickens.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A container",
+    "image": "File:A container.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "10",
+    "destroy": "I can make this container using a special pattern, hard leather and polished buttons. Ava in Draynor Manor supplied the pattern.",
+    "kept": "always",
+    "examine": "A desirable residence for discerning, undead chickens.",
+    "weight": "0.25",
+    "id": "10495"
+  },
+  "_cachedAt": 1779929511349
+}

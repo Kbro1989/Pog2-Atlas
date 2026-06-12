@@ -1,0 +1,51 @@
+{
+  "title": "black navy slacks",
+  "fetchedAt": 1779927496612,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black navy slacks",
+    "examine": "Not for slackers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black navy slacks",
+    "image": "File:Black navy slacks.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Not for slackers.",
+    "weight": "0.003",
+    "id": "8995"
+  },
+  "_cachedAt": 1779927496612
+}

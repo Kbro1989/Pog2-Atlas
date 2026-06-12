@@ -1,0 +1,40 @@
+{
+  "title": "flamtaer hammer",
+  "fetchedAt": 1779921782775,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Flamtaer hammer",
+    "examine": "An exquisitely shaped tool specially designed for fixing temples.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 13000,
+    "quest": "Shades of Mort'ton",
+    "release": "26 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flamtaer hammer",
+    "image": "File:Flamtaer hammer.png",
+    "release": "26 October 2004",
+    "update": "Treasure Trails and Changes",
+    "members": "Yes",
+    "quest": "Shades of Mort'ton",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "13000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "An exquisitely shaped tool specially designed for fixing temples.",
+    "weight": "1.360",
+    "id": "3678"
+  },
+  "_cachedAt": 1779921782775
+}

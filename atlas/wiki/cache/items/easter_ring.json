@@ -1,0 +1,41 @@
+{
+  "title": "easter ring",
+  "fetchedAt": 1779925577973,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Easter ring",
+    "examine": "A ring given to you by the Easter Bunny.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Easter ring",
+    "image": "File:Easter ring.png",
+    "release": "10 April 2006",
+    "update": "Easter bunnies infest RuneScape!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "disassembly": "No",
+    "examine": "A ring given to you by the Easter Bunny.",
+    "weight": "0.001",
+    "restriction": "limited",
+    "id": "7927"
+  },
+  "_cachedAt": 1779925577973
+}

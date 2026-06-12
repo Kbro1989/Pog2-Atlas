@@ -1,0 +1,43 @@
+{
+  "title": "mithril crossbow (unstrung)",
+  "fetchedAt": 1779927828728,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mithril crossbow (unstrung)",
+    "examine": "An unstrung mithril crossbow.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1807,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927828728
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril crossbow (unstrung)",
+    "image": "File:Mithril crossbow (unstrung).png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "750",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An unstrung mithril crossbow.",
+    "weight": "8",
+    "id": "9461"
+  },
+  "_cachedAt": 1779927828728
+}

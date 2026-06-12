@@ -1,0 +1,41 @@
+{
+  "title": "pot of vinegar",
+  "fetchedAt": 1779925459075,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pot of vinegar",
+    "examine": "Well, this pot is certainly full of vinegar, and no mistake.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rag and Bone Man Rag and Bone Man wish list Fur 'n Seek wish list",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pot of vinegar",
+    "image": "File:Pot of vinegar.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man Rag and Bone Man wish list Fur 'n Seek wish list",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Well, this pot is certainly full of vinegar, and no mistake.",
+    "weight": "1.36",
+    "id": "7811"
+  },
+  "_cachedAt": 1779925459075
+}

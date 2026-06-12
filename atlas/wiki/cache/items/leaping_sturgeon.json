@@ -1,0 +1,42 @@
+{
+  "title": "leaping sturgeon",
+  "fetchedAt": 1779930251708,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Leaping sturgeon",
+    "examine": "A bloated sturgeon.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Leaping sturgeon",
+    "image": "File:Leaping sturgeon.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Drop, Use, Gut",
+    "value": "75",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A bloated sturgeon.",
+    "weight": "1",
+    "id": "11332"
+  },
+  "_cachedAt": 1779930251708
+}

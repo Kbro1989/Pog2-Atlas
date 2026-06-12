@@ -1,0 +1,40 @@
+{
+  "title": "rake head",
+  "fetchedAt": 1779923069424,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rake head",
+    "examine": "I need to reattach this to its handle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "My Arm's Big Adventure",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rake head",
+    "image": "File:Rake head.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "My Arm's Big Adventure",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I need to reattach this to its handle.",
+    "weight": "0.907",
+    "id": "5348"
+  },
+  "_cachedAt": 1779923069424
+}

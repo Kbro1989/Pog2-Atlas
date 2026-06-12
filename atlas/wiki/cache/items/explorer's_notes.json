@@ -1,0 +1,40 @@
+{
+  "title": "explorer's notes",
+  "fetchedAt": 1779930651839,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Explorer's notes",
+    "examine": "A diary of the famous dwarven explorer, Nestor Peregrine.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "No",
+    "release": "17 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Explorer's notes",
+    "image": "File:Explorer's notes.png",
+    "release": "17 July 2007",
+    "update": "Game Improvements (July 2007)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Read, Destroy",
+    "value": "6",
+    "destroy": "I can find another book in the Keldagrim library.",
+    "kept": "reclaimable",
+    "examine": "A diary of the famous dwarven explorer, Nestor Peregrine.",
+    "weight": "0.51",
+    "id": "11677"
+  },
+  "_cachedAt": 1779930651839
+}

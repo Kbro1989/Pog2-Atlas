@@ -1,0 +1,43 @@
+{
+  "title": "onyx bolt tips",
+  "fetchedAt": 1779927691218,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Onyx bolt tips",
+    "examine": "Onyx bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 7822,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927691217
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Onyx bolt tips",
+    "image": "File:Onyx bolt tips 1.png File:Onyx bolt tips 2.png File:Onyx bolt tips 3.png File:Onyx bolt tips 4.png File:Onyx bolt tips 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Tip",
+    "value": "9000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Onyx bolt tips.",
+    "weight": "0",
+    "id": "9194"
+  },
+  "_cachedAt": 1779927691218
+}

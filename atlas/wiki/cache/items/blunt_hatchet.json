@@ -1,0 +1,40 @@
+{
+  "title": "blunt hatchet",
+  "fetchedAt": 1779922444151,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blunt hatchet",
+    "examine": "A jungle forester's blunt hatchet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 56,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blunt hatchet",
+    "image": "File:Blunt hatchet.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "56",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A jungle forester's blunt hatchet.",
+    "weight": "1.36",
+    "id": "4415",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922444151
+}

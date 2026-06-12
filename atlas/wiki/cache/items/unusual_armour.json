@@ -1,0 +1,40 @@
+{
+  "title": "unusual armour",
+  "fetchedAt": 1779920682548,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unusual armour",
+    "examine": "Looks kind of useless.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unusual armour",
+    "image": "File:Unusual armour.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Looks kind of useless.",
+    "weight": "3.628",
+    "id": "2386"
+  },
+  "_cachedAt": 1779920682548
+}

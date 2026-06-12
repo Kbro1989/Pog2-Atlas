@@ -1,0 +1,53 @@
+{
+  "title": "wooden spoon",
+  "fetchedAt": 1779925096767,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 48,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Wooden spoon",
+    "examine": "Spoooooon!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wooden spoon",
+    "image": "File:Wooden spoon.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wield",
+    "value": "35",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Spoooooon!",
+    "weight": "0.453",
+    "id": "7433"
+  },
+  "_cachedAt": 1779925096767
+}

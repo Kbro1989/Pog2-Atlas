@@ -1,0 +1,40 @@
+{
+  "title": "hollow reed",
+  "fetchedAt": 1779919299948,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hollow reed",
+    "examine": "One of nature's pipes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.012,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hollow reed",
+    "image": "File:Hollow reed.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "One of nature's pipes.",
+    "weight": "0.012",
+    "id": "727"
+  },
+  "_cachedAt": 1779919299948
+}

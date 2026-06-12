@@ -1,0 +1,43 @@
+{
+  "title": "dragon bones",
+  "fetchedAt": 1779919081810,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragon bones",
+    "examine": "These would feed a dog for months.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon bones",
+    "image": "File:Dragon bones.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Bury",
+    "value": "1",
+    "convert": "200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "These would feed a dog for months.",
+    "weight": "1.5",
+    "id": "536"
+  },
+  "_cachedAt": 1779919081810
+}

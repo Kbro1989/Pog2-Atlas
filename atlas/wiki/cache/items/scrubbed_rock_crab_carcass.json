@@ -1,0 +1,40 @@
+{
+  "title": "scrubbed rock crab carcass",
+  "fetchedAt": 1779934249173,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scrubbed rock crab carcass",
+    "examine": "It has been scrubbed with salt.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scrubbed rock crab carcass",
+    "image": "File:Scrubbed rock crab carcass.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It has been scrubbed with salt.",
+    "weight": "2",
+    "id": "15189"
+  },
+  "_cachedAt": 1779934249173
+}

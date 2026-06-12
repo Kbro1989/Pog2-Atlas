@@ -1,0 +1,380 @@
+{
+  "title": "farmer",
+  "fetchedAt": 1779918044675,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Farmer",
+    "combatLevel": 7,
+    "lifePoints": 250,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 12,
+    "defence": 5,
+    "armour": 150,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "9",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "4",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "6",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze arrow",
+          "quantity": "7",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze bolts",
+          "quantity": "2-12",
+          "rarity": "22/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze med helm",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron dagger",
+          "quantity": "1",
+          "rarity": "1/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron off hand dagger",
+          "quantity": "1",
+          "rarity": "1/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "38/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "5",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "15",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "25",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishing bait",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Copper ore",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth talisman",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cabbage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Undercooked mystery meat",
+          "quantity": "1",
+          "rarity": "1/20",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when wearing the Asylum doctor's ring.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "9",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "6",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "4",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "38/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "25",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gardening boots",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Secateurs",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rake",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seed dibber",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Watering can (8)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth talisman",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishing bait",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "28/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "1",
+    "version2": "2",
+    "version3": "3",
+    "version4": "4 (unused)",
+    "name": "Farmer",
+    "image1": "x280px",
+    "image2": "x280px",
+    "image3": "x280px",
+    "image4": "x280px",
+    "release1": "4 January 2001",
+    "release2": "22 February 2005",
+    "release3": "22 February 2005",
+    "release4": "22 February 2005",
+    "update1": "Runescape beta is now online!",
+    "update2": "Wilderness Capes, and Changes",
+    "update3": "Wilderness Capes, and Changes",
+    "update4": "Wilderness Capes, and Changes",
+    "members": "No",
+    "options": "Attack, Pickpocket, Examine",
+    "race": "Human",
+    "examine": "He grows the crops in this area.",
+    "level": "7",
+    "lifepoints": "250",
+    "experience": "12.5",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "30",
+    "max_ranged": "0.0",
+    "max_magic": "0.0",
+    "max_necromancy": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "6",
+    "attack": "5",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "150",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "150",
+    "defence": "5",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "thievelvl": "10",
+    "id1": "7",
+    "id2": "1757",
+    "id3": "1758",
+    "id4": "1760",
+    "dropversion": "Free-to-play, Members-only"
+  },
+  "_cachedAt": 1779918044675
+}

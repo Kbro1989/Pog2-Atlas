@@ -1,0 +1,43 @@
+{
+  "title": "white bead",
+  "fetchedAt": 1779919992816,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White bead",
+    "examine": "A small round white bead.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 826,
+    "quest": "No",
+    "release": "16 February 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919992815
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White bead",
+    "image": "File:White bead.png",
+    "release": "16 February 2001",
+    "update": "New quest, and more fixes",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A small round white bead.",
+    "weight": "0.003",
+    "id": "1476",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779919992816
+}

@@ -1,0 +1,43 @@
+{
+  "title": "yellow crystal",
+  "fetchedAt": 1779924352976,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yellow crystal",
+    "examine": "A yellow crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yellow crystal",
+    "image": "File:Yellow crystal.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Resetting the light maze will generate a new crystal.",
+    "kept": "always",
+    "examine": "A yellow crystal.",
+    "weight": "0.015",
+    "id": "6641"
+  },
+  "_cachedAt": 1779924352976
+}

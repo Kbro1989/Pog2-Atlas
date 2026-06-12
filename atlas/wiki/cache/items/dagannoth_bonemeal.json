@@ -1,0 +1,41 @@
+{
+  "title": "dagannoth bonemeal",
+  "fetchedAt": 1779924460472,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dagannoth bonemeal",
+    "examine": "A pot of crushed Dagannoth-king bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "7 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dagannoth bonemeal",
+    "image": "File:Dagannoth bonemeal.png",
+    "release": "7 November 2005",
+    "update": "Waterbirth Island - deeper, darker, deadlier!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pot of crushed Dagannoth-king bones.",
+    "weight": "1.5",
+    "id": "6728"
+  },
+  "_cachedAt": 1779924460472
+}

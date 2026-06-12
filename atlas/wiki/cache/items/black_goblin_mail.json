@@ -1,0 +1,51 @@
+{
+  "title": "black goblin mail",
+  "fetchedAt": 1779927573462,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black goblin mail",
+    "examine": "Armour designed to fit goblins.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 40,
+    "quest": "Land of the Goblins",
+    "release": "17 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black goblin mail",
+    "image": "File:Black goblin mail.png",
+    "release": "17 July 2006",
+    "update": "Pyramid Plunder",
+    "members": "Yes",
+    "quest": "Land of the Goblins",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Armour designed to fit goblins.",
+    "weight": "3.628",
+    "id": "9055"
+  },
+  "_cachedAt": 1779927573462
+}

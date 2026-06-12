@@ -1,0 +1,40 @@
+{
+  "title": "barbarian skills",
+  "fetchedAt": 1779930262532,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barbarian skills",
+    "examine": "A record of Otto's instructions to me.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barbarian skills",
+    "image": "File:Barbarian skills.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "0",
+    "destroy": "I can obtain another from Otto.",
+    "kept": "always",
+    "examine": "A record of Otto's instructions to me.",
+    "weight": "0.01",
+    "id": "11340"
+  },
+  "_cachedAt": 1779930262532
+}

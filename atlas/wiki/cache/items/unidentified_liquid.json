@@ -1,0 +1,42 @@
+{
+  "title": "unidentified liquid",
+  "fetchedAt": 1779919270457,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unidentified liquid",
+    "examine": "A strong chemical.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unidentified liquid",
+    "image": "File:Unidentified liquid.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop (will deal damage)",
+    "kept": "always",
+    "examine": "A strong chemical.",
+    "weight": "0.025",
+    "id": "702"
+  },
+  "_cachedAt": 1779919270457
+}

@@ -1,0 +1,43 @@
+{
+  "title": "hair",
+  "fetchedAt": 1779929706898,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hair",
+    "examine": "I can spin this into rope.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4915,
+    "quest": "No",
+    "release": "6 February 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929706898
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hair",
+    "image": "File:Hair.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "120",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I can spin this into rope.",
+    "weight": "0.001",
+    "disassembly": "Yes",
+    "id": "10814"
+  },
+  "_cachedAt": 1779929706898
+}

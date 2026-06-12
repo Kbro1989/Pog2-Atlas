@@ -1,0 +1,42 @@
+{
+  "title": "vial of water",
+  "fetchedAt": 1779917649063,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vial of water",
+    "examine": "A glass vial containing water.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vial of water",
+    "image": "File:Vial of water.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Make, Empty",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A glass vial containing water.",
+    "weight": "0.02",
+    "id": "227"
+  },
+  "_cachedAt": 1779917649063
+}

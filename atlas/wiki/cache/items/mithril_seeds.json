@@ -1,0 +1,43 @@
+{
+  "title": "mithril seeds",
+  "fetchedAt": 1779918935240,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mithril seeds",
+    "examine": "Magical seeds in a mithril case.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1725,
+    "quest": "No",
+    "release": "24 September 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779918935240
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril seeds",
+    "image": "File:Mithril seeds.png",
+    "release": "24 September 2002",
+    "update": "Tutorial island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Plant",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Magical seeds in a mithril case.",
+    "weight": "0",
+    "id": "299"
+  },
+  "_cachedAt": 1779918935240
+}

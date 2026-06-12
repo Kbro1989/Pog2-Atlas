@@ -1,0 +1,41 @@
+{
+  "title": "camel mould (p)",
+  "fetchedAt": 1779924786226,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Camel mould (p)",
+    "examine": "A positive clay mould of a camel's head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enakhra's Lament",
+    "release": "23 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Camel mould (p)",
+    "image": "File:Camel mould (p).png",
+    "release": "23 January 2006",
+    "update": "Enakhra's Lament",
+    "members": "Yes",
+    "quest": "Enakhra's Lament",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can make another positive mould by using soft clay on the pedestal in Enakhra's temple.",
+    "kept": "always",
+    "examine": "A positive clay mould of a camel's head.",
+    "weight": "0.5",
+    "id": "7001"
+  },
+  "_cachedAt": 1779924786226
+}

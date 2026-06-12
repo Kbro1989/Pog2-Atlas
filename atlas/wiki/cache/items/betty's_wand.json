@@ -1,0 +1,43 @@
+{
+  "title": "betty's wand",
+  "fetchedAt": 1779933084145,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Betty's wand",
+    "examine": "Warm to the touch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "Swept Away",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Betty's wand",
+    "image": "File:Betty's wand.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Swept Away",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "15",
+    "alchable": "No",
+    "destroy": "You can obtain another wand from the chest in Betty's basement.",
+    "kept": "always",
+    "examine": "Warm to the touch.",
+    "exchange": "",
+    "weight": "0.453",
+    "id": "14068",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779933084145
+}

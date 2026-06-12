@@ -1,0 +1,40 @@
+{
+  "title": "silver cup",
+  "fetchedAt": 1779920241165,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver cup",
+    "examine": "Bob's shiny silver coated tea cup.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.07,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver cup",
+    "image": "File:Silver cup.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Bob's shiny silver coated tea cup.",
+    "weight": "0.07",
+    "id": "1798"
+  },
+  "_cachedAt": 1779920241165
+}

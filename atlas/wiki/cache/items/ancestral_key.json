@@ -1,0 +1,41 @@
+{
+  "title": "ancestral key",
+  "fetchedAt": 1779924521983,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancestral key",
+    "examine": "Key to the Spirits of the Elid cave. (Spirits of the Elid)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Spirits of the Elid",
+    "release": "5 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancestral key",
+    "image": "File:Ancestral key.png",
+    "release": "5 December 2005",
+    "update": "Nardah, Tool Sheds & Spirits of the Elid",
+    "members": "Yes",
+    "quest": "Spirits of the Elid",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Key to the Spirits of the Elid cave. (Spirits of the Elid)",
+    "weight": "0.01",
+    "id": "6792"
+  },
+  "_cachedAt": 1779924521983
+}

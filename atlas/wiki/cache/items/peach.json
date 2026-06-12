@@ -1,0 +1,41 @@
+{
+  "title": "peach",
+  "fetchedAt": 1779924663301,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Peach",
+    "examine": "A tasty fruit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Peach",
+    "image": "File:Peach.png",
+    "release": "4 January 2006",
+    "update": "Mage Training Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tasty fruit.",
+    "weight": "0.01",
+    "id": "6883",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779924663301
+}

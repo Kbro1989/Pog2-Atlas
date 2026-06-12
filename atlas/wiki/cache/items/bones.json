@@ -1,0 +1,42 @@
+{
+  "title": "bones",
+  "fetchedAt": 1779919074216,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bones",
+    "examine": "Bones are for burying.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bones",
+    "image": "File:Bones.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Bury",
+    "value": "26",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Bones are for burying.",
+    "weight": "0.5",
+    "id": "526"
+  },
+  "_cachedAt": 1779919074216
+}

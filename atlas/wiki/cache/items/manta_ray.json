@@ -1,0 +1,43 @@
+{
+  "title": "manta ray",
+  "fetchedAt": 1779919005058,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Manta ray",
+    "examine": "Mmmm...this looks tasty!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Manta ray",
+    "image": "File:Manta ray.png",
+    "release": "28 July 2003",
+    "update": "Trawler mini game",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Mmmm...this looks tasty!",
+    "weight": "0.4",
+    "id": "391"
+  },
+  "_cachedAt": 1779919005058
+}

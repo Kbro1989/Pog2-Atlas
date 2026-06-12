@@ -1,0 +1,42 @@
+{
+  "title": "bucket of water",
+  "fetchedAt": 1779920390403,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of water",
+    "examine": "It's a bucket of water.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of water",
+    "image": "File:Bucket of water.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Empty",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "It's a bucket of water.",
+    "weight": "3",
+    "id": "1929"
+  },
+  "_cachedAt": 1779920390403
+}

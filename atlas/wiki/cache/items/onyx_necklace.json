@@ -1,0 +1,53 @@
+{
+  "title": "onyx necklace",
+  "fetchedAt": 1779924284731,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Onyx necklace",
+    "examine": "I wonder if this is valuable.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Onyx necklace",
+    "image": "File:Onyx necklace.png",
+    "release": "4 October 2005",
+    "update": "TzHaar Fight Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "201000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I wonder if this is valuable.",
+    "weight": "0.01",
+    "id": "6577"
+  },
+  "_cachedAt": 1779924284731
+}

@@ -1,0 +1,12 @@
+{
+  "title": "dining room",
+  "fetchedAt": 1779926741132,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>dining room</b> in a player-owned house is a room where players can serve food to other player-guests. It can be built at level 10 Construction for 5,000 coins. Players may also start employing servants at level 20 Construction to serve the guests.\n</p><p>Material for some objects can be bought from shops run by suppliers such as Construction Supplies (run by Bill in Fort Forinthry) and Keldagrim Stonemason (run by the Stonemason in Keldagrim). For wall decorations, players must first buy a heraldry crest from Sir Renitee in the White Knights' Castle in Falador.\n</p>",
+  "_cachedAt": 1779926742688
+}

@@ -1,0 +1,43 @@
+{
+  "title": "pot (unfired)",
+  "fetchedAt": 1779920232219,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pot (unfired)",
+    "examine": "I need to put this in a pottery oven.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.68,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 603,
+    "quest": "No",
+    "release": "8 May 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920232218
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pot (unfired)",
+    "image": "File:Pot (unfired).png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I need to put this in a pottery oven.",
+    "weight": "0.68",
+    "id": "1787"
+  },
+  "_cachedAt": 1779920232219
+}

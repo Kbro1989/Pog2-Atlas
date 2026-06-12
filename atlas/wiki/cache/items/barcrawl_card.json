@@ -1,0 +1,41 @@
+{
+  "title": "barcrawl card",
+  "fetchedAt": 1779919070842,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barcrawl card",
+    "examine": "The official Alfred Grimhand bar crawl card.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.014,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Bar Crawl (miniquest)",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barcrawl card",
+    "image": "File:Barcrawl card.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "Yes",
+    "quest": "Bar Crawl (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The official Alfred Grimhand bar crawl card.",
+    "weight": "0.014",
+    "id": "455"
+  },
+  "_cachedAt": 1779919070843
+}

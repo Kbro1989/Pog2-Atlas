@@ -1,0 +1,53 @@
+{
+  "title": "anger battleaxe",
+  "fetchedAt": 1779925451467,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 12,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Anger battleaxe",
+    "examine": "A heavy duty axe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 182,
+    "quest": "A Soul's Bane",
+    "release": "3 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Anger battleaxe",
+    "image": "File:Anger battleaxe.png",
+    "release": "3 April 2006",
+    "update": "A Soul's Bane",
+    "members": "No",
+    "quest": "A Soul's Bane",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "value": "182",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A heavy duty axe.",
+    "weight": "2.721",
+    "id": "7807",
+    "disassembly": "No"
+  },
+  "_cachedAt": 1779925451467
+}

@@ -1,0 +1,12 @@
+{
+  "title": "cloth",
+  "fetchedAt": 1779934388609,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Cloth</b> is a resource used in Clan Citadels that can be created by using the Crafting plot. It is used for upkeeping and upgrading Clan Citadels.\n</p>",
+  "_cachedAt": 1779934390124
+}

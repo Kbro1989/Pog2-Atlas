@@ -1,0 +1,265 @@
+{
+  "title": "mogre",
+  "fetchedAt": 1779924388945,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Mogre",
+    "combatLevel": 45,
+    "lifePoints": 6300,
+    "maxHit": 0,
+    "weakness": "Air",
+    "slayerLevel": 32,
+    "slayerCategory": "Mogres",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 315,
+    "defence": 39,
+    "armour": 609,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "5-15",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw swordfish",
+          "quantity": "1",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw swordfish",
+          "quantity": "2-3 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw tuna",
+          "quantity": "1",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw tuna",
+          "quantity": "2-3 (noted)",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw herring",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw sardine",
+          "quantity": "1",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw shark",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishing bait",
+          "quantity": "15",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mudskipper hat",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Oyster",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Flippers",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seaweed",
+          "quantity": "4-8 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Staff of water",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishbowl (water)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Logs",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishing explosive",
+          "quantity": "2-6",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mogre bone",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during Rag and Bone Man/Wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Necromancer's flippers",
+          "quantity": "1",
+          "rarity": "1/5",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during Kili's Knowledge III.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Crunchy claw token",
+          "quantity": "1",
+          "rarity": "6/150",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5012.5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Mogre",
+    "image": "185px",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "options": "Attack, Examine",
+    "race": "Mogre",
+    "examine": "An angry Ogre in a funny hat.",
+    "level": "45",
+    "lifepoints": "6300",
+    "experience": "315.0",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "32",
+    "slayxp": "27",
+    "slayercat": "Mogres, Ogres",
+    "assigned_by": "Vannaka, Mazchna",
+    "max_melee": "625",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "5",
+    "attack": "25",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "281",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "609",
+    "defence": "39",
+    "weakness": "Air",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "114"
+  },
+  "_cachedAt": 1779924388945
+}

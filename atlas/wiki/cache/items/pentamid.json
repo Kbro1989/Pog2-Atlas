@@ -1,0 +1,40 @@
+{
+  "title": "pentamid",
+  "fetchedAt": 1779924678054,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pentamid",
+    "examine": "A red pentamid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pentamid",
+    "image": "File:Pentamid.png",
+    "release": "4 January 2006",
+    "update": "Mage Training Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "safe",
+    "disassembly": "No",
+    "examine": "A red pentamid.",
+    "weight": "0.001",
+    "id": "6901"
+  },
+  "_cachedAt": 1779924678054
+}

@@ -1,0 +1,41 @@
+{
+  "title": "plum tree seedling",
+  "fetchedAt": 1779932573945,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Plum tree seedling",
+    "examine": "A seedling has been sown in this plant pot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Meeting History",
+    "release": "5 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plum tree seedling",
+    "image": "File:Plum tree seedling.png",
+    "release": "5 August 2008",
+    "update": "Meeting History",
+    "members": "Yes",
+    "quest": "Meeting History",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A seedling has been sown in this plant pot.",
+    "weight": "1.36",
+    "id": "13586"
+  },
+  "_cachedAt": 1779932573945
+}

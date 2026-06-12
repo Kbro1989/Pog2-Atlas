@@ -1,0 +1,52 @@
+{
+  "title": "robe of elidinis",
+  "fetchedAt": 1779924510345,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Robe of Elidinis",
+    "examine": "This looks quite old.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Spirits of the Elid",
+    "release": "5 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Robe of Elidinis",
+    "image": "File:Robe of Elidinis (top).png",
+    "release": "5 December 2005",
+    "update": "Nardah, Tool Sheds & Spirits of the Elid",
+    "members": "Yes",
+    "quest": "Spirits of the Elid",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This looks quite old.",
+    "weight": "0.005",
+    "id": "6786"
+  },
+  "_cachedAt": 1779924510345
+}

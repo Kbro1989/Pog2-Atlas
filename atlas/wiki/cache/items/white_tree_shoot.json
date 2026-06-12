@@ -1,0 +1,41 @@
+{
+  "title": "white tree shoot",
+  "fetchedAt": 1779924177532,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White tree shoot",
+    "examine": "A shoot that has been cut from a dying white tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White tree shoot",
+    "image": "File:White tree shoot.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another shoot from the dying White Tree.",
+    "kept": "always",
+    "examine": "A shoot that has been cut from a dying white tree.",
+    "weight": "0.001",
+    "id": "6461"
+  },
+  "_cachedAt": 1779924177532
+}

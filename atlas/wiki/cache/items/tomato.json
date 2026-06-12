@@ -1,0 +1,43 @@
+{
+  "title": "tomato",
+  "fetchedAt": 1779920430259,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tomato",
+    "examine": "This would make good ketchup.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tomato",
+    "image": "File:Tomato.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This would make good ketchup.",
+    "weight": "0.08",
+    "id": "1982"
+  },
+  "_cachedAt": 1779920430259
+}

@@ -1,0 +1,12 @@
+{
+  "title": "hangman game",
+  "fetchedAt": 1779926142778,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>hangman game</b> can be built in the games room in a player-owned house.\n</p><p>The game is played just like hangman in the real world: guess a letter in the word; if it's in the word, all the spots that match that letter fill in. For example, if the word was ABYSSAL, then, when no letters have been guessed, it would be _ _ _ _ _ _ _ . If the letter A is guessed, it becomes A _ _ _ _ A _ . If the player guesses wrong, a piece is added to the hangman person. When the entire mannequin is built, the player loses.\n</p><p>There is also a \"guess\" option. You must select up to five of the remaining letters left. If even one letter in the guess is wrong, no letters are revealed. The winner is the person to fill in the word.\n</p><p>Building one hangman game yields 1200 Construction experience.\n</p>",
+  "_cachedAt": 1779926144276
+}

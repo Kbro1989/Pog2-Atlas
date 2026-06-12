@@ -1,0 +1,42 @@
+{
+  "title": "swamp toad",
+  "fetchedAt": 1779920524410,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Swamp toad",
+    "examine": "A slippery little blighter.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Swamp toad",
+    "image": "File:Swamp toad.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Remove-legs",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slippery little blighter.",
+    "weight": "0.5",
+    "id": "2150"
+  },
+  "_cachedAt": 1779920524410
+}

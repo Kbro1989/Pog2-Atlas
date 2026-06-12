@@ -1,0 +1,41 @@
+{
+  "title": "copper ore",
+  "fetchedAt": 1779919053961,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Copper ore",
+    "examine": "Used in Smithing (1).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Copper ore",
+    "image": "File:Copper ore.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "17",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Used in Smithing (1).",
+    "weight": "2.267",
+    "id": "436"
+  },
+  "_cachedAt": 1779919053961
+}

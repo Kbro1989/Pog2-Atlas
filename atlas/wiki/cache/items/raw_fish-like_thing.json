@@ -1,0 +1,41 @@
+{
+  "title": "raw fish-like thing",
+  "fetchedAt": 1779924018557,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw fish-like thing",
+    "examine": "A raw...fish? Is this a fish??",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.7,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw fish-like thing",
+    "image": "File:Raw fish-like thing.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "A ghastly fish-like thing caught on Evil Bob's Island.",
+    "kept": "never",
+    "examine": "A raw...fish? Is this a fish??",
+    "weight": "0.7",
+    "id": "6200"
+  },
+  "_cachedAt": 1779924018557
+}

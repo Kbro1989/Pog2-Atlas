@@ -1,0 +1,12 @@
+{
+  "title": "oak cage",
+  "fetchedAt": 1779926467408,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak cage</b> can be built in the prison hotspot of the Oubliette in a player-owned house. It requires 65 Construction, 10 oak planks and 2 steel bars to build. When built, it earns the player 640 Construction experience.\n</p>",
+  "_cachedAt": 1779926468894
+}

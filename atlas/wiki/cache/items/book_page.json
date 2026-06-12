@@ -1,0 +1,42 @@
+{
+  "title": "book page",
+  "fetchedAt": 1779922564893,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Book page",
+    "examine": "A page ripped from a book; it looks like a map of some kind.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Legacy of Seergaze",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Book page",
+    "image": "File:Book page.png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "members": "Yes",
+    "quest": "Legacy of Seergaze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Inspect, Destroy",
+    "value": "3",
+    "alchable": "No",
+    "destroy": "You found this page in the top floor of Paterdomus temple on an old table.",
+    "kept": "always",
+    "examine": "A page ripped from a book; it looks like a map of some kind.",
+    "weight": "0.003",
+    "id": "13149",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922564893
+}

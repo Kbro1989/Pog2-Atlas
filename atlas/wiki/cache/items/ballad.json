@@ -1,0 +1,41 @@
+{
+  "title": "ballad",
+  "fetchedAt": 1779924523847,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ballad",
+    "examine": "The Ballad of Jareesh.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Spirits of the Elid",
+    "release": "5 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ballad",
+    "image": "File:Ballad.png",
+    "release": "5 December 2005",
+    "update": "Nardah, Tool Sheds & Spirits of the Elid",
+    "members": "Yes",
+    "quest": "Spirits of the Elid",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The Ballad of Jareesh.",
+    "weight": "0.005",
+    "id": "6793",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779924523847
+}

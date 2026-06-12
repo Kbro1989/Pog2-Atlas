@@ -1,0 +1,42 @@
+{
+  "title": "blue monkey",
+  "fetchedAt": 1779927439238,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blue monkey",
+    "examine": "Bluuuuuuuue Monkeeeeeey!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blue monkey",
+    "image": "File:Blue monkey.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Talk to",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "death": "",
+    "exchange": "No",
+    "examine": "Bluuuuuuuue Monkeeeeeey!",
+    "weight": "0.003",
+    "id": "8943,8944,8945",
+    "disassembly": "No"
+  },
+  "_cachedAt": 1779927439238
+}

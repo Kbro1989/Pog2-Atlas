@@ -1,0 +1,40 @@
+{
+  "title": "garden cane",
+  "fetchedAt": 1779922245532,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Garden cane",
+    "examine": "A length of garden cane.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Garden cane",
+    "image": "File:Garden cane.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A length of garden cane.",
+    "weight": "0.1",
+    "id": "4189"
+  },
+  "_cachedAt": 1779922245532
+}

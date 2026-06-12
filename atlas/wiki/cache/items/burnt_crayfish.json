@@ -1,0 +1,41 @@
+{
+  "title": "burnt crayfish",
+  "fetchedAt": 1779932539763,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt crayfish",
+    "examine": "A burnt crayfish.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 July 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt crayfish",
+    "image": "File:Burnt crayfish.png",
+    "release": "14 July 2008",
+    "update": "Three Cheers for Lumbridge!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A burnt crayfish.",
+    "weight": "0",
+    "id": "13437"
+  },
+  "_cachedAt": 1779932539763
+}

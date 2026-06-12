@@ -1,0 +1,41 @@
+{
+  "title": "bloated toad",
+  "fetchedAt": 1779921132696,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bloated toad",
+    "examine": "An inflated toad.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.75,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Big Chompy Bird Hunting",
+    "release": "18 May 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bloated toad",
+    "image": "File:Bloated toad.png",
+    "release": "18 May 2004",
+    "update": "Big Chompy Bird Hunting",
+    "members": "Yes",
+    "quest": "Big Chompy Bird Hunting",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Release",
+    "kept": "never",
+    "actions": "Drop, Use, Release All, Release, Examine",
+    "examine": "An inflated toad.",
+    "weight": "0.75",
+    "id": "2875",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779921132696
+}

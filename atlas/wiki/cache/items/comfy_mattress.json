@@ -1,0 +1,40 @@
+{
+  "title": "comfy mattress",
+  "fetchedAt": 1779922462000,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Comfy mattress",
+    "examine": "A comfy-looking feather mattress.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Comfy mattress",
+    "image": "File:Comfy mattress.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A comfy-looking feather mattress.",
+    "weight": "15",
+    "id": "4426",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779922462000
+}

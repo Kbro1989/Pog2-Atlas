@@ -1,0 +1,243 @@
+{
+  "title": "rogue",
+  "fetchedAt": 1779921484486,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Rogue",
+    "combatLevel": 9,
+    "lifePoints": 350,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 17,
+    "defence": 7,
+    "armour": 171,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "9",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "4",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "6",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze arrow",
+          "quantity": "7",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze bolts",
+          "quantity": "2-12",
+          "rarity": "22/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze med helm",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron dagger",
+          "quantity": "1",
+          "rarity": "1/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron off hand dagger",
+          "quantity": "1",
+          "rarity": "1/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "38/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "5",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "15",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "25",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fishing bait",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Copper ore",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth talisman",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cabbage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Rolls separately, first.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Undercooked mystery meat",
+          "quantity": "1",
+          "rarity": "1/20",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when wearing the Asylum doctor's ring.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Rogue",
+    "image": "100px",
+    "release": "8 May 2002",
+    "update": "Latest RuneScape News (8 May 2002)",
+    "members": "Yes",
+    "options": "Attack, Pickpocket",
+    "race": "Human",
+    "examine": "Rogueish.",
+    "level": "9",
+    "lifepoints": "350",
+    "experience": "17.5",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "67",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "7",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "171",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "171",
+    "defence": "7",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "thievelvl": "32",
+    "id": "187"
+  },
+  "_cachedAt": 1779921484486
+}

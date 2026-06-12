@@ -1,0 +1,43 @@
+{
+  "title": "clean ranarr",
+  "fetchedAt": 1779918875395,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean ranarr",
+    "examine": "A fresh herb.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1728,
+    "quest": "No",
+    "release": "27 February 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779918875394
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean ranarr",
+    "image": "File:Clean ranarr.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "257"
+  },
+  "_cachedAt": 1779918875395
+}

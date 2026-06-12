@@ -1,0 +1,43 @@
+{
+  "title": "raw garden pie",
+  "fetchedAt": 1779924915326,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw garden pie",
+    "examine": "Needs cooking before I eat it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4032,
+    "quest": "No",
+    "release": "20 February 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924915325
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw garden pie",
+    "image": "File:Raw garden pie.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Needs cooking before I eat it.",
+    "weight": "0.001",
+    "id": "7176"
+  },
+  "_cachedAt": 1779924915326
+}

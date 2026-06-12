@@ -1,0 +1,40 @@
+{
+  "title": "shiny key",
+  "fetchedAt": 1779917412839,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shiny key",
+    "examine": "It catches the light! (Temple of Ikov)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Temple of Ikov",
+    "release": "17 June 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shiny key",
+    "image": "File:Shiny key.png",
+    "release": "17 June 2002",
+    "update": "Latest RuneScape News (17 June 2002)",
+    "members": "Yes",
+    "quest": "Temple of Ikov",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It catches the light! (Temple of Ikov)",
+    "weight": "0.01",
+    "id": "85"
+  },
+  "_cachedAt": 1779917412839
+}

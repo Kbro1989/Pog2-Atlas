@@ -1,0 +1,12 @@
+{
+  "title": "teak altar",
+  "fetchedAt": 1779925821141,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak altar</b> is a piece of furniture that can be built in the chapel of a player-owned house with the Construction skill. It gives 160% Prayer experience when bones or demonic ashes are offered at it. With one incense burner lit, it gives 210% Prayer experience, while two lit incense burners will give 260% experience. Lit torches or candlesticks give no experience boost. Since the lowest incense burner (oak) requires a construction level of 61, and since a cloth covered mahogany altar can be built at level 60, the experience boost from a teak altar will seldom be more than the extra 10% obtained from the altar itself.\n</p>",
+  "_cachedAt": 1779925822681
+}

@@ -1,0 +1,52 @@
+{
+  "title": "jack lantern mask",
+  "fetchedAt": 1779928318304,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Jack lantern mask",
+    "examine": "Better not light it!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "30 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jack lantern mask",
+    "image": "File:Jack lantern mask.png",
+    "release": "30 October 2006",
+    "update": "Hallowe'en Event - For ALL Players!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "The Jack O'Lantern head will be destroyed if you put it here, and you will have to get another from Diango when it is gone.",
+    "kept": "always",
+    "examine": "Better not light it!",
+    "weight": "0.003",
+    "restriction": "limited",
+    "id": "9920"
+  },
+  "_cachedAt": 1779928318304
+}

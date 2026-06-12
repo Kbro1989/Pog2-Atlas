@@ -1,0 +1,53 @@
+{
+  "title": "rune fire arrows",
+  "fetchedAt": 1779920815640,
+  "bonuses": {
+    "tier": 50,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 480,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Rune fire arrows",
+    "examine": "An easy to make, rune-headed fire arrow.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune fire arrows",
+    "image": "File:Rune fire arrows (lit) 1.png File:Rune fire arrows (lit) 2.png File:Rune fire arrows (lit) 3.png File:Rune fire arrows (lit) 4.png File:Rune fire arrows (lit) 5.png",
+    "release": "15 April 2004",
+    "update": "The Underground Pass",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "actions": "Wield",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "gemwname": "Rune fire arrows (lit)",
+    "examine": "An easy to make, rune-headed fire arrow.",
+    "weight": "0",
+    "id": "2541"
+  },
+  "_cachedAt": 1779920815640
+}

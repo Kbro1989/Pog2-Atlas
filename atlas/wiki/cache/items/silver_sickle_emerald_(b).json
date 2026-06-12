@@ -1,0 +1,52 @@
+{
+  "title": "silver sickle emerald (b)",
+  "fetchedAt": 1779932352598,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "slash",
+    "damage": 9,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Silver sickle emerald (b)",
+    "examine": "A blessed sickle with an emerald recessed into it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.589,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Legacy of Seergaze",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver sickle emerald (b)",
+    "image": "File:Silver sickle emerald (b).png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "members": "Yes",
+    "quest": "Legacy of Seergaze",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield, Cast Bloom",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A blessed sickle with an emerald recessed into it.",
+    "weight": "1.589",
+    "id": "13155"
+  },
+  "_cachedAt": 1779932352598
+}

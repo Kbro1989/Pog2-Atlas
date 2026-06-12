@@ -1,0 +1,53 @@
+{
+  "title": "ruby amulet",
+  "fetchedAt": 1779920153634,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ruby amulet",
+    "examine": "I wonder if I can get this enchanted.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruby amulet",
+    "image": "File:Ruby amulet.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "2025",
+    "destroy": "No",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I wonder if I can get this enchanted.",
+    "weight": "0.007",
+    "id": "1698"
+  },
+  "_cachedAt": 1779920153634
+}

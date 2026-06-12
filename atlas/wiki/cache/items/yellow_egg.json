@@ -1,0 +1,42 @@
+{
+  "title": "yellow egg",
+  "fetchedAt": 1779929540348,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yellow egg",
+    "examine": "A yellow egg. It needs passing to a Healer to be poisoned.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yellow egg",
+    "image": "File:Yellow egg.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A yellow egg. It needs passing to a Healer to be poisoned.",
+    "weight": "0.02",
+    "id": "10534"
+  },
+  "_cachedAt": 1779929540348
+}

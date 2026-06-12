@@ -1,0 +1,40 @@
+{
+  "title": "child's blanket",
+  "fetchedAt": 1779917418624,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Child's blanket",
+    "examine": "It's very soft!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Monk's Friend",
+    "release": "28 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Child's blanket",
+    "image": "File:Child's blanket.png",
+    "release": "28 May 2002",
+    "update": "Latest RuneScape News (28 May 2002)",
+    "members": "Yes",
+    "quest": "Monk's Friend",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's very soft!",
+    "disassembly": "Yes",
+    "weight": "0.907",
+    "id": "90"
+  },
+  "_cachedAt": 1779917418624
+}

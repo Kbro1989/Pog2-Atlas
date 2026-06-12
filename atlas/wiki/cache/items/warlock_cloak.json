@@ -1,0 +1,53 @@
+{
+  "title": "warlock cloak",
+  "fetchedAt": 1779933109173,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Warlock cloak",
+    "examine": "Ragged but rugged.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "No",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Warlock cloak",
+    "image": "File:Warlock cloak.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "15",
+    "destroy": "You can get another warlock cloak from Diango in Draynor Village.",
+    "kept": "never",
+    "examine": "Ragged but rugged.",
+    "exchange": "",
+    "weight": "0.907",
+    "restriction": "limited",
+    "id": "14081"
+  },
+  "_cachedAt": 1779933109173
+}

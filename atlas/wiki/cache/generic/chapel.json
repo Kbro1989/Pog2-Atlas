@@ -1,0 +1,12 @@
+{
+  "title": "chapel",
+  "fetchedAt": 1779926756227,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>chapel</b> is a room in a player-owned house where players can recharge Prayer points and receive bonus Prayer experience for offering bones or various types of ashes to an altar. This room can be created with level 45 Construction and 50,000 coins.\n</p>",
+  "_cachedAt": 1779926757736
+}

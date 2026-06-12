@@ -1,0 +1,42 @@
+{
+  "title": "blessed lamp",
+  "fetchedAt": 1779929809573,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blessed lamp",
+    "examine": "This will answer my prayers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blessed lamp",
+    "image": "File:Blessed lamp.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Pray-over, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you drop this lamp it will be destroyed, and you will need to see Brother Tranquillity for another.",
+    "kept": "always",
+    "examine": "This will answer my prayers.",
+    "weight": "0.1",
+    "id": "10889"
+  },
+  "_cachedAt": 1779929809573
+}

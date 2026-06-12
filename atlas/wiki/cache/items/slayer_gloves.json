@@ -1,0 +1,51 @@
+{
+  "title": "slayer gloves",
+  "fetchedAt": 1779924436480,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Slayer gloves",
+    "examine": "Especially good against diseased arachnids.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 200,
+    "quest": "No",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Slayer gloves",
+    "image": "File:Slayer gloves.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Especially good against diseased arachnids.",
+    "weight": "0.226",
+    "id": "6720"
+  },
+  "_cachedAt": 1779924436480
+}

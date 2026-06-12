@@ -1,0 +1,51 @@
+{
+  "title": "fishing hood",
+  "fetchedAt": 1779928195161,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fishing hood",
+    "examine": "Fishing skillcape hood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5000,
+    "quest": "No",
+    "release": "18 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishing hood",
+    "image": "File:Fishing hood.png",
+    "release": "18 October 2006",
+    "update": "Capes of Achievement... and Goats!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear",
+    "value": "5000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Fishing skillcape hood.",
+    "weight": "0.453",
+    "id": "9800"
+  },
+  "_cachedAt": 1779928195161
+}

@@ -1,0 +1,43 @@
+{
+  "title": "rune dart tip",
+  "fetchedAt": 1779919422888,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rune dart tip",
+    "examine": "A deadly-looking dart tip made of runite - needs feathers for flight.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 294,
+    "quest": "No",
+    "release": "14 April 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919422888
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune dart tip",
+    "image": "File:Rune dart tip.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "175",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A deadly-looking dart tip made of runite - needs feathers for flight.",
+    "weight": "0",
+    "id": "824"
+  },
+  "_cachedAt": 1779919422888
+}

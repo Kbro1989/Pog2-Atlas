@@ -1,0 +1,41 @@
+{
+  "title": "ground guam",
+  "fetchedAt": 1779924402868,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground guam",
+    "examine": "One of the ingredients for making fish food.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground guam",
+    "image": "File:Ground guam.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "One of the ingredients for making fish food.",
+    "weight": "0.056",
+    "id": "6681"
+  },
+  "_cachedAt": 1779924402868
+}

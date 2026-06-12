@@ -1,0 +1,40 @@
+{
+  "title": "longer pulley beam",
+  "fetchedAt": 1779925606587,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Longer pulley beam",
+    "examine": "A very long beam with a pulley attached.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Royal Trouble",
+    "release": "22 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Longer pulley beam",
+    "image": "File:Longer pulley beam.png",
+    "release": "22 May 2006",
+    "update": "Royal Trouble",
+    "members": "Yes",
+    "quest": "Royal Trouble",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A very long beam with a pulley attached.",
+    "weight": "0.01",
+    "id": "7971"
+  },
+  "_cachedAt": 1779925606587
+}

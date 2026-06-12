@@ -1,0 +1,40 @@
+{
+  "title": "sea slug glue",
+  "fetchedAt": 1779928013852,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sea slug glue",
+    "examine": "A rendered down baby sea slug.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Slug Menace",
+    "release": "20 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sea slug glue",
+    "image": "File:Sea slug glue.png",
+    "release": "20 September 2006",
+    "update": "Slug Menace",
+    "members": "Yes",
+    "quest": "The Slug Menace",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A rendered down baby sea slug.",
+    "weight": "0.01",
+    "id": "9680"
+  },
+  "_cachedAt": 1779928013852
+}

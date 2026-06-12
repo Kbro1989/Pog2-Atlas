@@ -1,0 +1,41 @@
+{
+  "title": "enchanted key notes",
+  "fetchedAt": 1779932557769,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enchanted key notes",
+    "examine": "Notes on how to use the enchanted key.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Meeting History",
+    "release": "5 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted key notes",
+    "image": "File:Enchanted key notes.png",
+    "release": "5 August 2008",
+    "update": "Meeting History",
+    "members": "Yes",
+    "quest": "Meeting History",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Hopefully, Jorral will be able to return them.",
+    "kept": "always",
+    "examine": "Notes on how to use the enchanted key.",
+    "weight": "0.005",
+    "id": "13569"
+  },
+  "_cachedAt": 1779932557769
+}

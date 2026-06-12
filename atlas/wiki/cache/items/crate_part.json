@@ -1,0 +1,40 @@
+{
+  "title": "crate part",
+  "fetchedAt": 1779929819396,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crate part",
+    "examine": "Part of a crate.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crate part",
+    "image": "File:Crate part 1.png File:Crate part 2.png File:Crate part 3.png File:Crate part 4.png File:Crate part 5.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Part of a crate.",
+    "weight": "0",
+    "id": "10899"
+  },
+  "_cachedAt": 1779929819396
+}

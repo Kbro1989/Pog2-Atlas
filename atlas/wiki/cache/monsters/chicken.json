@@ -1,0 +1,151 @@
+{
+  "title": "chicken",
+  "fetchedAt": 1779923365365,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Chicken",
+    "combatLevel": 1,
+    "lifePoints": 250,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "slayerCategory": "Birds",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 12,
+    "defence": 1,
+    "armour": 110,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw chicken",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Key (Treasure Trails)",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": true,
+          "notes": "{{DropNote|Only with the relevant clue in the backpack.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand rubber chicken",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": true,
+          "notes": "{{DropNote|Only if the chicken spawned by falling from the sky and saying \"I have returned!\" and if the item isn't already owned.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Feather",
+          "quantity": "5",
+          "rarity": "64/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Feather",
+          "quantity": "15",
+          "rarity": "32/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "32/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cornucopia",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Brown",
+    "version2": "White",
+    "version3": "Blooming Burrow",
+    "name": "Chicken",
+    "image1": "120px 120px",
+    "image2": "120px",
+    "image3": "Chicken (Blooming Burrow).png",
+    "release": "4 January 2001",
+    "release3": "18 March 2024",
+    "update": "Runescape beta is now online!",
+    "update3": "Hop into the Blooming Burrow - This Week In RuneScape",
+    "members": "No",
+    "actions": "Attack",
+    "examine": "Yep. Definitely a chicken.",
+    "level": "1",
+    "lifepoints": "250",
+    "experience": "12.5",
+    "aggressive": "no",
+    "poisonous": "no",
+    "slaylvl": "1",
+    "slayxp": "19.4",
+    "slayercat": "Birds",
+    "assigned_by": "Turael, Spria, Jacquelyn",
+    "max_melee": "15",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "3",
+    "attack": "1",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "10",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "110",
+    "defence": "1",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "no",
+    "immune_to_deflect": "no",
+    "immune_to_stun": "no",
+    "immune_to_drain": "no",
+    "id": "41, 1017, 1401, 1402, 2313, 2314, 2315, 15051, 15052, 15053, 15054, 20966",
+    "id3": "30868"
+  },
+  "_cachedAt": 1779923365365
+}

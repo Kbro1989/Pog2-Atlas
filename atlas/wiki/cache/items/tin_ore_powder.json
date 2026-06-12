@@ -1,0 +1,42 @@
+{
+  "title": "tin ore powder",
+  "fetchedAt": 1779923347846,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tin ore powder",
+    "examine": "A vial of something labelled 'Powdered Tin Ore'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tin ore powder",
+    "image": "File:Tin ore powder.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A vial of something labelled 'Powdered Tin Ore'.",
+    "weight": "0.056",
+    "id": "5583"
+  },
+  "_cachedAt": 1779923347846
+}

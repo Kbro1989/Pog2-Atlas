@@ -1,0 +1,39 @@
+{
+  "title": "chemical compound",
+  "fetchedAt": 1779919279096,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chemical compound",
+    "examine": "A mixture of strong chemicals.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chemical compound",
+    "image": "File:Chemical compound.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop (Will inflict damage)",
+    "kept": "always",
+    "examine": "A mixture of strong chemicals.",
+    "disassembly": "Yes",
+    "weight": "0.035",
+    "id": "707"
+  },
+  "_cachedAt": 1779919279096
+}

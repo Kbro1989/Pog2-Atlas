@@ -1,0 +1,43 @@
+{
+  "title": "catalytic rune",
+  "fetchedAt": 1779932242437,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Catalytic rune",
+    "examine": "A generic non-elemental rune.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Catalytic rune",
+    "image": "File:Catalytic rune.png",
+    "release": "9 April 2008",
+    "update": "Fist of Guthix",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Restricted",
+    "actions": "Drop",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A generic non-elemental rune.",
+    "weight": "0",
+    "id": "12851"
+  },
+  "_cachedAt": 1779932242437
+}

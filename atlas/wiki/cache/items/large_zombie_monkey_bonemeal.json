@@ -1,0 +1,42 @@
+{
+  "title": "large zombie monkey bonemeal",
+  "fetchedAt": 1779922318125,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Large zombie monkey bonemeal",
+    "examine": "A pot of crushed large zombie monkey bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Large zombie monkey bonemeal",
+    "image": "File:Large zombie monkey bonemeal.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pot of crushed large zombie monkey bones.",
+    "exchange": "",
+    "weight": "1.5",
+    "id": "4269"
+  },
+  "_cachedAt": 1779922318125
+}

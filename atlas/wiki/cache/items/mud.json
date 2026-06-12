@@ -1,0 +1,52 @@
+{
+  "title": "mud",
+  "fetchedAt": 1779922502529,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mud",
+    "examine": "Marginally better than egg on the face.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "29 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mud",
+    "image": "File:Mud.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Apply",
+    "value": "10",
+    "alchable": "Yes",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Marginally better than egg on the face.",
+    "weight": "0.001",
+    "id": "12558"
+  },
+  "_cachedAt": 1779922502529
+}

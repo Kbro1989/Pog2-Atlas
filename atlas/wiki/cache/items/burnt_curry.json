@@ -1,0 +1,41 @@
+{
+  "title": "burnt curry",
+  "fetchedAt": 1779920455003,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt curry",
+    "examine": "Eew, it's horribly burnt.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt curry",
+    "image": "File:Burnt curry.png",
+    "release": "8 May 2002",
+    "update": "Latest RuneScape News (8 May 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty Bowl",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Eew, it's horribly burnt.",
+    "weight": "0",
+    "id": "2013"
+  },
+  "_cachedAt": 1779920455003
+}

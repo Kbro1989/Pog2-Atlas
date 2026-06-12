@@ -1,0 +1,41 @@
+{
+  "title": "cinnamon",
+  "fetchedAt": 1779925123435,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cinnamon",
+    "examine": "Some cinnamon sticks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cinnamon",
+    "image": "File:Cinnamon.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "Yes",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "examine": "Some cinnamon sticks.",
+    "weight": "0.003",
+    "id": "7472"
+  },
+  "_cachedAt": 1779925123435
+}

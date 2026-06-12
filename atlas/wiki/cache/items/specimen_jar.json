@@ -1,0 +1,40 @@
+{
+  "title": "specimen jar",
+  "fetchedAt": 1779919211887,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Specimen jar",
+    "examine": "A receptacle for specimens!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Specimen jar",
+    "image": "File:Specimen jar.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A receptacle for specimens!",
+    "weight": "0.056",
+    "id": "669"
+  },
+  "_cachedAt": 1779919211887
+}

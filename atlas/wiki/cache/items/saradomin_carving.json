@@ -1,0 +1,41 @@
+{
+  "title": "saradomin carving",
+  "fetchedAt": 1779934055944,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Saradomin carving",
+    "examine": "A wooden angel icon dedicated to Saradomin.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin carving",
+    "image": "File:Saradomin carving.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "75000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A wooden angel icon dedicated to Saradomin.",
+    "weight": "0.35",
+    "id": "14886"
+  },
+  "_cachedAt": 1779934055944
+}

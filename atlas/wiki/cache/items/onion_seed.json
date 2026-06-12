@@ -1,0 +1,40 @@
+{
+  "title": "onion seed",
+  "fetchedAt": 1779923027380,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Onion seed",
+    "examine": "An onion seed - plant in an allotment.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Onion seed",
+    "image": "File:Onion seed 1.png File:Onion seed 2.png File:Onion seed 3.png File:Onion seed 4.png File:Onion seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "An onion seed - plant in an allotment.",
+    "weight": "0",
+    "id": "5319"
+  },
+  "_cachedAt": 1779923027380
+}

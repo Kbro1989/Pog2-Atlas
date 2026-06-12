@@ -1,0 +1,12 @@
+{
+  "title": "cat basket",
+  "fetchedAt": 1779926351195,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>cat basket</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill. Cats belonging to anyone can rest inside the basket.\n</p>",
+  "_cachedAt": 1779926352696
+}

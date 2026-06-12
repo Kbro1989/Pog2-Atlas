@@ -1,0 +1,41 @@
+{
+  "title": "griffin feather",
+  "fetchedAt": 1779930161435,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Griffin feather",
+    "examine": "One of Grimgnash's feathers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Griffin feather",
+    "image": "File:Griffin feather.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "One of Grimgnash's feathers.",
+    "weight": "0.001",
+    "id": "11196"
+  },
+  "_cachedAt": 1779930161435
+}

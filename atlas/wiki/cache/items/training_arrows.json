@@ -1,0 +1,52 @@
+{
+  "title": "training arrows",
+  "fetchedAt": 1779928047063,
+  "bonuses": {
+    "tier": 5,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 48,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Training arrows",
+    "examine": "Standard training arrows.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 8,
+    "quest": "No",
+    "release": "27 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Training arrows",
+    "image": "File:Training arrows 1.png File:Training arrows 2.png File:Training arrows 3.png File:Training arrows 4.png File:Training arrows 5.png",
+    "release": "27 September 2006",
+    "update": "Skill Tutors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Standard training arrows.",
+    "weight": "0",
+    "restriction": "limited",
+    "id": "9706"
+  },
+  "_cachedAt": 1779928047063
+}

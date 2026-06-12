@@ -1,0 +1,40 @@
+{
+  "title": "lyre",
+  "fetchedAt": 1779921787118,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lyre",
+    "examine": "It's a musical instrument that I don't know how to play.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lyre",
+    "image": "File:Lyre.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Play",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a musical instrument that I don't know how to play.",
+    "weight": "1.814",
+    "id": "3689"
+  },
+  "_cachedAt": 1779921787118
+}

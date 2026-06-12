@@ -1,0 +1,176 @@
+{
+  "title": "dust devil",
+  "fetchedAt": 1779922213088,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Dust devil",
+    "combatLevel": 85,
+    "lifePoints": 8000,
+    "maxHit": 0,
+    "weakness": "Crushing",
+    "slayerLevel": 65,
+    "slayerCategory": "Dust devils",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 400,
+    "defence": 61,
+    "armour": 1164,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon chainbody",
+          "quantity": "1",
+          "rarity": "1/32768",
+          "isMembers": false,
+          "notes": "{{DropNote|1/31,744 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune arrow",
+          "quantity": "15",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soul rune",
+          "quantity": "5",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated mithril salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky rune salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "600",
+          "rarity": "32/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1500",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bucket of sand",
+          "quantity": "4 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soda ash",
+          "quantity": "4 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ugthanki kebab",
+          "quantity": "2",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Dust devil",
+    "image": "100px",
+    "release": "18 April 2005",
+    "update": "Desert Treasure",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "The vacuumed face of evil.",
+    "level": "85",
+    "lifepoints": "8000",
+    "experience": "400.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "65",
+    "slayxp": "192.8",
+    "slayercat": "Dust devils",
+    "assigned_by": "chaeldar, sumona, duradel, kuradal",
+    "max_melee": "0",
+    "max_ranged": "244",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "N/A",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "61",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged": "1164",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "1164",
+    "defence": "61",
+    "weakness": "Crush",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1624"
+  },
+  "_cachedAt": 1779922213088
+}

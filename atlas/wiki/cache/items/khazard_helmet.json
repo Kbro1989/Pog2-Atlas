@@ -1,0 +1,53 @@
+{
+  "title": "khazard helmet",
+  "fetchedAt": 1779917400254,
+  "bonuses": {
+    "tier": 5,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 30,
+    "lifeBonus": 50,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Khazard helmet",
+    "examine": "A helmet, as worn by the minions of General Khazard.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Fight Arena",
+    "release": "23 July 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Khazard helmet",
+    "image": "File:Khazard helmet.png",
+    "release": "23 July 2002",
+    "update": "Members' quests",
+    "members": "Yes",
+    "quest": "Fight Arena",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "I can borrow another from the armoury near the Fight Arena.",
+    "kept": "never",
+    "examine": "A helmet, as worn by the minions of General Khazard.",
+    "weight": "2.721",
+    "id": "74"
+  },
+  "_cachedAt": 1779917400254
+}

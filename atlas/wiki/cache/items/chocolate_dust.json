@@ -1,0 +1,43 @@
+{
+  "title": "chocolate dust",
+  "fetchedAt": 1779920425809,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chocolate dust",
+    "examine": "It's ground up chocolate. Used in Cooking (1), Herblore (26).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 691,
+    "quest": "No",
+    "release": "27 August 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920425808
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chocolate dust",
+    "image": "File:Chocolate dust.png",
+    "release": "27 August 2002",
+    "update": "Multi-part quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "It's ground up chocolate. Used in Cooking (1), Herblore (26).",
+    "weight": "0.15",
+    "id": "1975"
+  },
+  "_cachedAt": 1779920425809
+}

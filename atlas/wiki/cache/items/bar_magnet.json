@@ -1,0 +1,41 @@
+{
+  "title": "bar magnet",
+  "fetchedAt": 1779929500150,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bar magnet",
+    "examine": "A magnet designed for undead chicken use.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bar magnet",
+    "image": "File:Bar magnet.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "15",
+    "destroy": "I can make another magnet using special iron bars. The Witch in Draynor supplies these bars.",
+    "kept": "always",
+    "examine": "A magnet designed for undead chicken use.",
+    "weight": "0.25",
+    "id": "10489",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779929500150
+}

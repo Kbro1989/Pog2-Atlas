@@ -1,0 +1,40 @@
+{
+  "title": "tanned fox pelt",
+  "fetchedAt": 1779934253917,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tanned fox pelt",
+    "examine": "This fur is ready to be turned into a stuffed animal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tanned fox pelt",
+    "image": "File:Tanned fox pelt.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This fur is ready to be turned into a stuffed animal.",
+    "weight": "0.6",
+    "id": "15192"
+  },
+  "_cachedAt": 1779934253917
+}

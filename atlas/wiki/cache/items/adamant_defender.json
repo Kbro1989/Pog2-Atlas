@@ -1,0 +1,52 @@
+{
+  "title": "adamant defender",
+  "fetchedAt": 1779927331807,
+  "bonuses": {
+    "tier": 40,
+    "slot": "off-hand weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 96,
+    "accuracy": 628,
+    "armour": 62,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Adamant defender",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "13 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant defender",
+    "image": "File:Adamant defender.png",
+    "release": "13 June 2006",
+    "update": "Warriors' Guild",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "weight": "0.453",
+    "id": "8849"
+  },
+  "_cachedAt": 1779927331807
+}

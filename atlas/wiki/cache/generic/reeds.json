@@ -1,0 +1,12 @@
+{
+  "title": "reeds",
+  "fetchedAt": 1779926213900,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Reeds</b> can be built in the small plant space 2 hotspot of the garden in a player-owned house. It requires 12 Construction, a bagged plant 3, and a watering can to plant. When planted, it gives 100 experience for both Construction and Farming.\n</p>",
+  "_cachedAt": 1779926215399
+}

@@ -1,0 +1,43 @@
+{
+  "title": "loach",
+  "fetchedAt": 1779929904910,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Loach",
+    "examine": "Steamed cave pond loach.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Loach",
+    "image": "File:Loach.png",
+    "aka": "Goblin Fish",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Eat",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Steamed cave pond loach.",
+    "weight": "0.001",
+    "id": "10970"
+  },
+  "_cachedAt": 1779929904910
+}

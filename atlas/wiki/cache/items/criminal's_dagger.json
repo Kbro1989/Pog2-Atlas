@@ -1,0 +1,40 @@
+{
+  "title": "criminal's dagger",
+  "fetchedAt": 1779920257621,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Criminal's dagger",
+    "examine": "A flimsy-looking dagger found at the crime scene.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Criminal's dagger",
+    "image": "File:Criminal's dagger.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A flimsy-looking dagger found at the crime scene.",
+    "weight": "0.453",
+    "id": "1813"
+  },
+  "_cachedAt": 1779920257621
+}

@@ -1,0 +1,41 @@
+{
+  "title": "dwarven key",
+  "fetchedAt": 1779932385009,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwarven key",
+    "examine": "You took this from Drorkar's pocket in the power station. (Perils of Ice Mountain)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Perils of Ice Mountain",
+    "release": "7 May 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwarven key",
+    "image": "File:Dwarven key.png",
+    "release": "7 May 2008",
+    "update": "Perils of Ice Mountain",
+    "members": "No",
+    "quest": "Perils of Ice Mountain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get it back by pickpocketing Drorkar again.",
+    "kept": "always",
+    "examine": "You took this from Drorkar's pocket in the power station. (Perils of Ice Mountain)",
+    "weight": "0.005",
+    "id": "13234"
+  },
+  "_cachedAt": 1779932385009
+}

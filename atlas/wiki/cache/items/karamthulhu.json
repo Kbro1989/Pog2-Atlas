@@ -1,0 +1,40 @@
+{
+  "title": "karamthulhu",
+  "fetchedAt": 1779924449133,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Karamthulhu",
+    "examine": "A sinister looking squid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rum Deal",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Karamthulhu",
+    "image": "File:Karamthulhu.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sinister looking squid.",
+    "weight": "0.001",
+    "id": "6716"
+  },
+  "_cachedAt": 1779924449133
+}

@@ -1,0 +1,51 @@
+{
+  "title": "trollweiss",
+  "fetchedAt": 1779922155140,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 14,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Trollweiss",
+    "examine": "These pale flowers have a pungent odour.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Troll Romance",
+    "release": "5 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Trollweiss",
+    "image": "File:Trollweiss.png",
+    "release": "5 January 2005",
+    "update": "Troll Romance, Banks and Chat",
+    "members": "Yes",
+    "quest": "Troll Romance",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "These pale flowers have a pungent odour.",
+    "weight": "0.028",
+    "id": "4086"
+  },
+  "_cachedAt": 1779922155141
+}

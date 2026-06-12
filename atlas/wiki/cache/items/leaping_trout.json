@@ -1,0 +1,42 @@
+{
+  "title": "leaping trout",
+  "fetchedAt": 1779930248706,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Leaping trout",
+    "examine": "A sad-looking trout.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Leaping trout",
+    "image": "File:Leaping trout.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Drop, Use, Gut",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A sad-looking trout.",
+    "weight": "0.5",
+    "id": "11328"
+  },
+  "_cachedAt": 1779930248706
+}

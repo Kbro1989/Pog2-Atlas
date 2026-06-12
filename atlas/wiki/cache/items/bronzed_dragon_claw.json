@@ -1,0 +1,41 @@
+{
+  "title": "bronzed dragon claw",
+  "fetchedAt": 1779934062405,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bronzed dragon claw",
+    "examine": "This big claw was once part of a ceremonial necklace.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronzed dragon claw",
+    "image": "File:Bronzed dragon claw.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "20000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "This big claw was once part of a ceremonial necklace.",
+    "weight": "0.45",
+    "id": "14890"
+  },
+  "_cachedAt": 1779934062405
+}

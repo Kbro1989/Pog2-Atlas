@@ -1,0 +1,41 @@
+{
+  "title": "barrel",
+  "fetchedAt": 1779920295511,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barrel",
+    "examine": "An empty barrel.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barrel",
+    "image": "File:Barrel.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "An empty barrel.",
+    "weight": "10",
+    "id": "3216"
+  },
+  "_cachedAt": 1779920295511
+}

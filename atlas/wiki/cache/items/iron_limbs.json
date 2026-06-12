@@ -1,0 +1,43 @@
+{
+  "title": "iron limbs",
+  "fetchedAt": 1779927798586,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iron limbs",
+    "examine": "A pair of iron crossbow limbs.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 320,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927798585
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron limbs",
+    "image": "File:Iron limbs.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "70",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A pair of iron crossbow limbs.",
+    "weight": "1",
+    "id": "9423"
+  },
+  "_cachedAt": 1779927798586
+}

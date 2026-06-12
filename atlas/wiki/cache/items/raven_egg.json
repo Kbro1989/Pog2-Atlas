@@ -1,0 +1,40 @@
+{
+  "title": "raven egg",
+  "fetchedAt": 1779930906558,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raven egg",
+    "examine": "I can hatch this in an incubator.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "18 December 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raven egg",
+    "image": "File:Raven egg.png",
+    "release": "18 December 2007",
+    "update": "Christmas Event",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I can hatch this in an incubator.",
+    "weight": "0.015",
+    "id": "11964"
+  },
+  "_cachedAt": 1779930906558
+}

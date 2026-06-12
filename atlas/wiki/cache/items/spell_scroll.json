@@ -1,0 +1,41 @@
+{
+  "title": "spell scroll",
+  "fetchedAt": 1779920696214,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spell scroll",
+    "examine": "A spell is written on this parchment.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spell scroll",
+    "image": "File:Spell scroll.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A spell is written on this parchment.",
+    "weight": "0.01",
+    "id": "2396"
+  },
+  "_cachedAt": 1779920696215
+}

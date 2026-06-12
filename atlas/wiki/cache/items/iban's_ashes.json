@@ -1,0 +1,40 @@
+{
+  "title": "iban's ashes",
+  "fetchedAt": 1779920020444,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iban's ashes",
+    "examine": "The burnt remains of Iban.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iban's ashes",
+    "image": "File:Iban's ashes.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The burnt remains of Iban.",
+    "weight": "0.056",
+    "id": "1502"
+  },
+  "_cachedAt": 1779920020444
+}

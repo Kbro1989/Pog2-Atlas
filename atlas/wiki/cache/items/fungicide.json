@@ -1,0 +1,39 @@
+{
+  "title": "fungicide",
+  "fetchedAt": 1779925097637,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fungicide",
+    "examine": "Does exactly what it says on the tin. (Kills Fungi.)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "7 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fungicide",
+    "image": "File:Fungicide.png",
+    "release": "7 March 2006",
+    "update": "Canoeing, Zygomites and a Mole!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Does exactly what it says on the tin. (Kills Fungi.)",
+    "weight": "0.1",
+    "id": "7432"
+  },
+  "_cachedAt": 1779925097637
+}

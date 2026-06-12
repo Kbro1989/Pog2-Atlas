@@ -1,0 +1,43 @@
+{
+  "title": "cursed willow logs",
+  "fetchedAt": 1779932845135,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cursed willow logs",
+    "examine": "Logs cut from cursed willow roots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 40,
+    "quest": "Summer's End",
+    "release": "15 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cursed willow logs",
+    "image": "File:Cursed willow logs.png",
+    "release": "15 September 2008",
+    "update": "Summer's End",
+    "members": "Yes",
+    "quest": "Summer's End",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Craft, Light",
+    "actions_ground": "Take, Light, Examine",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Logs cut from cursed willow roots.",
+    "weight": "2",
+    "id": "13756"
+  },
+  "_cachedAt": 1779932845135
+}

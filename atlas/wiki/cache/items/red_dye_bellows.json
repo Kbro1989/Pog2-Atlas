@@ -1,0 +1,39 @@
+{
+  "title": "red dye bellows",
+  "fetchedAt": 1779923898938,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red dye bellows",
+    "examine": "A large pair of ogre bellows filled with red dye.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.538,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red dye bellows",
+    "image": "File:Red dye bellows.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A large pair of ogre bellows filled with red dye.",
+    "weight": "0.538",
+    "id": "6085"
+  },
+  "_cachedAt": 1779923898938
+}

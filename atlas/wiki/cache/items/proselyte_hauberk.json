@@ -1,0 +1,52 @@
+{
+  "title": "proselyte hauberk",
+  "fetchedAt": 1779928008344,
+  "bonuses": {
+    "tier": 30,
+    "slot": "body",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 104,
+    "lifeBonus": 450,
+    "prayerBonus": 8,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Proselyte hauberk",
+    "examine": "A Proselyte Temple Knight's armour.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 8.618,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Proselyte hauberk",
+    "image": "File:Proselyte hauberk.png",
+    "release": "20 September 2006",
+    "update": "Slug Menace",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "12000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A Proselyte Temple Knight's armour.",
+    "weight": "8.618",
+    "id": "9674"
+  },
+  "_cachedAt": 1779928008344
+}

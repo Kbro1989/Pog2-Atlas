@@ -1,0 +1,52 @@
+{
+  "title": "kebbit bolts",
+  "fetchedAt": 1779929192035,
+  "bonuses": {
+    "tier": 50,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 480,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Kebbit bolts",
+    "examine": "Bolts made from the spikes of a prickly kebbit.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kebbit bolts",
+    "image": "File:Kebbit bolts.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "18",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Bolts made from the spikes of a prickly kebbit.",
+    "weight": "0",
+    "id": "10158"
+  },
+  "_cachedAt": 1779929192035
+}

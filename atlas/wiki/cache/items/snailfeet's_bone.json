@@ -1,0 +1,40 @@
+{
+  "title": "snailfeet's bone",
+  "fetchedAt": 1779930769711,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snailfeet's bone",
+    "examine": "An ancient goblin bone wrapped in fragments of priestly robes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snailfeet's bone",
+    "image": "File:Snailfeet's bone.png",
+    "release": "12 November 2007",
+    "update": "Land of the Goblins",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "destroy": "You may be able to raise Snailfeet and fight him again.",
+    "kept": "always",
+    "examine": "An ancient goblin bone wrapped in fragments of priestly robes.",
+    "weight": "0.001",
+    "id": "11803"
+  },
+  "_cachedAt": 1779930769711
+}

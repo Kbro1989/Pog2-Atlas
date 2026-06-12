@@ -1,0 +1,52 @@
+{
+  "title": "dragonstone ring (i)",
+  "fetchedAt": 1779934087505,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 12,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dragonstone ring (i)",
+    "examine": "A valuable ring, imbued at Soul Wars.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.006,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 17625,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragonstone ring (i)",
+    "image": "File:Dragonstone ring (i).png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "no",
+    "options": "Wear",
+    "value": "17625",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A valuable ring, imbued at Soul Wars.",
+    "weight": "0.006",
+    "id": "15014"
+  },
+  "_cachedAt": 1779934087505
+}

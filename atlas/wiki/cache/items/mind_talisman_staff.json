@@ -1,0 +1,51 @@
+{
+  "title": "mind talisman staff",
+  "fetchedAt": 1779932617597,
+  "bonuses": {
+    "tier": 10,
+    "slot": "2h",
+    "class": "magic",
+    "style": "spell",
+    "damage": 0,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Mind talisman staff",
+    "examine": "A staff with a talisman on top.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1500,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mind talisman staff",
+    "image": "File:Mind talisman staff.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A staff with a talisman on top.",
+    "weight": "2.267",
+    "id": "13631"
+  },
+  "_cachedAt": 1779932617597
+}

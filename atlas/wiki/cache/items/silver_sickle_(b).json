@@ -1,0 +1,53 @@
+{
+  "title": "silver sickle (b)",
+  "fetchedAt": 1779921187898,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 9,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Silver sickle (b)",
+    "examine": "It's a blessed silver sickle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.587,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "Nature Spirit;   Legacy of Seergaze;   While Guthix Sleeps",
+    "release": "13 July 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver sickle (b)",
+    "image": "File:Silver sickle (b).png",
+    "release": "13 July 2004",
+    "update": "Nature Spirit Quest",
+    "members": "Yes",
+    "quest": "Nature Spirit;   Legacy of Seergaze;   While Guthix Sleeps",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield, Bloom",
+    "options_equipped": "Bloom",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a blessed silver sickle.",
+    "weight": "1.587",
+    "id": "2963"
+  },
+  "_cachedAt": 1779921187898
+}

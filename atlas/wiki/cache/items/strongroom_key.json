@@ -1,0 +1,41 @@
+{
+  "title": "strongroom key",
+  "fetchedAt": 1779930715203,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strongroom key",
+    "examine": "This opens the door into Golrie's strongroom. (Path of Glouphrie)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Path of Glouphrie",
+    "release": "3 September 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strongroom key",
+    "image": "File:Strongroom key.png",
+    "release": "3 September 2007",
+    "update": "The Path of Glouphrie",
+    "members": "Yes",
+    "quest": "The Path of Glouphrie",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "There may be another in the chest where you found this.",
+    "kept": "always",
+    "examine": "This opens the door into Golrie's strongroom. (Path of Glouphrie)",
+    "weight": "0.01",
+    "id": "11748"
+  },
+  "_cachedAt": 1779930715203
+}

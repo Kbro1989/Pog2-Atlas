@@ -1,0 +1,43 @@
+{
+  "title": "adamant dart tip",
+  "fetchedAt": 1779919421428,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamant dart tip",
+    "examine": "A deadly-looking dart tip made of adamant - needs feathers for flight.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 255,
+    "quest": "No",
+    "release": "14 April 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919421428
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant dart tip",
+    "image": "File:Adamant dart tip.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Feather",
+    "value": "36",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A deadly-looking dart tip made of adamant - needs feathers for flight.",
+    "weight": "0",
+    "id": "823"
+  },
+  "_cachedAt": 1779919421428
+}

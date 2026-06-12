@@ -1,0 +1,51 @@
+{
+  "title": "beads of the dead",
+  "fetchedAt": 1779919166523,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Beads of the dead",
+    "examine": "A curious looking neck ornament.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shilo Village",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Beads of the dead",
+    "image": "File:Beads of the dead.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "Shilo Village",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You made the beads of the dead during the Shilo Village quest. You can get another from Yanni Salika in Shilo Village for 1200 gold. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "A curious looking neck ornament.",
+    "weight": "0.01",
+    "id": "616"
+  },
+  "_cachedAt": 1779919166523
+}

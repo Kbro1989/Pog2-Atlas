@@ -1,0 +1,42 @@
+{
+  "title": "special teak log",
+  "fetchedAt": 1779934403517,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Special teak log",
+    "examine": "Someone who specialises in turning logs to planks might be interested in this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "No",
+    "release": "23 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Special teak log",
+    "image": "File:Special teak log.png",
+    "release": "23 September 2009",
+    "update": "Woodcutting Rebalance",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Destroy",
+    "value": "60",
+    "ikod": "425",
+    "destroy": "You will need to chop down another special log if you destroy this one.",
+    "kept": "reclaimable",
+    "examine": "Someone who specialises in turning logs to planks might be interested in this.",
+    "weight": "1.4",
+    "id": "15289"
+  },
+  "_cachedAt": 1779934403517
+}

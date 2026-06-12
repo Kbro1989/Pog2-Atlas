@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{External|os}}\n{{Otheruses|def=no|other uses|Globe (disambiguation)}}\n{{Infobox Scenery\n|name = Globe\n|image = Globe.png\n|release = [[31 May]] [[2006]]\n|update = PLAYER-OWNED HOUSES!\n|members = Yes\n|location = [[Player-owned house]]\n|actions = Remove, Examine\n|examine = A wooden planet of your very own.\n|map = no\n|id = 13649\n}}\nA '''globe''' is built in the [[study]] of a [[player-owned house]] as a decoration. There is no practical use for an ornamental globe except for decoration.\n\n==Creation==\n{{Infobox Recipe\n|members = Yes\n|ticks = 4\n|tool = Hammer, Saw\n|facility = Globe space\n|skill1 = Construction\n|skill1lvl = 41\n|skill1boostable = Yes\n|skill1exp = 180\n|mat1 = Oak plank\n|mat1qty = 3\n|output1 = Globe\n|output1img = Globe icon.png\n|output1cost = no\n}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=PLAYER-OWNED HOUSES!|date=31 May 2006}}\n** Added to game.\n}}\n\n{{Study}}",
+  "_cachedAt": 1779926602234
+}

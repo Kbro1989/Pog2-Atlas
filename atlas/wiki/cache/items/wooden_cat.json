@@ -1,0 +1,43 @@
+{
+  "title": "wooden cat",
+  "fetchedAt": 1779929809942,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wooden cat",
+    "examine": "A wooden cat toy.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 23498,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929809942
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wooden cat",
+    "image": "File:Wooden cat.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A wooden cat toy.",
+    "weight": "0.03",
+    "id": "10891"
+  },
+  "_cachedAt": 1779929809942
+}

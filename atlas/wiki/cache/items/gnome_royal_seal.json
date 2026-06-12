@@ -1,0 +1,40 @@
+{
+  "title": "gnome royal seal",
+  "fetchedAt": 1779922068063,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gnome royal seal",
+    "examine": "It's the official Gnome Royal Seal, signed by King Narnode Shareen.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Monkey Madness",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gnome royal seal",
+    "image": "File:Gnome royal seal.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's the official Gnome Royal Seal, signed by King Narnode Shareen.",
+    "weight": "0.02",
+    "id": "4004"
+  },
+  "_cachedAt": 1779922068063
+}

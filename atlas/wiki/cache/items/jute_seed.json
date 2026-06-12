@@ -1,0 +1,40 @@
+{
+  "title": "jute seed",
+  "fetchedAt": 1779923007762,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jute seed",
+    "examine": "A jute plant seed - plant in a hops patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jute seed",
+    "image": "File:Jute seed 1.png File:Jute seed 2.png File:Jute seed 3.png File:Jute seed 4.png File:Jute seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "86",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A jute plant seed - plant in a hops patch.",
+    "weight": "0",
+    "id": "5306"
+  },
+  "_cachedAt": 1779923007762
+}

@@ -1,0 +1,41 @@
+{
+  "title": "mithril spear (kp)",
+  "fetchedAt": 1779921420345,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mithril spear (kp)",
+    "examine": "A Karambwan poisoned mithril tipped spear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 501,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril spear (kp)",
+    "image": "File:Mithril spear (kp).png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Drop",
+    "value": "501",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "examine": "A Karambwan poisoned mithril tipped spear.",
+    "weight": "1.814",
+    "id": "3173"
+  },
+  "_cachedAt": 1779921420345
+}

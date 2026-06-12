@@ -1,0 +1,39 @@
+{
+  "title": "ice cooler",
+  "fetchedAt": 1779924428252,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ice cooler",
+    "examine": "Contains ice-cold water.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ice cooler",
+    "image": "File:Ice cooler.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Contains ice-cold water.",
+    "weight": "0",
+    "id": "6696"
+  },
+  "_cachedAt": 1779924428252
+}

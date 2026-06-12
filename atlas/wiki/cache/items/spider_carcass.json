@@ -1,0 +1,43 @@
+{
+  "title": "spider carcass",
+  "fetchedAt": 1779924089797,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spider carcass",
+    "examine": "Its creeping days are over!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 7599,
+    "quest": "No",
+    "release": "9 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924089797
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spider carcass",
+    "image": "File:Spider carcass.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Its creeping days are over!",
+    "weight": "0.8",
+    "id": "6291"
+  },
+  "_cachedAt": 1779924089797
+}

@@ -1,0 +1,42 @@
+{
+  "title": "green gloop soup",
+  "fetchedAt": 1779929887622,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green gloop soup",
+    "examine": "Thick and tasty soup.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green gloop soup",
+    "image": "File:Green gloop soup.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Thick and tasty soup.",
+    "weight": "0.001",
+    "id": "10960"
+  },
+  "_cachedAt": 1779929887622
+}

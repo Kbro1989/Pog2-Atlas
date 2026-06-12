@@ -1,0 +1,53 @@
+{
+  "title": "steel kiteshield (dragon)",
+  "fetchedAt": 1779927213548,
+  "bonuses": {
+    "tier": 20,
+    "slot": "off-hand",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 63,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Steel kiteshield (dragon)",
+    "examine": "A shield with a picture of a dragon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 900,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel kiteshield (dragon)",
+    "image": "File:Steel kiteshield (dragon).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "900",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "{{#expr:{{GEP|Steel kiteshield}}+15}}",
+    "examine": "A shield with a picture of a dragon.",
+    "weight": "5.443",
+    "id": "8752"
+  },
+  "_cachedAt": 1779927213548
+}

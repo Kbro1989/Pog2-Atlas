@@ -1,0 +1,41 @@
+{
+  "title": "notes (k-z)",
+  "fetchedAt": 1779934178327,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Notes (k-z)",
+    "examine": "Some notes about various Mahjarrat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Notes (k-z)",
+    "image": "File:Notes (k-z).png",
+    "aka": "Zemouregal's Notes Part II",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You'll have to get a replacement from Zemouregal's base.",
+    "kept": "always",
+    "examine": "Some notes about various Mahjarrat.",
+    "weight": "0.005",
+    "id": "15117"
+  },
+  "_cachedAt": 1779934178327
+}

@@ -1,0 +1,43 @@
+{
+  "title": "sweetgrubs",
+  "fetchedAt": 1779927485722,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sweetgrubs",
+    "examine": "Well, at least they aren't trying mind-control.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sweetgrubs",
+    "image": "File:Sweetgrubs.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "Well, at least they aren't trying mind-control.",
+    "weight": "0.003",
+    "id": "8981"
+  },
+  "_cachedAt": 1779927485722
+}

@@ -1,0 +1,43 @@
+{
+  "title": "dream potion",
+  "fetchedAt": 1779930108510,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dream potion",
+    "examine": "Potion of Shared Dreaming. One dream for two!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dream Mentor",
+    "release": "15 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dream potion",
+    "image": "File:Dream potion.png",
+    "aka": "Potion of Shared Dreaming",
+    "release": "15 May 2007",
+    "update": "Dream Mentor",
+    "members": "Yes",
+    "quest": "Dream Mentor",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "You will have to get another empty vial from the Oneiromancer.",
+    "kept": "always",
+    "examine": "Potion of Shared Dreaming. One dream for two!",
+    "exchange": "",
+    "weight": "0.03",
+    "id": "11154"
+  },
+  "_cachedAt": 1779930108510
+}

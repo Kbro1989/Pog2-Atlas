@@ -1,0 +1,40 @@
+{
+  "title": "ground tooth",
+  "fetchedAt": 1779927606355,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground tooth",
+    "examine": "A ground Suqah tooth.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground tooth",
+    "image": "File:Ground tooth.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A ground Suqah tooth.",
+    "weight": "0.007",
+    "id": "9082"
+  },
+  "_cachedAt": 1779927606355
+}

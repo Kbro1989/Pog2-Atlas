@@ -1,0 +1,41 @@
+{
+  "title": "ornate tomb key",
+  "fetchedAt": 1779932358075,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ornate tomb key",
+    "examine": "An ornate key: precise workmanship and an ethereal glow. (Legacy of Seergaze)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Legacy of Seergaze",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ornate tomb key",
+    "image": "File:Ornate tomb key.png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "members": "Yes",
+    "quest": "Legacy of Seergaze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "3",
+    "destroy": "You got this key by cremating a Vyrewatch in the Paterdomus Columbarium.",
+    "kept": "always",
+    "examine": "An ornate key: precise workmanship and an ethereal glow. (Legacy of Seergaze)",
+    "weight": "0.1",
+    "id": "13159"
+  },
+  "_cachedAt": 1779932358076
+}

@@ -1,0 +1,12 @@
+{
+  "title": "teak portal",
+  "fetchedAt": 1779926558466,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak portal</b> can be built in the portal chamber of a player-owned house. It is the first portal able to be built; the second being the mahogany portal and the third being the marble portal. It requires 50 Construction to be able to build and earns the player 270 experience. It can be assigned to teleport the player to various locations, such as Varrock or Falador.\n</p>",
+  "_cachedAt": 1779926559962
+}

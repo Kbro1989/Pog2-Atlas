@@ -1,0 +1,52 @@
+{
+  "title": "silver necklace",
+  "fetchedAt": 1779920239659,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silver necklace",
+    "examine": "Anna's shiny silver coated necklace.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver necklace",
+    "image": "File:Silver necklace.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Anna's shiny silver coated necklace.",
+    "weight": "0.01",
+    "id": "1796"
+  },
+  "_cachedAt": 1779920239659
+}

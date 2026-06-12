@@ -1,0 +1,40 @@
+{
+  "title": "crystal trinket",
+  "fetchedAt": 1779924381257,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crystal trinket",
+    "examine": "A small Crystal trinket.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crystal trinket",
+    "image": "File:Crystal trinket.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another Crystal trinket from Arianwyn in Lletya. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "A small Crystal trinket.",
+    "weight": "0.01",
+    "id": "6653"
+  },
+  "_cachedAt": 1779924381257
+}

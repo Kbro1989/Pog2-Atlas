@@ -1,0 +1,40 @@
+{
+  "title": "item list",
+  "fetchedAt": 1779924373169,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Item list",
+    "examine": "It's a list of items I need to collect.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Item list",
+    "image": "File:Item list.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can obtain another list from Thorgel.",
+    "kept": "always",
+    "examine": "It's a list of items I need to collect.",
+    "weight": "0.028",
+    "id": "6648"
+  },
+  "_cachedAt": 1779924373169
+}

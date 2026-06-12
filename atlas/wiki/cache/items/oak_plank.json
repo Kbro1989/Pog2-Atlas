@@ -1,0 +1,43 @@
+{
+  "title": "oak plank",
+  "fetchedAt": 1779927305406,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oak plank",
+    "examine": "A plank of sturdy oak. Used in Construction (15).",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1413,
+    "quest": "No",
+    "release": "31 May 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927305406
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oak plank",
+    "image": "File:Oak plank.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A plank of sturdy oak. Used in Construction (15).",
+    "weight": "0.8",
+    "id": "8778"
+  },
+  "_cachedAt": 1779927305406
+}

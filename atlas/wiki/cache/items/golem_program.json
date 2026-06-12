@@ -1,0 +1,40 @@
+{
+  "title": "golem program",
+  "fetchedAt": 1779922638530,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Golem program",
+    "examine": "It reads 'YOUR TASK IS DONE'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Golem",
+    "release": "11 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golem program",
+    "image": "File:Golem program.png",
+    "release": "11 April 2005",
+    "update": "The Golem",
+    "members": "Yes",
+    "quest": "The Golem",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It reads 'YOUR TASK IS DONE'.",
+    "weight": "0.02",
+    "id": "4624"
+  },
+  "_cachedAt": 1779922638530
+}

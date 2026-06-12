@@ -1,0 +1,41 @@
+{
+  "title": "burnt snail",
+  "fetchedAt": 1779921545969,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt snail",
+    "examine": "A slightly super-saute'ed snail.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt snail",
+    "image": "File:Burnt snail.png",
+    "release": "14 October 2004",
+    "update": "Morytania Expansion",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A slightly super-saute'ed snail.",
+    "weight": "0",
+    "id": "3375"
+  },
+  "_cachedAt": 1779921545969
+}

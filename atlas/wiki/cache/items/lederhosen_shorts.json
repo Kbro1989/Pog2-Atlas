@@ -1,0 +1,51 @@
+{
+  "title": "lederhosen shorts",
+  "fetchedAt": 1779924003795,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lederhosen shorts",
+    "examine": "Brown leather shorts with bright white socks?",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1500,
+    "quest": "No",
+    "release": "1 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lederhosen shorts",
+    "image": "File:Lederhosen shorts.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "1500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Brown leather shorts with bright white socks?",
+    "weight": "2.267",
+    "id": "6181"
+  },
+  "_cachedAt": 1779924003795
+}

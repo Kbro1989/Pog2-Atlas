@@ -1,0 +1,42 @@
+{
+  "title": "armadyl communiqué",
+  "fetchedAt": 1779933111245,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Armadyl communiqué",
+    "examine": "An urgent communiqué revealing important information.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Temple of Ikov",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Armadyl communiqué",
+    "image": "File:Armadyl communiqué.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Temple of Ikov",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Read, Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "You can reclaim this from your player owned house bookcase.",
+    "kept": "never",
+    "examine": "An urgent communiqué revealing important information.",
+    "exchange": "",
+    "weight": "0.05",
+    "id": "14085"
+  },
+  "_cachedAt": 1779933111245
+}

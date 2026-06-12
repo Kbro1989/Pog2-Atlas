@@ -1,0 +1,40 @@
+{
+  "title": "dwellberry seed",
+  "fetchedAt": 1779922959493,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwellberry seed",
+    "examine": "A dwellberry bush seed - plant in a bush patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwellberry seed",
+    "image": "File:Dwellberry seed 1.png File:Dwellberry seed 2.png File:Dwellberry seed 3.png File:Dwellberry seed 4.png File:Dwellberry seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A dwellberry bush seed - plant in a bush patch.",
+    "weight": "0",
+    "id": "5103"
+  },
+  "_cachedAt": 1779922959493
+}

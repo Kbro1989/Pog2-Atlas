@@ -1,0 +1,51 @@
+{
+  "title": "moonclan hat",
+  "fetchedAt": 1779927584662,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Moonclan hat",
+    "examine": "A mystical hat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Moonclan hat",
+    "image": "File:Moonclan hat.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A mystical hat.",
+    "weight": "0.907",
+    "id": "9069"
+  },
+  "_cachedAt": 1779927584662
+}

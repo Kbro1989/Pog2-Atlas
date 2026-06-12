@@ -1,0 +1,41 @@
+{
+  "title": "eastern settlement",
+  "fetchedAt": 1779923880302,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Eastern settlement",
+    "examine": "A book on the settlement of the eastern realm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Eastern settlement",
+    "image": "File:Eastern settlement.png",
+    "aka": "Settlement of the East",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A book on the settlement of the eastern realm.",
+    "weight": "0.51",
+    "id": "6077"
+  },
+  "_cachedAt": 1779923880302
+}

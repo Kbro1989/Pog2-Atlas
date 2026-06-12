@@ -1,0 +1,40 @@
+{
+  "title": "binding book",
+  "fetchedAt": 1779919304147,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Binding book",
+    "examine": "An ancient tome on Demonology.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Binding book",
+    "image": "File:Binding book.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Enchant-Vials",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ancient tome on Demonology.",
+    "weight": "0.51",
+    "id": "730"
+  },
+  "_cachedAt": 1779919304147
+}

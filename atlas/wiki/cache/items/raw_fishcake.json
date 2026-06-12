@@ -1,0 +1,39 @@
+{
+  "title": "raw fishcake",
+  "fetchedAt": 1779925219446,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw fishcake",
+    "examine": "Would taste nicer if I cooked it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Recipe for Disaster: Freeing Pirate Pete",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw fishcake",
+    "image": "File:Raw fishcake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Pirate Pete",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Would taste nicer if I cooked it.",
+    "weight": "0.907",
+    "id": "7529"
+  },
+  "_cachedAt": 1779925219446
+}

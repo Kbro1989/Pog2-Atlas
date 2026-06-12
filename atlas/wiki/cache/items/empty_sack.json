@@ -1,0 +1,43 @@
+{
+  "title": "empty sack",
+  "fetchedAt": 1779923167467,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Empty sack",
+    "examine": "An empty vegetable sack.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Empty sack",
+    "image": "File:Empty sack.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Fill",
+    "options_bank": "Fill",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "An empty vegetable sack.",
+    "weight": "0.453",
+    "id": "5418"
+  },
+  "_cachedAt": 1779923167467
+}

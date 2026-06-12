@@ -1,0 +1,12 @@
+{
+  "title": "apple barrel",
+  "fetchedAt": 1779923913345,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Apple barrels</b> are found at the two breweries in the Laughing Miner Pub and the Green Ghost, which are in eastern Keldagrim and Port Phasmatys, respectively. They are used to create apple mush by using four cooking apples on it while having a bucket in the backpack. Apple mush is used in brewing cider.\n</p><p>An apple barrel is also found in the apple orchard just outside the Tree Gnome Stronghold. While it is primarily used during the quest Mourning's End Part I to create a rotten apple barrel, it is functionally identical to the brewery apple barrel and can be used to make apple mush. The brewery barrels can also be used to create the apple barrel item.\n</p><p>A mushing animation plays if cooking apples or rotten apples are used on the barrel, but the animation is skipped when using the left-click 'Use' option. The barrel tap connected to the barrel is not interactive but the player automatically approaches it following the mushing animation.\n</p>",
+  "_cachedAt": 1779923914860
+}

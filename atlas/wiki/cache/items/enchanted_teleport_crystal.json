@@ -1,0 +1,42 @@
+{
+  "title": "enchanted teleport crystal",
+  "fetchedAt": 1779934545868,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enchanted teleport crystal",
+    "examine": "A tiny enchanted crystal that's bound to the Temple of Light caverns.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Within the Light",
+    "release": "13 October 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted teleport crystal",
+    "image": "File:Enchanted teleport crystal.png",
+    "release": "13 October 2009",
+    "update": "Within the Light",
+    "members": "Yes",
+    "quest": "Within the Light",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Arianwyn will probably have a spare one, but you'll have to chant it again.",
+    "kept": "always",
+    "examine": "A tiny enchanted crystal that's bound to the Temple of Light caverns.",
+    "weight": "0.001",
+    "id": "15342"
+  },
+  "_cachedAt": 1779934545868
+}

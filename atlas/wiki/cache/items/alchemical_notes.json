@@ -1,0 +1,43 @@
+{
+  "title": "alchemical notes",
+  "fetchedAt": 1779923354662,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Alchemical notes",
+    "examine": "Looks like a pretty boring read.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Alchemical notes",
+    "image": "File:Alchemical notes.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "Looks like a pretty boring read.",
+    "weight": "0.51",
+    "id": "5588"
+  },
+  "_cachedAt": 1779923354662
+}

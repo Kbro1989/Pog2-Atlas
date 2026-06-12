@@ -1,0 +1,53 @@
+{
+  "title": "golden hammer",
+  "fetchedAt": 1779921173708,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Golden hammer",
+    "examine": "Celebrating the Golden Joystick awards for Jagex.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "20 December 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golden hammer",
+    "image": "File:Golden hammer.png",
+    "release": "20 December 2010",
+    "update": "O' Little Town of Daemonheim (Christmas 2010)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield, Info, Destroy",
+    "actions_equipped": "Brandish (2009), Spin (2010)",
+    "value": "1",
+    "destroy": "You can get another one from a cracker by speaking to Diango in Draynor.",
+    "kept": "always",
+    "examine": "Celebrating the Golden Joystick awards for Jagex.",
+    "weight": "0.907",
+    "restriction": "limited",
+    "id": "20084"
+  },
+  "_cachedAt": 1779921173708
+}

@@ -1,0 +1,53 @@
+{
+  "title": "onyx ring",
+  "fetchedAt": 1779924283269,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Onyx ring",
+    "examine": "A valuable ring.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.006,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Onyx ring",
+    "image": "File:Onyx ring.png",
+    "release": "4 October 2005",
+    "update": "TzHaar Fight Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "201000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A valuable ring.",
+    "weight": "0.006",
+    "id": "6575"
+  },
+  "_cachedAt": 1779924283269
+}

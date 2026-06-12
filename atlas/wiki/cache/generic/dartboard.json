@@ -1,0 +1,12 @@
+{
+  "title": "dartboard",
+  "fetchedAt": 1779926148800,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>dartboard</b> is a piece of furniture that can be built in the games room of a player-owned house, requiring 3 teak planks and a steel bar and a Construction level of 54.\n</p><p>Here players can challenge each other with this game. Player use their Ranged skill to throw darts at the dartboard, gaining points. Whomever has the highest score after throwing ten darts is the winner. You will need actual darts as the dartboard will not supply them.\n</p>",
+  "_cachedAt": 1779926150312
+}

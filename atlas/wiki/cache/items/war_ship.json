@@ -1,0 +1,41 @@
+{
+  "title": "war ship",
+  "fetchedAt": 1779919387289,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "War ship",
+    "examine": "A model of a Karamja warship.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "War ship",
+    "image": "File:War ship.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "2",
+    "destroy": "If you destroy this, you will not be able to get a replacement.",
+    "kept": "always",
+    "examine": "A model of a Karamja warship.",
+    "weight": "0.4",
+    "restriction": "limited",
+    "id": "795"
+  },
+  "_cachedAt": 1779919387289
+}

@@ -1,0 +1,40 @@
+{
+  "title": "misc. portrait",
+  "fetchedAt": 1779925636068,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Misc. portrait",
+    "examine": "A portrait of Prince Brand and Princess Astrid of Miscellania.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Misc. portrait",
+    "image": "File:Misc. portrait.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A portrait of Prince Brand and Princess Astrid of Miscellania.",
+    "weight": "1",
+    "calcvalue": "1000",
+    "id": "7998"
+  },
+  "_cachedAt": 1779925636068
+}

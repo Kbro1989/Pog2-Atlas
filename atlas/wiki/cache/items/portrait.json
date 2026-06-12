@@ -1,0 +1,40 @@
+{
+  "title": "portrait",
+  "fetchedAt": 1779919205943,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Portrait",
+    "examine": "Picture of a posing Paladin.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "The Knight's Sword",
+    "release": "6 April 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Portrait",
+    "image": "File:Portrait.png",
+    "release": "6 April 2001",
+    "update": "Massive update!",
+    "members": "No",
+    "quest": "The Knight's Sword",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Picture of a posing Paladin.",
+    "weight": "1.36",
+    "id": "666"
+  },
+  "_cachedAt": 1779919205943
+}

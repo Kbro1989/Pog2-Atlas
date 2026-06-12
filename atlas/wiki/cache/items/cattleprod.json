@@ -1,0 +1,52 @@
+{
+  "title": "cattleprod",
+  "fetchedAt": 1779918899466,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Cattleprod",
+    "examine": "A sharp cattleprod.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Sheep Herder",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cattleprod",
+    "image": "File:Cattleprod.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "Sheep Herder",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Equip",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sharp cattleprod.",
+    "weight": "0.453",
+    "id": "278"
+  },
+  "_cachedAt": 1779918899466
+}

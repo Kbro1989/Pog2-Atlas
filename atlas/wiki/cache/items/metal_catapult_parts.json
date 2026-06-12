@@ -1,0 +1,41 @@
+{
+  "title": "metal catapult parts",
+  "fetchedAt": 1779931917598,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Metal catapult parts",
+    "examine": "Dwarf-made parts for repairing the Tyras Camp catapult.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Catapult Construction",
+    "release": "13 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Metal catapult parts",
+    "image": "File:Metal catapult parts.png",
+    "release": "13 February 2008",
+    "update": "Catapult Construction",
+    "members": "Yes",
+    "quest": "Catapult Construction",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another set from Thaki the delivery dwarf in Port Sarim.",
+    "kept": "always",
+    "examine": "Dwarf-made parts for repairing the Tyras Camp catapult.",
+    "weight": "2",
+    "id": "12596"
+  },
+  "_cachedAt": 1779931917598
+}

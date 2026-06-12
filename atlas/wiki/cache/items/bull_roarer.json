@@ -1,0 +1,41 @@
+{
+  "title": "bull roarer",
+  "fetchedAt": 1779919288333,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bull roarer",
+    "examine": "It makes a loud but interesting sound when swung in the air.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bull roarer",
+    "image": "File:Bull roarer.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Swing",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It makes a loud but interesting sound when swung in the air.",
+    "weight": "0.02",
+    "id": "716"
+  },
+  "_cachedAt": 1779919288333
+}

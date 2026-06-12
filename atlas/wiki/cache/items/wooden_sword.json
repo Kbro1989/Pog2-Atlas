@@ -1,0 +1,52 @@
+{
+  "title": "wooden sword",
+  "fetchedAt": 1779925356268,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 12,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Wooden sword",
+    "examine": "A less-than razor sharp sword.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wooden sword",
+    "image": "File:Wooden sword.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A less-than razor sharp sword.",
+    "weight": "1.814",
+    "id": "7675"
+  },
+  "_cachedAt": 1779925356268
+}

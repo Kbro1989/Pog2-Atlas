@@ -1,0 +1,41 @@
+{
+  "title": "poison karambwan",
+  "fetchedAt": 1779921394486,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Poison karambwan",
+    "examine": "Cooked octopus. It looks poorly cooked and quite dangerous.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.65,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "No",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Poison karambwan",
+    "image": "File:Poison karambwan.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat, Grind",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Cooked octopus. It looks poorly cooked and quite dangerous.",
+    "weight": "0.65",
+    "id": "3146"
+  },
+  "_cachedAt": 1779921394486
+}

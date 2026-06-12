@@ -1,0 +1,53 @@
+{
+  "title": "customs trousers",
+  "fetchedAt": 1779932432753,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Customs trousers",
+    "examine": "The trousers of a Customs Officer's uniform.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Customs trousers",
+    "image": "File:Customs trousers.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop these trousers you will need to kill another Customs officer for a replacement.",
+    "kept": "never",
+    "examine": "The trousers of a Customs Officer's uniform.",
+    "weight": "1",
+    "id": "13298"
+  },
+  "_cachedAt": 1779932432753
+}

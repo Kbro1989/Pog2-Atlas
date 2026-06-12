@@ -1,0 +1,41 @@
+{
+  "title": "wax",
+  "fetchedAt": 1779922153479,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wax",
+    "examine": "I can use this to wax my sled.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "Troll Romance",
+    "release": "5 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wax",
+    "image": "File:Wax.png",
+    "release": "5 January 2005",
+    "update": "Troll Romance, Banks and Chat",
+    "members": "Yes",
+    "quest": "Troll Romance",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I can use this to wax my sled.",
+    "weight": "0.025",
+    "id": "4085",
+    "calcvalue": "{#expr: {CVP¦Bucket of wax} + {GEP¦Swamp tar} + {GEP¦Cake tin} }"
+  },
+  "_cachedAt": 1779922153479
+}

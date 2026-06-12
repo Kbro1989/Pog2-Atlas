@@ -1,0 +1,40 @@
+{
+  "title": "cube",
+  "fetchedAt": 1779924674192,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cube",
+    "examine": "A yellow cube.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cube",
+    "image": "File:Cube.png",
+    "release": "4 January 2006",
+    "update": "Mage Training Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "safe",
+    "disassembly": "No",
+    "examine": "A yellow cube.",
+    "weight": "0.001",
+    "id": "6899"
+  },
+  "_cachedAt": 1779924674192
+}

@@ -1,0 +1,12 @@
+{
+  "title": "bucket of rubble",
+  "fetchedAt": 1779925283831,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Buckets of rubble</b> are a quest item made by the player during the In Aid of the Myreque quest. It is made by using an empty bucket on a pile of rubble in the basement of the bar in Burgh de Rott. There are three variants:\n</p>\n<ul><li><span><span typeof=\"mw:File\"></span></span>Bucket of rubble (partially filled)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Bucket of rubble (almost full)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Bucket of rubble (totally filled)</li></ul>\n<p>To empty it, players have to empty it near the rubble pile outside the bar or outside Burgh de Rott.\n</p>",
+  "_cachedAt": 1779925285346
+}

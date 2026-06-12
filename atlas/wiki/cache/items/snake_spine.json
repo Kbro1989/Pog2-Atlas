@@ -1,0 +1,40 @@
+{
+  "title": "snake spine",
+  "fetchedAt": 1779925511762,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snake spine",
+    "examine": "This needs a good polish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man Wishlist",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snake spine",
+    "image": "File:Snake spine.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man Wishlist",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs a good polish.",
+    "weight": "0.907",
+    "id": "7860"
+  },
+  "_cachedAt": 1779925511762
+}

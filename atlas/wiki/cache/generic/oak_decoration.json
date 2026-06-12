@@ -1,0 +1,12 @@
+{
+  "title": "oak decoration",
+  "fetchedAt": 1779925979666,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak decoration</b> is a decoration that is built into the wall in the Combat Room or Dining Room. It is used for decoration, and the appearance of the oak decoration is based on a player's family crest, if the player has one. If the player does not have a family crest, they will be prompted to obtain one. Previously wall decorations could be built without a crest, which would appear in red. It requires level 16 Construction and 2 oak planks, earning the player 120 experience.\n</p>",
+  "_cachedAt": 1779925981157
+}

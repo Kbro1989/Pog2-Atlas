@@ -1,0 +1,12 @@
+{
+  "title": "guthix symbol",
+  "fetchedAt": 1779925804528,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Guthix symbol</b> can be built in a player-owned house Chapel. It aligns the player's chapel toward Guthix. Two oak planks and level 48 Construction are needed to build this symbol. Construction of this symbol in a chapel will prevent the altar in that chapel from blessing extra fine sand into blessed sand for use in crafting a blessed flask.\n</p>",
+  "_cachedAt": 1779925806033
+}

@@ -1,0 +1,53 @@
+{
+  "title": "curly wig",
+  "fetchedAt": 1779932527979,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Curly wig",
+    "examine": "You can barely see where it connected to the mop handle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Curly wig",
+    "image": "File:Curly wig.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this disguise you will need to see Captain Braindeath for a replacement.",
+    "kept": "always",
+    "examine": "You can barely see where it connected to the mop handle.",
+    "weight": "0.2",
+    "id": "13399"
+  },
+  "_cachedAt": 1779932527979
+}

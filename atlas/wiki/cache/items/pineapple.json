@@ -1,0 +1,42 @@
+{
+  "title": "pineapple",
+  "fetchedAt": 1779920495769,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pineapple",
+    "examine": "It can be cut up into something more manageable with a knife.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pineapple",
+    "image": "File:Pineapple.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Slice",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It can be cut up into something more manageable with a knife.",
+    "weight": "0.15",
+    "id": "2114"
+  },
+  "_cachedAt": 1779920495769
+}

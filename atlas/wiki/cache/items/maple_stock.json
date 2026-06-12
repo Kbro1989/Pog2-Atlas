@@ -1,0 +1,43 @@
+{
+  "title": "maple stock",
+  "fetchedAt": 1779927818164,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Maple stock",
+    "examine": "A maple crossbow stock.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 232,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927818163
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Maple stock",
+    "image": "File:Maple stock.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A maple crossbow stock.",
+    "weight": "3",
+    "id": "9448"
+  },
+  "_cachedAt": 1779927818164
+}

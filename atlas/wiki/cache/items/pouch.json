@@ -1,0 +1,41 @@
+{
+  "title": "pouch",
+  "fetchedAt": 1779931071501,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pouch",
+    "examine": "Can be used to create Summoning pouches.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pouch",
+    "image": "File:Pouch.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "gemwname": "Pouch",
+    "examine": "Can be used to create Summoning pouches.",
+    "weight": "0",
+    "id": "12155"
+  },
+  "_cachedAt": 1779931071501
+}

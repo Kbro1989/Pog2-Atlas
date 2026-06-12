@@ -1,0 +1,41 @@
+{
+  "title": "weapon poison+ (unfinished)",
+  "fetchedAt": 1779923712720,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Weapon poison+ (unfinished)",
+    "examine": "A vial of coconut milk and a cactus spine.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Weapon poison+ (unfinished)",
+    "image": "File:Weapon poison+ (unfinished).png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A vial of coconut milk and a cactus spine.",
+    "weight": "0.035",
+    "id": "5936",
+    "calcvalue": "{GETotal¦Coconut milk¦Cactus spine}"
+  },
+  "_cachedAt": 1779923712720
+}

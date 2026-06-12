@@ -1,0 +1,12 @@
+{
+  "title": "bench with lathe",
+  "fetchedAt": 1779926707933,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>bench with lathe</b> is a piece of furniture that can be built in the Workshop of a player-owned house with the Construction skill.\nThe player can, with the right materials and construction level, make flatpacks of all furniture. The bench with vice needs to be in place before this can be built. \n</p>",
+  "_cachedAt": 1779926709439
+}

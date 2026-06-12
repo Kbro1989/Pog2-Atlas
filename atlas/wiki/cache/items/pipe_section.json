@@ -1,0 +1,43 @@
+{
+  "title": "pipe section",
+  "fetchedAt": 1779927432476,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pipe section",
+    "examine": "Crude wooden pipe section.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pipe section",
+    "image": "File:Pipe section.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "Crude wooden pipe section.",
+    "weight": "0.003",
+    "id": "8930"
+  },
+  "_cachedAt": 1779927432476
+}

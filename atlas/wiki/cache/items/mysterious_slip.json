@@ -1,0 +1,42 @@
+{
+  "title": "mysterious slip",
+  "fetchedAt": 1779934355124,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mysterious slip",
+    "examine": "The hand cannoneer in the watchtower dropped this slip.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "release": "9 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mysterious slip",
+    "image": "File:Mysterious slip.png",
+    "release": "9 September 2009",
+    "update": "Forgiveness of a Chaos Dwarf",
+    "members": "Yes",
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from Commander Veldaban",
+    "kept": "always",
+    "examine": "The hand cannoneer in the watchtower dropped this slip.",
+    "weight": "0.01",
+    "id": "15245"
+  },
+  "_cachedAt": 1779934355124
+}

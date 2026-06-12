@@ -1,0 +1,42 @@
+{
+  "title": "instruction manual",
+  "fetchedAt": 1779917322531,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Instruction manual",
+    "examine": "An old note book.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Instruction manual",
+    "image": "File:Instruction manual.png",
+    "aka": "Dwarf Multicannon Manual",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Read",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "An old note book.",
+    "weight": "0.51",
+    "id": "5"
+  },
+  "_cachedAt": 1779917322531
+}

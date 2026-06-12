@@ -1,0 +1,40 @@
+{
+  "title": "woad seed",
+  "fetchedAt": 1779922953441,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Woad seed",
+    "examine": "A woad seed - plant in a flower patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Woad seed",
+    "image": "File:Woad seed 1.png File:Woad seed 2.png File:Woad seed 3.png File:Woad seed 4.png File:Woad seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "11",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A woad seed - plant in a flower patch.",
+    "weight": "0",
+    "id": "5099"
+  },
+  "_cachedAt": 1779922953441
+}

@@ -1,0 +1,12 @@
+{
+  "title": "oak cape rack",
+  "fetchedAt": 1779928233668,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak cape rack</b> is a piece of furniture that can be built in the costume room of a player-owned house with the Construction skill.\n</p><p>Building this cape rack requires at least 54 Construction, and 4 oak planks. It can hold all capes except for skill capes and other milestone capes. See cape rack for a list of capes that can be stored.\n</p>",
+  "_cachedAt": 1779928235159
+}

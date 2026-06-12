@@ -1,0 +1,41 @@
+{
+  "title": "a key to a chest",
+  "fetchedAt": 1779930713743,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A key to a chest",
+    "examine": "This probably opens a chest in Golrie's caves. (Path of Glouphrie)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Path of Glouphrie",
+    "release": "3 September 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A key to a chest",
+    "image": "File:A key to a chest.png",
+    "release": "3 September 2007",
+    "update": "The Path of Glouphrie",
+    "members": "Yes",
+    "quest": "The Path of Glouphrie",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "There may be another in the chest where you found this.",
+    "kept": "always",
+    "examine": "This probably opens a chest in Golrie's caves. (Path of Glouphrie)",
+    "weight": "0.01",
+    "id": "11747"
+  },
+  "_cachedAt": 1779930713743
+}

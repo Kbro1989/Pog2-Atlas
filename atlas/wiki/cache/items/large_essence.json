@@ -1,0 +1,40 @@
+{
+  "title": "large essence",
+  "fetchedAt": 1779925583888,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Large essence",
+    "examine": "A large piece of uncharged essence.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "20 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Large essence",
+    "image": "File:Large essence.png",
+    "release": "20 April 2006",
+    "update": "Rune Essence adjustment",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "No",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A large piece of uncharged essence.",
+    "weight": "0.002",
+    "id": "7938"
+  },
+  "_cachedAt": 1779925583888
+}

@@ -1,0 +1,40 @@
+{
+  "title": "alco-chunks",
+  "fetchedAt": 1779921503138,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Alco-chunks",
+    "examine": "Pineapple chunks dipped in strong liquor.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eadgar's Ruse",
+    "release": "5 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Alco-chunks",
+    "image": "File:Alco-chunks.png",
+    "release": "5 October 2004",
+    "update": "Eadgars Ruse",
+    "members": "Yes",
+    "quest": "Eadgar's Ruse",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Pineapple chunks dipped in strong liquor.",
+    "weight": "0.08",
+    "id": "3270",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779921503138
+}

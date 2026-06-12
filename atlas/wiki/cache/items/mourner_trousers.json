@@ -1,0 +1,52 @@
+{
+  "title": "mourner trousers",
+  "fetchedAt": 1779923866153,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mourner trousers",
+    "examine": "A pair of mourner trousers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mourner trousers",
+    "image": "File:Mourner trousers.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pair of mourner trousers.",
+    "weight": "2.267",
+    "id": "6067"
+  },
+  "_cachedAt": 1779923866153
+}

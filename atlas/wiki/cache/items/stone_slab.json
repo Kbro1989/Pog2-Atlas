@@ -1,0 +1,42 @@
+{
+  "title": "stone slab",
+  "fetchedAt": 1779932389817,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stone slab",
+    "examine": "A flawed block of obsidian from the Karamja volcano.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 32,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "TokTz-Ket-Dill",
+    "release": "13 May 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stone slab",
+    "image": "File:Stone slab.png",
+    "release": "13 May 2008",
+    "update": "TokTz-Ket-Dill",
+    "members": "Yes",
+    "quest": "TokTz-Ket-Dill",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Craft, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can mine more stone slabs in the TzHaar mine.",
+    "kept": "always",
+    "examine": "A flawed block of obsidian from the Karamja volcano.",
+    "weight": "32",
+    "id": "13245"
+  },
+  "_cachedAt": 1779932389817
+}

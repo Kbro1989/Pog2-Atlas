@@ -1,0 +1,41 @@
+{
+  "title": "iban's dove",
+  "fetchedAt": 1779920012100,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iban's dove",
+    "examine": "I thought you only saw these in pairs?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iban's dove",
+    "image": "File:Iban's dove.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I thought you only saw these in pairs?",
+    "weight": "0.1",
+    "id": "1496"
+  },
+  "_cachedAt": 1779920012100
+}

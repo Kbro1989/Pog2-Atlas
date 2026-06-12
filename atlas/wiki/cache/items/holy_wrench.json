@@ -1,0 +1,53 @@
+{
+  "title": "holy wrench",
+  "fetchedAt": 1779924447408,
+  "bonuses": {
+    "tier": 0,
+    "slot": "pocket",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Holy wrench",
+    "examine": "A shining paragon of wrenchly virtue.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Rum Deal",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Holy wrench",
+    "image": "File:Holy wrench.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "5",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A shining paragon of wrenchly virtue.",
+    "weight": "0.005",
+    "id": "6714"
+  },
+  "_cachedAt": 1779924447408
+}

@@ -1,0 +1,41 @@
+{
+  "title": "burnt pitta bread",
+  "fetchedAt": 1779920329819,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt pitta bread",
+    "examine": "It's all burnt.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt pitta bread",
+    "image": "File:Burnt pitta bread.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "It's all burnt.",
+    "weight": "0",
+    "id": "1867"
+  },
+  "_cachedAt": 1779920329819
+}

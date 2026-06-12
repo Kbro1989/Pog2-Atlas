@@ -1,0 +1,323 @@
+{
+  "title": "vorago",
+  "fetchedAt": 1779914547164,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Vorago",
+    "combatLevel": 10000,
+    "lifePoints": 250000,
+    "maxHit": 0,
+    "weakness": "None",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "Melee, Magic",
+    "members": true,
+    "experience": 0,
+    "defence": 90,
+    "armour": 2178,
+    "affinityMelee": 40,
+    "affinityRanged": 40,
+    "affinityMagic": 40,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Fragment of anima",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when killed using necromancy during Kili's Knowledge VII (power) task and not already owned.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tectonic energy",
+          "quantity": "2",
+          "rarity": "4/5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seismic wand",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible|When Vorago is killed, up to 5 players are eligible to receive loot, but only one person can obtain a rare item.}}{{DropNote|name=seis|Vorago's seismic weapons constitute the normal drop in a drop pile. The chance of getting a specific seismic item is 1/400 per item per slot, making any seismic drop 1/200 per slot, or 1/40 per kill; however, only 1 unique weapon can be dropped per kill, if at all. During hard mode, drop chance for any seismic is 1/100 per slot, or 1/20 per kill. Drop rate increased by 1% with tier 4 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seismic singularity",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible}}{{DropNote|name=seis}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ancient summoning stone",
+          "quantity": "1",
+          "rarity": "1/5000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible}}{{DropNote|name=vitalischance|1/5,000 per drop pile, or 1/2,500 while in hard mode. If a player who already owns a Vitalis receives this drop, it will be rerolled to a random player who does not. This is the \"per drop\" chance, where Vorago gives 5 drops per kill. As such, the \"per kill\" drop chance (the chance that at least one is dropped in Vorago's 5 drops) is {{Hover|between 1/1,001 and 1/1,000|approximately 0.09996001% chance}} (or {{Hover|between 1/501 and 1/500|approximately 0.19984006% chance}} in hard mode). If 5 players each obtain one of the drop pile, their individual chances are 1/5,000 (1/2500 in hard mode). This drop has a threshold of 1,000.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Godly grapevine seed",
+          "quantity": "20-33",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rocktail",
+          "quantity": "105-165 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "3-9 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Torstol seed",
+          "quantity": "4-7, 6-10",
+          "rarity": "2/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Primal stone spirit",
+          "quantity": "23-33",
+          "rarity": "1/22",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black dragonhide",
+          "quantity": "55-85 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx bolts (e)",
+          "quantity": "40-75",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic logs",
+          "quantity": "105-160 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Eternal magic wood spirit",
+          "quantity": "26-36",
+          "rarity": "1/22",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hydrix bolt tips",
+          "quantity": "50",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fragment of anima",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when killed using necromancy during Kili's Knowledge VII (power) task and not already owned.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tectonic energy",
+          "quantity": "2",
+          "rarity": "4/5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seismic wand",
+          "quantity": "1",
+          "rarity": "1/200",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible}}{{DropNote|name=seis}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seismic singularity",
+          "quantity": "1",
+          "rarity": "1/200",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible}}{{DropNote|name=seis}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ancient summoning stone",
+          "quantity": "1",
+          "rarity": "1/2500",
+          "isMembers": false,
+          "notes": "{{DropNote|name=eligible}}{{DropNote|name=vitalischance}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ancient artefact",
+          "quantity": "1",
+          "rarity": "1/50",
+          "isMembers": false,
+          "notes": "{{DropNote|1/50 per drop pile and only available in hard mode to a player who has mauled all hard mode base rotations. This is the \"per drop\" chance, where Vorago gives 5 drops per kill. As such, the \"per kill\" drop chance (the chance that at least one is dropped in Vorago's 5 drops) is {{Hover|between 1/11 and 1/10|approximately 9.608% chance}}. If 5 eligible players each obtain one of the drop piles, their individual chances are 1/50.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Godly grapevine seed",
+          "quantity": "40-53",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rocktail",
+          "quantity": "125-185 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "8-12 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Torstol seed",
+          "quantity": "6-9, 8-12",
+          "rarity": "2/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Primal stone spirit",
+          "quantity": "29-41",
+          "rarity": "1/22",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black dragonhide",
+          "quantity": "75-115 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx bolts (e)",
+          "quantity": "60-95",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic logs",
+          "quantity": "135-190 (noted)",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Eternal magic wood spirit",
+          "quantity": "33-48",
+          "rarity": "1/22",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hydrix bolt tips",
+          "quantity": "50",
+          "rarity": "1/11",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Vorago",
+    "image": "250px",
+    "release": "3 July 2013",
+    "update": "Vorago: High-Level Boss Fight",
+    "members": "Yes",
+    "options": "Talk to, Challenge, Attack",
+    "examine": "A powerful entity that is one with the earth.",
+    "level": "10000",
+    "lifepoints": "250,000",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "max_melee": "3000",
+    "max_ranged": "5000",
+    "max_magic": "5000",
+    "max_spec": "11000",
+    "style": "Melee, Magic",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "90",
+    "ranged": "90",
+    "magic": "90",
+    "necromancy": "1",
+    "max_necromancy": "0",
+    "acc_necromancy": "0",
+    "acc_melee": "2458",
+    "acc_ranged": "2458",
+    "acc_magic": "2458",
+    "abilities": "Dismember",
+    "armour": "2178",
+    "defence": "90",
+    "weakness": "None",
+    "aff_weakness": "40",
+    "aff_melee": "40",
+    "aff_ranged": "40",
+    "aff_magic": "40",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "Yes",
+    "immune_to_stun": "Yes",
+    "immune_to_drain": "Yes",
+    "dropversion": "Normal mode,Hard mode",
+    "id": "14416"
+  },
+  "_cachedAt": 1779914547164
+}

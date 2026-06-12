@@ -1,0 +1,42 @@
+{
+  "title": "timepiece (stopped)",
+  "fetchedAt": 1779934143704,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Timepiece (stopped)",
+    "examine": "I have hands but no arms.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Timepiece (stopped)",
+    "image": "File:Timepiece (stopped).png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Start, Read, Advanced",
+    "value": "18",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "I have hands but no arms.",
+    "weight": "0.001",
+    "id": "15061"
+  },
+  "_cachedAt": 1779934143705
+}

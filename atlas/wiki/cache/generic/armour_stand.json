@@ -1,0 +1,12 @@
+{
+  "title": "armour stand",
+  "fetchedAt": 1779926723011,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>armour stand</b> is a piece of furniture that can be built in the workshop of a player-owned house. It requires level 55 Construction, 8 oak planks and 1 limestone brick, and can be used to repair many pieces of equipment.\n</p><p>A whetstone can be created using the Invention skill to create a portable, single-use item that works in the same manner.\n</p>",
+  "_cachedAt": 1779926724520
+}

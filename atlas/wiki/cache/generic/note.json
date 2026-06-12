@@ -1,0 +1,12 @@
+{
+  "title": "note",
+  "fetchedAt": 1779922599619,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>note</b> is a piece of paper that represents an item or stack items of the same type. It is equivalent to actual items, but cannot be used physically until exchanged for an object, for example in a bank. The purpose of notes is to provide an easy way for players to carry and trade large quantities of items that otherwise occupy multiple inventory slots. Every note has the same examine text: \"Swap this note at any bank for the equivalent item.\" Not every item can be noted; stackable items and most untradeable items are examples of items that cannot be turned into a note.\n</p><p>Notes are stackable items, though a separate stack (and therefore a separate slot in the inventory) will be needed for each type of item. Each stack can hold 2,147,483,647 (2.1 billion) items, and bears an image on it that indicates the type of item it represents.\n</p><p>Items must be exactly identical to be in the same stack. For example, an antipoison potion with 2 doses will be separate from one with 3 doses, and a ring of duelling with 8 charges is different from one with 7.\n</p><p>Notes were released in an update to the RuneScape 2 beta on 10 February 2004. This concept replaced bank certificates from <i>RuneScape Classic</i>. For this reason, notes are sometimes still called <b>certificates</b> or <b>certs</b>. They are an initiative of RuneScape Certifications LLP.\n</p>",
+  "_cachedAt": 1779922601105
+}

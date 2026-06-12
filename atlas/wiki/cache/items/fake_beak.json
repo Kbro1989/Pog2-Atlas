@@ -1,0 +1,52 @@
+{
+  "title": "fake beak",
+  "fetchedAt": 1779929207082,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fake beak",
+    "examine": "A cheaply made fake beak.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fake beak",
+    "image": "File:Fake beak.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A cheaply made fake beak.",
+    "weight": "0.01",
+    "id": "10172"
+  },
+  "_cachedAt": 1779929207082
+}

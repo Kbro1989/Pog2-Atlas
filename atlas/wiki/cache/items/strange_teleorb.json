@@ -1,0 +1,42 @@
+{
+  "title": "strange teleorb",
+  "fetchedAt": 1779933711472,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strange teleorb",
+    "examine": "This orb can be used to teleport people...somehow.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strange teleorb",
+    "image": "File:Strange teleorb.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Inspect, Activate, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You gained this orb from Dark Squall's base. You can probably get another one from visiting the same place. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "This orb can be used to teleport people...somehow.",
+    "weight": "2",
+    "id": "14534"
+  },
+  "_cachedAt": 1779933711472
+}

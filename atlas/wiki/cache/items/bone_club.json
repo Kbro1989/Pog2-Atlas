@@ -1,0 +1,53 @@
+{
+  "title": "bone club",
+  "fetchedAt": 1779922900795,
+  "bonuses": {
+    "tier": 15,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 223,
+    "accuracy": 257,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Bone club",
+    "examine": "Basic but brutal!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bone club",
+    "image": "File:Bone club.png",
+    "release": "31 May 2005",
+    "update": "New Appointment in Lumbridge",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wield",
+    "value": "600",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Basic but brutal!",
+    "weight": "0.907",
+    "id": "5018"
+  },
+  "_cachedAt": 1779922900795
+}

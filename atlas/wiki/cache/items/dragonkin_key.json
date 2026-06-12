@@ -1,0 +1,41 @@
+{
+  "title": "dragonkin key",
+  "fetchedAt": 1779933664531,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragonkin key",
+    "examine": "The completed dragonkin key. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragonkin key",
+    "image": "File:Dragonkin key.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You fused together two parts of a Dragonkin key which you obtained from Movario's base.",
+    "kept": "always",
+    "examine": "The completed dragonkin key. (While Guthix Sleeps)",
+    "weight": "1",
+    "id": "14471"
+  },
+  "_cachedAt": 1779933664531
+}

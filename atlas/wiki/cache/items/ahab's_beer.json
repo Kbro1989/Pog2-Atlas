@@ -1,0 +1,39 @@
+{
+  "title": "ahab's beer",
+  "fetchedAt": 1779924281141,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ahab's beer",
+    "examine": "Looks nice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.55,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ahab's beer",
+    "image": "File:Ahab's beer.png",
+    "release": "26 September 2005",
+    "update": "New graphics for Port Sarim, Rimmington and Thurgo's Peninsula",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "n/a",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Looks nice.",
+    "weight": "0.55",
+    "id": "6561"
+  },
+  "_cachedAt": 1779924281141
+}

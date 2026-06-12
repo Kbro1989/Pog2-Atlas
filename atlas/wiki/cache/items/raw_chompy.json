@@ -1,0 +1,41 @@
+{
+  "title": "raw chompy",
+  "fetchedAt": 1779921134173,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw chompy",
+    "examine": "I need to cook this first.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "18 May 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw chompy",
+    "image": "File:Raw chompy.png",
+    "release": "18 May 2004",
+    "update": "Big Chompy Bird Hunting",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "85",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "I need to cook this first.",
+    "weight": "10",
+    "id": "2876"
+  },
+  "_cachedAt": 1779921134173
+}

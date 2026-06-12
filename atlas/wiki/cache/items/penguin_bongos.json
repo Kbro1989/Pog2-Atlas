@@ -1,0 +1,41 @@
+{
+  "title": "penguin bongos",
+  "fetchedAt": 1779929606987,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Penguin bongos",
+    "examine": "Small drums.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cold War",
+    "release": "29 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Penguin bongos",
+    "image": "File:Penguin bongos.png",
+    "release": "29 January 2007",
+    "update": "What's black and white and goes green when it's finished?",
+    "members": "Yes",
+    "quest": "Cold War",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Play, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can make another with tanned leather and a mahogany plank.",
+    "kept": "always",
+    "examine": "Small drums.",
+    "weight": "2",
+    "id": "10592"
+  },
+  "_cachedAt": 1779929606987
+}

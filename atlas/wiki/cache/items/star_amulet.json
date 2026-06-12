@@ -1,0 +1,40 @@
+{
+  "title": "star amulet",
+  "fetchedAt": 1779922236456,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Star amulet",
+    "examine": "A six-pointed marble and obsidian amulet{{sic}}",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Star amulet",
+    "image": "File:Star amulet.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A six-pointed marble and obsidian amulet{{sic}}",
+    "weight": "0.01",
+    "id": "4183"
+  },
+  "_cachedAt": 1779922236456
+}

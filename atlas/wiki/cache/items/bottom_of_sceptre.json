@@ -1,0 +1,39 @@
+{
+  "title": "bottom of sceptre",
+  "fetchedAt": 1779927513470,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bottom of sceptre",
+    "examine": "Bottom half of a broken Sceptre.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bottom of sceptre",
+    "image": "File:Bottom of sceptre.png",
+    "release": "4 July 2006",
+    "update": "Security and free-to-play update - the Stronghold of Security",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Bottom half of a broken Sceptre.",
+    "weight": "1.814",
+    "id": "9011"
+  },
+  "_cachedAt": 1779927513470
+}

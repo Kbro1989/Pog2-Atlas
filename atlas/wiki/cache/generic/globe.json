@@ -1,0 +1,12 @@
+{
+  "title": "globe",
+  "fetchedAt": 1779926602237,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>globe</b> is built in the study of a player-owned house as a decoration. There is no practical use for an ornamental globe except for decoration.\n</p>",
+  "_cachedAt": 1779926603746
+}

@@ -1,0 +1,40 @@
+{
+  "title": "ancient talisman",
+  "fetchedAt": 1779919230532,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancient talisman",
+    "examine": "An unusual symbol as yet unidentified by archaeological expert Terry Balando.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancient talisman",
+    "image": "File:Ancient talisman.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An unusual symbol as yet unidentified by archaeological expert Terry Balando.",
+    "weight": "0.085",
+    "id": "681",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779919230532
+}

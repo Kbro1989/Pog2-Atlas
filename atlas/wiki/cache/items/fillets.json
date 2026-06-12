@@ -1,0 +1,42 @@
+{
+  "title": "fillets",
+  "fetchedAt": 1779929903948,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fillets",
+    "examine": "Chunky cave-crawler fillets.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fillets",
+    "image": "File:Fillets.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Eat",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Chunky cave-crawler fillets.",
+    "weight": "0.001",
+    "id": "10969"
+  },
+  "_cachedAt": 1779929903948
+}

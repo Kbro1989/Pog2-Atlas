@@ -1,0 +1,41 @@
+{
+  "title": "burnt karambwan",
+  "fetchedAt": 1779921395092,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt karambwan",
+    "examine": "Burnt octopus.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt karambwan",
+    "image": "File:Burnt karambwan.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Burnt octopus.",
+    "weight": "0",
+    "id": "3148"
+  },
+  "_cachedAt": 1779921395092
+}

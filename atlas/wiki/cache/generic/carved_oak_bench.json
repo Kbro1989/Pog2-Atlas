@@ -1,0 +1,12 @@
+{
+  "title": "carved oak bench",
+  "fetchedAt": 1779926005310,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>carved oak bench</b> can be built in the seating space hotspot of the dining room in a player-owned house. It requires 31 Construction and 4 oak planks to build. When built, it earns the player 240 experience.\n</p>",
+  "_cachedAt": 1779926006814
+}

@@ -1,0 +1,53 @@
+{
+  "title": "dragon fire arrows",
+  "fetchedAt": 1779930183555,
+  "bonuses": {
+    "tier": 60,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 576,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dragon fire arrows",
+    "examine": "Dragon-headed fire arrow.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon fire arrows",
+    "image": "File:Dragon fire arrows (lit) 1.png File:Dragon fire arrows (lit) 2.png File:Dragon fire arrows (lit) 3.png File:Dragon fire arrows (lit) 4.png File:Dragon fire arrows (lit) 5.png",
+    "release": "11 June 2007",
+    "update": "Impetuous Impulses",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "actions": "Wield",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "gemwname": "Dragon fire arrows (lit)",
+    "examine": "Dragon-headed fire arrow.",
+    "weight": "0",
+    "id": "11222"
+  },
+  "_cachedAt": 1779930183555
+}

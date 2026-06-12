@@ -1,0 +1,40 @@
+{
+  "title": "bloody mourner top",
+  "fetchedAt": 1779923863723,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bloody mourner top",
+    "examine": "How do I wash blood stains out?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bloody mourner top",
+    "image": "File:Bloody mourner top.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "How do I wash blood stains out?",
+    "weight": "2.721",
+    "id": "6064"
+  },
+  "_cachedAt": 1779923863723
+}

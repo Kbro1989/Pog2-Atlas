@@ -1,0 +1,41 @@
+{
+  "title": "raw ugthanki meat",
+  "fetchedAt": 1779920323249,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw ugthanki meat",
+    "examine": "I need to cook this first.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw ugthanki meat",
+    "image": "File:Raw ugthanki meat.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "I need to cook this first.",
+    "weight": "0.8",
+    "id": "1859"
+  },
+  "_cachedAt": 1779920323249
+}

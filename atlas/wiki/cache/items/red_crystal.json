@@ -1,0 +1,42 @@
+{
+  "title": "red crystal",
+  "fetchedAt": 1779924351461,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red crystal",
+    "examine": "Clearly charged with divine potential.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "7 November 2016"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red crystal",
+    "image": "File:Red crystal.png",
+    "release": "7 November 2016",
+    "update": "The Empty Throne Room - Children of Mah Pre-Release Skilling",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "4",
+    "alchable": "No",
+    "destroy": "If you destroy this, you'll have to transmute some more.",
+    "kept": "never",
+    "examine": "Clearly charged with divine potential.",
+    "weight": "5",
+    "id": "39022"
+  },
+  "_cachedAt": 1779924351461
+}

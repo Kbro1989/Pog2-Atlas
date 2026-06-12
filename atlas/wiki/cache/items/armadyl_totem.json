@@ -1,0 +1,41 @@
+{
+  "title": "armadyl totem",
+  "fetchedAt": 1779934052929,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Armadyl totem",
+    "examine": "A painted, wooden eagle in fine condition.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.28,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Armadyl totem",
+    "image": "File:Armadyl totem.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "150000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A painted, wooden eagle in fine condition.",
+    "weight": "0.28",
+    "id": "14884"
+  },
+  "_cachedAt": 1779934052929
+}

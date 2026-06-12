@@ -1,0 +1,51 @@
+{
+  "title": "leaf-bladed spear",
+  "fetchedAt": 1779922223495,
+  "bonuses": {
+    "tier": 50,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 1117,
+    "accuracy": 850,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Leaf-bladed spear",
+    "examine": "A spear with a leaf-shaped point.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 31000,
+    "quest": "No",
+    "release": "26 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Leaf-bladed spear",
+    "image": "File:Leaf-bladed spear.png",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "31000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A spear with a leaf-shaped point.",
+    "weight": "2.267",
+    "id": "4158"
+  },
+  "_cachedAt": 1779922223495
+}

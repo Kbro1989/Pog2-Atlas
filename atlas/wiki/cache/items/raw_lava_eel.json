@@ -1,0 +1,41 @@
+{
+  "title": "raw lava eel",
+  "fetchedAt": 1779920521402,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw lava eel",
+    "examine": "A very strange eel.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw lava eel",
+    "image": "File:Raw lava eel.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A very strange eel.",
+    "weight": "0.226",
+    "id": "2148"
+  },
+  "_cachedAt": 1779920521402
+}

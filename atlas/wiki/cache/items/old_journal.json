@@ -1,0 +1,41 @@
+{
+  "title": "old journal",
+  "fetchedAt": 1779920006988,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Old journal",
+    "examine": "An account of the last times of someone.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Old journal",
+    "image": "File:Old journal.png",
+    "aka": "The Journal of Randas",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An account of the last times of someone.",
+    "weight": "0.226",
+    "id": "1493"
+  },
+  "_cachedAt": 1779920006988
+}

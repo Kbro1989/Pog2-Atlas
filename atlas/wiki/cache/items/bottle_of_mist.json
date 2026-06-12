@@ -1,0 +1,41 @@
+{
+  "title": "bottle of mist",
+  "fetchedAt": 1779932856122,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bottle of mist",
+    "examine": "A bottle of red mist.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.04,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Defender of Varrock",
+    "release": "29 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bottle of mist",
+    "image": "File:Bottle of mist.png",
+    "release": "29 September 2008",
+    "update": "Defender of Varrock",
+    "members": "Yes",
+    "quest": "Defender of Varrock",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A bottle of red mist.",
+    "weight": "0.04",
+    "id": "13761",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779932856122
+}

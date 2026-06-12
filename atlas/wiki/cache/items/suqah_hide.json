@@ -1,0 +1,40 @@
+{
+  "title": "suqah hide",
+  "fetchedAt": 1779927601764,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Suqah hide",
+    "examine": "An untanned piece of Suqah hide.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Suqah hide",
+    "image": "File:Suqah hide.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An untanned piece of Suqah hide.",
+    "weight": "3.175",
+    "id": "9080"
+  },
+  "_cachedAt": 1779927601764
+}

@@ -1,0 +1,41 @@
+{
+  "title": "rat's tail",
+  "fetchedAt": 1779918938016,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rat's tail",
+    "examine": "A bit of rat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Witch's Potion (miniquest)",
+    "release": "6 April 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rat's tail",
+    "image": "File:Rat's tail.png",
+    "release": "6 April 2001",
+    "update": "Massive update!",
+    "members": "No",
+    "quest": "Witch's Potion (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "3",
+    "destroy": "You can get another off any rat with a tail.",
+    "kept": "always",
+    "examine": "A bit of rat.",
+    "weight": "0.003",
+    "id": "300"
+  },
+  "_cachedAt": 1779918938016
+}

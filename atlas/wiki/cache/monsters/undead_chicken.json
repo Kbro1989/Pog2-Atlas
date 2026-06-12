@@ -1,0 +1,132 @@
+{
+  "title": "undead chicken",
+  "fetchedAt": 1779929496815,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Undead chicken",
+    "combatLevel": 7,
+    "lifePoints": 700,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "slayerCategory": "Birds",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 35,
+    "defence": 5,
+    "armour": 150,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw undead chicken",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Feather",
+          "quantity": "5",
+          "rarity": "64/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Feather",
+          "quantity": "15",
+          "rarity": "32/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "32/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Feather",
+          "quantity": "5-15",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Port Phasmatys",
+    "version2": "New Varrock",
+    "name": "Undead chicken",
+    "image": "200px",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "actions": "Attack",
+    "race": "Zombie chicken",
+    "examine": "Yep, definitely a chicken...an undead chicken.",
+    "level": "7",
+    "lifepoints": "700",
+    "experience": "35.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "1",
+    "slayxp2": "6.8",
+    "slayercat": "Birds, Zombies, Undead",
+    "assigned_by": "Turael, Mazchna, Vannaka",
+    "max_melee": "75",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "3",
+    "attack": "5",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "50",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "150",
+    "defence": "5",
+    "weakness": "Fire",
+    "susceptibility": "Undead",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "1692",
+    "id2": "20929"
+  },
+  "_cachedAt": 1779929496815
+}

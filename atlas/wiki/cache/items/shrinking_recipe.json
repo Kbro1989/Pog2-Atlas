@@ -1,0 +1,42 @@
+{
+  "title": "shrinking recipe",
+  "fetchedAt": 1779930168750,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shrinking recipe",
+    "examine": "A recipe for a shrinking potion.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shrinking recipe",
+    "image": "File:Shrinking recipe.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You will need to find another copy in the witch's basement if you destroy this.",
+    "kept": "always",
+    "disassembly": "Yes",
+    "examine": "A recipe for a shrinking potion.",
+    "weight": "0.01",
+    "id": "11202"
+  },
+  "_cachedAt": 1779930168750
+}

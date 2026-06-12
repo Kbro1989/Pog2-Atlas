@@ -1,0 +1,12 @@
+{
+  "title": "opulent curtains",
+  "fetchedAt": 1779926546388,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Opulent curtains</b> can be built in the curtain hotspot of the parlour, bedroom, and dining room in a player-owned house. It requires 40 Construction, 3 teak planks, and 3 bolts of cloth to build. When built, it earns the player 315 experience.\n</p><p>On hotspots where curtains would not surround a window facing an outdoors location, a teak decoration is built instead. It does not have a symbol on it.\n</p>",
+  "_cachedAt": 1779926547880
+}

@@ -1,0 +1,39 @@
+{
+  "title": "rotten apples",
+  "fetchedAt": 1779923911671,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten apples",
+    "examine": "A barrel full of rotten apples.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten apples",
+    "image": "File:Rotten apples.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A barrel full of rotten apples.",
+    "weight": "15",
+    "id": "6093"
+  },
+  "_cachedAt": 1779923911671
+}

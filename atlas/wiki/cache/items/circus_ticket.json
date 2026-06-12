@@ -1,0 +1,41 @@
+{
+  "title": "circus ticket",
+  "fetchedAt": 1779932659837,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Circus ticket",
+    "examine": "Tear ticket to exit the circus.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Circus ticket",
+    "image": "File:Circus ticket.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Tear, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "The ticket says: Tearing this ticket will make you leave the circus. Choose wisely.",
+    "kept": "never",
+    "examine": "Tear ticket to exit the circus.",
+    "weight": "0.005",
+    "id": "13663"
+  },
+  "_cachedAt": 1779932659837
+}

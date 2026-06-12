@@ -1,0 +1,41 @@
+{
+  "title": "senliten's mummy",
+  "fetchedAt": 1779933948107,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Senliten's mummy",
+    "examine": "Complete and ready for re-burial.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Senliten's mummy",
+    "image": "File:Senliten's mummy.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can obtain this again, in pieces, from the pyramid near Uzer.",
+    "kept": "always",
+    "examine": "Complete and ready for re-burial.",
+    "weight": "0.453",
+    "id": "14809"
+  },
+  "_cachedAt": 1779933948107
+}

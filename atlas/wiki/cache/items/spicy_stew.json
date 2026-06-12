@@ -1,0 +1,43 @@
+{
+  "title": "spicy stew",
+  "fetchedAt": 1779925133576,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spicy stew",
+    "examine": "It's a meat and potato stew with fancy seasoning. Give it a whiff to see how hot it is.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "No",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spicy stew",
+    "image": "File:Spicy stew.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Eat, Smell, Destroy",
+    "edible": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a meat and potato stew with fancy seasoning. Give it a whiff to see how hot it is.",
+    "weight": "1.5",
+    "id": "7479"
+  },
+  "_cachedAt": 1779925133576
+}

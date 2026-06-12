@@ -1,0 +1,1076 @@
+{
+  "title": "dark beast",
+  "fetchedAt": 1779924349398,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Dark beast",
+    "combatLevel": 101,
+    "lifePoints": 8500,
+    "maxHit": 0,
+    "weakness": "Bolt",
+    "slayerLevel": 90,
+    "slayerCategory": "Dark beasts",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 75,
+    "armour": 0,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dark bow",
+          "quantity": "1",
+          "rarity": "1/1024",
+          "isMembers": false,
+          "notes": "{{DropNote|1/1,014 with tier 3 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "10",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy toadflax",
+          "quantity": "2 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy lantadyme",
+          "quantity": "1 (noted)",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy dwarf weed",
+          "quantity": "1 (noted)",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fellstalk seed",
+          "quantity": "3",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Large plated rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "8000-10000",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "13000-17000",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death talisman",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Shark",
+          "quantity": "2",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Necrite stone spirit",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dark arrowheads",
+          "quantity": "5-15",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ferocious ring (5)",
+          "quantity": "1",
+          "rarity": "1/140",
+          "isMembers": false,
+          "notes": "{{DropNote|Only in Kuradal's Dungeon.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sirenic scale",
+          "quantity": "1",
+          "rarity": "1/755",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5000",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    },
+    {
+      "section": "Rare drop table",
+      "entries": [
+        {
+          "itemName": "Uncut dragonstone",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tooth half of a key",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Loop half of a key",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=6}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "1 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=5}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic logs",
+          "quantity": "65-85 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune arrowheads",
+          "quantity": "110-140",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soft clay",
+          "quantity": "35-45 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small bladed orikalkum salvage",
+          "quantity": "1 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Catalytic anima stone",
+          "quantity": "35-45",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak plank",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon bones",
+          "quantity": "35-45 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon helm",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=2|S_chance={{{srdt|0}}}|S_weight=39}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon longsword",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand dragon longsword",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=0.5|S_chance={{{srdt|0}}}|S_weight=19.5}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Molten glass",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt2|Molten glass removed from the drop table with tier 2 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "25-35",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt3|Runite stone spirit removed from the drop table with tier 3 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw lobster",
+          "quantity": "135-165 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|R_weight=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt4|Raw lobster removed from the drop table with tier 4 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Shield left half",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon spear",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=35}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "18-22 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Yew logs",
+          "quantity": "675-825 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super restore (4)",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Prayer potion (4)",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=30}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rocktail",
+          "quantity": "180-220 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mahogany plank",
+          "quantity": "270-330 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic seed",
+          "quantity": "3-5",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water talisman",
+          "quantity": "68-82 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Battlestaff",
+          "quantity": "180-220 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hardened dragon bones",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx bolt tips",
+          "quantity": "135-165",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ciku seed",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Golden dragonfruit seed",
+          "quantity": "13-17",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut diamond",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut dragonstone",
+          "quantity": "45-55 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soul rune",
+          "quantity": "450-550",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light animica stone spirit",
+          "quantity": "270-330",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dark animica stone spirit",
+          "quantity": "270-330",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Primal stone spirit",
+          "quantity": "90-150",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=21}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Crystal key",
+          "quantity": "9-11 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=60}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "White berries",
+          "quantity": "67-85 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ectoplasm",
+          "quantity": "270-330",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium spiky orikalkum salvage",
+          "quantity": "3-5 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=20}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Large blunt necronium salvage",
+          "quantity": "2 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=15}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wine of Saradomin",
+          "quantity": "13-17 (noted)",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Starbloom flower seed",
+          "quantity": "5-8",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=25}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (daily)",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (weekly)",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (monthly)",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Vecna skull",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|S_weight=8|luck=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Vecna skull requires tier 4 luck. Without it, coins are dropped instead.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cheese+tom batta",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=10}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Cheese+tom batta dropped only without tier 4 luck. Indicates a roll for Hazelmere's signet ring and Blurberry Special.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blurberry Special",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=9|luck=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Blurberry Special requires tier 4 luck. Indicates a failed 1/10 roll for Hazelmere's signet ring.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hazelmere's signet ring",
+          "quantity": "1",
+          "rarity": "{{CalculateRDTNaked|R_chance={{{1|}}}|S_chance={{{srdt|0}}}|H_weight=1|luck=4}}",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Hazelmere's signet ring requires tier 4 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut dragonstone",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tooth half of a key",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Loop half of a key",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "1 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic logs",
+          "quantity": "65-85 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune arrowheads",
+          "quantity": "110-140",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soft clay",
+          "quantity": "35-45 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small bladed orikalkum salvage",
+          "quantity": "1 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Catalytic anima stone",
+          "quantity": "35-45",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak plank",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon bones",
+          "quantity": "35-45 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon helm",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon longsword",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand dragon longsword",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Molten glass",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt2|Molten glass removed from the drop table with tier 2 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "27-33",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt3|Runite stone spirit removed from the drop table with tier 3 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw lobster",
+          "quantity": "135-165 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|name=removedt4|Raw lobster removed from the drop table with tier 4 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Shield left half",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon spear",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated rune salvage",
+          "quantity": "18-22 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Yew logs",
+          "quantity": "675-825 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super restore (4)",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Prayer potion (4)",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw rocktail",
+          "quantity": "180-220 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mahogany plank",
+          "quantity": "270-330 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic seed",
+          "quantity": "3-5",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water talisman",
+          "quantity": "68-82 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Battlestaff",
+          "quantity": "180-220 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hardened dragon bones",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx bolt tips",
+          "quantity": "135-165",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ciku seed",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Golden dragonfruit seed",
+          "quantity": "13-17",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut diamond",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut dragonstone",
+          "quantity": "45-55 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soul rune",
+          "quantity": "450-550",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light animica stone spirit",
+          "quantity": "270-330",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dark animica stone spirit",
+          "quantity": "270-330",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Primal stone spirit",
+          "quantity": "90-150",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Crystal key",
+          "quantity": "9-11 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "White berries",
+          "quantity": "67-85 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ectoplasm",
+          "quantity": "270-330",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium spiky orikalkum salvage",
+          "quantity": "3-5 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Large blunt necronium salvage",
+          "quantity": "2 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wine of Saradomin",
+          "quantity": "13-17 (noted)",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Starbloom flower seed",
+          "quantity": "5-8",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (daily)",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (weekly)",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Distraction & Diversion reset token (monthly)",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table]",
+          "geValue": 0
+        },
+        {
+          "itemName": "Vecna skull",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Vecna skull requires tier 4 luck. Without it, coins are dropped instead.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cheese+tom batta",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Cheese+tom batta dropped only without tier 4 luck. Indicates a roll for either Hazelmere's signet ring or a Blurberry Special.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blurberry Special",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Blurberry Special requires tier 4 luck. Indicates a failed 1/10 roll for Hazelmere's signet ring.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hazelmere's signet ring",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": true,
+          "notes": "[Rare drop table] {{DropNote|Hazelmere's signet ring requires tier 4 luck.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "8,500 life points",
+    "version2": "19,000 life points",
+    "name": "Dark beast",
+    "image": "220px",
+    "release1": "17 October 2005",
+    "release2": "1 August 2022",
+    "update1": "Mourning's Ends Pt II",
+    "update2": "Wilderness Reborn & New Quest - This Week In RuneScape",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "From a darker dimension.",
+    "level": "101",
+    "lifepoints1": "8500",
+    "lifepoints2": "19000",
+    "slaylvl": "90",
+    "slayxp1": "295.6",
+    "slayxp2": "379.0",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slayercat": "Dark beasts",
+    "max_melee1": "600",
+    "max_melee2": "816",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "70",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "1486",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour1": "1694",
+    "armour2": "2178",
+    "defence": "75",
+    "weakness": "Bolts",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "2783, 26243",
+    "id2": "29346"
+  },
+  "_cachedAt": 1779924349398
+}

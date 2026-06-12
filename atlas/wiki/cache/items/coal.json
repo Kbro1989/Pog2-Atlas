@@ -1,0 +1,41 @@
+{
+  "title": "coal",
+  "fetchedAt": 1779919067656,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Coal",
+    "examine": "Used in Smithing (20,30).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Coal",
+    "image": "File:Coal.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "42",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used in Smithing (20,30).",
+    "weight": "2.267",
+    "id": "453"
+  },
+  "_cachedAt": 1779919067656
+}

@@ -1,0 +1,12 @@
+{
+  "title": "bird's egg",
+  "fetchedAt": 1779922941475,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Bird's eggs</b> are occasionally found in bird's nests. An egg can be hatched into a God bird in an incubator, requiring level 70 Summoning (boosts do not work), or converted using the Spirit Cobra scroll (Ophidian Incubation) with summoned spirit cobra and used to make any of three trices.\n</p><p>It takes roughly 60 minutes of in-game time for the eggs to hatch.\n</p>",
+  "_cachedAt": 1779922942962
+}

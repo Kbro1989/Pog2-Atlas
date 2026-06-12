@@ -1,0 +1,39 @@
+{
+  "title": "sawdust",
+  "fetchedAt": 1779927835606,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sawdust",
+    "examine": "What is left over when a log is made into a plank.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.561,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sawdust",
+    "image": "File:Sawdust.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "What is left over when a log is made into a plank.",
+    "weight": "0.561",
+    "id": "9468"
+  },
+  "_cachedAt": 1779927835606
+}

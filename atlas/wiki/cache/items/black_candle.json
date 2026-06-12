@@ -1,0 +1,42 @@
+{
+  "title": "black candle",
+  "fetchedAt": 1779917364550,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black candle",
+    "examine": "A spooky candle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Merlin's Crystal",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black candle",
+    "image": "File:Black candle.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Merlin's Crystal",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Light",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A spooky candle.",
+    "weight": "0.028",
+    "id": "38",
+    "estvalue": "3"
+  },
+  "_cachedAt": 1779917364550
+}

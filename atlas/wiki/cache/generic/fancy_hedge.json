@@ -1,0 +1,12 @@
+{
+  "title": "fancy hedge",
+  "fetchedAt": 1779926278761,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>fancy hedge</b> is a hedge that can be planted in the formal garden of a player-owned house with the Construction skill. The hedge is purely decorative, however planting one will grant the player 158 experience in both Farming and Construction.\n</p>",
+  "_cachedAt": 1779926280279
+}

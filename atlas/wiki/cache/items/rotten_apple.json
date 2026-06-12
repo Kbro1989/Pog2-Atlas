@@ -1,0 +1,42 @@
+{
+  "title": "rotten apple",
+  "fetchedAt": 1779920433615,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten apple",
+    "examine": "Rotten to the core!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I, Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten apple",
+    "image": "File:Rotten apple.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Mourning's End Part I, Biohazard",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Rotten to the core!",
+    "weight": "0.12",
+    "id": "1984"
+  },
+  "_cachedAt": 1779920433615
+}

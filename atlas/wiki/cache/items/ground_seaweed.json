@@ -1,0 +1,43 @@
+{
+  "title": "ground seaweed",
+  "fetchedAt": 1779924404195,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground seaweed",
+    "examine": "One of the ingredients for making fish food.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 11,
+    "quest": "No",
+    "release": "24 October 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924404194
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground seaweed",
+    "image": "File:Ground seaweed.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "One of the ingredients for making fish food.",
+    "weight": "0.056",
+    "id": "6683"
+  },
+  "_cachedAt": 1779924404195
+}

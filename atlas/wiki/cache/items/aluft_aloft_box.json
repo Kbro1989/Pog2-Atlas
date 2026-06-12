@@ -1,0 +1,42 @@
+{
+  "title": "aluft aloft box",
+  "fetchedAt": 1779927843105,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Aluft aloft box",
+    "examine": "You can check on your delivery details here.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Aluft aloft box",
+    "image": "File:Aluft aloft box.png",
+    "aka": "Delivery box",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Check",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "You can check on your delivery details here.",
+    "weight": "0.1",
+    "id": "9477"
+  },
+  "_cachedAt": 1779927843105
+}

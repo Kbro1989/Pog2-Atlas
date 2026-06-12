@@ -1,0 +1,12 @@
+{
+  "title": "teak telescope",
+  "fetchedAt": 1779926626401,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak telescope</b> can be built in the telescope hotspot of the study in a player-owned house. It requires 64 Construction, 2 teak planks, and 1 piece of molten glass to build. When built, it grants the player 181 Construction experience.\n</p><p>As with all telescopes, it can be used for stargazing and tracking Shooting Stars with a window of 9 minutes for landing time.\n</p><p>Telescopes will point to the general region where a star will fall, so players will still need to search for the exact spot.\n</p>",
+  "_cachedAt": 1779926627904
+}

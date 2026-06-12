@@ -1,0 +1,41 @@
+{
+  "title": "metal key",
+  "fetchedAt": 1779920293784,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Metal key",
+    "examine": "This key is crudely made. It came from the Mercenary Captain. (Tourist Trap)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Metal key",
+    "image": "File:Metal key.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This key is crudely made. It came from the Mercenary Captain. (Tourist Trap)",
+    "weight": "0.01",
+    "id": "1839"
+  },
+  "_cachedAt": 1779920293784
+}

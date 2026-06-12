@@ -1,0 +1,41 @@
+{
+  "title": "kelda stout",
+  "fetchedAt": 1779923957908,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kelda stout",
+    "examine": "A pint of bluish beer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.55,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Forgettable Tale of a Drunken Dwarf",
+    "release": "26 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kelda stout",
+    "image": "File:Kelda stout.png",
+    "release": "26 July 2005",
+    "update": "The Forgettable Tale...",
+    "members": "Yes",
+    "quest": "Forgettable Tale of a Drunken Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink, Destroy",
+    "value": "2",
+    "destroy": "Return to the Laughing Miner barmaid to get your stout back.",
+    "kept": "reclaimable",
+    "examine": "A pint of bluish beer.",
+    "weight": "0.55",
+    "id": "6118"
+  },
+  "_cachedAt": 1779923957908
+}

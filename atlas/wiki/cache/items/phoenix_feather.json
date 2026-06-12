@@ -1,0 +1,42 @@
+{
+  "title": "phoenix feather",
+  "fetchedAt": 1779922633475,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Phoenix feather",
+    "examine": "A long feather patterned like a flame.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Golem",
+    "release": "11 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Phoenix feather",
+    "image": "File:Phoenix feather.png",
+    "release": "11 April 2005",
+    "update": "The Golem",
+    "members": "Yes",
+    "quest": "The Golem",
+    "restriction": "surface",
+    "disassembly": "Yes",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A long feather patterned like a flame.",
+    "weight": "0.002",
+    "id": "4621",
+    "calcvalue": "{#expr: {GEP¦Super antifire (3)} - {GEP¦Antifire (3)} }"
+  },
+  "_cachedAt": 1779922633475
+}

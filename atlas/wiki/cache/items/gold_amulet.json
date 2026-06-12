@@ -1,0 +1,53 @@
+{
+  "title": "gold amulet",
+  "fetchedAt": 1779920149613,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Gold amulet",
+    "examine": "A plain gold amulet.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gold amulet",
+    "image": "File:Gold amulet.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "350",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A plain gold amulet.",
+    "weight": "0.007",
+    "id": "1692"
+  },
+  "_cachedAt": 1779920149613
+}

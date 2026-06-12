@@ -1,0 +1,53 @@
+{
+  "title": "toktz-xil-ul",
+  "fetchedAt": 1779924253013,
+  "bonuses": {
+    "tier": 60,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 894,
+    "accuracy": 1132,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Toktz-xil-ul",
+    "examine": "A razor sharp ring of obsidian.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "19 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toktz-xil-ul",
+    "image": "File:Toktz-xil-ul.png",
+    "aka": "Obsidian throwing ring",
+    "release": "19 September 2005",
+    "update": "Massive minigame - Fight Pits",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A razor sharp ring of obsidian.",
+    "weight": "0",
+    "id": "6522"
+  },
+  "_cachedAt": 1779924253013
+}

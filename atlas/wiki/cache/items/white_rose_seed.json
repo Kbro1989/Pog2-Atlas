@@ -1,0 +1,41 @@
+{
+  "title": "white rose seed",
+  "fetchedAt": 1779924167597,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White rose seed",
+    "examine": "A white rosebush seed.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White rose seed",
+    "image": "File:White rose seed 1.png File:White rose seed 2.png File:White rose seed 3.png File:White rose seed 4.png File:White rose seed 5.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another white rosebush seed from the Monastery.",
+    "kept": "always",
+    "examine": "A white rosebush seed.",
+    "weight": "0",
+    "id": "6453"
+  },
+  "_cachedAt": 1779924167597
+}

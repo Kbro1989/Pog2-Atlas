@@ -1,0 +1,41 @@
+{
+  "title": "dwarven rock cake",
+  "fetchedAt": 1779925199108,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwarven rock cake",
+    "examine": "Red hot and glowing, ouch! Only for dwarf consumption.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Freeing the Mountain Dwarf",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwarven rock cake",
+    "image": "File:Dwarven rock cake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Freeing the Mountain Dwarf",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Red hot and glowing, ouch! Only for dwarf consumption.",
+    "weight": "0.453",
+    "id": "7509"
+  },
+  "_cachedAt": 1779925199109
+}

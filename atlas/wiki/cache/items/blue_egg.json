@@ -1,0 +1,42 @@
+{
+  "title": "blue egg",
+  "fetchedAt": 1779929539574,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blue egg",
+    "examine": "These will mess up the Penance in various ways!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blue egg",
+    "image": "File:Blue egg.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "These will mess up the Penance in various ways!",
+    "weight": "0.02",
+    "id": "10533",
+    "disassembly": "restricted"
+  },
+  "_cachedAt": 1779929539574
+}

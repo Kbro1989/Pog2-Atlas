@@ -1,0 +1,219 @@
+{
+  "title": "paladin",
+  "fetchedAt": 1779918070983,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Paladin",
+    "combatLevel": 49,
+    "lifePoints": 1750,
+    "maxHit": 0,
+    "weakness": "Water",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 87,
+    "defence": 35,
+    "armour": 536,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "30",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blood rune",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron stone spirit",
+          "quantity": "1",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coal stone spirit",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky steel salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small bladed steel salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated steel salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "8",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "15",
+          "rarity": "19/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "48",
+          "rarity": "40/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "120",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Law talisman",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Undercooked mystery meat",
+          "quantity": "1",
+          "rarity": "1/20",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when wearing the Asylum doctor's ring.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (medium)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Paladin",
+    "image": "x280px",
+    "release": "30 April 2002",
+    "update": "Latest RuneScape News (30 April 2002)",
+    "members": "Yes",
+    "options": "Attack, Pickpocket",
+    "race": "Human",
+    "examine": "A holy warrior.",
+    "level": "49",
+    "lifepoints": "1750",
+    "experience": "87.5",
+    "aggressive": "no",
+    "poisonous": "no",
+    "max_melee": "175.0",
+    "max_ranged": "0.0",
+    "max_magic": "0.0",
+    "max_necromancy": "0.0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "5",
+    "attack": "35",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "536",
+    "acc_ranged": "110",
+    "acc_magic": "110",
+    "acc_necromancy": "0",
+    "armour": "536",
+    "defence": "35",
+    "weakness": "water",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "no",
+    "immune_to_deflect": "no",
+    "immune_to_stun": "no",
+    "immune_to_drain": "no",
+    "thievelvl": "70",
+    "id": "20,2256"
+  },
+  "_cachedAt": 1779918070983
+}

@@ -1,0 +1,41 @@
+{
+  "title": "book of 'h.a.m'",
+  "fetchedAt": 1779922807561,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Book of 'h.a.m'",
+    "examine": "A book of H.A.M affiliation.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Zogre Flesh Eaters",
+    "release": "17 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Book of 'h.a.m'",
+    "image": "File:Book of 'h.a.m'.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "Zogre Flesh Eaters",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A book of H.A.M affiliation.",
+    "weight": "1",
+    "id": "4829",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779922807561
+}

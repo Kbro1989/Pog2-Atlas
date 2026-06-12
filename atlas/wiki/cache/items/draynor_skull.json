@@ -1,0 +1,41 @@
+{
+  "title": "draynor skull",
+  "fetchedAt": 1779925077744,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Draynor skull",
+    "examine": "I shouldn't joke; this is a grave matter.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Fairy Tale I - Growing Pains",
+    "release": "27 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Draynor skull",
+    "image": "File:Draynor skull.png",
+    "release": "27 February 2006",
+    "update": "A Fairy Tale Part I - Growing Pains",
+    "members": "Yes",
+    "quest": "A Fairy Tale I - Growing Pains",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "I found this in a grave at Draynor Manor.",
+    "kept": "always",
+    "examine": "I shouldn't joke; this is a grave matter.",
+    "weight": "0.08",
+    "id": "7408"
+  },
+  "_cachedAt": 1779925077744
+}

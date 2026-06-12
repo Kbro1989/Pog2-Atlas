@@ -1,0 +1,41 @@
+{
+  "title": "beer glass",
+  "fetchedAt": 1779920382856,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Beer glass",
+    "examine": "I need to fill this with beer.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "18 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Beer glass",
+    "image": "File:Beer glass.png",
+    "release": "18 March 2002",
+    "update": "Latest RuneScape News (18 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I need to fill this with beer.",
+    "weight": "0.05",
+    "id": "1919"
+  },
+  "_cachedAt": 1779920382856
+}

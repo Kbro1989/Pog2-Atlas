@@ -1,0 +1,42 @@
+{
+  "title": "broken fishing rod",
+  "fetchedAt": 1779924388203,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken fishing rod",
+    "examine": "A pretty messed up fishing rod.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "5 March 2018"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken fishing rod",
+    "image": "File:Broken fishing rod.png",
+    "release": "5 March 2018",
+    "update": "Deep Sea Fishing - Royal Spades Pack - Feedback Buttons",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "options": "Interact, Use, Destroy, Examine",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "never",
+    "examine": "A pretty messed up fishing rod.",
+    "weight": "0",
+    "id": "42284"
+  },
+  "_cachedAt": 1779924388203
+}

@@ -1,0 +1,12 @@
+{
+  "title": "zanaris choir",
+  "fetchedAt": 1779929522193,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>The Zanaris choir</b> is one of the strange events that occur only while visiting Zanaris. They will appear next to players and follow them briefly while saying several things.\nIf the player is wearing a chicken costume, the choir will emote the chicken dance while singing. \n</p>",
+  "_cachedAt": 1779929523702
+}

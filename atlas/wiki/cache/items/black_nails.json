@@ -1,0 +1,42 @@
+{
+  "title": "black nails",
+  "fetchedAt": 1779922797460,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black nails",
+    "examine": "Keeps things in place fairly permanently.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2602,
+    "quest": "No",
+    "release": "17 May 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922797460
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black nails",
+    "image": "File:Black nails.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Keeps things in place fairly permanently.",
+    "weight": "0",
+    "id": "4821"
+  },
+  "_cachedAt": 1779922797460
+}

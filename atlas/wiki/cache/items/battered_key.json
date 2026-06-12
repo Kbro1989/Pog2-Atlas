@@ -1,0 +1,40 @@
+{
+  "title": "battered key",
+  "fetchedAt": 1779921144703,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Battered key",
+    "examine": "An old battered key. (Elemental Workshop I)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop I",
+    "release": "2 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Battered key",
+    "image": "File:Battered key.png",
+    "release": "2 June 2004",
+    "update": "Elemental Workshop Quest",
+    "members": "Yes",
+    "quest": "Elemental Workshop I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An old battered key. (Elemental Workshop I)",
+    "weight": "0.01",
+    "id": "2887"
+  },
+  "_cachedAt": 1779921144703
+}

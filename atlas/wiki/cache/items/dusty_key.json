@@ -1,0 +1,40 @@
+{
+  "title": "dusty key",
+  "fetchedAt": 1779920097103,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dusty key",
+    "examine": "I wonder what this unlocks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dusty key",
+    "image": "File:Dusty key.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I wonder what this unlocks.",
+    "weight": "0.01",
+    "id": "1590"
+  },
+  "_cachedAt": 1779920097103
+}

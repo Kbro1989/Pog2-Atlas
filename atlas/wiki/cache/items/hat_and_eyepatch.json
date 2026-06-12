@@ -1,0 +1,53 @@
+{
+  "title": "hat and eyepatch",
+  "fetchedAt": 1779927429426,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Hat and eyepatch",
+    "examine": "A pirate hat and a patch for the right eye.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hat and eyepatch",
+    "image": "File:Hat and eyepatch.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "A pirate hat and a patch for the right eye.",
+    "weight": "0.15",
+    "id": "8928"
+  },
+  "_cachedAt": 1779927429426
+}

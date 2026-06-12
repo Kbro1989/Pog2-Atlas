@@ -1,0 +1,42 @@
+{
+  "title": "cornucopia",
+  "fetchedAt": 1779933714038,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cornucopia",
+    "examine": "An empty horn of plenty.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cornucopia",
+    "image": "File:Cornucopia.png",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Heal, Food-count, Destroy",
+    "value": "1",
+    "destroy": "You will lose all food stored in the Cornucopia. You can get another empty one from Diango in Draynor Village.",
+    "kept": "always",
+    "examine": "An empty horn of plenty.",
+    "weight": "0.01",
+    "restriction": "limited",
+    "id": "14537"
+  },
+  "_cachedAt": 1779933714038
+}

@@ -1,0 +1,41 @@
+{
+  "title": "dragon spear (kp)",
+  "fetchedAt": 1779921424209,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragon spear (kp)",
+    "examine": "A Karambwan poisoned dragon tipped spear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 62400,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon spear (kp)",
+    "image": "File:Dragon spear (kp).png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drop",
+    "value": "62400",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "never",
+    "examine": "A Karambwan poisoned dragon tipped spear.",
+    "weight": "2.267",
+    "id": "3176"
+  },
+  "_cachedAt": 1779921424209
+}

@@ -1,0 +1,41 @@
+{
+  "title": "lunar bar",
+  "fetchedAt": 1779927597354,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lunar bar",
+    "examine": "It's a bar of magic metal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 8,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar bar",
+    "image": "File:Lunar bar.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "8",
+    "destroy": "You'll have to get more lunar ore to make another bar.",
+    "kept": "always",
+    "examine": "It's a bar of magic metal.",
+    "weight": "1.814",
+    "id": "9077"
+  },
+  "_cachedAt": 1779927597354
+}

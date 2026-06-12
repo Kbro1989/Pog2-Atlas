@@ -1,0 +1,41 @@
+{
+  "title": "burnt rainbow fish",
+  "fetchedAt": 1779929176428,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt rainbow fish",
+    "examine": "Used to be a colourful fish, but now it's burnt!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt rainbow fish",
+    "image": "File:Burnt rainbow fish.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Used to be a colourful fish, but now it's burnt!",
+    "weight": "0",
+    "id": "10140"
+  },
+  "_cachedAt": 1779929176428
+}

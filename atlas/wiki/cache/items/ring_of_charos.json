@@ -1,0 +1,53 @@
+{
+  "title": "ring of charos",
+  "fetchedAt": 1779922263615,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ring of charos",
+    "examine": "The Ring of Charos.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of charos",
+    "image": "File:Ring of charos.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "The ring will return to Fenkenstrain, its owner. You'll have to pick his pocket again. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "The Ring of Charos.",
+    "weight": "0.005",
+    "id": "4202"
+  },
+  "_cachedAt": 1779922263615
+}

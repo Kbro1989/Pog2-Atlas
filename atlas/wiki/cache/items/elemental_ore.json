@@ -1,0 +1,40 @@
+{
+  "title": "elemental ore",
+  "fetchedAt": 1779921147120,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elemental ore",
+    "examine": "This needs refining.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Elemental Workshop I, II, III, IV",
+    "release": "2 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elemental ore",
+    "image": "File:Elemental ore.png",
+    "release": "2 June 2004",
+    "update": "Elemental Workshop Quest",
+    "members": "Yes",
+    "quest": "Elemental Workshop I, II, III, IV",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs refining.",
+    "weight": "2.267",
+    "id": "2892"
+  },
+  "_cachedAt": 1779921147120
+}

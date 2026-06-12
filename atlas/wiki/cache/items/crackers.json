@@ -1,0 +1,42 @@
+{
+  "title": "crackers",
+  "fetchedAt": 1779929525350,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crackers",
+    "examine": "Some dry crackers.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crackers",
+    "image": "File:Crackers.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Restricted",
+    "options": "Drop, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Some dry crackers.",
+    "weight": "0",
+    "id": "31890"
+  },
+  "_cachedAt": 1779929525350
+}

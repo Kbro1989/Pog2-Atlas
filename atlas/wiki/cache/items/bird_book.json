@@ -1,0 +1,41 @@
+{
+  "title": "bird book",
+  "fetchedAt": 1779929208063,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bird book",
+    "examine": "The title reads 'William Oddity's Guide to the Avian.'",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bird book",
+    "image": "File:Bird book.png",
+    "aka": "William Oddity's Guide to the Avian",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The title reads 'William Oddity's Guide to the Avian.'",
+    "weight": "0.01",
+    "id": "10173"
+  },
+  "_cachedAt": 1779929208063
+}

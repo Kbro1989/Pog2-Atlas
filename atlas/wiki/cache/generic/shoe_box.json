@@ -1,0 +1,12 @@
+{
+  "title": "shoe box",
+  "fetchedAt": 1779925745668,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>shoe box</b> is a piece of furniture that can be built in the bedroom of a player-owned house with the Construction skill. Players can change their shoe colour for free using the box. Building a shoe box requires at least 20 Construction, 2 planks, and 2 nails of any type, and grants 58 experience.\n</p>",
+  "_cachedAt": 1779925747159
+}

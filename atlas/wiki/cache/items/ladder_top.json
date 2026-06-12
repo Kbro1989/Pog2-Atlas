@@ -1,0 +1,41 @@
+{
+  "title": "ladder top",
+  "fetchedAt": 1779927986358,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ladder top",
+    "examine": "The top of a ladder.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Darkness of Hallowvale",
+    "release": "4 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ladder top",
+    "image": "File:Ladder top.png",
+    "release": "4 September 2006",
+    "update": "Myreque Pt III - Darkness of Hallowvale",
+    "members": "Yes",
+    "quest": "The Darkness of Hallowvale",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You found this ladder top on a wall section in the north of Meiyerditch; you can get another one there.",
+    "kept": "always",
+    "examine": "The top of a ladder.",
+    "weight": "0.001",
+    "id": "9655"
+  },
+  "_cachedAt": 1779927986358
+}

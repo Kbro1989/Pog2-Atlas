@@ -1,0 +1,41 @@
+{
+  "title": "oil can",
+  "fetchedAt": 1779918898119,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oil can",
+    "examine": "It's pretty full.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Ernest the Chicken",
+    "release": "21 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oil can",
+    "image": "File:Oil can.png",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "No",
+    "quest": "Ernest the Chicken",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "3",
+    "destroy": "I'll have to find another in the basement of Draynor Manor.",
+    "kept": "always",
+    "examine": "It's pretty full.",
+    "weight": "0.028",
+    "id": "277"
+  },
+  "_cachedAt": 1779918898119
+}

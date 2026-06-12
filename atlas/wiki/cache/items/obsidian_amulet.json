@@ -1,0 +1,40 @@
+{
+  "title": "obsidian amulet",
+  "fetchedAt": 1779922242635,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Obsidian amulet",
+    "examine": "Triangular in shape, made from obsidian, and as large as your hand.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Obsidian amulet",
+    "image": "File:Obsidian amulet.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Triangular in shape, made from obsidian, and as large as your hand.",
+    "weight": "0.005",
+    "id": "4188"
+  },
+  "_cachedAt": 1779922242635
+}

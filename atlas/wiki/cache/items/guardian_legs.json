@@ -1,0 +1,41 @@
+{
+  "title": "guardian legs",
+  "fetchedAt": 1779934814382,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guardian legs",
+    "examine": "The legs of a rune guardian.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rune Mechanics",
+    "release": "1 February 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guardian legs",
+    "image": "File:Guardian legs.png",
+    "release": "1 February 2010",
+    "update": "Rune Mechanics",
+    "members": "Yes",
+    "quest": "Rune Mechanics",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You'll have to get another from Clerval in the Mage Training Arena's basement.",
+    "kept": "always",
+    "examine": "The legs of a rune guardian.",
+    "weight": "0.001",
+    "id": "15481"
+  },
+  "_cachedAt": 1779934814382
+}

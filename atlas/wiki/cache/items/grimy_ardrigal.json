@@ -1,0 +1,40 @@
+{
+  "title": "grimy ardrigal",
+  "fetchedAt": 1779920050784,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grimy ardrigal",
+    "examine": "I need to clean this herb before I can use it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Jungle Potion   Legends' Quest",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grimy ardrigal",
+    "image": "File:Grimy ardrigal.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion   Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Clean, Use, Drop, Examine",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I need to clean this herb before I can use it.",
+    "weight": "0.007",
+    "id": "1527",
+    "disassembly": "No"
+  },
+  "_cachedAt": 1779920050784
+}

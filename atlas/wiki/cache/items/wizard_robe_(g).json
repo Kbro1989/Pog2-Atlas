@@ -1,0 +1,53 @@
+{
+  "title": "wizard robe (g)",
+  "fetchedAt": 1779929646090,
+  "bonuses": {
+    "tier": 5,
+    "slot": "body",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 34,
+    "lifeBonus": 75,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Wizard robe top (g)",
+    "examine": "I can practise magic better in this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wizard robe top (g)",
+    "image": "File:Wizard robe top (g).png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I can practise magic better in this.",
+    "weight": "0.907",
+    "id": "7390"
+  },
+  "_cachedAt": 1779929646090
+}

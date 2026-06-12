@@ -1,0 +1,41 @@
+{
+  "title": "body rune",
+  "fetchedAt": 1779919106695,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Body rune",
+    "examine": "A basic level catalytic rune.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Body rune",
+    "image": "File:Body rune.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "16",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A basic level catalytic rune.",
+    "weight": "0",
+    "id": "559"
+  },
+  "_cachedAt": 1779919106695
+}

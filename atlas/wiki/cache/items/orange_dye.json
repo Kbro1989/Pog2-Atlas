@@ -1,0 +1,43 @@
+{
+  "title": "orange dye",
+  "fetchedAt": 1779920218528,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orange dye",
+    "examine": "A little bottle of orange dye.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2251,
+    "quest": "No",
+    "release": "8 May 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920218527
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orange dye",
+    "image": "File:Orange dye.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A little bottle of orange dye.",
+    "weight": "0.02",
+    "id": "1769"
+  },
+  "_cachedAt": 1779920218528
+}

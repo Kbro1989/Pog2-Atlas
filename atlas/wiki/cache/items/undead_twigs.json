@@ -1,0 +1,41 @@
+{
+  "title": "undead twigs",
+  "fetchedAt": 1779929501136,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Undead twigs",
+    "examine": "Were they trying to escape just then?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Undead twigs",
+    "image": "File:Undead twigs.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "I can chop more wood from undead trees using my blessed hatchet.",
+    "kept": "always",
+    "examine": "Were they trying to escape just then?",
+    "weight": "0.453",
+    "id": "10490"
+  },
+  "_cachedAt": 1779929501136
+}

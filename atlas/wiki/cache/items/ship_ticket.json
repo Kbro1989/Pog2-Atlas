@@ -1,0 +1,40 @@
+{
+  "title": "ship ticket",
+  "fetchedAt": 1779919172763,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ship ticket",
+    "examine": "Sold in Shilo Village for passage on the 'Lady of the Waves'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "No",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ship ticket",
+    "image": "File:Ship ticket.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "seller": "Seravel and Captain Shanks",
+    "examine": "Sold in Shilo Village for passage on the 'Lady of the Waves'.",
+    "weight": "0.004",
+    "id": "621"
+  },
+  "_cachedAt": 1779919172763
+}

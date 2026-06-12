@@ -1,0 +1,53 @@
+{
+  "title": "rubber chicken",
+  "fetchedAt": 1779922559497,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 48,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Rubber chicken",
+    "examine": "Perhaps not the most powerful weapon in Gielinor.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rubber chicken",
+    "image": "File:Rubber chicken.png",
+    "release": "21 March 2005",
+    "update": "The Easter Bunny",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Dance",
+    "actions_equipped": "Dance",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Perhaps not the most powerful weapon in Gielinor.",
+    "weight": "0.453",
+    "restriction": "limited",
+    "id": "4566"
+  },
+  "_cachedAt": 1779922559497
+}

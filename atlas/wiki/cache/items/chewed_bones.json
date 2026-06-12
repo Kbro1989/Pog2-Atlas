@@ -1,0 +1,40 @@
+{
+  "title": "chewed bones",
+  "fetchedAt": 1779930258762,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chewed bones",
+    "examine": "The bones of a barbarian warrior, slain by vile dragons.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3500,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chewed bones",
+    "image": "File:Chewed bones.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "3500",
+    "destroy": "I can gather more from the caverns below the Baxtorian Lake.",
+    "kept": "reclaimable",
+    "examine": "The bones of a barbarian warrior, slain by vile dragons.",
+    "weight": "12",
+    "id": "11338"
+  },
+  "_cachedAt": 1779930258762
+}

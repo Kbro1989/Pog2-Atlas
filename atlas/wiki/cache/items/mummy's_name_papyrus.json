@@ -1,0 +1,41 @@
+{
+  "title": "mummy's name papyrus",
+  "fetchedAt": 1779933952656,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mummy's name papyrus",
+    "examine": "This is an ancient original.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mummy's name papyrus",
+    "image": "File:Mummy's name papyrus.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "I can obtain another of these from Ali Morrisane.",
+    "kept": "always",
+    "examine": "This is an ancient original.",
+    "weight": "0.005",
+    "id": "14812"
+  },
+  "_cachedAt": 1779933952656
+}

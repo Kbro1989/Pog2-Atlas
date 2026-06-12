@@ -1,0 +1,41 @@
+{
+  "title": "obsidian charm",
+  "fetchedAt": 1779931092755,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Obsidian charm",
+    "examine": "A charm used to summon familiars.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Obsidian charm",
+    "image": "File:Obsidian charm.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A charm used to summon familiars.",
+    "weight": "0.005",
+    "id": "12168"
+  },
+  "_cachedAt": 1779931092755
+}

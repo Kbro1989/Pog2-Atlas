@@ -1,0 +1,39 @@
+{
+  "title": "golden wool",
+  "fetchedAt": 1779921793049,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Golden wool",
+    "examine": "I can use this to make a lyre.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.012,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golden wool",
+    "image": "File:Golden wool.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I can use this to make a lyre.",
+    "weight": "0.012",
+    "id": "3694"
+  },
+  "_cachedAt": 1779921793049
+}

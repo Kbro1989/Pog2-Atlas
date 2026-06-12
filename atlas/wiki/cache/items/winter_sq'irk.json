@@ -1,0 +1,40 @@
+{
+  "title": "winter sq'irk",
+  "fetchedAt": 1779929745757,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Winter sq'irk",
+    "examine": "A slightly sq'irky, I mean quirky, fruit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Winter sq'irk",
+    "image": "File:Winter sq'irk.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Squeeze",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A slightly sq'irky, I mean quirky, fruit.",
+    "weight": "0.01",
+    "id": "10847"
+  },
+  "_cachedAt": 1779929745757
+}

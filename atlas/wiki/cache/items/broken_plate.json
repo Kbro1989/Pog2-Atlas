@@ -1,0 +1,42 @@
+{
+  "title": "broken plate",
+  "fetchedAt": 1779922621808,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken plate",
+    "examine": "Alas...",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken plate",
+    "image": "File:Broken plate.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "removal": "4 April 2005",
+    "removalupdate": "None",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Alas...",
+    "weight": "0.05",
+    "restriction": "limited",
+    "id": "4614",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922621808
+}

@@ -1,0 +1,40 @@
+{
+  "title": "red mahogany logs",
+  "fetchedAt": 1779922485143,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red mahogany logs",
+    "examine": "Some mahogany logs which have been professionally cured.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red mahogany logs",
+    "image": "File:Red mahogany logs.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Some mahogany logs which have been professionally cured.",
+    "weight": "1.36",
+    "id": "4445"
+  },
+  "_cachedAt": 1779922485143
+}

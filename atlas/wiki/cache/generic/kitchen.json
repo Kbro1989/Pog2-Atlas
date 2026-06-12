@@ -1,0 +1,12 @@
+{
+  "title": "kitchen",
+  "fetchedAt": 1779926738114,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Kitchen</b> in a player-owned house is a room where players have their own water supply, a fire or range to cook their food, and a larder where players can get their Cooking materials. It can be built at level 5 Construction for 5,000 coins.\n</p><p>The kitchen allows players to obtain unlimited amounts of certain low level Cooking resources. Below are some instances where a full kitchen can be useful:\n</p>\n<ul><li>Shelves of all levels provide tea that boost Construction levels depending on the tier shelf so higher level, useful furniture can be built at a lower level.</li>\n<li>Bread can be made quickly with an oak larder, pump and drain, and small oven. Without boosts, everything can be built at level 33.</li>\n<li>Scrambled egg can be made with at least an oak larder and oak shelves 1. Without boosts, these can be built at level 33.</li>\n<li>Cake can be made, provided the player has built at least an oak larder, wooden shelves 3 and steel range. Without boosts, everything can be built at level 34.</li>\n<li>The highest-healing food capable of being cooked solely in the kitchen are the fried onions at 1050 life points. Fried onions require a teak larder, steel range, and oak shelves 1. Without boosts, these can be built at level 43.</li></ul>\n<p>Material for some objects can be bought from shops run by suppliers such as Construction Supplies (run by Bill at Fort Forinthry) and Keldagrim Stonemason (run by the Stonemason in Keldagrim).\n</p>",
+  "_cachedAt": 1779926739615
+}

@@ -1,0 +1,40 @@
+{
+  "title": "book on costumes",
+  "fetchedAt": 1779922926827,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Book on costumes",
+    "examine": "An old library book. It bears the title 'Scholars Guide to Dwarven Costumes'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Giant Dwarf",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Book on costumes",
+    "image": "File:Book on costumes.png",
+    "release": "31 May 2005",
+    "update": "Keldagrim - The Dwarven City",
+    "members": "Yes",
+    "quest": "The Giant Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An old library book. It bears the title 'Scholars Guide to Dwarven Costumes'.",
+    "weight": "0.08",
+    "id": "5065",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922926827
+}

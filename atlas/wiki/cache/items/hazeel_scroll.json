@@ -1,0 +1,41 @@
+{
+  "title": "hazeel scroll",
+  "fetchedAt": 1779920702230,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hazeel scroll",
+    "examine": "Scroll containing a powerful enchantment of restoration.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Hazeel Cult",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hazeel scroll",
+    "image": "File:Hazeel scroll.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "Hazeel Cult",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Scroll containing a powerful enchantment of restoration.",
+    "weight": "0.01",
+    "id": "2403"
+  },
+  "_cachedAt": 1779920702230
+}

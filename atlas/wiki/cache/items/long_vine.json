@@ -1,0 +1,40 @@
+{
+  "title": "long vine",
+  "fetchedAt": 1779925424060,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Long vine",
+    "examine": "A long section of vine made up of lots of shorter sections.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "28 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Long vine",
+    "image": "File:Long vine.png",
+    "release": "28 March 2006",
+    "update": "Temple Trekking",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A long section of vine made up of lots of shorter sections.",
+    "weight": "1.36",
+    "id": "7777"
+  },
+  "_cachedAt": 1779925424060
+}

@@ -1,0 +1,40 @@
+{
+  "title": "clean ardrigal",
+  "fetchedAt": 1779920051589,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean ardrigal",
+    "examine": "A fresh herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Jungle Potion, Legends' Quest",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean ardrigal",
+    "image": "File:Clean ardrigal.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion, Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "1528",
+    "disassemble": "yes"
+  },
+  "_cachedAt": 1779920051589
+}

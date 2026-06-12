@@ -1,0 +1,42 @@
+{
+  "title": "canister",
+  "fetchedAt": 1779924851925,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Canister",
+    "examine": "A canister holding shrapnel.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cabin Fever",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Canister",
+    "image": "File:Canister.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "Cabin Fever",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A canister holding shrapnel.",
+    "weight": "0.005",
+    "id": "7149"
+  },
+  "_cachedAt": 1779924851925
+}

@@ -1,0 +1,52 @@
+{
+  "title": "camel mask",
+  "fetchedAt": 1779924786686,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Camel mask",
+    "examine": "Blend in in the desert.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enakhra's Lament",
+    "release": "23 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Camel mask",
+    "image": "File:Camel mask.png",
+    "release": "23 January 2006",
+    "update": "Enakhra's Lament",
+    "members": "Yes",
+    "quest": "Enakhra's Lament",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Blend in in the desert.",
+    "weight": "0.5",
+    "id": "7003"
+  },
+  "_cachedAt": 1779924786686
+}

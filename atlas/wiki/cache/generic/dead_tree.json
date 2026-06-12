@@ -1,0 +1,12 @@
+{
+  "title": "dead tree",
+  "fetchedAt": 1779926176043,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Dead trees</b> are trees that have a different look than normal trees, though they usually act the same. Those that can be chopped require level 1 Woodcutting to cut and grant normal logs and 25 Woodcutting experience. \n</p><p>There are a few special types of dead trees. Some undead trees in Draynor Manor courtyard and some trees in Haunted Woods attack unsuspecting players if they walk up beside them, dealing up to 60 life points of damage. \n</p><p>Some dead trees covered in snow can be found in Ghorrock and at the Mahjarrat Ritual Site. These yield logs as well.\n</p>",
+  "_cachedAt": 1779926177499
+}

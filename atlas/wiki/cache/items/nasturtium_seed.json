@@ -1,0 +1,40 @@
+{
+  "title": "nasturtium seed",
+  "fetchedAt": 1779922951925,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nasturtium seed",
+    "examine": "A nasturtium seed - plant in a flower patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nasturtium seed",
+    "image": "File:Nasturtium seed 1.png File:Nasturtium seed 2.png File:Nasturtium seed 3.png File:Nasturtium seed 4.png File:Nasturtium seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "11",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A nasturtium seed - plant in a flower patch.",
+    "weight": "0",
+    "id": "5098"
+  },
+  "_cachedAt": 1779922951925
+}

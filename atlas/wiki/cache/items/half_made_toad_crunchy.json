@@ -1,0 +1,40 @@
+{
+  "title": "half made toad crunchy",
+  "fetchedAt": 1779927889757,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made toad crunchy",
+    "examine": "This toad crunchy needs baking and garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made toad crunchy",
+    "image": "File:Half made toad crunchy.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This toad crunchy needs baking and garnishing with equa leaves.",
+    "weight": "0.35",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked crunchy} + {GETotalqty¦name1=Toad's legs¦qty1=2} }",
+    "id": "9581"
+  },
+  "_cachedAt": 1779927889757
+}

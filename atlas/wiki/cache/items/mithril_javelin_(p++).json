@@ -1,0 +1,52 @@
+{
+  "title": "mithril javelin (p++)",
+  "fetchedAt": 1779923424377,
+  "bonuses": {
+    "tier": 30,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 447,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Mithril javelin",
+    "examine": "A mithril tipped javelin.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril javelin",
+    "image": "File:Mithril javelin.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "98",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A mithril tipped javelin.",
+    "weight": "0",
+    "id": "828"
+  },
+  "_cachedAt": 1779923424377
+}

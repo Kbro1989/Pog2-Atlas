@@ -1,0 +1,42 @@
+{
+  "title": "toolbox",
+  "fetchedAt": 1779933964522,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toolbox",
+    "examine": "Where the tools live.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Hunt for Red Raktuber",
+    "release": "2 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toolbox",
+    "image": "File:Toolbox.png",
+    "release": "2 June 2009",
+    "update": "The Hunt for Red Raktuber",
+    "members": "Yes",
+    "quest": "Hunt for Red Raktuber",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to return to the Penguin Outpost to get another.",
+    "kept": "always",
+    "examine": "Where the tools live.",
+    "weight": "1",
+    "id": "14821"
+  },
+  "_cachedAt": 1779933964522
+}

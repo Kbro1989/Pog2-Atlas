@@ -1,0 +1,12 @@
+{
+  "title": "whetstone",
+  "fetchedAt": 1779926719995,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>whetstone</b> is a piece of furniture that can be built in the workshop of a player-owned house with the Construction skill. The player can repair broken arrows, broken staves, and rusty swords to their original states on the bench.\n</p><p>A whetstone can be created using the Invention skill to create a portable, single-use item that works in the same manner.\n</p>",
+  "_cachedAt": 1779926721713
+}

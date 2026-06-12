@@ -1,0 +1,40 @@
+{
+  "title": "hammerstone seed",
+  "fetchedAt": 1779923009256,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hammerstone seed",
+    "examine": "A Hammerstone hop seed - plant in a hops patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hammerstone seed",
+    "image": "File:Hammerstone seed 1.png File:Hammerstone seed 2.png File:Hammerstone seed 3.png File:Hammerstone seed 4.png File:Hammerstone seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "52",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A Hammerstone hop seed - plant in a hops patch.",
+    "weight": "0",
+    "id": "5307"
+  },
+  "_cachedAt": 1779923009257
+}

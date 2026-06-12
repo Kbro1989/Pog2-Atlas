@@ -1,0 +1,41 @@
+{
+  "title": "enchanted stones",
+  "fetchedAt": 1779933738859,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enchanted stones",
+    "examine": "According to the snow imps, this is enchanted, frozen yeti dung.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Myths of the White Lands",
+    "release": "16 December 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted stones",
+    "image": "File:Enchanted stones.png",
+    "release": "16 December 2008",
+    "update": "Christmas Event and Quest",
+    "members": "No",
+    "quest": "Myths of the White Lands",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You will have to fetch more in the last room of the yeti cave, then get them enchanted by snow imps.",
+    "kept": "always",
+    "examine": "According to the snow imps, this is enchanted, frozen yeti dung.",
+    "weight": "2",
+    "id": "14598"
+  },
+  "_cachedAt": 1779933738859
+}

@@ -1,0 +1,42 @@
+{
+  "title": "shears",
+  "fetchedAt": 1779920192789,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shears",
+    "examine": "For shearing sheep.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.113,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shears",
+    "image": "File:Shears.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "For shearing sheep.",
+    "weight": "0.113",
+    "id": "1735"
+  },
+  "_cachedAt": 1779920192789
+}

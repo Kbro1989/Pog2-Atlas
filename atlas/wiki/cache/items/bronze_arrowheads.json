@@ -1,0 +1,43 @@
+{
+  "title": "bronze arrowheads",
+  "fetchedAt": 1779917364948,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bronze arrowheads",
+    "examine": "Used in the Fletching skill (1) to make bronze arrows.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "No",
+    "release": "25 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779917364948
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze arrowheads",
+    "image": "File:Bronze arrowheads 1.png File:Bronze arrowheads 2.png File:Bronze arrowheads 3.png File:Bronze arrowheads 4.png File:Bronze arrowheads 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "options": "Tip",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Used in the Fletching skill (1) to make bronze arrows.",
+    "weight": "0",
+    "id": "39",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779917364948
+}

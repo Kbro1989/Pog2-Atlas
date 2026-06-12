@@ -1,0 +1,42 @@
+{
+  "title": "sin'keth's diary",
+  "fetchedAt": 1779929941937,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sin'keth's diary",
+    "examine": "The diary of Sin'keth Magis.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "What Lies Below",
+    "release": "27 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sin'keth's diary",
+    "image": "File:Sin'keth's diary.png",
+    "aka": "The Journal of Sin'keth Magis",
+    "release": "27 March 2007",
+    "update": "What Lies Below",
+    "members": "Yes",
+    "quest": "What Lies Below",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "10",
+    "destroy": "You will need to get another copy from the Varrock Palace Library if you destroy this one.",
+    "kept": "always",
+    "examine": "The diary of Sin'keth Magis.",
+    "weight": "0.01",
+    "id": "11002"
+  },
+  "_cachedAt": 1779929941937
+}

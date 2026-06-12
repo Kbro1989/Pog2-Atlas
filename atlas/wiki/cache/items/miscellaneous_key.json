@@ -1,0 +1,43 @@
+{
+  "title": "miscellaneous key",
+  "fetchedAt": 1779920092514,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Miscellaneous key",
+    "examine": "This is of use in completing Heroes' Quest. (Heroes' Quest)",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Miscellaneous key",
+    "image": "File:Miscellaneous key.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "quest",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Grip in Scarface Pete's mansion in Brimhaven might be able to replace your key. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "This is of use in completing Heroes' Quest. (Heroes' Quest)",
+    "weight": "0.01",
+    "id": "1586"
+  },
+  "_cachedAt": 1779920092514
+}

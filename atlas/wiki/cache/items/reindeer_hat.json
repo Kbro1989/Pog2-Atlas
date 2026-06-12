@@ -1,0 +1,53 @@
+{
+  "title": "reindeer hat",
+  "fetchedAt": 1779929517974,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Reindeer hat",
+    "examine": "A reindeer hat and a matching flashing nose.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "18 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Reindeer hat",
+    "image": "File:Reindeer hat.png",
+    "release": "18 December 2006",
+    "update": "Christmas Update!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "actions_equipped": "Emote",
+    "value": "1",
+    "destroy": "You got this hat from Shanty Claws; you can get another from Diango.",
+    "kept": "always",
+    "examine": "A reindeer hat and a matching flashing nose.",
+    "weight": "2",
+    "restriction": "limited",
+    "id": "10507"
+  },
+  "_cachedAt": 1779929517974
+}

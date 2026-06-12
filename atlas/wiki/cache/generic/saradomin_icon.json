@@ -1,0 +1,12 @@
+{
+  "title": "saradomin icon",
+  "fetchedAt": 1779925807428,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Saradomin icon</b> is used in a chapel. It aligns your chapel toward Saradomin. Building one costs 4 teak planks and 2 gold leaves. Once built you gain 960 Construction experience.\n</p><p>Construction of this icon in a chapel will allow the altar in that chapel to bless extra fine sand into blessed sand for use in crafting a blessed flask.\n</p><p>There is a sapphire in the middle of the icon, showing the blue based colour theme of Saradomin. No sapphires are required to build the icon though.\n</p>",
+  "_cachedAt": 1779925809052
+}

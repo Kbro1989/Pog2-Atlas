@@ -1,0 +1,53 @@
+{
+  "title": "dagon'hai robe top",
+  "fetchedAt": 1779933683904,
+  "bonuses": {
+    "tier": 40,
+    "slot": "body",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 123,
+    "lifeBonus": 0,
+    "prayerBonus": 2,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dagon'hai robe top",
+    "examine": "A robe worn by members of the Dagon'hai.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dagon'hai robe top",
+    "image": "File:Dagon'hai robe top.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "120000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A robe worn by members of the Dagon'hai.",
+    "weight": "0.907",
+    "id": "14497"
+  },
+  "_cachedAt": 1779933683904
+}

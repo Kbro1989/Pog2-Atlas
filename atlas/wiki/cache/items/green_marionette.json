@@ -1,0 +1,41 @@
+{
+  "title": "green marionette",
+  "fetchedAt": 1779924661576,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green marionette",
+    "examine": "I've got no strings ... oh hang on!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "19 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green marionette",
+    "image": "File:Green marionette.png",
+    "release": "19 December 2005",
+    "update": "Christmas update for all players",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Jump, Walk, Bow, Dance, Destroy",
+    "value": "1",
+    "destroy": "You can obtain another marionette in Diango's workshop by the trap door.",
+    "kept": "alwaysinclwild",
+    "examine": "I've got no strings ... oh hang on!",
+    "weight": "0.907",
+    "restriction": "limited",
+    "id": "6866"
+  },
+  "_cachedAt": 1779924661576
+}

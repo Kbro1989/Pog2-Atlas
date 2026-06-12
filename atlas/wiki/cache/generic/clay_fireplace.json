@@ -1,0 +1,12 @@
+{
+  "title": "clay fireplace",
+  "fetchedAt": 1779926549437,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>clay fireplace</b> can be built in the fireplace space of the parlour, bedroom, and dining room in a player-owned house. Logs can be used on it to light it, granting 80 Firemaking experience. It only stays lit for about 70–90 seconds, shorter than a normal log bonfire (~120 seconds), leaving no ashes. It goes out immediately if the owner leave the house.\n</p>",
+  "_cachedAt": 1779926550908
+}

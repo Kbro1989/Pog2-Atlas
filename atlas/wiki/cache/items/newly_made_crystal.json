@@ -1,0 +1,40 @@
+{
+  "title": "newly made crystal",
+  "fetchedAt": 1779924376628,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Newly made crystal",
+    "examine": "A newly formed crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Newly made crystal",
+    "image": "File:Newly made crystal.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A newly formed crystal.",
+    "weight": "0.015",
+    "id": "6651"
+  },
+  "_cachedAt": 1779924376628
+}

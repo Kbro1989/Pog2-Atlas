@@ -1,0 +1,39 @@
+{
+  "title": "doogle leaves",
+  "fetchedAt": 1779920079335,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Doogle leaves",
+    "examine": "A tasty herb good for seasoning.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Gertrude's Cat, Big Chompy Bird Hunting",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Doogle leaves",
+    "image": "File:Doogle leaves.png",
+    "release": "28 July 2003",
+    "update": "New Members Quest Online",
+    "members": "No",
+    "quest": "Gertrude's Cat, Big Chompy Bird Hunting",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A tasty herb good for seasoning.",
+    "weight": "0.007",
+    "id": "1573"
+  },
+  "_cachedAt": 1779920079335
+}

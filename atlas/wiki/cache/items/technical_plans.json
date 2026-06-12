@@ -1,0 +1,41 @@
+{
+  "title": "technical plans",
+  "fetchedAt": 1779920306891,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Technical plans",
+    "examine": "Plans of a technical nature.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Technical plans",
+    "image": "File:Technical plans.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Plans of a technical nature.",
+    "weight": "0.015",
+    "id": "1850"
+  },
+  "_cachedAt": 1779920306891
+}

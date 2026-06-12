@@ -1,0 +1,41 @@
+{
+  "title": "pearl bolt tips",
+  "fetchedAt": 1779917375505,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pearl bolt tips",
+    "examine": "Pearl bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pearl bolt tips",
+    "image": "File:Pearl bolt tips 1.png File:Pearl bolt tips 2.png File:Pearl bolt tips 3.png File:Pearl bolt tips 4.png File:Pearl bolt tips 5.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "actions": "Tip",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Pearl bolt tips.",
+    "weight": "0",
+    "id": "46"
+  },
+  "_cachedAt": 1779917375505
+}

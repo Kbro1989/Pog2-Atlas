@@ -1,0 +1,53 @@
+{
+  "title": "bedsheet",
+  "fetchedAt": 1779922328742,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Bedsheet",
+    "examine": "It's a bedsheet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Ghosts Ahoy",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bedsheet",
+    "image": "File:Bedsheet.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "Ghosts Ahoy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a bedsheet.",
+    "exchange": "",
+    "weight": "1",
+    "id": "4284"
+  },
+  "_cachedAt": 1779922328742
+}

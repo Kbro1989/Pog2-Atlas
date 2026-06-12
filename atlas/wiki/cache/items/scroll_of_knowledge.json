@@ -1,0 +1,42 @@
+{
+  "title": "scroll of knowledge",
+  "fetchedAt": 1779934610652,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scroll of knowledge",
+    "examine": "Contains a fair amount of useful knowledge about combat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scroll of knowledge",
+    "image": "File:Scroll of knowledge.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "alchable": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "If I lose it, I can get another one from Larxus in the basement of the Champions' Guild.",
+    "kept": "never",
+    "examine": "Contains a fair amount of useful knowledge about combat.",
+    "weight": "0.02",
+    "id": "15360"
+  },
+  "_cachedAt": 1779934610652
+}

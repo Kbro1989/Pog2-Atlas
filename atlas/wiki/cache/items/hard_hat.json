@@ -1,0 +1,52 @@
+{
+  "title": "hard hat",
+  "fetchedAt": 1779929777066,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Hard hat",
+    "examine": "Can't get any safer than this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hard hat",
+    "image": "File:Hard hat.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "You'll have to find another within the Tower of Life!",
+    "kept": "reclaimable",
+    "examine": "Can't get any safer than this.",
+    "weight": "2",
+    "id": "10862"
+  },
+  "_cachedAt": 1779929777066
+}

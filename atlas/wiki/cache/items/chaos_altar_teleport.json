@@ -1,0 +1,41 @@
+{
+  "title": "chaos altar teleport",
+  "fetchedAt": 1779932592500,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chaos altar teleport",
+    "examine": "A tablet containing a magic spell.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chaos altar teleport",
+    "image": "File:Chaos altar teleport.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "options": "Break",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tablet containing a magic spell.",
+    "weight": "0",
+    "id": "13606"
+  },
+  "_cachedAt": 1779932592500
+}

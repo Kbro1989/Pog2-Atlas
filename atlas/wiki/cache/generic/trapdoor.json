@@ -1,0 +1,12 @@
+{
+  "title": "trapdoor",
+  "fetchedAt": 1779926682332,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Trapdoors</b> are scenery objects which are located in various places. Most of them cannot be opened from their side, a message \"You try to open the trapdoor but it won't budge! It looks like the trapdoor can only be opened from the other side.\" will be prompt if doing so.\n</p>",
+  "_cachedAt": 1779926683792
+}

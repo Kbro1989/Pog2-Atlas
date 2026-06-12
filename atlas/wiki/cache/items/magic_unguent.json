@@ -1,0 +1,40 @@
+{
+  "title": "magic unguent",
+  "fetchedAt": 1779933075510,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic unguent",
+    "examine": "Purple and pungent.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Purple Cat (miniquest)",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic unguent",
+    "image": "File:Magic unguent.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Purple Cat (miniquest)",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty, Destroy",
+    "value": "2",
+    "destroy": "You can get another flask of magic unguent from the chest in Betty's basement.",
+    "kept": "always",
+    "examine": "Purple and pungent.",
+    "weight": "0.005",
+    "id": "14061"
+  },
+  "_cachedAt": 1779933075510
+}

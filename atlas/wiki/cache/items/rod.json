@@ -1,0 +1,42 @@
+{
+  "title": "rod",
+  "fetchedAt": 1779934362099,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rod",
+    "examine": "A metal rod with a handle on one end and a square tip on the other.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "release": "9 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rod",
+    "image": "File:Rod.png",
+    "release": "9 September 2009",
+    "update": "Forgiveness of a Chaos Dwarf",
+    "members": "Yes",
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get it back from the package.",
+    "kept": "always",
+    "examine": "A metal rod with a handle on one end and a square tip on the other.",
+    "weight": "1",
+    "id": "15249"
+  },
+  "_cachedAt": 1779934362099
+}

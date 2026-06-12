@@ -1,0 +1,41 @@
+{
+  "title": "dry sticks",
+  "fetchedAt": 1779919985776,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dry sticks",
+    "examine": "Some dry wooden sticks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Sea Slug",
+    "release": "9 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dry sticks",
+    "image": "File:Dry sticks.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "Sea Slug",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Rub-together",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Some dry wooden sticks.",
+    "weight": "0.056",
+    "id": "1468"
+  },
+  "_cachedAt": 1779919985776
+}

@@ -1,0 +1,40 @@
+{
+  "title": "elemental bar",
+  "fetchedAt": 1779921148549,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elemental bar",
+    "examine": "It's a bar of refined elemental ore.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 8,
+    "quest": "Elemental Workshop I, II, III, IV",
+    "release": "2 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elemental bar",
+    "image": "File:Elemental bar.png",
+    "release": "2 June 2004",
+    "update": "Elemental Workshop Quest",
+    "members": "Yes",
+    "quest": "Elemental Workshop I, II, III, IV",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a bar of refined elemental ore.",
+    "weight": "1.814",
+    "id": "2893"
+  },
+  "_cachedAt": 1779921148549
+}

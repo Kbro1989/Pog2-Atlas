@@ -1,0 +1,42 @@
+{
+  "title": "defective spades",
+  "fetchedAt": 1779933936160,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Defective spades",
+    "examine": "AMCE superior digging tools - remove foot from excavation area.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Defective spades",
+    "image": "File:Defective spades.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "actions_ground": "Study, Take, Examine",
+    "value": "1",
+    "destroy": "I can obtain another of these from the pyramid near Uzer - although I'm not sure why I might want to.",
+    "kept": "always",
+    "examine": "AMCE superior digging tools - remove foot from excavation area.",
+    "weight": "0.453",
+    "id": "14799"
+  },
+  "_cachedAt": 1779933936160
+}

@@ -1,0 +1,12 @@
+{
+  "title": "oak workbench",
+  "fetchedAt": 1779926698871,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak workbench</b> is a piece of furniture that can be built in the Workshop of a player-owned house with the Construction skill. The player can, with the right materials, make flatpack furniture requiring up to 40 Construction to make. Building an oak workbench requires at least 32 Construction and 5 oak planks (<span>7,065</span>), and yields 300 experience.\n</p><p>At 46 Construction, the oak workbench can be replaced by an improved version, the steel framed bench.\n</p>",
+  "_cachedAt": 1779926700374
+}

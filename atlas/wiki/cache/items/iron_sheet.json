@@ -1,0 +1,40 @@
+{
+  "title": "iron sheet",
+  "fetchedAt": 1779925584894,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iron sheet",
+    "examine": "A sturdy sheet of iron.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Swan Song",
+    "release": "2 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron sheet",
+    "image": "File:Iron sheet.png",
+    "release": "2 May 2006",
+    "update": "Return of the Wise Old Man!",
+    "members": "Yes",
+    "quest": "Swan Song",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sturdy sheet of iron.",
+    "weight": "1.814",
+    "id": "7941"
+  },
+  "_cachedAt": 1779925584894
+}

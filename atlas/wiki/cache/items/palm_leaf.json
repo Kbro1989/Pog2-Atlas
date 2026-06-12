@@ -1,0 +1,39 @@
+{
+  "title": "palm leaf",
+  "fetchedAt": 1779920643254,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Palm leaf",
+    "examine": "A thick green palm leaf used by natives to cook meat in.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "No",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Palm leaf",
+    "image": "File:Palm leaf.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A thick green palm leaf used by natives to cook meat in.",
+    "weight": "0.1",
+    "id": "2339"
+  },
+  "_cachedAt": 1779920643254
+}

@@ -1,0 +1,41 @@
+{
+  "title": "feathered journal",
+  "fetchedAt": 1779929215507,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Feathered journal",
+    "examine": "There's a feather glued to the front. \"Property of Arthur Artimus\".",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Feathered journal",
+    "image": "File:Feathered journal.png",
+    "aka": "Journal of Arthur Artimus",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "examine": "There's a feather glued to the front. \"Property of Arthur Artimus\".",
+    "weight": "0.01",
+    "id": "10179"
+  },
+  "_cachedAt": 1779929215507
+}

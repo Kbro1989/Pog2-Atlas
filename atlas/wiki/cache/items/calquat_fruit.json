@@ -1,0 +1,42 @@
+{
+  "title": "calquat fruit",
+  "fetchedAt": 1779923792380,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Calquat fruit",
+    "examine": "This is the largest fruit I've ever seen.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Calquat fruit",
+    "image": "File:Calquat fruit.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Scoop out",
+    "value": "54",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "This is the largest fruit I've ever seen.",
+    "weight": "0.028",
+    "id": "5980"
+  },
+  "_cachedAt": 1779923792380
+}

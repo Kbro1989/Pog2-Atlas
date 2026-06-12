@@ -1,0 +1,40 @@
+{
+  "title": "seasoned chompy",
+  "fetchedAt": 1779921139677,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seasoned chompy",
+    "examine": "It has been deliciously seasoned to taste wonderful for ogres.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Big Chompy Bird Hunting",
+    "release": "18 May 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seasoned chompy",
+    "image": "File:Seasoned chompy.png",
+    "release": "18 May 2004",
+    "update": "Big Chompy Bird Hunting",
+    "members": "Yes",
+    "quest": "Big Chompy Bird Hunting",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "You can obtain another by cooking a raw chompy with the required seasoning.",
+    "kept": "never",
+    "examine": "It has been deliciously seasoned to taste wonderful for ogres.",
+    "weight": "10",
+    "id": "2882"
+  },
+  "_cachedAt": 1779921139677
+}

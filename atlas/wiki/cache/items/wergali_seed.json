@@ -1,0 +1,43 @@
+{
+  "title": "wergali seed",
+  "fetchedAt": 1779934038877,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wergali seed",
+    "examine": "A wergali seed - plant in a herb patch. Used in Farming (46).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wergali seed",
+    "image": "File:Wergali seed 1.png File:Wergali seed 2.png File:Wergali seed 3.png File:Wergali seed 4.png File:Wergali seed 5.png",
+    "release": "9 June 2009",
+    "update": "Run energy upgrade",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "store": "3800 points (Vinesweeper)",
+    "currency": "Points",
+    "seller": "Mrs. Winkin",
+    "exchange": "gemw",
+    "examine": "A wergali seed - plant in a herb patch. Used in Farming (46).",
+    "weight": "0",
+    "id": "14870"
+  },
+  "_cachedAt": 1779934038877
+}

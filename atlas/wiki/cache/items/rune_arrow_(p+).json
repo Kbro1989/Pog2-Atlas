@@ -1,0 +1,52 @@
+{
+  "title": "rune arrow (p+)",
+  "fetchedAt": 1779923379913,
+  "bonuses": {
+    "tier": 50,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 480,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Rune arrow",
+    "examine": "Arrows with rune heads.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune arrow",
+    "image": "File:Rune arrow 1.png File:Rune arrow 2.png File:Rune arrow 3.png File:Rune arrow 4.png File:Rune arrow 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "510",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Arrows with rune heads.",
+    "weight": "0",
+    "id": "892"
+  },
+  "_cachedAt": 1779923379913
+}

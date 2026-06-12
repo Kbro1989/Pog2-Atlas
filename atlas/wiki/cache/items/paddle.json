@@ -1,0 +1,41 @@
+{
+  "title": "paddle",
+  "fetchedAt": 1779925089157,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Paddle",
+    "examine": "With it, you row.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "7 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Paddle",
+    "image": "File:Paddle.png",
+    "release": "7 March 2006",
+    "update": "Canoeing, Zygomites and a Mole!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "options": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "With it, you row.",
+    "weight": "0.02",
+    "id": "7414"
+  },
+  "_cachedAt": 1779925089157
+}

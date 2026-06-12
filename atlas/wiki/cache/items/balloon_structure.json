@@ -1,0 +1,41 @@
+{
+  "title": "balloon structure",
+  "fetchedAt": 1779928329614,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Balloon structure",
+    "examine": "An incomplete origami balloon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enlightened Journey",
+    "release": "6 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Balloon structure",
+    "image": "File:Balloon structure.png",
+    "release": "6 November 2006",
+    "update": "Enlightened Journey",
+    "members": "Yes",
+    "quest": "Enlightened Journey",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An incomplete origami balloon.",
+    "weight": "0.001",
+    "id": "9933",
+    "estvalue": "<nowiki>{{GETotal|Papyrus|Ball of wool}}</nowiki>"
+  },
+  "_cachedAt": 1779928329614
+}

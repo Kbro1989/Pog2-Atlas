@@ -1,0 +1,40 @@
+{
+  "title": "odd stuffed snake",
+  "fetchedAt": 1779925258138,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Odd stuffed snake",
+    "examine": "Is this really what you wanted to do?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Odd stuffed snake",
+    "image": "File:Odd stuffed snake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "disassembly": "Yes",
+    "kept": "always",
+    "examine": "Is this really what you wanted to do?",
+    "weight": "3",
+    "id": "7578"
+  },
+  "_cachedAt": 1779925258138
+}

@@ -1,0 +1,41 @@
+{
+  "title": "engineer's letter",
+  "fetchedAt": 1779931914908,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Engineer's letter",
+    "examine": "General Hining wants me to deliver this to the Catapult Engineer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Catapult Construction",
+    "release": "13 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Engineer's letter",
+    "image": "File:Engineer's letter.png",
+    "release": "13 February 2008",
+    "update": "Catapult Construction",
+    "members": "Yes",
+    "quest": "Catapult Construction",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "If you need to, you can get another from General Hining in the Tyras Camp.",
+    "kept": "always",
+    "examine": "General Hining wants me to deliver this to the Catapult Engineer.",
+    "weight": "0.1",
+    "id": "12594"
+  },
+  "_cachedAt": 1779931914908
+}

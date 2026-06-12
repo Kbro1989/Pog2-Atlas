@@ -1,0 +1,42 @@
+{
+  "title": "orb of counting",
+  "fetchedAt": 1779934151716,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orb of counting",
+    "examine": "A mystical orb with a penchant for counting hats.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orb of counting",
+    "image": "File:Orb of counting.png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Nearby-count, World-count",
+    "value": "36",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A mystical orb with a penchant for counting hats.",
+    "weight": "0.2",
+    "id": "15073"
+  },
+  "_cachedAt": 1779934151716
+}

@@ -1,0 +1,41 @@
+{
+  "title": "yommi tree seeds",
+  "fetchedAt": 1779919307092,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yommi tree seeds",
+    "examine": "These need to be germinated before they can be used.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yommi tree seeds",
+    "image": "File:Yommi tree seeds.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Look",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "These need to be germinated before they can be used.",
+    "weight": "0",
+    "id": "735"
+  },
+  "_cachedAt": 1779919307092
+}

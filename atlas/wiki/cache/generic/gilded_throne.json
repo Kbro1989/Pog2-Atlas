@@ -1,0 +1,12 @@
+{
+  "title": "gilded throne",
+  "fetchedAt": 1779926661133,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>gilded throne</b> can be built in the throne hotspot of the throne room in a player-owned house. A throne can be sat upon by any player who has access to the house in which it was built. \n</p>",
+  "_cachedAt": 1779926662639
+}

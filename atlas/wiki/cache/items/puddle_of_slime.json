@@ -1,0 +1,39 @@
+{
+  "title": "puddle of slime",
+  "fetchedAt": 1779922282378,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Puddle of slime",
+    "examine": "It's a puddle of slime.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Puddle of slime",
+    "image": "File:Puddle of slime.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a puddle of slime.",
+    "weight": "0.453",
+    "id": "4238"
+  },
+  "_cachedAt": 1779922282378
+}

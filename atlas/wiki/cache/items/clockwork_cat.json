@@ -1,0 +1,42 @@
+{
+  "title": "clockwork cat",
+  "fetchedAt": 1779925419477,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clockwork cat",
+    "examine": "Nice bit of crafting!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clockwork cat",
+    "image": "File:Clockwork cat.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Release, Destroy",
+    "value": "10",
+    "destroy": "Release",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Nice bit of crafting!",
+    "weight": "1",
+    "id": "7771"
+  },
+  "_cachedAt": 1779925419477
+}

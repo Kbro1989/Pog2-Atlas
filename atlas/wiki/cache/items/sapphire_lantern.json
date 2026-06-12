@@ -1,0 +1,42 @@
+{
+  "title": "sapphire lantern",
+  "fetchedAt": 1779922726719,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sapphire lantern",
+    "examine": "A lantern casting a bright blue beam.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 600,
+    "quest": "Tears of Guthix",
+    "release": "4 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sapphire lantern",
+    "image": "File:Sapphire lantern (lit).png",
+    "release": "4 May 2005",
+    "update": "Earthquake Rocks Lumbridge",
+    "members": "Yes",
+    "quest": "Tears of Guthix",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Extinguish",
+    "disassembly": "No",
+    "value": "600",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A lantern casting a bright blue beam.",
+    "weight": "1.36",
+    "id": "4702"
+  },
+  "_cachedAt": 1779922726719
+}

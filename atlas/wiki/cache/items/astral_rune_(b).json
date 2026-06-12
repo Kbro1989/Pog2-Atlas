@@ -1,0 +1,42 @@
+{
+  "title": "astral rune (b)",
+  "fetchedAt": 1779936008862,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Astral rune",
+    "examine": "Used for Lunar spells.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Astral rune",
+    "image": "File:Astral rune.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "220",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for Lunar spells.",
+    "weight": "0",
+    "id": "9075"
+  },
+  "_cachedAt": 1779936008862
+}

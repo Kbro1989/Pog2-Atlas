@@ -1,0 +1,41 @@
+{
+  "title": "bert's rota",
+  "fetchedAt": 1779924701371,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bert's rota",
+    "examine": "A copy of a work rota.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bert's rota",
+    "image": "File:Bert's rota.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Speak to Bert to replace his Rota.",
+    "kept": "always",
+    "examine": "A copy of a work rota.",
+    "weight": "0.02",
+    "id": "6947"
+  },
+  "_cachedAt": 1779924701371
+}

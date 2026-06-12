@@ -1,0 +1,40 @@
+{
+  "title": "prison key",
+  "fetchedAt": 1779921387857,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Prison key",
+    "examine": "The key to the troll prison. (Troll Stronghold)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.055,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Troll Stronghold",
+    "release": "24 August 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Prison key",
+    "image": "File:Prison key.png",
+    "release": "24 August 2004",
+    "update": "Troll Stronghold Quest",
+    "members": "Yes",
+    "quest": "Troll Stronghold",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The key to the troll prison. (Troll Stronghold)",
+    "weight": "0.055",
+    "id": "3135"
+  },
+  "_cachedAt": 1779921387857
+}

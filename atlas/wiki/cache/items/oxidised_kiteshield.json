@@ -1,0 +1,41 @@
+{
+  "title": "oxidised kiteshield",
+  "fetchedAt": 1779930941005,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oxidised kiteshield",
+    "examine": "It has been oxidised.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oxidised kiteshield",
+    "image": "File:Oxidised kiteshield.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can make another one by using camel dung on a bronze kiteshield.",
+    "kept": "always",
+    "examine": "It has been oxidised.",
+    "weight": "5.443",
+    "id": "12003"
+  },
+  "_cachedAt": 1779930941005
+}

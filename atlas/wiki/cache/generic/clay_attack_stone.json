@@ -1,0 +1,12 @@
+{
+  "title": "clay attack stone",
+  "fetchedAt": 1779926120157,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>clay attack stone</b> can be made using the Construction skill at level 39. The stone has 400 life points, and it does not attack you. A player only obtains one experience for every clay stone shattered. Sometimes a piece of clay will fly off and hit the player in the face, dealing 30 or 40 life points of damage. Once defeated, players may right-click and select \"activate\" and it will regenerate allowing them to fight it again. Players may only make one clay attack stone in their player-owned house. When activated, it appears as a yellow dot on the minimap. When a player tries to cast stun or any other stat-lowering spell on it, the chat displays \"You can't attack this npc.\"\n</p><p>The life points seem to alternate. In one round, each person gets their own batch of life points to knock down. The person who does 400 points of damage faster than the others, wins. In the second round, the life points are communal, and the person who takes off the last few life points wins.\n</p>",
+  "_cachedAt": 1779926121686
+}

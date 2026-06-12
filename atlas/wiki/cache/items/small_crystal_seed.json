@@ -1,0 +1,42 @@
+{
+  "title": "small crystal seed",
+  "fetchedAt": 1779927947357,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Small crystal seed",
+    "examine": "This small crystal seed looks grey and dead.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10000,
+    "quest": "The Eyes of Glouphrie, The Path of Glouphrie",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Small crystal seed",
+    "image": "File:Small crystal seed.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "The Eyes of Glouphrie, The Path of Glouphrie",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "10000",
+    "alchable": "No",
+    "destroy": "Maybe Brimstail will have another...",
+    "kept": "never",
+    "examine": "This small crystal seed looks grey and dead.",
+    "weight": "0.01",
+    "id": "9626"
+  },
+  "_cachedAt": 1779927947357
+}

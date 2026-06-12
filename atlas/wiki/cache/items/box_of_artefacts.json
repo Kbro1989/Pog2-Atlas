@@ -1,0 +1,41 @@
+{
+  "title": "box of artefacts",
+  "fetchedAt": 1779933835822,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Box of artefacts",
+    "examine": "Miscellaneous artefacts from Dorgesh-Kaan. You should give it to the scribe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Box of artefacts",
+    "image": "File:Box of artefacts.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get it back from Tegdak in Dorgesh-Kaan.",
+    "kept": "always",
+    "examine": "Miscellaneous artefacts from Dorgesh-Kaan. You should give it to the scribe.",
+    "weight": "0.001",
+    "id": "14691",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779933835822
+}

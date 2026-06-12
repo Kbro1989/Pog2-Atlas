@@ -1,0 +1,40 @@
+{
+  "title": "old diary",
+  "fetchedAt": 1779934291043,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Old diary",
+    "examine": "A tattered old diary - property of the Odd Old man.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.07,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Old diary",
+    "image": "File:Old diary.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Read, Destroy",
+    "value": "1",
+    "destroy": "You will have to find another one in the crate in the Odd Old Man's shack.",
+    "kept": "always",
+    "examine": "A tattered old diary - property of the Odd Old man.",
+    "weight": "0.070",
+    "id": "15216"
+  },
+  "_cachedAt": 1779934291043
+}

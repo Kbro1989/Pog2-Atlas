@@ -1,0 +1,43 @@
+{
+  "title": "yew roots",
+  "fetchedAt": 1779923837739,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yew roots",
+    "examine": "The roots of the Yew tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3784,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923837738
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yew roots",
+    "image": "File:Yew roots.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The roots of the Yew tree.",
+    "weight": "0.001",
+    "id": "6049"
+  },
+  "_cachedAt": 1779923837739
+}

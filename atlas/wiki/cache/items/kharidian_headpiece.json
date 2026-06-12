@@ -1,0 +1,39 @@
+{
+  "title": "kharidian headpiece",
+  "fetchedAt": 1779922585812,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kharidian headpiece",
+    "examine": "Wear it on your head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.07,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kharidian headpiece",
+    "image": "File:Kharidian headpiece.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Wear it on your head.",
+    "weight": "0.07",
+    "id": "4591"
+  },
+  "_cachedAt": 1779922585812
+}

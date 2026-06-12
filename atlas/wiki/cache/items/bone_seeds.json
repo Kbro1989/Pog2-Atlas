@@ -1,0 +1,41 @@
+{
+  "title": "bone seeds",
+  "fetchedAt": 1779925594080,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bone seeds",
+    "examine": "A highly portable army of skeletal magi.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Swan Song",
+    "release": "2 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bone seeds",
+    "image": "File:Bone seeds.png",
+    "release": "2 May 2006",
+    "update": "Return of the Wise Old Man!",
+    "members": "Yes",
+    "quest": "Swan Song",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Open",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A highly portable army of skeletal magi.",
+    "weight": "0.001",
+    "id": "7950"
+  },
+  "_cachedAt": 1779925594080
+}

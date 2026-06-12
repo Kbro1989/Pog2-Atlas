@@ -1,0 +1,12 @@
+{
+  "title": "windchimes",
+  "fetchedAt": 1779925875459,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Windchimes</b> are a musical instrument made with the Construction skill in the chapel of a player-owned house. They can be played by the player.\n</p>",
+  "_cachedAt": 1779925876971
+}

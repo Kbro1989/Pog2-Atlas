@@ -1,0 +1,40 @@
+{
+  "title": "warm key",
+  "fetchedAt": 1779922649103,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Warm key",
+    "examine": "This key is unusually warm to the touch. (Desert Treasure)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "Desert Treasure",
+    "release": "18 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Warm key",
+    "image": "File:Warm key.png",
+    "release": "18 April 2005",
+    "update": "Desert Treasure",
+    "members": "Yes",
+    "quest": "Desert Treasure",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This key is unusually warm to the touch. (Desert Treasure)",
+    "weight": "0.01",
+    "id": "4656"
+  },
+  "_cachedAt": 1779922649103
+}

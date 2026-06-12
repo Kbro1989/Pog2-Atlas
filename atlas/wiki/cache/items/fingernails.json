@@ -1,0 +1,41 @@
+{
+  "title": "fingernails",
+  "fetchedAt": 1779920678451,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fingernails",
+    "examine": "Eeeeyeeew!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fingernails",
+    "image": "File:Fingernails.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "This item will likely break if you put it down here, and you will have to go looking for another.",
+    "kept": "always",
+    "examine": "Eeeeyeeew!",
+    "weight": "0.002",
+    "id": "2384"
+  },
+  "_cachedAt": 1779920678451
+}

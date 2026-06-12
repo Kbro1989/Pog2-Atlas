@@ -1,0 +1,208 @@
+{
+  "title": "swamp wallbeast",
+  "fetchedAt": 1779922534334,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Wall beast",
+    "combatLevel": 45,
+    "lifePoints": 5450,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerLevel": 35,
+    "slayerCategory": "Wall beasts",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 34,
+    "armour": 519,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Light mystic hat",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy marrentill",
+          "quantity": "1",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy tarromin",
+          "quantity": "1",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy guam",
+          "quantity": "1",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy harralander",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy ranarr",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated steel salvage",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium bladed steel salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated steel salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated mithril salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "400-600",
+          "rarity": "15/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron stone spirit",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Silver stone spirit",
+          "quantity": "5",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp tar",
+          "quantity": "3",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut sapphire",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Unknown",
+          "isMembers": false,
+          "notes": "{{DropNote|Seemingly only received if killed while retreating into wall I.E Damage over time still in effect.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Wall beast",
+    "image": "180px",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "A big, scary hand!",
+    "level": "45",
+    "lifepoints": "5450",
+    "experience": "",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "35",
+    "slayxp": "20.6",
+    "slayercat": "Wall beasts",
+    "assigned_by": "mazchna, Vannaka",
+    "max_melee": "600",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "30",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "354",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "519",
+    "defence": "34",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "7823"
+  },
+  "_cachedAt": 1779922534334
+}

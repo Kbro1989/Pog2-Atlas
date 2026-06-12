@@ -1,0 +1,40 @@
+{
+  "title": "orange tree seed",
+  "fetchedAt": 1779922976055,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orange tree seed",
+    "examine": "Plant in a plantpot of soil to grow a sapling.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orange tree seed",
+    "image": "File:Orange tree seed 1.png File:Orange tree seed 2.png File:Orange tree seed 3.png File:Orange tree seed 4.png File:Orange tree seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "31",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Plant in a plantpot of soil to grow a sapling.",
+    "weight": "0",
+    "id": "5285"
+  },
+  "_cachedAt": 1779922976055
+}

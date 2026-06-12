@@ -1,0 +1,12 @@
+{
+  "title": "curtains",
+  "fetchedAt": 1779926543424,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Curtains</b> can be built in the curtain space of the parlour, bedroom, and dining room in a player-owned house. On hotspots where curtains would not surround a window facing an outdoors location, an oak decoration is built instead.\n</p>",
+  "_cachedAt": 1779926544868
+}

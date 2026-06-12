@@ -1,0 +1,41 @@
+{
+  "title": "roddeck's diary",
+  "fetchedAt": 1779935051346,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Roddeck's diary",
+    "examine": "The diary of an elderly gentleman with eccentric habits.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Unstable Foundations",
+    "release": "23 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Roddeck's diary",
+    "image": "File:Roddeck's diary.png",
+    "release": "23 March 2010",
+    "update": "Fish Flingers",
+    "members": "No",
+    "quest": "Unstable Foundations",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The diary of an elderly gentleman with eccentric habits.",
+    "weight": "0.2",
+    "id": "15672"
+  },
+  "_cachedAt": 1779935051346
+}

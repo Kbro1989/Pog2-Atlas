@@ -1,0 +1,42 @@
+{
+  "title": "ruby chalice",
+  "fetchedAt": 1779934050712,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ruby chalice",
+    "examine": "A small, obsidian chalice with a finely cut ruby in it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.11,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruby chalice",
+    "image": "File:Ruby chalice.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "250000",
+    "destroy": "Drop",
+    "actions": "Use, Drop, Examine",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A small, obsidian chalice with a finely cut ruby in it.",
+    "weight": "0.11",
+    "id": "14882"
+  },
+  "_cachedAt": 1779934050712
+}

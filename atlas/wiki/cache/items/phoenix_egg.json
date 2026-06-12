@@ -1,0 +1,42 @@
+{
+  "title": "phoenix egg",
+  "fetchedAt": 1779933778996,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Phoenix egg",
+    "examine": "I found this egg in the phoenix's lair, and clapped at it!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 11.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 January 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Phoenix egg",
+    "image": "File:Phoenix egg.png",
+    "release": "6 January 2009",
+    "update": "In Pyre Need",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Attempt-to-hatch, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "You can reclaim this item from the place you found it.",
+    "kept": "reclaimable",
+    "examine": "I found this egg in the phoenix's lair, and clapped at it!",
+    "weight": "11.5",
+    "id": "14629"
+  },
+  "_cachedAt": 1779933778996
+}

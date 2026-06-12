@@ -1,0 +1,43 @@
+{
+  "title": "dreamy lamp",
+  "fetchedAt": 1779930113992,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dreamy lamp",
+    "examine": "A lunar-styled lamp. I wonder what's inside?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dream Mentor",
+    "release": "15 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dreamy lamp",
+    "image": "File:Dreamy lamp.png",
+    "release": "15 May 2007",
+    "update": "Dream Mentor",
+    "members": "Yes",
+    "quest": "Dream Mentor",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Rub, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from the Oneiromancer on Lunar Isle.",
+    "kept": "always",
+    "examine": "A lunar-styled lamp. I wonder what's inside?",
+    "weight": "0.02",
+    "id": "11157"
+  },
+  "_cachedAt": 1779930113992
+}

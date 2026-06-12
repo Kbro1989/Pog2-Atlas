@@ -1,0 +1,12 @@
+{
+  "title": "combination runes",
+  "fetchedAt": 1779934804257,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Combination runes</b> are any rune allowing for the binding of two types of elemental magic into a single piece of essence.. In other words, they simultaneously count as one of each type of the runes required to make them when casting Magic spells; a dust rune, for example, counts as both an earth rune and an air rune. House Teleport, a spell that normally requires one earth rune and one air rune, would instead need only one dust rune.\n</p><p>To make combination runes, players will need elemental runes and a talisman of one elemental type the players wish to bind the runes with, some pure essences, and access to the elemental rune temples.\n</p><p>They are not recommended to be used to cast spells, but rather used in the Rune Goldberg Machine to make vis wax, due to their high price. Mud runes can be ground into ground mud runes, which are used to make extreme magic potions.\n</p>",
+  "_cachedAt": 1779934805740
+}

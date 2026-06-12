@@ -1,0 +1,52 @@
+{
+  "title": "runner hat",
+  "fetchedAt": 1779929573504,
+  "bonuses": {
+    "tier": 50,
+    "slot": "head",
+    "class": "ranged",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 170,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Runner hat",
+    "examine": "A Penance runner hat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 19200,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Runner hat",
+    "image": "File:Runner hat.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "19200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A Penance runner hat.",
+    "weight": "1",
+    "id": "10549",
+    "ikod": "1100000"
+  },
+  "_cachedAt": 1779929573504
+}

@@ -1,0 +1,40 @@
+{
+  "title": "plague sample",
+  "fetchedAt": 1779919028681,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Plague sample",
+    "examine": "Probably best I don't keep this too long.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plague sample",
+    "image": "File:Plague sample.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Biohazard",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Probably best I don't keep this too long.",
+    "weight": "0.05",
+    "id": "418"
+  },
+  "_cachedAt": 1779919028681
+}

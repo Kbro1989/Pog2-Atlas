@@ -1,0 +1,40 @@
+{
+  "title": "money crest voucher",
+  "fetchedAt": 1779933732870,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Money crest voucher",
+    "examine": "I can take this to the Herald to get my money crest back for free.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500000,
+    "quest": "No",
+    "release": "9 December 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Money crest voucher",
+    "image": "File:Money crest voucher.png",
+    "release": "9 December 2008",
+    "update": "Falador Achievement Diary",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "500000",
+    "destroy": "You will not be able to replace this voucher - it is a one-time offer only!",
+    "kept": "always",
+    "examine": "I can take this to the Herald to get my money crest back for free.",
+    "weight": "0.056",
+    "id": "14584"
+  },
+  "_cachedAt": 1779933732870
+}

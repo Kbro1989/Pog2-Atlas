@@ -1,0 +1,51 @@
+{
+  "title": "saradomin cape",
+  "fetchedAt": 1779920715677,
+  "bonuses": {
+    "tier": 55,
+    "slot": "cape",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 25,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Saradomin cape",
+    "examine": "A cape from the almighty god Saradomin.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "22 September 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin cape",
+    "image": "File:Saradomin cape.png",
+    "release": "22 September 2003",
+    "update": "Mage Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "100",
+    "destroy": "You will need to pray to the Mage arena statue to get another.",
+    "kept": "always",
+    "examine": "A cape from the almighty god Saradomin.",
+    "weight": "0.453",
+    "id": "2412"
+  },
+  "_cachedAt": 1779920715677
+}

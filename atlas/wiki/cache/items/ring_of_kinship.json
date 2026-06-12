@@ -1,0 +1,53 @@
+{
+  "title": "ring of kinship",
+  "fetchedAt": 1779935055871,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ring of kinship",
+    "examine": "This ties you to your allies and enables party configuration in Daemonheim.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 April 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of kinship",
+    "image": "File:Ring of kinship.png",
+    "release": "12 April 2010",
+    "update": "Dungeoneering Skill!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Open party interface, Wear, Teleport to Daemonheim, Passive effects, Destroy",
+    "options_equipped": "Open party interface, Teleport to Daemonheim, Passive effects",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "You can get a new one from the Dungeoneering tutor outside the castle at Daemonheim.",
+    "kept": "alwaysinclwild",
+    "examine": "This ties you to your allies and enables party configuration in Daemonheim.",
+    "weight": "0.004",
+    "id": "15707"
+  },
+  "_cachedAt": 1779935055871
+}

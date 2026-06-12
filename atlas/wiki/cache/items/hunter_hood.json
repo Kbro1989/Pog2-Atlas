@@ -1,0 +1,51 @@
+{
+  "title": "hunter hood",
+  "fetchedAt": 1779928359778,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Hunter hood",
+    "examine": "Hunter skillcape hood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5000,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hunter hood",
+    "image": "File:Hunter hood.png",
+    "release": "21 November 2006",
+    "update": "HUNTER_SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear",
+    "value": "5000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Hunter skillcape hood.",
+    "weight": "0.453",
+    "id": "9950"
+  },
+  "_cachedAt": 1779928359778
+}

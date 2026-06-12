@@ -1,0 +1,53 @@
+{
+  "title": "intricate decorative sword",
+  "fetchedAt": 1779922517755,
+  "bonuses": {
+    "tier": 30,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 367,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Intricate decorative sword",
+    "examine": "A sword with incredibly intricate decoration.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.587,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50000,
+    "quest": "No",
+    "release": "27 May 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Intricate decorative sword",
+    "image": "File:Intricate decorative sword.png",
+    "release": "27 May 2010",
+    "update": "Castle Wars Improvements",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wield",
+    "disassembly": "No",
+    "value": "50000",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A sword with incredibly intricate decoration.",
+    "exchange": "",
+    "weight": "1.587",
+    "id": "4508"
+  },
+  "_cachedAt": 1779922517755
+}

@@ -1,0 +1,53 @@
+{
+  "title": "diamond amulet",
+  "fetchedAt": 1779920155086,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Diamond amulet",
+    "examine": "I wonder if I can get this enchanted.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diamond amulet",
+    "image": "File:Diamond amulet.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "3525",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I wonder if I can get this enchanted.",
+    "weight": "0.007",
+    "id": "1700"
+  },
+  "_cachedAt": 1779920155086
+}

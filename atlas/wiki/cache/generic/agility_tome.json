@@ -1,0 +1,12 @@
+{
+  "title": "agility tome",
+  "fetchedAt": 1779925428596,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>Agility tome</b> is a experience reward from the minigame, Temple Trekking. You can get one by taking one of the followers to Paterdomus or to Burgh de Rott. At the end, you will get a Reward token which you can exchange by clicking on the first option, <i>Claim-reward</i>. The Agility tome grants Agility experience once read. The colour of the tome depends upon the level of the reward token. A higher level reward token will give more Agility experience.\n</p>",
+  "_cachedAt": 1779925430100
+}

@@ -1,0 +1,40 @@
+{
+  "title": "doogle sardine",
+  "fetchedAt": 1779920072308,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Doogle sardine",
+    "examine": "Sardine flavoured with doogle leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Gertrude's Cat",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Doogle sardine",
+    "image": "File:Doogle sardine.png",
+    "release": "28 July 2003",
+    "update": "New Members Quest Online",
+    "members": "No",
+    "quest": "Gertrude's Cat",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Sardine flavoured with doogle leaves.",
+    "weight": "0.12",
+    "id": "1552"
+  },
+  "_cachedAt": 1779920072308
+}

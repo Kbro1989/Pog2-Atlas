@@ -1,0 +1,12 @@
+{
+  "title": "astronomical chart",
+  "fetchedAt": 1779926646036,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>astronomical chart</b> can be built in the wall chart hotspot of the study in a player-owned house.\n</p><p>It appears to depict astronomical locations, similar to a celestial map. The astronomical charts, globes, and telescopes in the study can be grouped to form a general theme of astronomy for the room.\n</p>",
+  "_cachedAt": 1779926647549
+}

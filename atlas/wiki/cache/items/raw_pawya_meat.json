@@ -1,0 +1,42 @@
+{
+  "title": "raw pawya meat",
+  "fetchedAt": 1779931864116,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw pawya meat",
+    "examine": "Meat from a creature that can be hunted in Isafdar.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "22 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw pawya meat",
+    "image": "File:Raw pawya meat.png",
+    "release": "22 January 2008",
+    "update": "Pawya and Grenwall Hunter Creatures",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "seller": "None",
+    "exchange": "GEMW",
+    "examine": "Meat from a creature that can be hunted in Isafdar.",
+    "weight": "0.34",
+    "id": "12535"
+  },
+  "_cachedAt": 1779931864116
+}

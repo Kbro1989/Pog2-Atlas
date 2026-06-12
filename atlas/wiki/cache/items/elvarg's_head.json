@@ -1,0 +1,42 @@
+{
+  "title": "elvarg's head",
+  "fetchedAt": 1779930236382,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elvarg's head",
+    "examine": "The severed head of the great dragon Elvarg!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dragon Slayer",
+    "release": "18 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elvarg's head",
+    "image": "File:Elvarg's head.png",
+    "release": "18 June 2007",
+    "update": "The Dragonfire Shield",
+    "members": "No",
+    "quest": "Dragon Slayer",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can complete the quest by speaking to Oziach, even if you do not have the head.",
+    "kept": "always",
+    "examine": "The severed head of the great dragon Elvarg!",
+    "exchange": "",
+    "weight": "0.01",
+    "id": "11279"
+  },
+  "_cachedAt": 1779930236382
+}

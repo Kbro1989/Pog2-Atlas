@@ -1,0 +1,41 @@
+{
+  "title": "raw sardine",
+  "fetchedAt": 1779918960896,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw sardine",
+    "examine": "I should try cooking this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.14,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw sardine",
+    "image": "File:Raw sardine.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I should try cooking this.",
+    "weight": "0.14",
+    "id": "327"
+  },
+  "_cachedAt": 1779918960896
+}

@@ -1,0 +1,42 @@
+{
+  "title": "bucket of sap",
+  "fetchedAt": 1779922710422,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of sap",
+    "examine": "It's a bucket of sap.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Icthlarin's Little Helper   The Eyes of Glouphrie",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of sap",
+    "image": "File:Bucket of sap.png",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper   The Eyes of Glouphrie",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty",
+    "disassembly": "Yes",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a bucket of sap.",
+    "exchange": "",
+    "weight": "2.5",
+    "id": "4687"
+  },
+  "_cachedAt": 1779922710422
+}

@@ -1,0 +1,12 @@
+{
+  "title": "crystal of power",
+  "fetchedAt": 1779926639996,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>crystal of power</b> is built in the study of a player-owned house.   Using an elemental staff on a crystal of power will allow you to change the element of that staff for free. An elemental battlestaff can be changed for the price of 100 runes of the new element of choice (air, water, earth, or fire respectively), and a mystic staff can be changed for the price of 1000 runes of the new element.\n</p><p>It is not possible to create combination elemental staves this way, nor is it possible to create elemental mystic staves from elemental staves.\n</p>",
+  "_cachedAt": 1779926641501
+}

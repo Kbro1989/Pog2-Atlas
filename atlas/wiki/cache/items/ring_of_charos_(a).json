@@ -1,0 +1,53 @@
+{
+  "title": "ring of charos (a)",
+  "fetchedAt": 1779924181107,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ring of charos (a)",
+    "examine": "The power within this ring has been activated.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of charos (a)",
+    "image": "File:Ring of charos (a).png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "The ring will return to Fenkenstrain, its owner. You'll have to pick his pocket again. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "The power within this ring has been activated.",
+    "weight": "0.005",
+    "id": "6465"
+  },
+  "_cachedAt": 1779924181107
+}

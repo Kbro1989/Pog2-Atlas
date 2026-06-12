@@ -1,0 +1,12 @@
+{
+  "title": "oak chest",
+  "fetchedAt": 1779926108079,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak chest</b> is a crate that can be built in the treasure room in a player-owned house. To build one, the player requires at least 79 Construction, 5 oak planks and 2 steel bars. Building it grants 340 Construction experience.\n</p><p>It can only be opened when the treasure room guardian is defeated. It can hold up to 10,000 coins. A player must wait five minutes before being able to add treasure to their chest.\n</p>",
+  "_cachedAt": 1779926109576
+}

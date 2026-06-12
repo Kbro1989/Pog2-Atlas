@@ -1,0 +1,41 @@
+{
+  "title": "demonic tome",
+  "fetchedAt": 1779924478221,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Demonic tome",
+    "examine": "Will this book help in summoning Agrith Naar?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Shadow of the Storm",
+    "release": "14 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Demonic tome",
+    "image": "File:Demonic tome.png",
+    "aka": "The Confession of Ellemar",
+    "release": "14 November 2005",
+    "update": "Shadow of the Storm",
+    "members": "Yes",
+    "quest": "Shadow of the Storm",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Will this book help in summoning Agrith Naar?",
+    "weight": "0.453",
+    "id": "6749"
+  },
+  "_cachedAt": 1779924478221
+}

@@ -1,0 +1,43 @@
+{
+  "title": "magic skullball (activities)",
+  "fetchedAt": 1779934136146,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic skullball (activities)",
+    "examine": "A magic skull, able to suggest what you could do today.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic skullball (activities)",
+    "image": "File:Magic skullball (activities).png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Private-check, Choose-answers, Reset",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "A magic skull, able to suggest what you could do today.",
+    "weight": "0.2",
+    "id": "15052"
+  },
+  "_cachedAt": 1779934136146
+}

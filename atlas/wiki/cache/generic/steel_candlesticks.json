@@ -1,0 +1,12 @@
+{
+  "title": "steel candlesticks",
+  "fetchedAt": 1779925846794,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Steel candlesticks</b> are pieces of furniture that can be built in the chapel of a player-owned house with the Construction skill.\nSteel candlesticks do not improve Prayer experience gained and are purely cosmetic.\n</p><p>Building steel candlesticks requires at least 53 Construction. Creating steel candlesticks gives 124 Construction experience.\n</p>",
+  "_cachedAt": 1779925848292
+}

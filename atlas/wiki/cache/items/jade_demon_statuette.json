@@ -1,0 +1,40 @@
+{
+  "title": "jade demon statuette",
+  "fetchedAt": 1779935023671,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jade demon statuette",
+    "examine": "An ornate statuette of a demon holding a large jade gem.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jade demon statuette",
+    "image": "File:Jade demon statuette.png",
+    "release": "15 March 2010",
+    "update": "The Blood Pact and Lumbridge Catacombs",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another one from the Lumbridge Catacombs dungeon",
+    "kept": "never",
+    "examine": "An ornate statuette of a demon holding a large jade gem.",
+    "weight": "0.5",
+    "id": "15584"
+  },
+  "_cachedAt": 1779935023671
+}

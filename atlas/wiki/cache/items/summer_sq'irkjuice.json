@@ -1,0 +1,42 @@
+{
+  "title": "summer sq'irkjuice",
+  "fetchedAt": 1779929748773,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Summer sq'irkjuice",
+    "examine": "Made from 2 summer sq'irks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Summer sq'irkjuice",
+    "image": "File:Summer sq'irkjuice.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Made from 2 summer sq'irks.",
+    "weight": "0.05",
+    "id": "10849"
+  },
+  "_cachedAt": 1779929748773
+}

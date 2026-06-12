@@ -1,0 +1,40 @@
+{
+  "title": "nettles",
+  "fetchedAt": 1779922285328,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nettles",
+    "examine": "A handful of nettles.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nettles",
+    "image": "File:Nettles.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A handful of nettles.",
+    "weight": "0.007",
+    "id": "4241"
+  },
+  "_cachedAt": 1779922285328
+}

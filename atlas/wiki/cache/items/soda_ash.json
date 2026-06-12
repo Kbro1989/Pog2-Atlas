@@ -1,0 +1,43 @@
+{
+  "title": "soda ash",
+  "fetchedAt": 1779920227748,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soda ash",
+    "examine": "One of the components for making glass.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 48,
+    "quest": "No",
+    "release": "18 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920227747
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soda ash",
+    "image": "File:Soda ash.png",
+    "release": "18 March 2002",
+    "update": "Latest RuneScape News (18 March 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "One of the components for making glass.",
+    "weight": "0.056",
+    "id": "1781"
+  },
+  "_cachedAt": 1779920227748
+}

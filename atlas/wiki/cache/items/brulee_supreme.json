@@ -1,0 +1,41 @@
+{
+  "title": "brulee supreme",
+  "fetchedAt": 1779925130150,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Brulee supreme",
+    "examine": "A pot of brulee supreme.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Brulee supreme",
+    "image": "File:Brulee supreme.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty, Destroy",
+    "value": "1",
+    "destroy": "I'll have to get all the ingredients again.",
+    "kept": "always",
+    "examine": "A pot of brulee supreme.",
+    "weight": "0.3",
+    "id": "7476",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779925130150
+}

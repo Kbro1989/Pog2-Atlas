@@ -1,0 +1,12 @@
+{
+  "title": "tool store",
+  "fetchedAt": 1779926713953,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Tool stores</b> are a piece of furniture that can be constructed to Workshop in Player-owned houses through Construction skill. Tools stores provide endless amounts of certain tools after built. When a tool store hotspot is upgraded it builds the next tool store in the room without removing any previous tool stores. The available Tool stores, and the tools they give, are:\n</p>\n<ul><li>Tool store (1) (Saw, hammer, chisel, shears)</li>\n<li>Tool store (2) (Bucket, knife, spade, tinderbox)</li>\n<li>Tool store (3) (Brown apron, glassblowing pipe, needle)</li>\n<li>Tool store (4) (Amulet-, necklace-, ring-, Holy-, bracelet-, and tiara- moulds)</li>\n<li>Tool store (5) (Rake, trowel, spade, seed dibber, watering can, secateurs)</li></ul>",
+  "_cachedAt": 1779926715468
+}

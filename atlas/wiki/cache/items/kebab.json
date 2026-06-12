@@ -1,0 +1,43 @@
+{
+  "title": "kebab",
+  "fetchedAt": 1779920423659,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kebab",
+    "examine": "A meaty kebab.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kebab",
+    "image": "File:Kebab.png",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A meaty kebab.",
+    "weight": "0.25",
+    "id": "1971"
+  },
+  "_cachedAt": 1779920423659
+}

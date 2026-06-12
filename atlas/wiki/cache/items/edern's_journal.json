@@ -1,0 +1,40 @@
+{
+  "title": "edern's journal",
+  "fetchedAt": 1779924374067,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Edern's journal",
+    "examine": "The journal of Nissyen Edern.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Edern's journal",
+    "image": "File:Edern's journal.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The journal of Nissyen Edern.",
+    "weight": "0.226",
+    "id": "6649"
+  },
+  "_cachedAt": 1779924374067
+}

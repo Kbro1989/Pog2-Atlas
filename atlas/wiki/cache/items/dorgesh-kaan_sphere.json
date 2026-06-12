@@ -1,0 +1,43 @@
+{
+  "title": "dorgesh-kaan sphere",
+  "fetchedAt": 1779929909453,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dorgesh-kaan sphere",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dorgesh-kaan sphere",
+    "image": "File:Dorgesh-kaan sphere.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Break, Teleport Dorgesh North, Teleport Dorgesh South",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "store": "2 law runes and 1 molten glass",
+    "currency": ".",
+    "seller": "Oldak",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "weight": "0",
+    "id": "10972"
+  },
+  "_cachedAt": 1779929909453
+}

@@ -1,0 +1,41 @@
+{
+  "title": "edvin's tool",
+  "fetchedAt": 1779934809625,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Edvin's tool",
+    "examine": "For making rune guardians.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rune Mechanics",
+    "release": "1 February 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Edvin's tool",
+    "image": "File:Edvin's tool.png",
+    "release": "1 February 2010",
+    "update": "Rune Mechanics",
+    "members": "Yes",
+    "quest": "Rune Mechanics",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another from Wizard Edvin in the Mage Training Arena's basement.",
+    "kept": "always",
+    "examine": "For making rune guardians.",
+    "weight": "0.453",
+    "id": "15476"
+  },
+  "_cachedAt": 1779934809625
+}

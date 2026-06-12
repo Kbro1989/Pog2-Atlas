@@ -1,0 +1,12 @@
+{
+  "title": "oak armchair",
+  "fetchedAt": 1779926511693,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak armchair</b> can be built in the chair space hotspot of the parlour in a player-owned house. It requires level 26 Construction, and 3 oak planks to build. When built, it gives the player 180 experience. The Low Alchemy value of the flatpack is 4 coins and the High Alchemy value is 6 coins, the same as an oak chair.\n</p><p>Constructing oak armchairs from level 26 to 99 Construction would cost <span>306,755,023 coins</span>.\n</p>",
+  "_cachedAt": 1779926513192
+}

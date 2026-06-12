@@ -1,0 +1,52 @@
+{
+  "title": "void knight gloves",
+  "fetchedAt": 1779927323036,
+  "bonuses": {
+    "tier": 42,
+    "slot": "hands",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 20,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Void knight gloves",
+    "examine": "Gloves as used by the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6052,
+    "quest": "No",
+    "release": "6 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight gloves",
+    "image": "File:Void knight gloves.png",
+    "release": "6 June 2006",
+    "update": "Pest Control update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "6052",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "1500000",
+    "examine": "Gloves as used by the order of the Void Knights.",
+    "weight": "0.453",
+    "id": "8842"
+  },
+  "_cachedAt": 1779927323036
+}

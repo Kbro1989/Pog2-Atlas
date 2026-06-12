@@ -1,0 +1,278 @@
+{
+  "title": "cockatrice",
+  "fetchedAt": 1779922200950,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Cockatrice",
+    "combatLevel": 31,
+    "lifePoints": 4050,
+    "maxHit": 0,
+    "weakness": "Crushing",
+    "slayerLevel": 25,
+    "slayerCategory": "Cockatrice",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 0,
+    "defence": 25,
+    "armour": 381,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cockatrice egg",
+          "quantity": "1",
+          "rarity": "1/10",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light mystic boots",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/496 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cockatrice head",
+          "quantity": "1",
+          "rarity": "1/1000",
+          "isMembers": false,
+          "notes": "{{DropNote|Wearing the Mask of Stone or the Helm of Petrification increases the drop rate of this item to 1/500. With at least tier 1 luck drop rate is increased to 1/970; or 1/485 with tier 1 luck and Mask of Stone/Helm of Petrification}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "4",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Law rune",
+          "quantity": "2",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "6",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "7",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "2",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Willow wood spirit",
+          "quantity": "4",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak wood spirit",
+          "quantity": "3",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated iron salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small bladed steel salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "15",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "5",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "62",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "42",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Limpwurt root",
+          "quantity": "1",
+          "rarity": "21/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grapevine seed",
+          "quantity": "4",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron javelin",
+          "quantity": "5",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grapevine seed",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spirit weed seed",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cockatrice skin",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during Fur 'n Seek.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (medium)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Cockatrice",
+    "image": "170px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "The winged reptile.",
+    "level": "31",
+    "lifepoints": "4050",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "25",
+    "slayxp": "23.4",
+    "slayercat": "Cockatrice",
+    "max_melee": "360",
+    "max_ranged": "400",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "18",
+    "ranged": "20",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "192",
+    "acc_ranged": "216",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "381",
+    "defence": "25",
+    "weakness": "Crush",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1620"
+  },
+  "_cachedAt": 1779922200950
+}

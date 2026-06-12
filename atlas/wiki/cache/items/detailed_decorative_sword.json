@@ -1,0 +1,53 @@
+{
+  "title": "detailed decorative sword",
+  "fetchedAt": 1779922510527,
+  "bonuses": {
+    "tier": 20,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 245,
+    "accuracy": 316,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Detailed decorative sword",
+    "examine": "A sword with finely detailed decoration.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.587,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5000,
+    "quest": "No",
+    "release": "27 May 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Detailed decorative sword",
+    "image": "File:Detailed decorative sword.png",
+    "release": "27 May 2010",
+    "update": "Castle Wars Improvements",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wield",
+    "disassembly": "No",
+    "value": "5000",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sword with finely detailed decoration.",
+    "exchange": "",
+    "weight": "1.587",
+    "id": "4503"
+  },
+  "_cachedAt": 1779922510527
+}

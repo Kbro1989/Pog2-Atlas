@@ -1,0 +1,53 @@
+{
+  "title": "double eyepatches",
+  "fetchedAt": 1779932488560,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Double eyepatches",
+    "examine": "It's dark, and I'm wearing two patches. Hit it!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Double eyepatches",
+    "image": "File:Double eyepatches.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "It's dark, and I'm wearing two patches. Hit it!",
+    "weight": "0.15",
+    "id": "13353"
+  },
+  "_cachedAt": 1779932488560
+}

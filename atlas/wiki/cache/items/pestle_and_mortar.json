@@ -1,0 +1,42 @@
+{
+  "title": "pestle and mortar",
+  "fetchedAt": 1779918857229,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pestle and mortar",
+    "examine": "I can grind things for potions in this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pestle and mortar",
+    "image": "File:Pestle and mortar.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "I can grind things for potions in this.",
+    "weight": "0.056",
+    "id": "233"
+  },
+  "_cachedAt": 1779918857229
+}

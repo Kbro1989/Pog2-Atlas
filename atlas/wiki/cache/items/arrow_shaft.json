@@ -1,0 +1,41 @@
+{
+  "title": "arrow shaft",
+  "fetchedAt": 1779917381470,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Arrow shaft",
+    "examine": "A wooden arrow shaft.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Arrow shaft",
+    "image": "File:Arrow shaft 1.png File:Arrow shaft 2.png File:Arrow shaft 3.png File:Arrow shaft 4.png File:Arrow shaft 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Feather",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A wooden arrow shaft.",
+    "weight": "0",
+    "id": "52"
+  },
+  "_cachedAt": 1779917381470
+}

@@ -1,0 +1,42 @@
+{
+  "title": "inky hand",
+  "fetchedAt": 1779932521954,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Inky hand",
+    "examine": "An inky brass hand.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Inky hand",
+    "image": "File:Inky hand.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this hand, you will destroy it and you will have to remake it from parts that Brass Hand Harry has.",
+    "kept": "always",
+    "examine": "An inky brass hand.",
+    "weight": "5",
+    "id": "13393"
+  },
+  "_cachedAt": 1779932521954
+}

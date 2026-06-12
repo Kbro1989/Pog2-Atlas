@@ -1,0 +1,43 @@
+{
+  "title": "tatty graahk fur",
+  "fetchedAt": 1779929143807,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tatty graahk fur",
+    "examine": "It's a shabby-looking graahk fur.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 62,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929143807
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tatty graahk fur",
+    "image": "File:Tatty graahk fur.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "108",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It's a shabby-looking graahk fur.",
+    "weight": "2",
+    "id": "10097"
+  },
+  "_cachedAt": 1779929143807
+}

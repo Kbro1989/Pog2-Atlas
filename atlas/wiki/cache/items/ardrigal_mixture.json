@@ -1,0 +1,40 @@
+{
+  "title": "ardrigal mixture",
+  "fetchedAt": 1779919311504,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ardrigal mixture",
+    "examine": "It's a mixture of ardrigal and water. Needs another ingredient.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ardrigal mixture",
+    "image": "File:Ardrigal mixture.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a mixture of ardrigal and water. Needs another ingredient.",
+    "weight": "0.025",
+    "id": "738",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779919311504
+}

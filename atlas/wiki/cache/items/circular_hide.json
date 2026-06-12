@@ -1,0 +1,43 @@
+{
+  "title": "circular hide",
+  "fetchedAt": 1779923994412,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Circular hide",
+    "examine": "A toughened chunk of dagannoth hide.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5587,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923994412
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Circular hide",
+    "image": "File:Circular hide.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A toughened chunk of dagannoth hide.",
+    "weight": "3.175",
+    "id": "6169"
+  },
+  "_cachedAt": 1779923994412
+}

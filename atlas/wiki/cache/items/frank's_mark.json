@@ -1,0 +1,42 @@
+{
+  "title": "frank's mark",
+  "fetchedAt": 1779932428318,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frank's mark",
+    "examine": "A signature from Frank.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frank's mark",
+    "image": "File:Frank's mark.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop Frank's mark, you will need to see him to get another.",
+    "kept": "always",
+    "examine": "A signature from Frank.",
+    "weight": "0.005",
+    "id": "13295"
+  },
+  "_cachedAt": 1779932428318
+}

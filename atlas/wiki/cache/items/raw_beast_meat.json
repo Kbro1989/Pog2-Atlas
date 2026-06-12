@@ -1,0 +1,41 @@
+{
+  "title": "raw beast meat",
+  "fetchedAt": 1779928402848,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw beast meat",
+    "examine": "A slab of raw beast meat.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw beast meat",
+    "image": "File:Raw beast meat.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slab of raw beast meat.",
+    "weight": "2",
+    "id": "9986"
+  },
+  "_cachedAt": 1779928402848
+}

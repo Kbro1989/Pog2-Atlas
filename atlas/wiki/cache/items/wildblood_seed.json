@@ -1,0 +1,40 @@
+{
+  "title": "wildblood seed",
+  "fetchedAt": 1779923015284,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wildblood seed",
+    "examine": "A Wildblood hop seed - plant in a hops patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wildblood seed",
+    "image": "File:Wildblood seed 1.png File:Wildblood seed 2.png File:Wildblood seed 3.png File:Wildblood seed 4.png File:Wildblood seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A Wildblood hop seed - plant in a hops patch.",
+    "weight": "0",
+    "id": "5311"
+  },
+  "_cachedAt": 1779923015284
+}

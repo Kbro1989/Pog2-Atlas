@@ -1,0 +1,41 @@
+{
+  "title": "beaten book",
+  "fetchedAt": 1779928049720,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Beaten book",
+    "examine": "Book of the elemental helm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop II",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Beaten book",
+    "image": "File:Beaten book.png",
+    "aka": "Book of the Elemental Helm",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "Elemental Workshop II",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Book of the elemental helm.",
+    "weight": "0.1",
+    "id": "9717"
+  },
+  "_cachedAt": 1779928049720
+}

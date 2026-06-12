@@ -1,0 +1,43 @@
+{
+  "title": "fishing bait",
+  "fetchedAt": 1779918947461,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishing bait",
+    "examine": "For use with a fishing rod.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 16,
+    "quest": "No",
+    "release": "11 June 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779918947460
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishing bait",
+    "image": "File:Fishing bait.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "actions": "Grind",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "For use with a fishing rod.",
+    "weight": "0",
+    "id": "313"
+  },
+  "_cachedAt": 1779918947461
+}

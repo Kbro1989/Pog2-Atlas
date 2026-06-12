@@ -1,0 +1,41 @@
+{
+  "title": "fire raft",
+  "fetchedAt": 1779933865795,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fire raft",
+    "examine": "It's not the safest mode of transport.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Tale of the Muspah",
+    "release": "21 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fire raft",
+    "image": "File:Fire raft.png",
+    "release": "21 April 2009",
+    "update": "Tale of the Muspah",
+    "members": "Yes",
+    "quest": "The Tale of the Muspah",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Launch",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's not the safest mode of transport.",
+    "weight": "0.453",
+    "id": "14736"
+  },
+  "_cachedAt": 1779933865795
+}

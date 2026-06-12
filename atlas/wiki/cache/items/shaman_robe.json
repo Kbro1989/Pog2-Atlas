@@ -1,0 +1,42 @@
+{
+  "title": "shaman robe",
+  "fetchedAt": 1779920697473,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shaman robe",
+    "examine": "A tattered old robe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 40,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shaman robe",
+    "image": "File:Shaman robe.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Search",
+    "disassembly": "Yes",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A tattered old robe.",
+    "exchange": "",
+    "weight": "1.814",
+    "id": "2397"
+  },
+  "_cachedAt": 1779920697473
+}

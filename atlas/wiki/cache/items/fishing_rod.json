@@ -1,0 +1,42 @@
+{
+  "title": "fishing rod",
+  "fetchedAt": 1779918942866,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishing rod",
+    "examine": "Useful for catching sardine or herring.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishing rod",
+    "image": "File:Fishing rod.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for catching sardine or herring.",
+    "weight": "1.36",
+    "id": "307"
+  },
+  "_cachedAt": 1779918942866
+}

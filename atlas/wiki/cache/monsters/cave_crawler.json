@@ -1,0 +1,215 @@
+{
+  "title": "cave crawler",
+  "fetchedAt": 1779922194023,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Cave crawler",
+    "combatLevel": 24,
+    "lifePoints": 2650,
+    "maxHit": 0,
+    "weakness": "Slashing",
+    "slayerLevel": 10,
+    "slayerCategory": "Cave crawlers",
+    "aggressive": false,
+    "poisonous": true,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 0,
+    "defence": 15,
+    "armour": 257,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Fire rune",
+          "quantity": "12",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "3",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "9",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Vial of water",
+          "quantity": "1",
+          "rarity": "13/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "White berries",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Unicorn horn dust",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Red spiders' eggs",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Eye of newt",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Limpwurt root",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Snape grass",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "29",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "8",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "10",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated bronze salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cave crawler skin",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|name=furnseek|Only during the Fur 'n' Seek wish list.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Cave crawler",
+    "image": "250px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "A spiky crawling critter.",
+    "level": "24",
+    "lifepoints": "2650",
+    "aggressive": "No",
+    "poisonous": "300",
+    "slaylvl": "10",
+    "slayxp": "24.5",
+    "slayercat": "Cave crawlers",
+    "assigned_by": "Mazchna,Chaeldar,Sumona",
+    "max_melee": "0",
+    "max_ranged": "400",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "20",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged": "216",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "257",
+    "defence": "15",
+    "weakness": "Slash",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1600, 1601, 1602, 1603"
+  },
+  "_cachedAt": 1779922194023
+}

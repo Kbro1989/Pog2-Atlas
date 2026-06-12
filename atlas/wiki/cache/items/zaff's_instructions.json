@@ -1,0 +1,41 @@
+{
+  "title": "zaff's instructions",
+  "fetchedAt": 1779929955915,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zaff's instructions",
+    "examine": "Instructions for the beacon ring.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "What Lies Below",
+    "release": "27 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zaff's instructions",
+    "image": "File:Zaff's instructions.png",
+    "release": "27 March 2007",
+    "update": "What Lies Below",
+    "members": "Yes",
+    "quest": "What Lies Below",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Instructions for the beacon ring.",
+    "weight": "0.001",
+    "id": "11011"
+  },
+  "_cachedAt": 1779929955915
+}

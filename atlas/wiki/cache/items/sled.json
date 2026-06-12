@@ -1,0 +1,40 @@
+{
+  "title": "sled",
+  "fetchedAt": 1779922151556,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sled",
+    "examine": "It needs waxing before I can use it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.018,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "Troll Romance",
+    "release": "5 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sled",
+    "image": "File:Sled.png",
+    "release": "5 January 2005",
+    "update": "Troll Romance, Banks and Chat",
+    "members": "Yes",
+    "quest": "Troll Romance",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It needs waxing before I can use it.",
+    "weight": "0.018",
+    "id": "4083",
+    "calcvalue": "{#expr: {GEPMin¦Maple logs¦Yew logs} + {GEP¦Iron bar} + {GEP¦Rope} }"
+  },
+  "_cachedAt": 1779922151557
+}

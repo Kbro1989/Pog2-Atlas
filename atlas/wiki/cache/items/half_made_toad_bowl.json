@@ -1,0 +1,40 @@
+{
+  "title": "half made toad bowl",
+  "fetchedAt": 1779927859733,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made toad bowl",
+    "examine": "This unfinished tangled toads legs requires baking.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.275,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made toad bowl",
+    "image": "File:Half made toad bowl.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This unfinished tangled toads legs requires baking.",
+    "weight": "0.275",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked bowl} + {GETotalqty¦name1=Toad's legs¦qty1=4¦name2=Dwellberries¦qty2=1¦name3=Equa leaves¦qty3=2¦name4=Cheese¦qty4=2} }",
+    "id": "9558"
+  },
+  "_cachedAt": 1779927859733
+}

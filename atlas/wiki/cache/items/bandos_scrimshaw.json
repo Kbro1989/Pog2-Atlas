@@ -1,0 +1,41 @@
+{
+  "title": "bandos scrimshaw",
+  "fetchedAt": 1779934057260,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bandos scrimshaw",
+    "examine": "A stylised ogre face, crafted out of bone.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.23,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bandos scrimshaw",
+    "image": "File:Bandos scrimshaw.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "50000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A stylised ogre face, crafted out of bone.",
+    "weight": "0.23",
+    "id": "14887"
+  },
+  "_cachedAt": 1779934057260
+}

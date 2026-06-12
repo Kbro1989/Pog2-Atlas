@@ -1,0 +1,43 @@
+{
+  "title": "grand seed pod",
+  "fetchedAt": 1779927836276,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grand seed pod",
+    "examine": "A seed pod of the Grand Tree.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 154725,
+    "quest": "No",
+    "release": "7 August 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927836276
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grand seed pod",
+    "image": "File:Grand seed pod.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Launch, Squash",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A seed pod of the Grand Tree.",
+    "weight": "0",
+    "id": "9469"
+  },
+  "_cachedAt": 1779927836276
+}

@@ -1,0 +1,52 @@
+{
+  "title": "giant's hand",
+  "fetchedAt": 1779932661336,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Giant's hand",
+    "examine": "Let's give them a big hand!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Giant's hand",
+    "image": "File:Giant's hand.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to speak to the ringmaster to get another one.",
+    "kept": "always",
+    "examine": "Let's give them a big hand!",
+    "weight": "0.5",
+    "id": "13666"
+  },
+  "_cachedAt": 1779932661337
+}

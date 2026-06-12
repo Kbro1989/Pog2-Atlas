@@ -1,0 +1,43 @@
+{
+  "title": "adamant gold-trimmed armour set (sk)",
+  "fetchedAt": 1779930855655,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamant gold-trimmed armour set (sk)",
+    "examine": "Grand Exchange set containing a full helm, platebody, skirt and kiteshield.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant gold-trimmed armour set (sk)",
+    "image": "File:Adamant gold-trimmed armour set (sk).png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Drop",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Grand Exchange set containing a full helm, platebody, skirt and kiteshield.",
+    "weight": "2.267",
+    "id": "11892"
+  },
+  "_cachedAt": 1779930855655
+}

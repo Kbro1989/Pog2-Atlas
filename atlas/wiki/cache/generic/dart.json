@@ -1,0 +1,12 @@
+{
+  "title": "dart",
+  "fetchedAt": 1779925364753,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Darts</b> are a type of one-handed ranged projectile. They can be fletched by adding dart tips to feathers. 10 darts are made at once every 0.6 seconds, up to 20 sets in one go (200 darts total). \nCompletion of The Tourist Trap quest is required to smith dart tips, yielding 50 dart tips per metal bar.\nNote: fletching darts does <i>not</i> require completion of The Tourist Trap quest\n</p><p>Black darts, dragon darts, blisterwood stakes, Death Lotus darts, and deathtouched darts are the exceptions; they must be obtained or created using a different method. The attack range of most darts is four spaces.\n</p><p>Darts, alongside knives, are amongst the fastest weapons in the game.\n</p>",
+  "_cachedAt": 1779925366266
+}

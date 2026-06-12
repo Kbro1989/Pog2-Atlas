@@ -1,0 +1,12 @@
+{
+  "title": "wooden larder",
+  "fetchedAt": 1779926339130,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>wooden larder</b> is a piece of furniture that may be built in the kitchen of a player-owned house with the Construction skill.\n</p><p>Players may withdraw tea leaves and buckets of milk from the larder.\n</p>",
+  "_cachedAt": 1779926340632
+}

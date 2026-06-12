@@ -1,0 +1,42 @@
+{
+  "title": "uncut ruby",
+  "fetchedAt": 1779920117795,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncut ruby",
+    "examine": "An uncut ruby. Used in Crafting (34).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "17 March 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncut ruby",
+    "image": "File:Uncut ruby.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Craft",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An uncut ruby. Used in Crafting (34).",
+    "weight": "0.003",
+    "id": "1619"
+  },
+  "_cachedAt": 1779920117795
+}

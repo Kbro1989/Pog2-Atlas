@@ -1,0 +1,52 @@
+{
+  "title": "builder's shirt",
+  "fetchedAt": 1779929778973,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Builder's shirt",
+    "examine": "Very fetching.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.9,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Builder's shirt",
+    "image": "File:Builder's shirt.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "You'll have to find another within the Tower of Life!",
+    "kept": "reclaimable",
+    "examine": "Very fetching.",
+    "weight": "0.9",
+    "id": "10863"
+  },
+  "_cachedAt": 1779929778973
+}

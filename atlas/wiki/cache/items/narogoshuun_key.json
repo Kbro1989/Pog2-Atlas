@@ -1,0 +1,41 @@
+{
+  "title": "narogoshuun key",
+  "fetchedAt": 1779930758852,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Narogoshuun key",
+    "examine": "Some sort of key with a tribal goblin symbol on it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "30 March 2020"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Narogoshuun key",
+    "image": "File:Narogoshuun key.png",
+    "release": "30 March 2020",
+    "update": "Game Update: The New Skill Archaeology is here!",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "If you destroy this, you can reclaim it from Zanik at the Warforge Dig Site base camp.",
+    "kept": "always",
+    "examine": "Some sort of key with a tribal goblin symbol on it.",
+    "weight": "0.001",
+    "id": "50140"
+  },
+  "_cachedAt": 1779930758852
+}

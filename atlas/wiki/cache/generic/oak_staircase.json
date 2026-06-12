@@ -1,0 +1,12 @@
+{
+  "title": "oak staircase",
+  "fetchedAt": 1779926382855,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak staircase</b> can be built in the staircase hotspot of the dungeon, quest hall, and skill hall in a player-owned house. It requires 27 Construction, 10 oak planks, 4 steel bars, a saw, and a hammer to build. When built, it earns the player 680 experience.\n</p><p>The direction that non-spiral staircases face when built can be chosen from any angle that the room is built, as all rooms, after selection and prior to building, can be rotated with all of the room's hotspots visible. By default, the stairs will slope down away from the direction it is built, and must be rotated clockwise or anticlockwise twice in order to face the player.\n</p><p>Other complications associated with staircases involve adding rooms, or changing the staircase.\n</p><p>A staircase added to a skill hall on the regular level will prompt the player to build it \"up\" or \"down\". When building an \"up\" staircase, then attempting to climb the staircase, the construction interface will ask the player if they want to add a room at the top of the staircase. The rooms available at the top are either a quest hall or a skill hall. If the player builds a \"down\" staircase, they have an additional option of building a dungeon.\n</p>",
+  "_cachedAt": 1779926384363
+}

@@ -1,0 +1,41 @@
+{
+  "title": "black prism",
+  "fetchedAt": 1779922780517,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black prism",
+    "examine": "A very black prism.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Zogre Flesh Eaters",
+    "release": "17 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black prism",
+    "image": "File:Black prism.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "Zogre Flesh Eaters",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Look-at",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A very black prism.",
+    "weight": "0.001",
+    "id": "4808"
+  },
+  "_cachedAt": 1779922780517
+}

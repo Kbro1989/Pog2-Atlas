@@ -1,0 +1,12 @@
+{
+  "title": "repair bench",
+  "fetchedAt": 1779926716983,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>repair bench</b> is a piece of furniture that can be built in the Workshop of a player-owned house with the Construction skill. The player can repair broken arrows and broken staves to their original states on the bench.\n</p>",
+  "_cachedAt": 1779926718477
+}

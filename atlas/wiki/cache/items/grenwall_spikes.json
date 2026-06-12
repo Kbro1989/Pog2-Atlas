@@ -1,0 +1,42 @@
+{
+  "title": "grenwall spikes",
+  "fetchedAt": 1779931868771,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grenwall spikes",
+    "examine": "Spikes from a grenwall.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 76,
+    "quest": "No",
+    "release": "22 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931868771
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grenwall spikes",
+    "image": "File:Grenwall spikes 1.png File:Grenwall spikes 2.png File:Grenwall spikes 3.png File:Grenwall spikes 4.png File:Grenwall spikes 5.png",
+    "release": "22 January 2008",
+    "update": "Pawya and Grenwall Hunter Creatures",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Spikes from a grenwall.",
+    "weight": "0",
+    "id": "12539"
+  },
+  "_cachedAt": 1779931868771
+}

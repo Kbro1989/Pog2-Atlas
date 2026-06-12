@@ -1,0 +1,42 @@
+{
+  "title": "cell key",
+  "fetchedAt": 1779921386609,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cell key",
+    "examine": "Opens the cells beneath the Black Knights' Fortress. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cell key",
+    "image": "File:Cell key.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You got this key from the key rack in Dark Squall's base.",
+    "kept": "always",
+    "examine": "Opens the cells beneath the Black Knights' Fortress. (While Guthix Sleeps)",
+    "weight": "0.2",
+    "id": "14496",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779921386609
+}

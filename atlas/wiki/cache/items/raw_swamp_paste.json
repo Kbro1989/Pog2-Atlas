@@ -1,0 +1,42 @@
+{
+  "title": "raw swamp paste",
+  "fetchedAt": 1779920399611,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw swamp paste",
+    "examine": "A thick tar-like substance mixed with flour.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1831,
+    "quest": "No",
+    "release": "9 September 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920399611
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw swamp paste",
+    "image": "File:Raw swamp paste.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A thick tar-like substance mixed with flour.",
+    "weight": "0",
+    "id": "1940"
+  },
+  "_cachedAt": 1779920399611
+}

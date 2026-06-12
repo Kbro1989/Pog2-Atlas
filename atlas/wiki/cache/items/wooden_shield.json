@@ -1,0 +1,53 @@
+{
+  "title": "wooden shield",
+  "fetchedAt": 1779919680403,
+  "bonuses": {
+    "tier": 1,
+    "slot": "off-hand",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 22,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Wooden shield",
+    "examine": "A solid wooden shield.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wooden shield",
+    "image": "File:Wooden shield.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A solid wooden shield.",
+    "weight": "2.267",
+    "id": "1171"
+  },
+  "_cachedAt": 1779919680403
+}

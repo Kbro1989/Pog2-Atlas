@@ -1,0 +1,41 @@
+{
+  "title": "dirty blast",
+  "fetchedAt": 1779925197956,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dirty blast",
+    "examine": "A cool refreshing fruit mix. With ash in for some reason.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dirty blast",
+    "image": "File:Dirty blast.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A cool refreshing fruit mix. With ash in for some reason.",
+    "weight": "0.5",
+    "id": "7497"
+  },
+  "_cachedAt": 1779925197956
+}

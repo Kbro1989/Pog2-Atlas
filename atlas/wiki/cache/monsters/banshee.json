@@ -1,0 +1,185 @@
+{
+  "title": "banshee",
+  "fetchedAt": 1779922197041,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Banshee",
+    "combatLevel": 24,
+    "lifePoints": 2500,
+    "maxHit": 0,
+    "weakness": "Arrow",
+    "slayerLevel": 15,
+    "slayerCategory": "Banshees",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "magic",
+    "members": true,
+    "experience": 0,
+    "defence": 14,
+    "armour": 245,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Dark mystic gloves",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/496 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "10",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril arrow",
+          "quantity": "40",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grapevine seed",
+          "quantity": "2",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "500-700",
+          "rarity": "22/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1000-1400",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Pike",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron stone spirit",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Oak wood spirit",
+          "quantity": "1-2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut sapphire",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Thin snail",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Banshee Champion's scroll",
+          "quantity": "1",
+          "rarity": "1/5000",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped if you have access to the Champions' Guild and you have not defeated the Banshee Champion in Champion's Challenge. Chance increased to 1/4000 if a champion scroll enhancer is active.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Banshee",
+    "image": "150px",
+    "imagebackground": "yes",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "A tortured screaming soul.",
+    "level": "24",
+    "lifepoints": "2500",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "15",
+    "slayxp": "29.2",
+    "slayercat": "Banshees, Undead, Ghosts",
+    "assigned_by": "Spria, Achtryn, Chaeldar, Sumona",
+    "max_melee": "360",
+    "max_ranged": "0",
+    "max_magic": "440",
+    "max_necromancy": "0",
+    "max_spec": "990",
+    "style": "magic",
+    "primarystyle": "magic",
+    "speed": "4",
+    "attack": "18",
+    "ranged": "1",
+    "magic": "22",
+    "necromancy": "1",
+    "acc_melee": "192",
+    "acc_ranged": "0",
+    "acc_magic": "241",
+    "acc_necromancy": "0",
+    "armour": "245",
+    "defence": "14",
+    "weakness": "Arrows",
+    "susceptibility": "Undead slayer, Ghost",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1612"
+  },
+  "_cachedAt": 1779922197041
+}

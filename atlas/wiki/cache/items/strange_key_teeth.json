@@ -1,0 +1,42 @@
+{
+  "title": "strange key teeth",
+  "fetchedAt": 1779933663268,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strange key teeth",
+    "examine": "The teeth half of a strange key. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strange key teeth",
+    "image": "File:Strange key teeth.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Inspect, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can find another under the bed on the top level of Movario's base",
+    "kept": "never",
+    "examine": "The teeth half of a strange key. (While Guthix Sleeps)",
+    "weight": "0.5",
+    "id": "14470"
+  },
+  "_cachedAt": 1779933663268
+}

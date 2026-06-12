@@ -1,0 +1,12 @@
+{
+  "title": "portal chamber",
+  "fetchedAt": 1779926765297,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>portal chamber</b> is a room in a player-owned house where up to three teleportation portals to major cities can be built. This room can be created with 50 Construction and 100,000 coins.\n</p><p>There are two types of hotspots inside the portal chamber.\n</p>\n<ul><li>Portal space</li>\n<li>Centrepiece space</li></ul>",
+  "_cachedAt": 1779926766781
+}

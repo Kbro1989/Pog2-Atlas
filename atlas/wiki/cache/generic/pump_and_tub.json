@@ -1,0 +1,12 @@
+{
+  "title": "pump and tub",
+  "fetchedAt": 1779926333083,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>pump and tub</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill.\nPlayers can, using an empty bucket or other such item, receive water from the pump and tub.\n</p>",
+  "_cachedAt": 1779926334602
+}

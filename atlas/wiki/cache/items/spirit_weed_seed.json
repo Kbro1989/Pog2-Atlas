@@ -1,0 +1,40 @@
+{
+  "title": "spirit weed seed",
+  "fetchedAt": 1779931102443,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spirit weed seed",
+    "examine": "A spirit weed seed - plant in a herb patch. Used in Farming (36).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spirit weed seed",
+    "image": "File:Spirit weed seed 1.png File:Spirit weed seed 2.png File:Spirit weed seed 3.png File:Spirit weed seed 4.png File:Spirit weed seed 5.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "18",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A spirit weed seed - plant in a herb patch. Used in Farming (36).",
+    "weight": "0",
+    "id": "12176"
+  },
+  "_cachedAt": 1779931102443
+}

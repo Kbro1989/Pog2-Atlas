@@ -1,0 +1,40 @@
+{
+  "title": "soggy bread",
+  "fetchedAt": 1779925203422,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soggy bread",
+    "examine": "Previously a nice crispy loaf of bread. Now just kind of icky.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soggy bread",
+    "image": "File:Soggy bread.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Previously a nice crispy loaf of bread. Now just kind of icky.",
+    "weight": "0.001",
+    "id": "7512"
+  },
+  "_cachedAt": 1779925203422
+}

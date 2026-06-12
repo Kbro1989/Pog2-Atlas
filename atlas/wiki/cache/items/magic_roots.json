@@ -1,0 +1,43 @@
+{
+  "title": "magic roots",
+  "fetchedAt": 1779923839230,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic roots",
+    "examine": "The roots of the Magic tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5036,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923839229
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic roots",
+    "image": "File:Magic roots.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "The roots of the Magic tree.",
+    "weight": "0.001",
+    "id": "6051"
+  },
+  "_cachedAt": 1779923839230
+}

@@ -1,0 +1,12 @@
+{
+  "title": "magic chest",
+  "fetchedAt": 1779926117149,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Magic chests</b> are pieces of furniture built in the treasure room of a player-owned house. It is the highest level chest that can be built. It holds the prize for completing a player's dungeon. It can hold coins to the normal stack size limit.\n</p>",
+  "_cachedAt": 1779926118630
+}

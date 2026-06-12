@@ -1,0 +1,41 @@
+{
+  "title": "muddy skull",
+  "fetchedAt": 1779919099957,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Muddy skull",
+    "examine": "Ooooh, spooky!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Restless Ghost",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Muddy skull",
+    "image": "File:Muddy skull.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "The Restless Ghost",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "If you get rid of the skull you'll have to search for it again.",
+    "kept": "always",
+    "examine": "Ooooh, spooky!",
+    "weight": "0.08",
+    "id": "553"
+  },
+  "_cachedAt": 1779919099957
+}

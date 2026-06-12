@@ -1,0 +1,39 @@
+{
+  "title": "skull",
+  "fetchedAt": 1779919521823,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Skull",
+    "examine": "Ooooh spooky!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Skull",
+    "image": "File:Skull (item).png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Ooooh spooky!",
+    "weight": "0.08",
+    "id": "964"
+  },
+  "_cachedAt": 1779919521823
+}

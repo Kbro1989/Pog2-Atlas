@@ -1,0 +1,40 @@
+{
+  "title": "display cabinet key",
+  "fetchedAt": 1779922623556,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Display cabinet key",
+    "examine": "The museum curator's key. (The Golem)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Golem",
+    "release": "11 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Display cabinet key",
+    "image": "File:Display cabinet key.png",
+    "release": "11 April 2005",
+    "update": "The Golem",
+    "members": "Yes",
+    "quest": "The Golem",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The museum curator's key. (The Golem)",
+    "weight": "0.01",
+    "id": "4617"
+  },
+  "_cachedAt": 1779922623556
+}

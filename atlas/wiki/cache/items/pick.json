@@ -1,0 +1,43 @@
+{
+  "title": "pick",
+  "fetchedAt": 1779921822746,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pick",
+    "examine": "A small pick for cracking small objects.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pick",
+    "image": "File:Pick.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to find another from within the building.",
+    "kept": "never",
+    "examine": "A small pick for cracking small objects.",
+    "weight": "0.056",
+    "id": "3720"
+  },
+  "_cachedAt": 1779921822746
+}

@@ -1,0 +1,43 @@
+{
+  "title": "rock-shell splinter",
+  "fetchedAt": 1779923988373,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rock-shell splinter",
+    "examine": "A slim piece of rock-shell.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5121,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923988372
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rock-shell splinter",
+    "image": "File:Rock-shell splinter.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slim piece of rock-shell.",
+    "weight": "3.175",
+    "id": "6161"
+  },
+  "_cachedAt": 1779923988373
+}

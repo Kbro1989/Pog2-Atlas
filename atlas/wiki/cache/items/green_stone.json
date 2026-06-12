@@ -1,0 +1,42 @@
+{
+  "title": "green stone",
+  "fetchedAt": 1779934365229,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green stone",
+    "examine": "There is a strange green marking on this stone.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "release": "9 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green stone",
+    "image": "File:Green stone.png",
+    "release": "9 September 2009",
+    "update": "Forgiveness of a Chaos Dwarf",
+    "members": "Yes",
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get it back from the package.",
+    "kept": "always",
+    "examine": "There is a strange green marking on this stone.",
+    "weight": "0",
+    "id": "15251"
+  },
+  "_cachedAt": 1779934365229
+}

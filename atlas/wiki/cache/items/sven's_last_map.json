@@ -1,0 +1,41 @@
+{
+  "title": "sven's last map",
+  "fetchedAt": 1779929975097,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sven's last map",
+    "examine": "A faded map marking a cross next to a section of the landscape.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Olaf's Quest",
+    "release": "10 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sven's last map",
+    "image": "File:Sven's last map.png",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "quest": "Olaf's Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "0",
+    "destroy": "You can reclaim this from the quest storage chest or you can see Olaf Hradson to get another.",
+    "kept": "always",
+    "examine": "A faded map marking a cross next to a section of the landscape.",
+    "weight": "0.01",
+    "id": "11034"
+  },
+  "_cachedAt": 1779929975097
+}

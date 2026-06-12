@@ -1,0 +1,159 @@
+{
+  "title": "grifolapine",
+  "fetchedAt": 1779921481361,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Grifolapine",
+    "combatLevel": 103,
+    "lifePoints": 7400,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerLevel": 88,
+    "slayerCategory": "Grifolapines",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 370,
+    "defence": 74,
+    "armour": 1486,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Neem drupe",
+          "quantity": "1-3",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic wand",
+          "quantity": "1",
+          "rarity": "1/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic shield",
+          "quantity": "1",
+          "rarity": "1/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Morchella mushroom spore",
+          "quantity": "3",
+          "rarity": "3/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gorajian mushroom",
+          "quantity": "5 (noted)",
+          "rarity": "18/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic flake",
+          "quantity": "1-100",
+          "rarity": "12/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Polypore spore",
+          "quantity": "1-300",
+          "rarity": "10/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Snape grass",
+          "quantity": "15-24 (noted)",
+          "rarity": "7/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Normal",
+    "version2": "Neem oil",
+    "name": "Grifolapine",
+    "image1": "200px",
+    "image2": "200px",
+    "release": "28 November 2011",
+    "update": "Polypore Dungeon",
+    "members": "Yes",
+    "options": "Attack",
+    "examine1": "A prickly creature covered in grifolic fungus.",
+    "examine2": "This grifolapine has been weakened slightly.",
+    "level": "103",
+    "lifepoints": "7400",
+    "experience": "370.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "88",
+    "slayxp": "279",
+    "slayercat": "Grifolapines, Polypore creatures",
+    "assigned_by": "Chaeldar, Duradel, Kuradal, Sumona",
+    "max_melee": "0",
+    "max_ranged1": "296",
+    "max_ranged2": "148",
+    "max_magic1": "296",
+    "max_magic2": "148",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "magic",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "74",
+    "magic": "74",
+    "necromancy": "1",
+    "acc_melee": "1650",
+    "acc_ranged": "1650",
+    "acc_magic": "1650",
+    "acc_necromancy": "0",
+    "armour": "1486",
+    "defence": "74",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "14688",
+    "id2": "14689"
+  },
+  "_cachedAt": 1779921481361
+}

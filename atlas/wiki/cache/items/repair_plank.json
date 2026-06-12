@@ -1,0 +1,41 @@
+{
+  "title": "repair plank",
+  "fetchedAt": 1779924855043,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Repair plank",
+    "examine": "A plank of wood to repair the hull with.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cabin Fever",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Repair plank",
+    "image": "File:Repair plank.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "Cabin Fever",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A plank of wood to repair the hull with.",
+    "weight": "0.000",
+    "id": "7148"
+  },
+  "_cachedAt": 1779924855043
+}

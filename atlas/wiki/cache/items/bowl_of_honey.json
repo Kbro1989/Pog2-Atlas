@@ -1,0 +1,42 @@
+{
+  "title": "bowl of honey",
+  "fetchedAt": 1779932559215,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bowl of honey",
+    "examine": "A bowlful of bees' precious product.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Meeting History",
+    "release": "5 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bowl of honey",
+    "image": "File:Bowl of honey.png",
+    "release": "5 August 2008",
+    "update": "Meeting History",
+    "members": "Yes",
+    "quest": "Meeting History",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to start again from stratch.",
+    "kept": "never",
+    "examine": "A bowlful of bees' precious product.",
+    "weight": "0.453",
+    "id": "13573",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779932559215
+}

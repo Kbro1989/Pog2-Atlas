@@ -1,0 +1,53 @@
+{
+  "title": "iron hatchet",
+  "fetchedAt": 1779919883999,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 61,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Iron hatchet",
+    "examine": "A woodcutter's hatchet.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron hatchet",
+    "image": "File:Iron hatchet.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield, Add to tool belt",
+    "value": "56",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A woodcutter's hatchet.",
+    "weight": "1.36",
+    "id": "1349"
+  },
+  "_cachedAt": 1779919883999
+}

@@ -1,0 +1,43 @@
+{
+  "title": "old red disk",
+  "fetchedAt": 1779928353594,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Old red disk",
+    "examine": "A red coloured disk that's seen better days.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Old red disk",
+    "image": "File:Old red disk.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Another could perhaps be found in the room...",
+    "kept": "never",
+    "examine": "A red coloured disk that's seen better days.",
+    "weight": "0.002",
+    "id": "9947"
+  },
+  "_cachedAt": 1779928353594
+}

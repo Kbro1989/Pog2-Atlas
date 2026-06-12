@@ -1,0 +1,40 @@
+{
+  "title": "unholy mould",
+  "fetchedAt": 1779920100552,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unholy mould",
+    "examine": "Used to make unholy symbols.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 200,
+    "quest": "No",
+    "release": "17 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unholy mould",
+    "image": "File:Unholy mould.png",
+    "release": "17 March 2003",
+    "update": "Observatory Quest online!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Add to tool belt",
+    "value": "200",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Used to make unholy symbols.",
+    "weight": "0.453",
+    "id": "1594"
+  },
+  "_cachedAt": 1779920100552
+}

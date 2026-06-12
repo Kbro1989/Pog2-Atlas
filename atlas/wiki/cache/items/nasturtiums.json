@@ -1,0 +1,41 @@
+{
+  "title": "nasturtiums",
+  "fetchedAt": 1779923816566,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nasturtiums",
+    "examine": "A bunch of nasturtiums.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nasturtiums",
+    "image": "File:Nasturtiums.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A bunch of nasturtiums.",
+    "weight": "0.028",
+    "id": "6012"
+  },
+  "_cachedAt": 1779923816566
+}

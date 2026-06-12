@@ -1,0 +1,12 @@
+{
+  "title": "gilded altar",
+  "fetchedAt": 1779925837741,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>gilded altar</b> is the best altar which can be built in the chapel of a player-owned house. It requires level 75 Construction to build and uses 2 marble blocks, 2 bolts of cloth and 4 gold leaves to build. The total cost to buy all the materials for the altar is <span>1,216,712 coins</span>, or <span>1,171,300 coins</span> if purchased from the stonemason and the Construction supplies shop.\n</p><p>Prayer cape can substitute for the first age cape if owned, while also providing both gilded altar burners being always lit.\n</p><p>It is possible to boost to build a gilded altar from as low as level 65 Construction by using a crystal saw (+3 boost to level), a sculpting chisel (+1), and orange spicy stew with three doses of Orange spice (+6). However this is difficult to achieve due to the random (-6/+6) boost that the orange spicy stew provides. At level 68 Construction, the altar can be built by using the boosts from the crystal saw, the sculpting chisel and a player-owned house cup of tea, obtained from teak shelves 2 (+3), granting an overall +7 level boost.\n</p>",
+  "_cachedAt": 1779925839229
+}

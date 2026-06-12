@@ -1,0 +1,41 @@
+{
+  "title": "cooked turkey drumstick",
+  "fetchedAt": 1779933721997,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cooked turkey drumstick",
+    "examine": "Mmm, this looks tasty.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.141,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cooked turkey drumstick",
+    "image": "File:Cooked turkey drumstick.png",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "Mmm, this looks tasty.",
+    "weight": "0.141",
+    "id": "14543"
+  },
+  "_cachedAt": 1779933721997
+}

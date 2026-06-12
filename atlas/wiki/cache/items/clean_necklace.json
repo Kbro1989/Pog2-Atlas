@@ -1,0 +1,51 @@
+{
+  "title": "clean necklace",
+  "fetchedAt": 1779930159828,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Clean necklace",
+    "examine": "A recently-cleaned necklace.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "29 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean necklace",
+    "image": "File:Clean necklace.png",
+    "release": "29 May 2007",
+    "update": "Varrock's New Look",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A recently-cleaned necklace.",
+    "weight": "0.01",
+    "disassembly": "No",
+    "id": "11195"
+  },
+  "_cachedAt": 1779930159828
+}

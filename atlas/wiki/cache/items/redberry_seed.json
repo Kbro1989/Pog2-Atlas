@@ -1,0 +1,40 @@
+{
+  "title": "redberry seed",
+  "fetchedAt": 1779922956488,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Redberry seed",
+    "examine": "A redberry bush seed - plant in a bush patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Redberry seed",
+    "image": "File:Redberry seed 1.png File:Redberry seed 2.png File:Redberry seed 3.png File:Redberry seed 4.png File:Redberry seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A redberry bush seed - plant in a bush patch.",
+    "weight": "0",
+    "id": "5101"
+  },
+  "_cachedAt": 1779922956489
+}

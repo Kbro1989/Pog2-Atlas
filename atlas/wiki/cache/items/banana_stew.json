@@ -1,0 +1,42 @@
+{
+  "title": "banana stew",
+  "fetchedAt": 1779922079785,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Banana stew",
+    "examine": "It's a bowl full of mushy banana.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "No",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Banana stew",
+    "image": "File:Banana stew.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "options": "Eat",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a bowl full of mushy banana.",
+    "weight": "0.25",
+    "id": "4016",
+    "disassembly": "Yes",
+    "estvalue": "300"
+  },
+  "_cachedAt": 1779922079785
+}

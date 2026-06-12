@@ -1,0 +1,43 @@
+{
+  "title": "magic pyre logs",
+  "fetchedAt": 1779921625643,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic pyre logs",
+    "examine": "Magic logs prepared with sacred oil for a funeral pyre.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 46752,
+    "quest": "No",
+    "release": "18 October 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921625642
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic pyre logs",
+    "image": "File:Magic pyre logs.png",
+    "release": "18 October 2004",
+    "update": "Mortton Shades and Mage Armour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "640",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Magic logs prepared with sacred oil for a funeral pyre.",
+    "weight": "1.36",
+    "id": "3448"
+  },
+  "_cachedAt": 1779921625643
+}

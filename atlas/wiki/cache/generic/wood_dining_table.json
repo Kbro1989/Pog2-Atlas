@@ -1,0 +1,12 @@
+{
+  "title": "wood dining table",
+  "fetchedAt": 1779926020420,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>wood dining table</b> can be built in the table hotspot of the dining room in a player-owned house. It requires level 10 Construction, 4 planks and 4 nails to build. When built, it earns the player 115 experience.\n</p>",
+  "_cachedAt": 1779926021917
+}

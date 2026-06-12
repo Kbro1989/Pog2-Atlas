@@ -1,0 +1,40 @@
+{
+  "title": "new key",
+  "fetchedAt": 1779923939151,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "New key",
+    "examine": "This key is newly cut. (Mourning's End Part II)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "New key",
+    "image": "File:New key.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This key is newly cut. (Mourning's End Part II)",
+    "weight": "0.01",
+    "id": "6104"
+  },
+  "_cachedAt": 1779923939151
+}

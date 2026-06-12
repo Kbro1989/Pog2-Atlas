@@ -1,0 +1,40 @@
+{
+  "title": "conductor",
+  "fetchedAt": 1779922262698,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Conductor",
+    "examine": "A silver lightning conductor.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Conductor",
+    "image": "File:Conductor.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A silver lightning conductor.",
+    "weight": "3.628",
+    "id": "4201",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779922262698
+}

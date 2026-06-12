@@ -1,0 +1,42 @@
+{
+  "title": "heart crystal",
+  "fetchedAt": 1779919316818,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Heart crystal",
+    "examine": "A heart shaped crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Heart crystal",
+    "image": "File:Heart crystal.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Look-at",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A heart shaped crystal.",
+    "weight": "0.15",
+    "id": "744"
+  },
+  "_cachedAt": 1779919316818
+}

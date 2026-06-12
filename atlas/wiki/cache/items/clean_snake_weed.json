@@ -1,0 +1,39 @@
+{
+  "title": "clean snake weed",
+  "fetchedAt": 1779920050830,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean snake weed",
+    "examine": "A fresh herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Jungle Potion, Legends' Quest",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean snake weed",
+    "image": "File:Clean snake weed.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion, Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "1526"
+  },
+  "_cachedAt": 1779920050830
+}

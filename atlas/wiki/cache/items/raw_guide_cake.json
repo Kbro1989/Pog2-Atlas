@@ -1,0 +1,42 @@
+{
+  "title": "raw guide cake",
+  "fetchedAt": 1779925238421,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw guide cake",
+    "examine": "Now all I need to do is cook it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Recipe for Disaster: Freeing the Lumbridge Sage",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw guide cake",
+    "image": "File:Raw guide cake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing the Lumbridge Sage",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "20",
+    "destroy": "Maybe Traiborn will have another.",
+    "kept": "always",
+    "examine": "Now all I need to do is cook it.",
+    "weight": "0.5",
+    "id": "7543",
+    "calcvalue": "{#expr: {GEP¦Cake tin} + {CVP¦Enchanted milk} + {CVP¦Enchanted flour} + {CVP¦Enchanted egg} - {GEP¦Bucket} - {GEP¦Empty pot} }"
+  },
+  "_cachedAt": 1779925238421
+}

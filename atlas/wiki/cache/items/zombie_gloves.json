@@ -1,0 +1,51 @@
+{
+  "title": "zombie gloves",
+  "fetchedAt": 1779925275525,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Zombie gloves",
+    "examine": "Smells pretty funky.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zombie gloves",
+    "image": "File:Zombie gloves.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Smells pretty funky.",
+    "weight": "0.003",
+    "id": "7595"
+  },
+  "_cachedAt": 1779925275525
+}

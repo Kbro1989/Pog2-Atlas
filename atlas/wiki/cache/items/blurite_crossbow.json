@@ -1,0 +1,52 @@
+{
+  "title": "blurite crossbow",
+  "fetchedAt": 1779927672543,
+  "bonuses": {
+    "tier": 16,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 0,
+    "accuracy": 268,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Blurite crossbow",
+    "examine": "A blurite crossbow.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 93,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blurite crossbow",
+    "image": "File:Blurite crossbow.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wield",
+    "value": "93",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A blurite crossbow.",
+    "weight": "2",
+    "id": "9176"
+  },
+  "_cachedAt": 1779927672543
+}

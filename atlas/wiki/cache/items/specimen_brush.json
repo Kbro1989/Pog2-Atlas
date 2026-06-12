@@ -1,0 +1,40 @@
+{
+  "title": "specimen brush",
+  "fetchedAt": 1779919214595,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Specimen brush",
+    "examine": "A small brush used to clean rock samples.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "10 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Specimen brush",
+    "image": "File:Specimen brush.png",
+    "release": "10 July 2003",
+    "update": "Digsite quest fixed",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A small brush used to clean rock samples.",
+    "weight": "0.056",
+    "id": "670"
+  },
+  "_cachedAt": 1779919214595
+}

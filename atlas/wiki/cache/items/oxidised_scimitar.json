@@ -1,0 +1,41 @@
+{
+  "title": "oxidised scimitar",
+  "fetchedAt": 1779930931569,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oxidised scimitar",
+    "examine": "It has been oxidised.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oxidised scimitar",
+    "image": "File:Oxidised scimitar.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can make another one by using camel dung on a bronze scimitar.",
+    "kept": "always",
+    "examine": "It has been oxidised.",
+    "weight": "1.814",
+    "id": "11998"
+  },
+  "_cachedAt": 1779930931569
+}

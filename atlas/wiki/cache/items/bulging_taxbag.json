@@ -1,0 +1,41 @@
+{
+  "title": "bulging taxbag",
+  "fetchedAt": 1779929728356,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bulging taxbag",
+    "examine": "A bulging taxbag.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 7.257,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bulging taxbag",
+    "image": "File:Bulging taxbag.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Check taxes, Destroy",
+    "value": "1",
+    "destroy": "N/A",
+    "kept": "always",
+    "examine": "A bulging taxbag.",
+    "weight": "7.257",
+    "id": "10835"
+  },
+  "_cachedAt": 1779929728356
+}

@@ -1,0 +1,41 @@
+{
+  "title": "polished ice giant ribs",
+  "fetchedAt": 1779925528850,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Polished ice giant ribs",
+    "examine": "This belongs in a museum!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man Wishlist",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Polished ice giant ribs",
+    "image": "File:Polished ice giant ribs.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man Wishlist",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "seller": "No",
+    "examine": "This belongs in a museum!",
+    "weight": "0.907",
+    "id": "7877"
+  },
+  "_cachedAt": 1779925528850
+}

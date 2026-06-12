@@ -1,0 +1,42 @@
+{
+  "title": "oil lamp",
+  "fetchedAt": 1779922542738,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oil lamp",
+    "examine": "Not the genie sort.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 28,
+    "quest": "No",
+    "release": "14 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oil lamp",
+    "image": "File:Oil lamp.png",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Extinguish",
+    "disassembly": "No",
+    "value": "28",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Not the genie sort.",
+    "exchange": "",
+    "weight": "0.453",
+    "id": "4524"
+  },
+  "_cachedAt": 1779922542738
+}

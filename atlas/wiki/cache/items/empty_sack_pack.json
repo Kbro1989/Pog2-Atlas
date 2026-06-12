@@ -1,0 +1,40 @@
+{
+  "title": "empty sack pack",
+  "fetchedAt": 1779934619052,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Empty sack pack",
+    "examine": "A pack of 50 noted empty sacks.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Empty sack pack",
+    "image": "File:Empty sack pack.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pack of 50 noted empty sacks.",
+    "weight": "0",
+    "id": "15367"
+  },
+  "_cachedAt": 1779934619052
+}

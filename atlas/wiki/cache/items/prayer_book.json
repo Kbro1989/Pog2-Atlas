@@ -1,0 +1,41 @@
+{
+  "title": "prayer book",
+  "fetchedAt": 1779929804883,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Prayer book",
+    "examine": "Used to cure poison through prayer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Prayer book",
+    "image": "File:Prayer book.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Recite-prayer, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can reclaim this from the quest storage chest or you can search the Edgeville Monastery bookcase for another.",
+    "kept": "always",
+    "examine": "Used to cure poison through prayer.",
+    "weight": "0.05",
+    "id": "10890"
+  },
+  "_cachedAt": 1779929804883
+}

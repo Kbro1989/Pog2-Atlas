@@ -1,0 +1,42 @@
+{
+  "title": "the price of betrayal",
+  "fetchedAt": 1779935143739,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "The price of betrayal",
+    "examine": "This is written in blood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 April 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "The price of betrayal",
+    "image": "File:The price of betrayal.png",
+    "release": "12 April 2010",
+    "update": "Dungeoneering Skill!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "restriction": "dungeoneering",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can read this book at any time by visiting the Dungeoneering Tutor.",
+    "kept": "safe",
+    "examine": "This is written in blood.",
+    "weight": "1",
+    "id": "15735"
+  },
+  "_cachedAt": 1779935143739
+}

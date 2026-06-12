@@ -1,0 +1,12 @@
+{
+  "title": "teak larder",
+  "fetchedAt": 1779926345153,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>teak larder</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill. It gives players 750 experience when built.\n</p><p>Players can withdraw an unlimited amount of tea leaves, milk, eggs, flour, raw potatoes, garlic, onions and cheese from the larder.\n</p><p>At the current Grand Exchange price it costs 4,774 coins to build a teak larder. This is 6.37 coins/XP.\n</p>",
+  "_cachedAt": 1779926346663
+}

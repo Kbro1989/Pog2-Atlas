@@ -1,0 +1,40 @@
+{
+  "title": "jade vine seed",
+  "fetchedAt": 1779930745860,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jade vine seed",
+    "examine": "A large seed.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jade vine seed",
+    "image": "File:Jade vine seed.png",
+    "release": "9 October 2007",
+    "update": "Back to my Roots quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another seed from Horacio, at Handelmort Mansion.",
+    "kept": "always",
+    "examine": "A large seed.",
+    "weight": "0.001",
+    "id": "11778"
+  },
+  "_cachedAt": 1779930745860
+}

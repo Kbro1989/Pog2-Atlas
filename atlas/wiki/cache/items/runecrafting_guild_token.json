@@ -1,0 +1,40 @@
+{
+  "title": "runecrafting guild token",
+  "fetchedAt": 1779932645913,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Runecrafting guild token",
+    "examine": "Wizard Elriss will exchange these for rewards.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Runecrafting guild token",
+    "image": "File:Runecrafting guild token 1.png File:Runecrafting guild token 2.png File:Runecrafting guild token 3.png File:Runecrafting guild token 4.png File:Runecrafting guild token 5.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Wizard Elriss will exchange these for rewards.",
+    "weight": "0",
+    "id": "13650"
+  },
+  "_cachedAt": 1779932645913
+}

@@ -1,0 +1,39 @@
+{
+  "title": "broken arrow",
+  "fetchedAt": 1779919238861,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken arrow",
+    "examine": "This must have been shot at high speed.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken arrow",
+    "image": "File:Broken arrow.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This must have been shot at high speed.",
+    "weight": "0.015",
+    "id": "687"
+  },
+  "_cachedAt": 1779919238861
+}

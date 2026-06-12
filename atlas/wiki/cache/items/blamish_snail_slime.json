@@ -1,0 +1,41 @@
+{
+  "title": "blamish snail slime",
+  "fetchedAt": 1779920086717,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blamish snail slime",
+    "examine": "Yuck. (Heroes' Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blamish snail slime",
+    "image": "File:Blamish snail slime.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Yuck. (Heroes' Quest)",
+    "weight": "0.025",
+    "id": "1581",
+    "calcvalue": "{#expr: {GEP¦Sample bottle} + {GEPMin¦Fat snail¦Lean snail¦Thin snail} }"
+  },
+  "_cachedAt": 1779920086717
+}

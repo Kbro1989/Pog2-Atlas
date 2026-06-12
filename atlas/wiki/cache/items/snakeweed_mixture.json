@@ -1,0 +1,41 @@
+{
+  "title": "snakeweed mixture",
+  "fetchedAt": 1779919310503,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snakeweed mixture",
+    "examine": "It's a mixture of Snakeweed and water. Needs another ingredient.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snakeweed mixture",
+    "image": "File:Snakeweed mixture.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a mixture of Snakeweed and water. Needs another ingredient.",
+    "weight": "0.025",
+    "id": "737"
+  },
+  "_cachedAt": 1779919310503
+}

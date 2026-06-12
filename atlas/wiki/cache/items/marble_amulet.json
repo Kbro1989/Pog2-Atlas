@@ -1,0 +1,40 @@
+{
+  "title": "marble amulet",
+  "fetchedAt": 1779922241933,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Marble amulet",
+    "examine": "Triangular in shape, made from marble, and as large as your hand.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Marble amulet",
+    "image": "File:Marble amulet.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Triangular in shape, made from marble, and as large as your hand.",
+    "weight": "0.005",
+    "id": "4187"
+  },
+  "_cachedAt": 1779922241933
+}

@@ -1,0 +1,43 @@
+{
+  "title": "cave goblin wire",
+  "fetchedAt": 1779929919551,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cave goblin wire",
+    "examine": "Wire found in Dorgesh-Kaan.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4296,
+    "quest": "No",
+    "release": "20 March 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929919550
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cave goblin wire",
+    "image": "File:Cave goblin wire.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Wire found in Dorgesh-Kaan.",
+    "weight": "1",
+    "id": "10981"
+  },
+  "_cachedAt": 1779929919551
+}

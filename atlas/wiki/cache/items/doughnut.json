@@ -1,0 +1,43 @@
+{
+  "title": "doughnut",
+  "fetchedAt": 1779933809278,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Doughnut",
+    "examine": "A tasty doughnut.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 February 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Doughnut",
+    "image": "File:Doughnut.png",
+    "release": "25 February 2009",
+    "update": "Random Event Update and More",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A tasty doughnut.",
+    "weight": "0.02",
+    "id": "14665"
+  },
+  "_cachedAt": 1779933809278
+}

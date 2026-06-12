@@ -1,0 +1,43 @@
+{
+  "title": "newt",
+  "fetchedAt": 1779933078398,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Newt",
+    "examine": "A newt from Hetty's basement.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Swept Away",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Newt",
+    "image": "File:Newt.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Swept Away",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "No",
+    "value": "5",
+    "alchable": "No",
+    "destroy": "If you release this newt, you can get another from the crate in Hetty's basement in Rimmington.",
+    "kept": "never",
+    "examine": "A newt from Hetty's basement.",
+    "exchange": "",
+    "weight": "0.01",
+    "id": "14064"
+  },
+  "_cachedAt": 1779933078398
+}

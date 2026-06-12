@@ -1,0 +1,43 @@
+{
+  "title": "goat horn dust",
+  "fetchedAt": 1779928071801,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goat horn dust",
+    "examine": "Finely ground desert goat horn.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1022,
+    "quest": "No",
+    "release": "18 October 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779928071801
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goat horn dust",
+    "image": "File:Goat horn dust.png",
+    "release": "18 October 2006",
+    "update": "Capes of Achievement... and Goats!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Finely ground desert goat horn.",
+    "weight": "0.453",
+    "id": "9736"
+  },
+  "_cachedAt": 1779928071801
+}

@@ -1,0 +1,43 @@
+{
+  "title": "red dragonhide",
+  "fetchedAt": 1779920203503,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red dragonhide",
+    "examine": "The scaly rough hide from a red dragon.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 998,
+    "quest": "No",
+    "release": "22 March 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920203502
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red dragonhide",
+    "image": "File:Red dragonhide.png",
+    "release": "22 March 2004",
+    "update": "RS2 Tweaks and Fixes",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "The scaly rough hide from a red dragon.",
+    "weight": "3.175",
+    "id": "1749"
+  },
+  "_cachedAt": 1779920203503
+}

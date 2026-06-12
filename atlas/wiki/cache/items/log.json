@@ -1,0 +1,43 @@
+{
+  "title": "log",
+  "fetchedAt": 1779933868328,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Logs",
+    "examine": "A number of wooden logs. Used in Firemaking (1), Fletching (1), Construction (1).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Logs",
+    "image": "File:Logs.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft, Light",
+    "actions_ground": "Take, Light, Examine",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A number of wooden logs. Used in Firemaking (1), Fletching (1), Construction (1).",
+    "weight": "2",
+    "id": "1511"
+  },
+  "_cachedAt": 1779933868328
+}

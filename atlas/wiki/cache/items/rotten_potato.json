@@ -1,0 +1,42 @@
+{
+  "title": "rotten potato",
+  "fetchedAt": 1779923511120,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten potato",
+    "examine": "Yuk!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten potato",
+    "image": "File:Rotten potato.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Eat, Heal, Jmod-Tools, Commands",
+    "value": "1",
+    "alchable": "No",
+    "disassembly": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Yuk!",
+    "weight": "1.814",
+    "id": "5733"
+  },
+  "_cachedAt": 1779923511120
+}

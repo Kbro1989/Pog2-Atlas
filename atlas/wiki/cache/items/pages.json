@@ -1,0 +1,40 @@
+{
+  "title": "pages",
+  "fetchedAt": 1779922564995,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pages",
+    "examine": "A collection of missing pages from Rolad's book!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Between a Rock...",
+    "release": "21 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pages",
+    "image": "File:Pages.png",
+    "release": "21 March 2005",
+    "update": "Between a Rock...",
+    "members": "Yes",
+    "quest": "Between a Rock...",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A collection of missing pages from Rolad's book!",
+    "weight": "0.002",
+    "id": "4573"
+  },
+  "_cachedAt": 1779922564995
+}

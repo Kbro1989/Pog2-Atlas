@@ -1,0 +1,53 @@
+{
+  "title": "kayle's chargebow",
+  "fetchedAt": 1779935037633,
+  "bonuses": {
+    "tier": 6,
+    "slot": "2h",
+    "class": "ranged",
+    "style": "arrow",
+    "damage": 110,
+    "accuracy": 160,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Kayle's chargebow",
+    "examine": "A brightly coloured chargebow that fires magical arrows. (The Blood Pact)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Blood Pact",
+    "release": "26 June 2012"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kayle's chargebow",
+    "image": "File:Kayle's chargebow.png",
+    "release": "26 June 2012",
+    "update": "Evolution of Combat Beta – Live!",
+    "members": "No",
+    "quest": "The Blood Pact",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from Xenia/Ilona in Lumbridge.",
+    "kept": "always",
+    "examine": "A brightly coloured chargebow that fires magical arrows. (The Blood Pact)",
+    "weight": "0.25",
+    "id": "15597"
+  },
+  "_cachedAt": 1779935037633
+}

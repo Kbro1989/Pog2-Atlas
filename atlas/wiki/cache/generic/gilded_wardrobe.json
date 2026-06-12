@@ -1,0 +1,12 @@
+{
+  "title": "gilded wardrobe",
+  "fetchedAt": 1779925765286,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>gilded wardrobe</b> is a piece of mahogany furniture that can be built in the bedroom of a player-owned house using the Construction skill.\nPlayers can change their shoe colour, hand, sleeve, leg and torso type and colour for free using the wardrobe.\n</p><p>While the gilded wardrobe contains a variety of clothing types, players are warned that it does not contain as wide a variety as Thessalia's Makeovers, nor are there as many colour options for the types offered. The change process is not reversible once started: clicking through the clothing choices in the wardrobe will immediately change the player's clothing to the displayed item. Players entering the wardrobe with clothing not supported by the wardrobe will lose that outfit if they click through the wardrobe's choices.\n</p>",
+  "_cachedAt": 1779925766777
+}

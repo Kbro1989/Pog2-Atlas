@@ -1,0 +1,40 @@
+{
+  "title": "rusty casket",
+  "fetchedAt": 1779921920402,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rusty casket",
+    "examine": "Looks old and rusty...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Horror from the Deep",
+    "release": "17 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rusty casket",
+    "image": "File:Rusty casket.png",
+    "release": "17 November 2004",
+    "update": "Horror From The Deep",
+    "members": "Yes",
+    "quest": "Horror from the Deep",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Looks old and rusty...",
+    "weight": "5",
+    "id": "3849"
+  },
+  "_cachedAt": 1779921920402
+}

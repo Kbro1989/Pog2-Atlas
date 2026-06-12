@@ -1,0 +1,52 @@
+{
+  "title": "ranger hat",
+  "fetchedAt": 1779929575107,
+  "bonuses": {
+    "tier": 50,
+    "slot": "head",
+    "class": "ranged",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 170,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ranger hat",
+    "examine": "A Penance ranger hat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 19200,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ranger hat",
+    "image": "File:Ranger hat.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "19200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A Penance ranger hat.",
+    "weight": "2",
+    "id": "10550",
+    "ikod": "1100000"
+  },
+  "_cachedAt": 1779929575107
+}

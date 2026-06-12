@@ -1,0 +1,43 @@
+{
+  "title": "teak stock",
+  "fetchedAt": 1779927816683,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Teak stock",
+    "examine": "A teak crossbow stock.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 128,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927816683
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Teak stock",
+    "image": "File:Teak stock.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "77",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A teak crossbow stock.",
+    "weight": "3",
+    "id": "9446"
+  },
+  "_cachedAt": 1779927816683
+}

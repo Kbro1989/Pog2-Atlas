@@ -1,0 +1,41 @@
+{
+  "title": "m sigil",
+  "fetchedAt": 1779924774847,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "M sigil",
+    "examine": "A metal sigil in the shape of an M.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enakhra's Lament",
+    "release": "23 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "M sigil",
+    "image": "File:M sigil.png",
+    "release": "23 January 2006",
+    "update": "Enakhra's Lament",
+    "members": "Yes",
+    "quest": "Enakhra's Lament",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another M sigil from the pedestal with a silver M on.",
+    "kept": "always",
+    "examine": "A metal sigil in the shape of an M.",
+    "weight": "0.5",
+    "id": "6994"
+  },
+  "_cachedAt": 1779924774847
+}

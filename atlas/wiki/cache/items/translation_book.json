@@ -1,0 +1,41 @@
+{
+  "title": "translation book",
+  "fetchedAt": 1779919374716,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Translation book",
+    "examine": "A book to translate the ancient gnome language into English.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Translation book",
+    "image": "File:Translation book.png",
+    "aka": "Gnome-English Translation Dictionary",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "2",
+    "destroy": "King Narnode will replace this book if you need one.",
+    "kept": "always",
+    "examine": "A book to translate the ancient gnome language into English.",
+    "weight": "0.51",
+    "id": "784"
+  },
+  "_cachedAt": 1779919374716
+}

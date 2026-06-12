@@ -1,0 +1,40 @@
+{
+  "title": "tumneken's shadow remains",
+  "fetchedAt": 1779933955302,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tumneken's shadow remains",
+    "examine": "Shadow remnants.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tumneken's shadow remains",
+    "image": "File:Tumneken's shadow remains.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "No",
+    "value": "",
+    "destroy": "Drop",
+    "kept": "",
+    "examine": "Shadow remnants.",
+    "weight": "0.453",
+    "id": "14814"
+  },
+  "_cachedAt": 1779933955302
+}

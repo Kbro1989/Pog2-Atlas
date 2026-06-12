@@ -1,0 +1,52 @@
+{
+  "title": "broad arrow",
+  "fetchedAt": 1779922226499,
+  "bonuses": {
+    "tier": 55,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 528,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Broad arrow",
+    "examine": "Arrow with a wider than normal tip.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 90,
+    "quest": "No",
+    "release": "26 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broad arrow",
+    "image": "File:Broad arrow 1.png File:Broad arrow 2.png File:Broad arrow 3.png File:Broad arrow 4.png File:Broad arrow 5.png",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "90",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Arrow with a wider than normal tip.",
+    "weight": "0",
+    "id": "4160",
+    "calcvalue": "{GETotal¦Broad arrowheads¦Headless arrow}"
+  },
+  "_cachedAt": 1779922226499
+}

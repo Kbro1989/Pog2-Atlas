@@ -1,0 +1,42 @@
+{
+  "title": "normal tax bag",
+  "fetchedAt": 1779929725958,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Normal tax bag",
+    "examine": "A normal tax bag.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Normal tax bag",
+    "image": "File:Normal tax bag.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Check tax, Destroy",
+    "value": "1",
+    "destroy": "Are you sure? You can replace it by talking to King Sorvott.",
+    "kept": "always",
+    "examine": "A normal tax bag.",
+    "weight": "3.628",
+    "id": "10833"
+  },
+  "_cachedAt": 1779929725958
+}

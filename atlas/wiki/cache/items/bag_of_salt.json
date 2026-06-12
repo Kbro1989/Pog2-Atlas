@@ -1,0 +1,42 @@
+{
+  "title": "bag of salt",
+  "fetchedAt": 1779922224682,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bag of salt",
+    "examine": "A bag of salt.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12,
+    "quest": "No",
+    "release": "26 January 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922224682
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bag of salt",
+    "image": "File:Bag of salt.png",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A bag of salt.",
+    "weight": "0",
+    "id": "4161"
+  },
+  "_cachedAt": 1779922224682
+}

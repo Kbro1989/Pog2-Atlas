@@ -1,0 +1,42 @@
+{
+  "title": "package",
+  "fetchedAt": 1779934357669,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Package",
+    "examine": "A large, oddly shaped package.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 13,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "release": "9 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Package",
+    "image": "File:Package.png",
+    "release": "9 September 2009",
+    "update": "Forgiveness of a Chaos Dwarf",
+    "members": "Yes",
+    "quest": "Forgiveness of a Chaos Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from the Grand Exchange.",
+    "kept": "always",
+    "examine": "A large, oddly shaped package.",
+    "weight": "13",
+    "id": "15246"
+  },
+  "_cachedAt": 1779934357669
+}

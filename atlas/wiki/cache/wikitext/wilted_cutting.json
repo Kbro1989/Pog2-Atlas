@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Item\n|name = Wilted cutting\n|image = [[File:Wilted cutting.png]]\n|release = [[9 October]] [[2007]]\n|update = Back to my Roots quest\n|members = Yes\n|quest = [[Back to my Roots]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|disassembly = No\n|value = 1\n|destroy = Drop\n|kept = always\n|examine = A floppy root cutting. Quite dead.\n|weight = 0.01\n|id = 11775\n}}\n[[File:Wilted cutting detail.png|left|94x94px]]\nA '''wilted cutting''' can occur during [[Back to my Roots]] when [[Teleportation|teleporting]] away with the [[root cutting]], causing the vine to die.\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Back to my Roots quest|date=9 October 2007}}\n** Added to game.\n}}\n\n{{Back to my Roots}}\n[[Category:Useless items]]",
+  "_cachedAt": 1779930740570
+}

@@ -1,0 +1,42 @@
+{
+  "title": "knife",
+  "fetchedAt": 1779919509342,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Knife",
+    "examine": "A dangerous looking knife.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Knife",
+    "image": "File:Knife.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Add to tool belt",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A dangerous looking knife.",
+    "weight": "0.453",
+    "id": "946"
+  },
+  "_cachedAt": 1779919509342
+}

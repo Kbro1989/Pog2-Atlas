@@ -1,0 +1,41 @@
+{
+  "title": "bandos statuette",
+  "fetchedAt": 1779934048766,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bandos statuette",
+    "examine": "A statuette resembling an ork-like creature.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.29,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bandos statuette",
+    "image": "File:Bandos statuette.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "300000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A statuette resembling an ork-like creature.",
+    "weight": "0.29",
+    "id": "14881"
+  },
+  "_cachedAt": 1779934048766
+}

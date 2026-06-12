@@ -1,0 +1,40 @@
+{
+  "title": "tower key",
+  "fetchedAt": 1779922241217,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tower key",
+    "examine": "Upon close examination, this seems to be a key. (Creature of Fenkenstrain)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tower key",
+    "image": "File:Tower key.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Upon close examination, this seems to be a key. (Creature of Fenkenstrain)",
+    "weight": "0.005",
+    "id": "4185"
+  },
+  "_cachedAt": 1779922241217
+}

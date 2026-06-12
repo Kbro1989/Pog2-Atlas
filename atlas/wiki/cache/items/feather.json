@@ -1,0 +1,40 @@
+{
+  "title": "feather",
+  "fetchedAt": 1779918948903,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Feather",
+    "examine": "Used for fly fishing.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Feather",
+    "image": "File:Feather.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Used for fly fishing.",
+    "weight": "0",
+    "id": "314"
+  },
+  "_cachedAt": 1779918948903
+}

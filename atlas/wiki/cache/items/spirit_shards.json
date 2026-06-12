@@ -1,0 +1,40 @@
+{
+  "title": "spirit shards",
+  "fetchedAt": 1779931105470,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spirit shards",
+    "examine": "Shards of an obelisk. Used in Summoning (1) for training and production.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spirit shards",
+    "image": "File:Spirit shards.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Shards of an obelisk. Used in Summoning (1) for training and production.",
+    "weight": "0",
+    "id": "12183"
+  },
+  "_cachedAt": 1779931105470
+}

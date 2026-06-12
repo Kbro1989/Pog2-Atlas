@@ -1,0 +1,40 @@
+{
+  "title": "shed key",
+  "fetchedAt": 1779920713496,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shed key",
+    "examine": "Upon close examination, this seems to be a key. (Creature of Fenkenstrain)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shed key",
+    "image": "File:Shed key.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Upon close examination, this seems to be a key. (Creature of Fenkenstrain)",
+    "weight": "0.005",
+    "id": "4186"
+  },
+  "_cachedAt": 1779920713497
+}

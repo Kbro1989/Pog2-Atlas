@@ -1,0 +1,41 @@
+{
+  "title": "goblin village sphere",
+  "fetchedAt": 1779930002949,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goblin village sphere",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Another Slice of H.A.M.",
+    "release": "24 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goblin village sphere",
+    "image": "File:Goblin village sphere.png",
+    "release": "24 April 2007",
+    "update": "Another Slice of H.A.M.",
+    "members": "Yes",
+    "quest": "Another Slice of H.A.M.",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Break",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "weight": "0",
+    "id": "11060"
+  },
+  "_cachedAt": 1779930002949
+}

@@ -1,0 +1,42 @@
+{
+  "title": "swamp tar",
+  "fetchedAt": 1779920398058,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Swamp tar",
+    "examine": "A foul smelling thick tar-like substance.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 374,
+    "quest": "No",
+    "release": "9 September 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920398058
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Swamp tar",
+    "image": "File:Swamp tar.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A foul smelling thick tar-like substance.",
+    "weight": "0",
+    "id": "1939"
+  },
+  "_cachedAt": 1779920398058
+}

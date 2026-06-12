@@ -1,0 +1,41 @@
+{
+  "title": "burnt bird meat",
+  "fetchedAt": 1779928400548,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt bird meat",
+    "examine": "Extremely well done bird.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt bird meat",
+    "image": "File:Burnt bird meat.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Extremely well done bird.",
+    "weight": "0",
+    "id": "9982"
+  },
+  "_cachedAt": 1779928400548
+}

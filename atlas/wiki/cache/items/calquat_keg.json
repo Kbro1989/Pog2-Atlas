@@ -1,0 +1,43 @@
+{
+  "title": "calquat keg",
+  "fetchedAt": 1779923536252,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Calquat keg",
+    "examine": "Sliced and hollowed out to form a keg.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 123,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923536251
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Calquat keg",
+    "image": "File:Calquat keg.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Sliced and hollowed out to form a keg.",
+    "weight": "0.028",
+    "id": "5769"
+  },
+  "_cachedAt": 1779923536252
+}

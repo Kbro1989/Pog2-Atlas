@@ -1,0 +1,42 @@
+{
+  "title": "seaweed",
+  "fetchedAt": 1779919012915,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seaweed",
+    "examine": "Slightly damp seaweed.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "18 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seaweed",
+    "image": "File:Seaweed.png",
+    "release": "18 March 2002",
+    "update": "Latest RuneScape News (18 March 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Grind",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Slightly damp seaweed.",
+    "weight": "0.2",
+    "id": "401"
+  },
+  "_cachedAt": 1779919012915
+}

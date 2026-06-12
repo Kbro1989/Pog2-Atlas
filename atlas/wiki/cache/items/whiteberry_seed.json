@@ -1,0 +1,40 @@
+{
+  "title": "whiteberry seed",
+  "fetchedAt": 1779922962474,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Whiteberry seed",
+    "examine": "A whiteberry bush seed - plant in a bush patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Whiteberry seed",
+    "image": "File:Whiteberry seed 1.png File:Whiteberry seed 2.png File:Whiteberry seed 3.png File:Whiteberry seed 4.png File:Whiteberry seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "133",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A whiteberry bush seed - plant in a bush patch.",
+    "weight": "0",
+    "id": "5105"
+  },
+  "_cachedAt": 1779922962474
+}

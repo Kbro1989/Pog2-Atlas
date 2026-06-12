@@ -1,0 +1,42 @@
+{
+  "title": "blue feather",
+  "fetchedAt": 1779929134734,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blue feather",
+    "examine": "A cool blue feather.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 217,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929134733
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blue feather",
+    "image": "File:Blue feather.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "16",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A cool blue feather.",
+    "weight": "0",
+    "id": "10089"
+  },
+  "_cachedAt": 1779929134734
+}

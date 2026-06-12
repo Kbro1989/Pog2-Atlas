@@ -1,0 +1,40 @@
+{
+  "title": "crimson charm",
+  "fetchedAt": 1779931077580,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crimson charm",
+    "examine": "A charm used to summon familiars.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crimson charm",
+    "image": "File:Crimson charm.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A charm used to summon familiars.",
+    "weight": "0",
+    "id": "12160"
+  },
+  "_cachedAt": 1779931077580
+}

@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Item\n|name = Ticker (a)\n|image = [[File:Ticker (a).png]]\n|release = [[15 July]] [[2009]]\n|update = Faruq's Tools for Games\n|members = No\n|quest = No\n|tradeable = Yes\n|bankable = No\n|stacksinbank = No\n|equipable = No\n|stackable = No\n|disassembly = Yes\n|actions = Tick, Read, Advanced\n|value = 3\n|destroy = Drop\n|kept = reclaimable\n|exchange = No\n|examine = It's storing a number for you.\n|weight = 0.05\n|id = 15058\n}}\n[[File:Ticker detail.png|100px|left]]\n'''Ticker (a)''' is a [[ticker]] that has stored a number. It cannot be banked while holding a number, but may be reset.\n\n{{Clear|left}}\n==Disassembly==\n{{Disassembly\n|level=1\n|category=default\n}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Faruq's Tools for Games|date=15 July 2009}}\n** Added to game.\n}}\n\n{{Tools for games}}",
+  "_cachedAt": 1779934140223
+}

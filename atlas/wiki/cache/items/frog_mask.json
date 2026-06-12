@@ -1,0 +1,51 @@
+{
+  "title": "frog mask",
+  "fetchedAt": 1779924012534,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Frog mask",
+    "examine": "Now that's just silly.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "1 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frog mask",
+    "image": "File:Frog mask.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth_Island",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Now that's just silly.",
+    "weight": "0.453",
+    "id": "6188"
+  },
+  "_cachedAt": 1779924012534
+}

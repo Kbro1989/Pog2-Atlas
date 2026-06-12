@@ -1,0 +1,40 @@
+{
+  "title": "steel key crimson",
+  "fetchedAt": 1779921639600,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel key crimson",
+    "examine": "A steel key with a crimson painted eyelet. (Shades of Mort'ton)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 88,
+    "quest": "No",
+    "release": "18 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel key crimson",
+    "image": "File:Steel key crimson.png",
+    "release": "18 October 2004",
+    "update": "Mortton Shades and Mage Armour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "88",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A steel key with a crimson painted eyelet. (Shades of Mort'ton)",
+    "weight": "0.01",
+    "id": "3457"
+  },
+  "_cachedAt": 1779921639600
+}

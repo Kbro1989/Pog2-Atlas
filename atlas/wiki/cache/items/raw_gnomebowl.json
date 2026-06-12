@@ -1,0 +1,41 @@
+{
+  "title": "raw gnomebowl",
+  "fetchedAt": 1779920540242,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw gnomebowl",
+    "examine": "This gnome bowl needs cooking.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw gnomebowl",
+    "image": "File:Raw gnomebowl.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "This gnome bowl needs cooking.",
+    "weight": "0.3",
+    "calcvalue": "{#expr: {CVP¦Gnomebowl mould} + {GETotal¦Gianne dough} }",
+    "id": "2178"
+  },
+  "_cachedAt": 1779920540243
+}

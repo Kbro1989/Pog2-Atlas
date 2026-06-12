@@ -1,0 +1,52 @@
+{
+  "title": "magic secateurs",
+  "fetchedAt": 1779925079282,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 122,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Magic secateurs",
+    "examine": "The only way to kill a Tanglefoot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Fairy Tale I - Growing Pains",
+    "release": "27 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic secateurs",
+    "image": "File:Magic secateurs.png",
+    "release": "27 February 2006",
+    "update": "A Fairy Tale Part I - Growing Pains",
+    "members": "Yes",
+    "quest": "A Fairy Tale I - Growing Pains",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield, Add to tool belt, Destroy",
+    "value": "1",
+    "destroy": "Before quest complete: Take more ingredients to the nature spirit to get another pair. Post quest: I'll chat to Malignius Mortifer if I want another pair.",
+    "kept": "always",
+    "examine": "The only way to kill a Tanglefoot.",
+    "weight": "0.453",
+    "id": "7409"
+  },
+  "_cachedAt": 1779925079282
+}

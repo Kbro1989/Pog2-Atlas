@@ -1,0 +1,12 @@
+{
+  "title": "oak bookcase",
+  "fetchedAt": 1779926532824,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak bookcase</b> can be built in the bookcase space hotspot of the parlour, quest hall, and study in a player-owned house. It requires 29 Construction, and 3 oak planks to build. When built, it earns the player 180 Construction experience. Players can make around 60,000 experience an hour making these bookcases with the use of a higher level servant, such as a butler or demon butler.\n</p><p>As with all bookcases in player-owned house, most tomes encountered in the course of play will appear in a list when the bookcase is searched. For a complete list of books in the game, and whether they will appear in the house collection, visit the list of texts and tomes. \n</p>",
+  "_cachedAt": 1779926534321
+}

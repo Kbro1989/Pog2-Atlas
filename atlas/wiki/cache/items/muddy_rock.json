@@ -1,0 +1,40 @@
+{
+  "title": "muddy rock",
+  "fetchedAt": 1779922505208,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Muddy rock",
+    "examine": "A muddy rock.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Muddy rock",
+    "image": "File:Muddy rock.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A muddy rock.",
+    "weight": "1",
+    "id": "4492"
+  },
+  "_cachedAt": 1779922505208
+}

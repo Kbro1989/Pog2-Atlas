@@ -1,0 +1,12 @@
+{
+  "title": "costume room",
+  "fetchedAt": 1779928309120,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>costume room</b> is found in a player-owned house, and is used to store treasure trail rewards, random event items, some types of armour, capes, and non-tradeable holiday drops.\n</p>",
+  "_cachedAt": 1779928310625
+}

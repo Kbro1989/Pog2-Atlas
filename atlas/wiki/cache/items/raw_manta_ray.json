@@ -1,0 +1,41 @@
+{
+  "title": "raw manta ray",
+  "fetchedAt": 1779919003456,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw manta ray",
+    "examine": "Tastier when cooked.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw manta ray",
+    "image": "File:Raw manta ray.png",
+    "release": "28 July 2003",
+    "update": "Trawler mini game",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Tastier when cooked.",
+    "weight": "0.45",
+    "id": "389"
+  },
+  "_cachedAt": 1779919003456
+}

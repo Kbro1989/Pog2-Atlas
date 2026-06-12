@@ -1,0 +1,40 @@
+{
+  "title": "whitefish",
+  "fetchedAt": 1779930778261,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Whitefish",
+    "examine": "An ugly albino fish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Land of the Goblins",
+    "release": "12 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Whitefish",
+    "image": "File:Whitefish.png",
+    "release": "12 November 2007",
+    "update": "Land of the Goblins",
+    "members": "Yes",
+    "quest": "Land of the Goblins",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ugly albino fish.",
+    "weight": "0.35",
+    "id": "11808"
+  },
+  "_cachedAt": 1779930778261
+}

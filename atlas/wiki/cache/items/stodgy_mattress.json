@@ -1,0 +1,40 @@
+{
+  "title": "stodgy mattress",
+  "fetchedAt": 1779922460767,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stodgy mattress",
+    "examine": "A half-filled feather mattress.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stodgy mattress",
+    "image": "File:Stodgy mattress.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A half-filled feather mattress.",
+    "weight": "10",
+    "id": "4425"
+  },
+  "_cachedAt": 1779922460767
+}

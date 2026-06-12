@@ -1,0 +1,51 @@
+{
+  "title": "slave boots",
+  "fetchedAt": 1779920303420,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Slave boots",
+    "examine": "A set of filthy, smelly, flea infested desert slave boots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.68,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Slave boots",
+    "image": "File:Slave boots.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A set of filthy, smelly, flea infested desert slave boots.",
+    "weight": "0.68",
+    "id": "1846"
+  },
+  "_cachedAt": 1779920303420
+}

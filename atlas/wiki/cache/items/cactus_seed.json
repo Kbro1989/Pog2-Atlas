@@ -1,0 +1,40 @@
+{
+  "title": "cactus seed",
+  "fetchedAt": 1779922968479,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cactus seed",
+    "examine": "A Cactus seed - plant in a cactus patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cactus seed",
+    "image": "File:Cactus seed 1.png File:Cactus seed 2.png File:Cactus seed 3.png File:Cactus seed 4.png File:Cactus seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "99",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A Cactus seed - plant in a cactus patch.",
+    "weight": "0",
+    "id": "5280"
+  },
+  "_cachedAt": 1779922968479
+}

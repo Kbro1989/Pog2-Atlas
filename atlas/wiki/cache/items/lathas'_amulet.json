@@ -1,0 +1,52 @@
+{
+  "title": "lathas' amulet",
+  "fetchedAt": 1779919033494,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lathas' amulet",
+    "examine": "Yup. It's an amulet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Plague City",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lathas' amulet",
+    "image": "File:Lathas' amulet.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Plague City",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "actions": "Wear",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Yup. It's an amulet.",
+    "weight": "0.01",
+    "restriction": "removed",
+    "id": "421"
+  },
+  "_cachedAt": 1779919033494
+}

@@ -1,0 +1,43 @@
+{
+  "title": "maple roots",
+  "fetchedAt": 1779923836231,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Maple roots",
+    "examine": "The roots of the Maple tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4344,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923836230
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Maple roots",
+    "image": "File:Maple roots.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The roots of the Maple tree.",
+    "weight": "0.001",
+    "id": "6047"
+  },
+  "_cachedAt": 1779923836231
+}

@@ -1,0 +1,12 @@
+{
+  "title": "punishment rock",
+  "fetchedAt": 1779920313958,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Punishment rocks</b> contains punishment rock (ore). It can be mined with level 1 Mining. Players must mine these rocks for 15 ore if the guards in the Desert Mining Camp catch them during the quest The Tourist Trap.\n</p>",
+  "_cachedAt": 1779920315441
+}

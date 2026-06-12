@@ -1,0 +1,42 @@
+{
+  "title": "electric eel",
+  "fetchedAt": 1779933973534,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Electric eel",
+    "examine": "Shocking.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Hunt for Red Raktuber",
+    "release": "2 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Electric eel",
+    "image": "File:Electric eel.png",
+    "release": "2 June 2009",
+    "update": "The Hunt for Red Raktuber",
+    "members": "Yes",
+    "quest": "Hunt for Red Raktuber",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to return to the penguin submarine to get another.",
+    "kept": "always",
+    "examine": "Shocking.",
+    "weight": "1",
+    "id": "14829"
+  },
+  "_cachedAt": 1779933973534
+}

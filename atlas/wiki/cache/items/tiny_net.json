@@ -1,0 +1,39 @@
+{
+  "title": "tiny net",
+  "fetchedAt": 1779924399622,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tiny net",
+    "examine": "A tiny net for catching tiny fish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tiny net",
+    "image": "File:Tiny net.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tiny net for catching tiny fish.",
+    "weight": "0.02",
+    "id": "6674"
+  },
+  "_cachedAt": 1779924399622
+}

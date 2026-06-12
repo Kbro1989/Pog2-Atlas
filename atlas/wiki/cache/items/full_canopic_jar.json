@@ -1,0 +1,42 @@
+{
+  "title": "full canopic jar",
+  "fetchedAt": 1779934169477,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Full canopic jar",
+    "examine": "A canopic jar full of heart-preserving gloop.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Full canopic jar",
+    "image": "File:Full canopic jar.png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to get a jar from Senliten and fill it with ingredients again.",
+    "kept": "always",
+    "examine": "A canopic jar full of heart-preserving gloop.",
+    "weight": "0.001",
+    "id": "15111"
+  },
+  "_cachedAt": 1779934169477
+}

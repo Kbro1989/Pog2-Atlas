@@ -1,0 +1,43 @@
+{
+  "title": "ball",
+  "fetchedAt": 1779920705380,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ball",
+    "examine": "This ball belongs to Harvey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Witch's House",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ball",
+    "image": "File:Ball.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "Witch's House",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "This can be found again in the garden shed of the witch's house in Taverley.",
+    "kept": "always",
+    "examine": "This ball belongs to Harvey.",
+    "exchange": "",
+    "weight": "0.15",
+    "id": "2407",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779920705380
+}

@@ -1,0 +1,43 @@
+{
+  "title": "unfired plant pot",
+  "fetchedAt": 1779923071466,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfired plant pot",
+    "examine": "An unfired plant pot.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923071465
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfired plant pot",
+    "image": "File:Unfired plant pot.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "An unfired plant pot.",
+    "weight": "0.907",
+    "id": "5352"
+  },
+  "_cachedAt": 1779923071466
+}

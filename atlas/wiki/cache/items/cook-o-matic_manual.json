@@ -1,0 +1,40 @@
+{
+  "title": "cook-o-matic manual",
+  "fetchedAt": 1779934688104,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cook-o-matic manual",
+    "examine": "Everything you've always wanted to know about the Cook-o-Matic 25.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cook's Assistant",
+    "release": "15 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cook-o-matic manual",
+    "image": "File:Cook-o-matic manual.png",
+    "release": "15 December 2009",
+    "update": "Patch Notes (15 December 2009)",
+    "members": "No",
+    "quest": "Cook's Assistant",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Read, Use, Destroy",
+    "value": "1",
+    "destroy": "You will need to speak to the cook in Lumbridge Castle to get another.",
+    "kept": "never",
+    "examine": "Everything you've always wanted to know about the Cook-o-Matic 25.",
+    "weight": "0.01",
+    "id": "15411"
+  },
+  "_cachedAt": 1779934688104
+}

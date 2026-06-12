@@ -1,0 +1,41 @@
+{
+  "title": "pirate message",
+  "fetchedAt": 1779919051723,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pirate message",
+    "examine": "Pirates don't have the best handwriting...",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Pirate's Treasure",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pirate message",
+    "image": "File:Pirate message.png",
+    "release": "11 June 2001",
+    "update": "The island of Karamja is open",
+    "members": "No",
+    "quest": "Pirate's Treasure",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Dig",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Pirates don't have the best handwriting...",
+    "weight": "0.02",
+    "id": "433"
+  },
+  "_cachedAt": 1779919051723
+}

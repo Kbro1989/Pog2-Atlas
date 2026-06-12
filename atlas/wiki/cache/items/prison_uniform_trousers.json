@@ -1,0 +1,53 @@
+{
+  "title": "prison uniform trousers",
+  "fetchedAt": 1779932457862,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Prison uniform trousers",
+    "examine": "The bottom part of a prisoner's uniform.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Prison uniform trousers",
+    "image": "File:Prison uniform trousers.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop these trousers, then you will need to speak to the guards to get it replaced.",
+    "kept": "never",
+    "examine": "The bottom part of a prisoner's uniform.",
+    "weight": "1",
+    "id": "13317"
+  },
+  "_cachedAt": 1779932457862
+}

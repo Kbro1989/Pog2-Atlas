@@ -1,0 +1,12 @@
+{
+  "title": "oubliette",
+  "fetchedAt": 1779926771328,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oubliette</b> is a room designed to be built below the throne room (to work with the throne room traps) in a player-owned house. It can be built at level 65 Construction with 150,000 coins.\n</p><p>There are 6 hotspots available:\n</p>\n<ul><li><b>Floor</b> - Attacks/injures anyone unfortunate enough to have fallen in the cage through the throne room or via a teleport trap from the dungeon.</li>\n<li><b>Prison</b> - Prevents escape from the trap, allowing more damage to be inflicted. Players must pick or force the lock. If you remove your cage, you will lose the cage and anything inside it.</li>\n<li><b>Guard</b> - Attacks any players during PvP (player-versus-player) or challenge mode.</li>\n<li><b>Ladder</b> - Allows access to the throne room if it is there.</li>\n<li><b>Decoration</b> - Ornamentation.</li>\n<li><b>Lighting</b> - Ornamentation.</li></ul>",
+  "_cachedAt": 1779926772823
+}

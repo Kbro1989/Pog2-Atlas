@@ -1,0 +1,41 @@
+{
+  "title": "crandor map",
+  "fetchedAt": 1779920063232,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crandor map",
+    "examine": "A map of the route to Crandor.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dragon Slayer",
+    "release": "23 September 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crandor map",
+    "image": "File:Crandor map.png",
+    "release": "23 September 2001",
+    "update": "Dragon quest online!",
+    "members": "No",
+    "quest": "Dragon Slayer",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Study",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A map of the route to Crandor.",
+    "weight": "0.015",
+    "id": "1538"
+  },
+  "_cachedAt": 1779920063232
+}

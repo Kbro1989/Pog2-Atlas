@@ -1,0 +1,40 @@
+{
+  "title": "lever schematic",
+  "fetchedAt": 1779928053080,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lever schematic",
+    "examine": "A scroll with a lever schematic drawn on it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lever schematic",
+    "image": "File:Lever schematic.png",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A scroll with a lever schematic drawn on it.",
+    "weight": "0.1",
+    "id": "9719"
+  },
+  "_cachedAt": 1779928053080
+}

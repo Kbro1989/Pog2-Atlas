@@ -1,0 +1,41 @@
+{
+  "title": "seaweed sandwich",
+  "fetchedAt": 1779921413632,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seaweed sandwich",
+    "examine": "A 'Seaweed in Monkey Skin' sandwich. Perfect for statue repair.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seaweed sandwich",
+    "image": "File:Seaweed sandwich.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A 'Seaweed in Monkey Skin' sandwich. Perfect for statue repair.",
+    "weight": "0.5",
+    "id": "3168"
+  },
+  "_cachedAt": 1779921413632
+}

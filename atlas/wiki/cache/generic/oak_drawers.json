@@ -1,0 +1,12 @@
+{
+  "title": "oak drawers",
+  "fetchedAt": 1779925748682,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Oak drawers</b> are a piece of furniture that can be built in the bedroom of a player-owned house with the Construction skill.\nPlayers can change either their shoe colour or hand type for free using the drawers.\n</p><p>Building oak drawers requires at least 27 Construction and 2 oak planks.\n</p>",
+  "_cachedAt": 1779925750170
+}

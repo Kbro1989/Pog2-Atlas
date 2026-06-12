@@ -1,0 +1,12 @@
+{
+  "title": "seeds",
+  "fetchedAt": 1779922965629,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Seeds</b> are items used to grow crops in the Farming skill. Seeds are planted in corresponding farming patches around Gielinor (or, in the case of trees, planted in a Plant pot first).\n</p><p>Each plant, as it grows, has several times it can grant experience. All of them grant experience when planting the seed, many grant per-item experience when harvesting, and some types have a check-health stage which grants experience once per plant.\n</p><p>Most plants can be protected by a nearby farmer for a cost; allotments can also be protected by a growing flower. Herbs cannot be protected by a farmer, instead requiring herb protectors.\n</p><p>Plants have a number of growth ticks they go through between being planted and fully grown. These are displayed as a number of growth ticks of a specific length. <i>See Farming#Growth cycles for details.</i>\n</p>",
+  "_cachedAt": 1779922967085
+}

@@ -1,0 +1,43 @@
+{
+  "title": "square sandwich",
+  "fetchedAt": 1779924720271,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Square sandwich",
+    "examine": "A freshly made square sandwich.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Square sandwich",
+    "image": "File:Square sandwich.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A freshly made square sandwich.",
+    "weight": "0.02",
+    "id": "6965"
+  },
+  "_cachedAt": 1779924720271
+}

@@ -1,0 +1,52 @@
+{
+  "title": "bronze dart (p+)",
+  "fetchedAt": 1779923389844,
+  "bonuses": {
+    "tier": 5,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 48,
+    "accuracy": 150,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Bronze dart",
+    "examine": "A deadly throwing dart with a bronze tip.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze dart",
+    "image": "File:Bronze dart.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A deadly throwing dart with a bronze tip.",
+    "weight": "0",
+    "id": "806"
+  },
+  "_cachedAt": 1779923389844
+}

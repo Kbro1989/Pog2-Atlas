@@ -1,0 +1,53 @@
+{
+  "title": "khazard armour",
+  "fetchedAt": 1779917402398,
+  "bonuses": {
+    "tier": 5,
+    "slot": "body",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 34,
+    "lifeBonus": 75,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Khazard armour",
+    "examine": "Armour, as worn by the minions of General Khazard.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.566,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12,
+    "quest": "Fight Arena",
+    "release": "23 July 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Khazard armour",
+    "image": "File:Khazard armour.png",
+    "release": "23 July 2002",
+    "update": "Members' quests",
+    "members": "Yes",
+    "quest": "Fight Arena",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "12",
+    "alchable": "No",
+    "destroy": "I can borrow another from the armoury near the Fight Arena.",
+    "kept": "never",
+    "examine": "Armour, as worn by the minions of General Khazard.",
+    "weight": "0.566",
+    "id": "75"
+  },
+  "_cachedAt": 1779917402398
+}

@@ -1,0 +1,53 @@
+{
+  "title": "ring of fire",
+  "fetchedAt": 1779932649861,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ring of fire",
+    "examine": "It burns, burns, burns...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "26 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of fire",
+    "image": "File:Ring of fire.png",
+    "release": "26 August 2008",
+    "update": "All Fired Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "If you destroy your last one, you can reclaim your Ring of Fire by talking to King Roald.",
+    "kept": "always",
+    "examine": "It burns, burns, burns...",
+    "exchange": "",
+    "weight": "0.004",
+    "id": "13659"
+  },
+  "_cachedAt": 1779932649861
+}

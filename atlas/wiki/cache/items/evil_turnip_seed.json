@@ -1,0 +1,40 @@
+{
+  "title": "evil turnip seed",
+  "fetchedAt": 1779931068473,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Evil turnip seed",
+    "examine": "Grows into the root-vegetable of all evil.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Evil turnip seed",
+    "image": "File:Evil turnip seed 1.png File:Evil turnip seed 2.png File:Evil turnip seed 3.png File:Evil turnip seed 4.png File:Evil turnip seed 5.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Grows into the root-vegetable of all evil.",
+    "weight": "0",
+    "id": "12148"
+  },
+  "_cachedAt": 1779931068473
+}

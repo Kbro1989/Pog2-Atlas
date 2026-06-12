@@ -1,0 +1,42 @@
+{
+  "title": "white tree fruit",
+  "fetchedAt": 1779924185668,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White tree fruit",
+    "examine": "Looks delicious.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White tree fruit",
+    "image": "File:White tree fruit.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Looks delicious.",
+    "weight": "0.028",
+    "id": "6469"
+  },
+  "_cachedAt": 1779924185668
+}

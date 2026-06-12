@@ -1,0 +1,43 @@
+{
+  "title": "slimy eel",
+  "fetchedAt": 1779921545605,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Slimy eel",
+    "examine": "A slime covered eel - yuck!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 615,
+    "quest": "No",
+    "release": "14 October 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921545604
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Slimy eel",
+    "image": "File:Slimy eel.png",
+    "release": "14 October 2004",
+    "update": "Morytania Expansion",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slime covered eel - yuck!",
+    "weight": "2",
+    "id": "3379"
+  },
+  "_cachedAt": 1779921545605
+}

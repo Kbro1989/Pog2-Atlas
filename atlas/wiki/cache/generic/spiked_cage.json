@@ -1,0 +1,12 @@
+{
+  "title": "spiked cage",
+  "fetchedAt": 1779926476453,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>spiked cage</b> can be built in the prison hotspot of the Oubliette in a player-owned house. It requires level 80 Construction to build. When built, the player earns 500 experience. Building spiked cages requires the second highest level of Construction needed for prison building, next to bone cages.\n</p><p>When a trapdoor is activated (and if an Oubliette is below a Throne room), players standing on the trapdoor will fall into the Oubliette and into the prison. Other types of prisons are oak cages, oak and steel cages, steel cages, and bone cages.\n</p>",
+  "_cachedAt": 1779926477961
+}

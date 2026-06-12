@@ -1,0 +1,40 @@
+{
+  "title": "casket (easy)",
+  "fetchedAt": 1779921034550,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Casket (easy)",
+    "examine": "I hope there's treasure in it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "4 August 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Casket (easy)",
+    "image": "File:Casket (easy).png",
+    "release": "4 August 2010",
+    "update": "Elite Treasure Trails and New Rewards",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Convert, Destroy",
+    "value": "50",
+    "destroy": "This item cannot be reclaimed if destroyed.",
+    "kept": "always",
+    "examine": "I hope there's treasure in it.",
+    "id": "2714,2715,2717,2718,2720,2721,3511,3517,3519,7237,10181,10183,10185,10187,10189,10191,10193,10195,10197,10199,10201,10203,10205,10207,10209,10211,10213,10215,10217,10219,10221,10223,10225,10227,10229,10231,10233",
+    "weight": "5.000"
+  },
+  "_cachedAt": 1779921034550
+}

@@ -1,0 +1,41 @@
+{
+  "title": "invasion plans",
+  "fetchedAt": 1779919385792,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Invasion plans",
+    "examine": "These are plans for an invasion!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Invasion plans",
+    "image": "File:Invasion plans.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "2",
+    "destroy": "Search the chest in Glough's house to find another copy of his plans.",
+    "kept": "always",
+    "examine": "These are plans for an invasion!",
+    "weight": "0.02",
+    "id": "794"
+  },
+  "_cachedAt": 1779919385793
+}

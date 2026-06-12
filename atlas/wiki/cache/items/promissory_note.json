@@ -1,0 +1,40 @@
+{
+  "title": "promissory note",
+  "fetchedAt": 1779921812990,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Promissory note",
+    "examine": "A legally binding contract promising not to enter the longhall.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Promissory note",
+    "image": "File:Promissory note.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A legally binding contract promising not to enter the longhall.",
+    "weight": "0.005",
+    "id": "3709"
+  },
+  "_cachedAt": 1779921812990
+}

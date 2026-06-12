@@ -1,0 +1,40 @@
+{
+  "title": "toxic naphtha",
+  "fetchedAt": 1779923918468,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toxic naphtha",
+    "examine": "A barrel full of toxic naphtha.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 32,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toxic naphtha",
+    "image": "File:Toxic naphtha.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A barrel full of toxic naphtha.",
+    "weight": "32",
+    "id": "6096"
+  },
+  "_cachedAt": 1779923918468
+}

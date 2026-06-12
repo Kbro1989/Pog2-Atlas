@@ -1,0 +1,40 @@
+{
+  "title": "cowbells",
+  "fetchedAt": 1779929608514,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cowbells",
+    "examine": "Every song needs a cowbell.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cold War",
+    "release": "29 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cowbells",
+    "image": "File:Cowbells.png",
+    "release": "29 January 2007",
+    "update": "What's black and white and goes green when it's finished?",
+    "members": "Yes",
+    "quest": "Cold War",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Play, Destroy",
+    "value": "1",
+    "destroy": "You can steal another from a dairy cow.",
+    "kept": "always",
+    "examine": "Every song needs a cowbell.",
+    "weight": "2",
+    "id": "10593"
+  },
+  "_cachedAt": 1779929608514
+}

@@ -1,0 +1,41 @@
+{
+  "title": "suqah leather",
+  "fetchedAt": 1779927603507,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Suqah leather",
+    "examine": "A piece of Suqah hide that has been expertly tanned into leather.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Suqah leather",
+    "image": "File:Suqah leather.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Craft",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A piece of Suqah hide that has been expertly tanned into leather.",
+    "weight": "3.175",
+    "id": "9081"
+  },
+  "_cachedAt": 1779927603507
+}

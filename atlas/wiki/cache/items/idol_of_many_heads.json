@@ -1,0 +1,42 @@
+{
+  "title": "idol of many heads",
+  "fetchedAt": 1779932442884,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Idol of many heads",
+    "examine": "An idol. It has many heads.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Idol of many heads",
+    "image": "File:Idol of many heads.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "disassembly": "No",
+    "destroy": "If you drop the idol, you will need to go diving to get another replacement.",
+    "kept": "always",
+    "examine": "An idol. It has many heads.",
+    "weight": "3",
+    "id": "13307"
+  },
+  "_cachedAt": 1779932442884
+}

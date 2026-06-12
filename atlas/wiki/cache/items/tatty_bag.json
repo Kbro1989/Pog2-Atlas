@@ -1,0 +1,42 @@
+{
+  "title": "tatty bag",
+  "fetchedAt": 1779933932903,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tatty bag",
+    "examine": "AMCE reliable swag bag - maximum load 2 ounces.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tatty bag",
+    "image": "File:Tatty bag.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "actions_ground": "Study, Take, Examine",
+    "value": "1",
+    "destroy": "I can obtain another of these from the pyramid near Uzer - although I'm not sure why I might want to.",
+    "kept": "always",
+    "examine": "AMCE reliable swag bag - maximum load 2 ounces.",
+    "weight": "0.453",
+    "id": "14797"
+  },
+  "_cachedAt": 1779933932903
+}

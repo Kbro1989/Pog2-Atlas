@@ -1,0 +1,12 @@
+{
+  "title": "demon lectern",
+  "fetchedAt": 1779926584148,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An oak <b>demon lectern</b> is built in the study of a player-owned house. Lecterns allow players to store spells in magic tablets for later use. When a tablet is broken, the spell is released as if the player had normally cast the spell.\n</p><p>Making tablets on a demon lectern takes 5 ticks per tablet, 1 tick faster than an oak lectern.\n</p>",
+  "_cachedAt": 1779926585664
+}

@@ -1,0 +1,41 @@
+{
+  "title": "earth key",
+  "fetchedAt": 1779933698984,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Earth key",
+    "examine": "An elemental key of earth. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Earth key",
+    "image": "File:Earth key.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "You found this in the Chasm of Tears by using an earth-orb on an etched wall section.",
+    "kept": "always",
+    "examine": "An elemental key of earth. (While Guthix Sleeps)",
+    "weight": "1",
+    "id": "14516"
+  },
+  "_cachedAt": 1779933698984
+}

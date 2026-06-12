@@ -1,0 +1,53 @@
+{
+  "title": "darklight",
+  "fetchedAt": 1779924471260,
+  "bonuses": {
+    "tier": 20,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 245,
+    "accuracy": 316,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Darklight",
+    "examine": "The magical sword 'Silverlight', enhanced with the blood of Agrith Naar.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "Shadow of the Storm",
+    "release": "14 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Darklight",
+    "image": "File:Darklight.png",
+    "release": "14 November 2005",
+    "update": "Shadow of the Storm",
+    "members": "Yes",
+    "quest": "Shadow of the Storm",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wield, Destroy",
+    "value": "500",
+    "alchable": "No",
+    "destroy": "You can reclaim it from Gideon Bede in the Saradomin churchist{{sic}} in north-east Varrock. You can also reclaim it from the quest storage chest.",
+    "kept": "reclaimable",
+    "examine": "The magical sword 'Silverlight', enhanced with the blood of Agrith Naar.",
+    "weight": "1.814",
+    "id": "6746"
+  },
+  "_cachedAt": 1779924471260
+}

@@ -1,0 +1,40 @@
+{
+  "title": "barley seed",
+  "fetchedAt": 1779923006270,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barley seed",
+    "examine": "A barley seed - plant in a hops patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barley seed",
+    "image": "File:Barley seed 1.png File:Barley seed 2.png File:Barley seed 3.png File:Barley seed 4.png File:Barley seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "28",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A barley seed - plant in a hops patch.",
+    "weight": "0",
+    "id": "5305"
+  },
+  "_cachedAt": 1779923006270
+}

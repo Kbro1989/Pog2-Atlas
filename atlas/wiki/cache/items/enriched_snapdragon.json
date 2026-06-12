@@ -1,0 +1,42 @@
+{
+  "title": "enriched snapdragon",
+  "fetchedAt": 1779933675480,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enriched snapdragon",
+    "examine": "An enriched snapdragon herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enriched snapdragon",
+    "image": "File:Enriched snapdragon.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You grew this herb by planting an enriched snapdragon seed in the special herb patch on top of Falador castle.",
+    "kept": "always",
+    "examine": "An enriched snapdragon herb.",
+    "weight": "0.002",
+    "id": "14487"
+  },
+  "_cachedAt": 1779933675480
+}

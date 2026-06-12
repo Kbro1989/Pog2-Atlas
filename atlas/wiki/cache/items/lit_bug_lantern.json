@@ -1,0 +1,51 @@
+{
+  "title": "lit bug lantern",
+  "fetchedAt": 1779924790908,
+  "bonuses": {
+    "tier": 0,
+    "slot": "off-hand",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lit bug lantern",
+    "examine": "A lantern to aid attacking Harpie bugs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 130,
+    "quest": "No",
+    "release": "30 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lit bug lantern",
+    "image": "File:Lit bug lantern.png",
+    "release": "30 January 2006",
+    "update": "Runesquares, Harpie Bugs and new potato recipes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield, Extinguish",
+    "value": "130",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A lantern to aid attacking Harpie bugs.",
+    "weight": "2.267",
+    "id": "7053"
+  },
+  "_cachedAt": 1779924790909
+}

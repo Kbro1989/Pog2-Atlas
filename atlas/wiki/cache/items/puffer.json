@@ -1,0 +1,52 @@
+{
+  "title": "puffer",
+  "fetchedAt": 1779933966210,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Puffer",
+    "examine": "Puffed up.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Hunt for Red Raktuber",
+    "release": "2 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Puffer",
+    "image": "File:Puffer.png",
+    "release": "2 June 2009",
+    "update": "The Hunt for Red Raktuber",
+    "members": "Yes",
+    "quest": "Hunt for Red Raktuber",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "10",
+    "destroy": "You will need to return to the Penguin Outpost to get another.",
+    "kept": "never",
+    "examine": "Puffed up.",
+    "weight": "0.5",
+    "id": "14823"
+  },
+  "_cachedAt": 1779933966210
+}

@@ -1,0 +1,42 @@
+{
+  "title": "braindeath 'rum'",
+  "fetchedAt": 1779924892366,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Braindeath 'rum'",
+    "examine": "I think it is eating through the bottle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "No",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Braindeath 'rum'",
+    "image": "File:Braindeath 'rum'.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Drink",
+    "options_bank": "Drink",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I think it is eating through the bottle.",
+    "weight": "0.907",
+    "id": "7157"
+  },
+  "_cachedAt": 1779924892367
+}

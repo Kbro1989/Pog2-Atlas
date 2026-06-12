@@ -1,0 +1,51 @@
+{
+  "title": "shade robe bottom",
+  "fetchedAt": 1779919095245,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 4,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Shade robe bottom",
+    "examine": "If a shade had knees, this would keep them nice and warm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "No",
+    "release": "2 February 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shade robe bottom",
+    "image": "File:Shade robe bottom.png",
+    "release": "2 February 2004",
+    "update": "Huge Runescape 2 update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "If a shade had knees, this would keep them nice and warm.",
+    "weight": "0.907",
+    "id": "548"
+  },
+  "_cachedAt": 1779919095245
+}

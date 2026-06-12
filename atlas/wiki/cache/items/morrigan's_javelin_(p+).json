@@ -1,0 +1,52 @@
+{
+  "title": "morrigan's javelin (p+)",
+  "fetchedAt": 1779932891867,
+  "bonuses": {
+    "tier": 78,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 1162,
+    "accuracy": 1829,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Morrigan's javelin",
+    "examine": "A vicious javelin.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Morrigan's javelin",
+    "image": "File:Morrigan's javelin.png",
+    "release": "15 October 2008",
+    "update": "PvP Worlds",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "4000",
+    "actions": "Wield",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A vicious javelin.",
+    "weight": "0",
+    "id": "13879"
+  },
+  "_cachedAt": 1779932891867
+}

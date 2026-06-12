@@ -1,0 +1,40 @@
+{
+  "title": "green charm",
+  "fetchedAt": 1779931076040,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green charm",
+    "examine": "A charm used to summon familiars.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green charm",
+    "image": "File:Green charm.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A charm used to summon familiars.",
+    "weight": "0",
+    "id": "12159"
+  },
+  "_cachedAt": 1779931076040
+}

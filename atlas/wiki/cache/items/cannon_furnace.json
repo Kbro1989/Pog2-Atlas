@@ -1,0 +1,41 @@
+{
+  "title": "cannon furnace",
+  "fetchedAt": 1779917331797,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cannon furnace",
+    "examine": "This powers the multicannon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cannon furnace",
+    "image": "File:Cannon furnace.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "187500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This powers the multicannon.",
+    "weight": "5",
+    "id": "12"
+  },
+  "_cachedAt": 1779917331797
+}

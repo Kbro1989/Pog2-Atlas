@@ -1,0 +1,53 @@
+{
+  "title": "rune heraldic helm (skull)",
+  "fetchedAt": 1779926928056,
+  "bonuses": {
+    "tier": 50,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 170,
+    "lifeBonus": 500,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Rune heraldic helm (skull)",
+    "examine": "The colours represent a skull.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 35200,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune heraldic helm (skull)",
+    "image": "File:Rune heraldic helm (skull).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "35200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "{{#expr:{{GEP|Rune full helm}}+100}}",
+    "examine": "The colours represent a skull.",
+    "weight": "2.721",
+    "id": "8490"
+  },
+  "_cachedAt": 1779926928056
+}

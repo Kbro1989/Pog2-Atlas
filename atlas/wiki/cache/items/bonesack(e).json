@@ -1,0 +1,53 @@
+{
+  "title": "bonesack(e)",
+  "fetchedAt": 1779934288496,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Bonesack(e)",
+    "examine": "This will allow me to teleport to the skeletal horror at any time.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bonesack(e)",
+    "image": "File:Bonesack(e).png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Teleport, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "The bonesack looks like it will fall apart if you drop it. You would have to go to the Odd Old Man for a replacement.",
+    "kept": "reclaimable",
+    "examine": "This will allow me to teleport to the skeletal horror at any time.",
+    "weight": "0.003",
+    "id": "15215"
+  },
+  "_cachedAt": 1779934288496
+}

@@ -1,0 +1,42 @@
+{
+  "title": "frostenhorn",
+  "fetchedAt": 1779934630992,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frostenhorn",
+    "examine": "Recovered from an icy foe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Temple at Senntisten",
+    "release": "3 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frostenhorn",
+    "image": "File:Frostenhorn.png",
+    "release": "3 December 2009",
+    "update": "The Temple at Senntisten",
+    "members": "Yes",
+    "quest": "The Temple at Senntisten",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "I can get it back next to the trapdoor leading down into the frozen fortress, to the west of the Wilderness.",
+    "kept": "always",
+    "examine": "Recovered from an icy foe.",
+    "weight": "1",
+    "id": "15386"
+  },
+  "_cachedAt": 1779934630992
+}

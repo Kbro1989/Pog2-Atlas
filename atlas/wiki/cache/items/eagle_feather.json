@@ -1,0 +1,39 @@
+{
+  "title": "eagle feather",
+  "fetchedAt": 1779929203971,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Eagle feather",
+    "examine": "Probably a bit too big for fly fishing.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Eagle feather",
+    "image": "File:Eagle feather 1.png File:Eagle feather 2.png File:Eagle feather 3.png File:Eagle feather 4.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Probably a bit too big for fly fishing.",
+    "weight": "0",
+    "id": "10167"
+  },
+  "_cachedAt": 1779929203971
+}

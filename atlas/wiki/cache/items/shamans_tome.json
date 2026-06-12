@@ -1,0 +1,41 @@
+{
+  "title": "shamans tome",
+  "fetchedAt": 1779919301700,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shamans tome",
+    "examine": "It looks like the Shaman's personal notes...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shamans tome",
+    "image": "File:Shamans tome.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It looks like the Shaman's personal notes...",
+    "weight": "0.51",
+    "id": "729"
+  },
+  "_cachedAt": 1779919301700
+}

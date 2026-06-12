@@ -1,0 +1,40 @@
+{
+  "title": "cabbage seed",
+  "fetchedAt": 1779923035105,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cabbage seed",
+    "examine": "A cabbage seed - plant in an allotment. Used in Farming (7).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cabbage seed",
+    "image": "File:Cabbage seed 1.png File:Cabbage seed 2.png File:Cabbage seed 3.png File:Cabbage seed 4.png File:Cabbage seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A cabbage seed - plant in an allotment. Used in Farming (7).",
+    "weight": "0",
+    "id": "5324"
+  },
+  "_cachedAt": 1779923035105
+}

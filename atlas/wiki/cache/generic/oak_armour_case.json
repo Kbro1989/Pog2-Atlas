@@ -1,0 +1,12 @@
+{
+  "title": "oak armour case",
+  "fetchedAt": 1779928260813,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak armour case</b> is a piece of furniture that can be built in the costume room of a player-owned house with the Construction skill.\n</p><p>The oak armour case can hold 2 sets of armour. Building this armour case requires at least 46 Construction and 3 oak planks.\n</p><p>The oak armour case can be flatpacked, and bought from the Grand Exchange. Using a flatpacked armour case does not require the actual Construction level.\n</p>",
+  "_cachedAt": 1779928262311
+}

@@ -1,0 +1,40 @@
+{
+  "title": "rock crab carcass",
+  "fetchedAt": 1779934248825,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rock crab carcass",
+    "examine": "This would need to be prepared...in theory.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rock crab carcass",
+    "image": "File:Rock crab carcass.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This would need to be prepared...in theory.",
+    "weight": "2",
+    "id": "15188"
+  },
+  "_cachedAt": 1779934248825
+}

@@ -1,0 +1,43 @@
+{
+  "title": "skewered beast",
+  "fetchedAt": 1779928407398,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Skewered beast",
+    "examine": "Beast meat on a spit.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 115,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779928407397
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Skewered beast",
+    "image": "File:Skewered beast.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "89",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Beast meat on a spit.",
+    "weight": "3.5",
+    "id": "9992"
+  },
+  "_cachedAt": 1779928407398
+}

@@ -1,0 +1,82 @@
+{
+  "title": "watchman",
+  "fetchedAt": 1779921487688,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Watchman",
+    "combatLevel": 28,
+    "lifePoints": 1000,
+    "maxHit": 0,
+    "weakness": "Water",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 50,
+    "defence": 20,
+    "armour": 316,
+    "affinityMelee": 55,
+    "affinityRanged": 45,
+    "affinityMagic": 65,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Watchman",
+    "image": "130px",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "options": "Attack, Pickpocket, Examine",
+    "race": "Human",
+    "examine": "Watches stuff. But who watches him?",
+    "level": "28",
+    "lifepoints": "1000",
+    "experience": "50.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "80",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "speed": "4",
+    "attack": "20",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "316",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "316",
+    "defence": "20",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "55",
+    "aff_ranged": "45",
+    "aff_magic": "65",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "restriction": "No",
+    "id": "34"
+  },
+  "_cachedAt": 1779921487688
+}

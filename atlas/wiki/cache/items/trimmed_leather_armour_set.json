@@ -1,0 +1,43 @@
+{
+  "title": "trimmed leather armour set",
+  "fetchedAt": 1779930867360,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Trimmed leather armour set",
+    "examine": "Grand Exchange set containing a body and chaps.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Trimmed leather armour set",
+    "image": "File:Trimmed leather armour set.png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Drop",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Grand Exchange set containing a body and chaps.",
+    "weight": "2.267",
+    "id": "11908"
+  },
+  "_cachedAt": 1779930867360
+}

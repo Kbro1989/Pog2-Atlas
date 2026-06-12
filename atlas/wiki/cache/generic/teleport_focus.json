@@ -1,0 +1,12 @@
+{
+  "title": "teleport focus",
+  "fetchedAt": 1779926567523,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teleport focus</b> can be built as the centrepiece of the portal chamber in a player-owned house. It requires 50 Construction, a saw and hammer and 2 limestone bricks to be created. It is the first centrepiece able to be built in the portal chamber, the second being the greater teleport focus and the third being the scrying pool. A teleport focus is required to build portals. Once you've constructed the portals and directed them to a location, you can remove the teleport focus if you wish to do so. However, you will need to build one again if you want to change the location a portal teleports to.\n</p>",
+  "_cachedAt": 1779926569023
+}

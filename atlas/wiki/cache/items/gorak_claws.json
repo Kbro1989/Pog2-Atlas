@@ -1,0 +1,42 @@
+{
+  "title": "gorak claws",
+  "fetchedAt": 1779927518404,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gorak claws",
+    "examine": "Oversized nail clippings.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "release": "11 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gorak claws",
+    "image": "File:Gorak claws.png",
+    "release": "11 July 2006",
+    "update": "Fairy Tale II - Cure a Queen",
+    "members": "Yes",
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Grind",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Oversized nail clippings.",
+    "weight": "0.001",
+    "id": "9016"
+  },
+  "_cachedAt": 1779927518404
+}

@@ -1,0 +1,42 @@
+{
+  "title": "wooden disk",
+  "fetchedAt": 1779921873421,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wooden disk",
+    "examine": "A simple looking disk made of wood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wooden disk",
+    "image": "File:Wooden disk.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A simple looking disk made of wood.",
+    "weight": "0.002",
+    "id": "3744"
+  },
+  "_cachedAt": 1779921873421
+}

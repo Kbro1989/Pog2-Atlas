@@ -1,0 +1,42 @@
+{
+  "title": "scrap of paper",
+  "fetchedAt": 1779932852572,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scrap of paper",
+    "examine": "The location of Camdozaal, given to me by Thurgo.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Defender of Varrock",
+    "release": "29 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scrap of paper",
+    "image": "File:Scrap of paper.png",
+    "release": "29 September 2008",
+    "update": "Defender of Varrock",
+    "members": "Yes",
+    "quest": "Defender of Varrock",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Sextant, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to speak to Thurgo to find another.",
+    "kept": "always",
+    "examine": "The location of Camdozaal, given to me by Thurgo.",
+    "weight": "0.02",
+    "id": "13759"
+  },
+  "_cachedAt": 1779932852572
+}

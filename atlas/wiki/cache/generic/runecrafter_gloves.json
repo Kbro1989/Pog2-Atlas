@@ -1,0 +1,12 @@
+{
+  "title": "runecrafter gloves",
+  "fetchedAt": 1779932610846,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Runecrafter gloves</b> can be bought from the Runecrafting Guild for 1,000 Runecrafting guild tokens. They offer no combat bonuses and are purely cosmetic. They come in three different colours:\n</p>\n<ul><li><span><span typeof=\"mw:File\"></span></span>Runecrafter gloves (yellow)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Runecrafter gloves (green)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Runecrafter gloves (blue)</li></ul>",
+  "_cachedAt": 1779932612366
+}

@@ -1,0 +1,41 @@
+{
+  "title": "cat antipoison",
+  "fetchedAt": 1779924497286,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cat antipoison",
+    "examine": "Antipoison for Pox.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rat Catchers",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cat antipoison",
+    "image": "File:Cat antipoison.png",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "Rat Catchers",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Antipoison for Pox.",
+    "weight": "0.035",
+    "id": "6766"
+  },
+  "_cachedAt": 1779924497286
+}

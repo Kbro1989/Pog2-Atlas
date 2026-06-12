@@ -1,0 +1,43 @@
+{
+  "title": "rune crossbow (unstrung)",
+  "fetchedAt": 1779927831748,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rune crossbow (unstrung)",
+    "examine": "An unstrung runite crossbow.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9196,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927831747
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune crossbow (unstrung)",
+    "image": "File:Rune crossbow (unstrung).png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "16167",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An unstrung runite crossbow.",
+    "weight": "8",
+    "id": "9465"
+  },
+  "_cachedAt": 1779927831748
+}

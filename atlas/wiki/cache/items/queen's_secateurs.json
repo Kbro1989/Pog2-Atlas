@@ -1,0 +1,41 @@
+{
+  "title": "queen's secateurs",
+  "fetchedAt": 1779925080183,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Queen's secateurs",
+    "examine": "Contains the Fairy Queen's magic essence.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Fairy Tale I - Growing Pains",
+    "release": "27 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Queen's secateurs",
+    "image": "File:Queen's secateurs.png",
+    "release": "27 February 2006",
+    "update": "A Fairy Tale Part I - Growing Pains",
+    "members": "Yes",
+    "quest": "A Fairy Tale I - Growing Pains",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "I can always find another Tanglefoot if I need more.",
+    "kept": "always",
+    "examine": "Contains the Fairy Queen's magic essence.",
+    "weight": "0.453",
+    "id": "7410"
+  },
+  "_cachedAt": 1779925080183
+}

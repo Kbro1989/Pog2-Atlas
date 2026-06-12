@@ -1,0 +1,42 @@
+{
+  "title": "snakeskin",
+  "fetchedAt": 1779924088072,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snakeskin",
+    "examine": "Scaly but not slimy!",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snakeskin",
+    "image": "File:Snakeskin.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft, Use, Drop, Examine",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Scaly but not slimy!",
+    "weight": "0.5",
+    "id": "6289"
+  },
+  "_cachedAt": 1779924088072
+}

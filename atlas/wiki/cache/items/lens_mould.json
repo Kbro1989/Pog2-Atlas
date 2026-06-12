@@ -1,0 +1,41 @@
+{
+  "title": "lens mould",
+  "fetchedAt": 1779919150545,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lens mould",
+    "examine": "An unusual mould in the shape of a disc.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Observatory Quest",
+    "release": "17 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lens mould",
+    "image": "File:Lens mould.png",
+    "release": "17 March 2003",
+    "update": "Observatory Quest online!",
+    "members": "Yes",
+    "quest": "Observatory Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "actions": "Destroy",
+    "destroy": "You'll have to get another down in the dungeon.",
+    "kept": "always",
+    "examine": "An unusual mould in the shape of a disc.",
+    "weight": "1",
+    "id": "602"
+  },
+  "_cachedAt": 1779919150545
+}

@@ -1,0 +1,41 @@
+{
+  "title": "oxidised dagger",
+  "fetchedAt": 1779930926400,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oxidised dagger",
+    "examine": "It has been oxidised.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oxidised dagger",
+    "image": "File:Oxidised dagger.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can make another one by using camel dung on a bronze dagger.",
+    "kept": "always",
+    "examine": "It has been oxidised.",
+    "weight": "0.453",
+    "id": "11995"
+  },
+  "_cachedAt": 1779930926400
+}

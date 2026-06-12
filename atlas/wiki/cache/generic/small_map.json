@@ -1,0 +1,12 @@
+{
+  "title": "small map",
+  "fetchedAt": 1779925644539,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>small map</b> can be built in the map hotspot of the quest hall in a player-owned house. It requires 38 Construction and a small map to build. Sir Renitee will charge the player 1,000 coins to paint it. The player must also have 51 quest points. When built, it earns the player 211 experience.\n</p>",
+  "_cachedAt": 1779925646052
+}

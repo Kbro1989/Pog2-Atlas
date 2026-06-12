@@ -1,0 +1,41 @@
+{
+  "title": "symptoms list",
+  "fetchedAt": 1779925083989,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Symptoms list",
+    "examine": "A list of the Fairy Queen's symptoms.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Fairy Tale I - Growing Pains",
+    "release": "27 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Symptoms list",
+    "image": "File:Symptoms list.png",
+    "release": "27 February 2006",
+    "update": "A Fairy Tale Part I - Growing Pains",
+    "members": "Yes",
+    "quest": "A Fairy Tale I - Growing Pains",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Hopefully Fairy Nuff made a copy of this list.",
+    "kept": "always",
+    "examine": "A list of the Fairy Queen's symptoms.",
+    "weight": "0.01",
+    "id": "7411"
+  },
+  "_cachedAt": 1779925083989
+}

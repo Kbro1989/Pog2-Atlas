@@ -1,0 +1,43 @@
+{
+  "title": "lava eel",
+  "fetchedAt": 1779920524573,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lava eel",
+    "examine": "Strange, it looks cooler now it's been cooked.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.198,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lava eel",
+    "image": "File:Lava eel.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Eat",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Strange, it looks cooler now it's been cooked.",
+    "weight": "0.198",
+    "id": "2149"
+  },
+  "_cachedAt": 1779920524573
+}

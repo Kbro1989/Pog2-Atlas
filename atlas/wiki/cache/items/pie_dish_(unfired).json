@@ -1,0 +1,43 @@
+{
+  "title": "pie dish (unfired)",
+  "fetchedAt": 1779920233701,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pie dish (unfired)",
+    "examine": "I need to put this in a pottery oven.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.68,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 374,
+    "quest": "No",
+    "release": "8 May 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920233700
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pie dish (unfired)",
+    "image": "File:Pie dish (unfired).png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "I need to put this in a pottery oven.",
+    "weight": "0.68",
+    "id": "1789"
+  },
+  "_cachedAt": 1779920233701
+}

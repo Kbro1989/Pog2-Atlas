@@ -1,0 +1,12 @@
+{
+  "title": "extra weapons rack",
+  "fetchedAt": 1779925706407,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>extra weapons rack</b> (called an <b>Upgraded weapons rack</b> in the Skill Guide) is a rack that stores several items that can be used in the combat ring of a player-owned house. The items include boxing gloves, a wooden sword &amp; shield, and a pugel stick. It should be noted that a player cannot wield the pugel stick nor may the player use it in any of the fighting rings other than the balance beam. The boxing gloves are a two handed slashing weapon. The wooden sword is a stabbing weapon, and the wooden shield provides no defensive bonuses but allows the use of shield abilities.\n</p><p>The only additional item that it offers over the regular weapons rack is the pugel stick, which cannot be used until level 81 Construction.\n</p>",
+  "_cachedAt": 1779925707912
+}

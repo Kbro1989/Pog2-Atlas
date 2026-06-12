@@ -1,0 +1,12 @@
+{
+  "title": "chest",
+  "fetchedAt": 1779924487942,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>chest</b> is a scenery object that players can find in many buildings and dungeons in <i>RuneScape</i>. They are empty most of the times, but sometimes there is a treasure trail clue or some prizes in it. Prize-containing chests are unlocked using Thieving most times. A full list of thievable chests can be found here. Sometimes a key is needed to open a chest.\n</p><p>This is a list of chests requiring a key.\n</p>\n<ul><li>Alchemist's chest</li>\n<li>Closed chest</li>\n<li>Crystal chest</li>\n<li>Muddy chest</li>\n<li>Raz's stash</li>\n<li>Chests in the Shade Catacombs</li></ul>\n<p>Several quests feature chests, such as:\n</p>\n<ul><li>Temple of Ikov</li>\n<li>Pirate's Treasure</li>\n<li>Buyers and Cellars</li></ul>",
+  "_cachedAt": 1779924489446
+}

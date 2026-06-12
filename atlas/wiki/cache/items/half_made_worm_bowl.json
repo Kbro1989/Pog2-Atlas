@@ -1,0 +1,40 @@
+{
+  "title": "half made worm bowl",
+  "fetchedAt": 1779927861139,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made worm bowl",
+    "examine": "This unfinished worm hole needs baking and garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.275,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made worm bowl",
+    "image": "File:Half made worm bowl.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This unfinished worm hole needs baking and garnishing with equa leaves.",
+    "weight": "0.275",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked bowl} + {GETotalqty¦name1=King worm¦qty1=4¦name2=Onion¦qty2=2} }",
+    "id": "9559"
+  },
+  "_cachedAt": 1779927861139
+}

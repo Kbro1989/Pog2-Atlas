@@ -1,0 +1,41 @@
+{
+  "title": "cannon base",
+  "fetchedAt": 1779917324271,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cannon base",
+    "examine": "The cannon is built on this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cannon base",
+    "image": "File:Cannon base.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The cannon is built on this.",
+    "weight": "10",
+    "id": "6"
+  },
+  "_cachedAt": 1779917324271
+}

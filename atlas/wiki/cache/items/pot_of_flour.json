@@ -1,0 +1,42 @@
+{
+  "title": "pot of flour",
+  "fetchedAt": 1779920393437,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pot of flour",
+    "examine": "There is flour in this pot.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pot of flour",
+    "image": "File:Pot of flour.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Empty",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "There is flour in this pot.",
+    "weight": "1.36",
+    "id": "1933"
+  },
+  "_cachedAt": 1779920393437
+}

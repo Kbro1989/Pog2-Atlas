@@ -1,0 +1,42 @@
+{
+  "title": "charcoal rubbing",
+  "fetchedAt": 1779932426450,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Charcoal rubbing",
+    "examine": "A charcoal rubbing taken from 50% Luke.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Charcoal rubbing",
+    "image": "File:Charcoal rubbing.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop these plans, they will be lost and you will need to see Captain Donnie for a replacement.",
+    "kept": "always",
+    "examine": "A charcoal rubbing taken from 50% Luke.",
+    "weight": "0.005",
+    "disassembly": "Yes",
+    "id": "13294"
+  },
+  "_cachedAt": 1779932426450
+}

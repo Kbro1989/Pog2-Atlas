@@ -1,0 +1,100 @@
+{
+  "title": "phoenix",
+  "fetchedAt": 1779933762012,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Phoenix",
+    "combatLevel": 84,
+    "lifePoints": 10000,
+    "maxHit": 0,
+    "weakness": "Arrow",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "magic",
+    "members": false,
+    "experience": 0,
+    "defence": 60,
+    "armour": 1132,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Phoenix quill",
+          "quantity": "5",
+          "rarity": "Once",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during the quest In Pyre Need.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Phoenix quill",
+          "quantity": "2",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Phoenix eggling",
+          "quantity": "1",
+          "rarity": "1/100",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Phoenix",
+    "image": "200px",
+    "release": "6 January 2009",
+    "update": "In Pyre Need",
+    "members": "Yes",
+    "race": "phoenix",
+    "examine": "Goodness, gracious, great bird of fire! Wounded: The phoenix is mortally wounded.",
+    "level": "84",
+    "lifepoints": "10000",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "51",
+    "slayxp": "250",
+    "max_melee": "240",
+    "max_ranged": "240",
+    "max_magic": "350",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "magic",
+    "primarystyle": "magic",
+    "speed": "6",
+    "attack": "60",
+    "ranged": "60",
+    "magic": "60",
+    "necromancy": "1",
+    "acc_melee": "1132",
+    "acc_ranged": "1132",
+    "acc_magic": "1299",
+    "acc_necromancy": "0",
+    "armour": "1132",
+    "defence": "60",
+    "weakness": "Arrows",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "Yes",
+    "immune_to_drain": "No",
+    "restriction": "minigame",
+    "id": "8549"
+  },
+  "_cachedAt": 1779933762012
+}

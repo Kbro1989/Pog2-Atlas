@@ -1,0 +1,39 @@
+{
+  "title": "a key",
+  "fetchedAt": 1779918927178,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A key",
+    "examine": "This will unlock something. (Waterfall Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Waterfall Quest",
+    "release": "24 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A key",
+    "image": "File:A key.png",
+    "release": "24 September 2002",
+    "update": "Tutorial island",
+    "members": "Yes",
+    "quest": "Waterfall Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This will unlock something. (Waterfall Quest)",
+    "weight": "0.01",
+    "id": "293"
+  },
+  "_cachedAt": 1779918927178
+}

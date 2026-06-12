@@ -1,0 +1,43 @@
+{
+  "title": "cooked chicken",
+  "fetchedAt": 1779920515357,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cooked chicken",
+    "examine": "Mmm this looks tasty.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.141,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cooked chicken",
+    "image": "File:Cooked chicken.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Mmm this looks tasty.",
+    "weight": "0.141",
+    "id": "2140"
+  },
+  "_cachedAt": 1779920515357
+}

@@ -1,0 +1,41 @@
+{
+  "title": "slashed book",
+  "fetchedAt": 1779928048314,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Slashed book",
+    "examine": "Book of the elemental shield.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.113,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Elemental Workshop I",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Slashed book",
+    "image": "File:Slashed book.png",
+    "aka": "The Elemental Shield",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "Elemental Workshop I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Book of the elemental shield.",
+    "weight": "0.113",
+    "id": "9715"
+  },
+  "_cachedAt": 1779928048314
+}

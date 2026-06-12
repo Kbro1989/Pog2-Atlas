@@ -1,0 +1,40 @@
+{
+  "title": "seaweed-in-a-box",
+  "fetchedAt": 1779924403792,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seaweed-in-a-box",
+    "examine": "'Ingredients: ground guam and ground seaweed.' Well, I have the seaweed...",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seaweed-in-a-box",
+    "image": "File:Seaweed-in-a-box.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "'Ingredients: ground guam and ground seaweed.' Well, I have the seaweed...",
+    "weight": "0.028",
+    "id": "6679"
+  },
+  "_cachedAt": 1779924403792
+}

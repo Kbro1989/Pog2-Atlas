@@ -1,0 +1,41 @@
+{
+  "title": "pendant",
+  "fetchedAt": 1779933827461,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pendant",
+    "examine": "It doesn't look so impressive now.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pendant",
+    "image": "File:Pendant.png",
+    "aka": "Pendant of Bandos",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It doesn't look so impressive now.",
+    "weight": "0.001",
+    "id": "14683"
+  },
+  "_cachedAt": 1779933827461
+}

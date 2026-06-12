@@ -1,0 +1,12 @@
+{
+  "title": "balance beam",
+  "fetchedAt": 1779925697340,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>balance beam</b> is a form of a combat ring that can be built in the Combat Room of a player-owned house. Using a pugel stick from an extra weapons rack, a player must climb onto the balance beam and use the pugel stick to try and knock the opponent down. The first person to fall off the balance beam is considered the loser.\n</p><p>Currently, when trying to interact with another player on the balance beam, the following message is shown: <i>You have an item equipped which prevents you from attacking.</i> This makes it impossible to use the balance beam as intended.\n</p>",
+  "_cachedAt": 1779925698845
+}

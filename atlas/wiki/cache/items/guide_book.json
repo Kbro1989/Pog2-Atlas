@@ -1,0 +1,41 @@
+{
+  "title": "guide book",
+  "fetchedAt": 1779920318313,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guide book",
+    "examine": "A Tourist's Guide To Ardougne.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 7.257,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tribal Totem",
+    "release": "30 April 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guide book",
+    "image": "File:Guide book.png",
+    "aka": "Tourist Guide to Ardougne",
+    "release": "30 April 2002",
+    "update": "Latest RuneScape News (30 April 2002)",
+    "members": "Yes",
+    "quest": "Tribal Totem",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A Tourist's Guide To Ardougne.",
+    "weight": "7.257",
+    "id": "1856"
+  },
+  "_cachedAt": 1779920318313
+}

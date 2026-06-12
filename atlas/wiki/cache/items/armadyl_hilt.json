@@ -1,0 +1,43 @@
+{
+  "title": "armadyl hilt",
+  "fetchedAt": 1779930680009,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Armadyl hilt",
+    "examine": "Brimming with potential.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6142389,
+    "quest": "No",
+    "release": "28 August 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930680008
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Armadyl hilt",
+    "image": "File:Armadyl hilt.png",
+    "release": "28 August 2007",
+    "update": "God Wars Dungeon",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "500000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Brimming with potential.",
+    "weight": "2.5",
+    "id": "11702"
+  },
+  "_cachedAt": 1779930680009
+}

@@ -1,0 +1,41 @@
+{
+  "title": "bone shard",
+  "fetchedAt": 1779919152721,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bone shard",
+    "examine": "A slender bone shard given to you by Zadimus.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shilo Village",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bone shard",
+    "image": "File:Bone shard.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "Shilo Village",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "actions": "Inspect",
+    "destroy": "Drop (Crumbles to dust)",
+    "kept": "always",
+    "examine": "A slender bone shard given to you by Zadimus.",
+    "weight": "0.01",
+    "id": "604",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779919152721
+}

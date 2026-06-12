@@ -1,0 +1,40 @@
+{
+  "title": "sapphire demon statuette",
+  "fetchedAt": 1779935026679,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sapphire demon statuette",
+    "examine": "An ornate statuette of a demon holding a large sapphire.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sapphire demon statuette",
+    "image": "File:Sapphire demon statuette.png",
+    "release": "15 March 2010",
+    "update": "The Blood Pact and Lumbridge Catacombs",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another one from the Lumbridge Catacombs dungeon",
+    "kept": "never",
+    "examine": "An ornate statuette of a demon holding a large sapphire.",
+    "weight": "0.5",
+    "id": "15586"
+  },
+  "_cachedAt": 1779935026679
+}

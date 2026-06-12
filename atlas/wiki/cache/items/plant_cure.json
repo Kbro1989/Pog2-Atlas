@@ -1,0 +1,43 @@
+{
+  "title": "plant cure",
+  "fetchedAt": 1779923827108,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Plant cure",
+    "examine": "Use this on plants to cure disease.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plant cure",
+    "image": "File:Plant cure.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Empty",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "always",
+    "store": "25 or 40",
+    "exchange": "gemw",
+    "examine": "Use this on plants to cure disease.",
+    "weight": "0.035",
+    "id": "6036"
+  },
+  "_cachedAt": 1779923827108
+}

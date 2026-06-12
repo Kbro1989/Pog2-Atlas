@@ -1,0 +1,40 @@
+{
+  "title": "woad leaf",
+  "fetchedAt": 1779920236642,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Woad leaf",
+    "examine": "A slightly bluish leaf.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Woad leaf",
+    "image": "File:Woad leaf 1.png File:Woad leaf 2.png File:Woad leaf 3.png File:Woad leaf 4.png File:Woad leaf 5.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slightly bluish leaf.",
+    "weight": "0",
+    "id": "1793"
+  },
+  "_cachedAt": 1779920236642
+}

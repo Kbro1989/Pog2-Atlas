@@ -1,0 +1,40 @@
+{
+  "title": "primed bar",
+  "fetchedAt": 1779928063752,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Primed bar",
+    "examine": "A primed elemental ingot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "{{*}} Elemental Workshop II  {{*}} Elemental Workshop III  {{*}} Elemental Workshop IV",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Primed bar",
+    "image": "File:Primed bar.png",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "{{*}} Elemental Workshop II  {{*}} Elemental Workshop III  {{*}} Elemental Workshop IV",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A primed elemental ingot.",
+    "weight": "1.814",
+    "id": "9727"
+  },
+  "_cachedAt": 1779928063752
+}

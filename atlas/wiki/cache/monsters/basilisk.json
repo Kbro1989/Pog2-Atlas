@@ -1,0 +1,228 @@
+{
+  "title": "basilisk",
+  "fetchedAt": 1779922202406,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Basilisk",
+    "combatLevel": 49,
+    "lifePoints": 4800,
+    "maxHit": 0,
+    "weakness": "Air",
+    "slayerLevel": 40,
+    "slayerCategory": "Basilisks",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "Melee",
+    "members": true,
+    "experience": 0,
+    "defence": 30,
+    "armour": 454,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Basilisk boots",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/360 when on a Slayer assignment for basilisks. With at least tier 1 luck drop rate is increased to 1/496; or 1/349 with tier 1 luck when on Slayer assignment}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light mystic hat",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/496 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Basilisk head",
+          "quantity": "1",
+          "rarity": "1/2000",
+          "isMembers": false,
+          "notes": "{{DropNote|Wearing the Mask of Reflection or the Helm of Little Kings increases the drop rate of this item to 1/1,000. With at least tier 1 luck drop rate is increased to 1/1940; or 1/970 with tier 1 luck and Mask of Reflection/Helm of Little Kings}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak wood spirit",
+          "quantity": "3",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Acadia wood spirit",
+          "quantity": "3",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated mithril salvage",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated adamant salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky mithril salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky rune salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "800-960",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1400-1600",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2000-2400",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "20",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Staff of water",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water orb",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Basilisk bone",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during the Rag and Bone Man wish list.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Large",
+    "version2": "Small",
+    "name": "Basilisk",
+    "image1": "201px",
+    "image2": "150px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "The eyes of evil.",
+    "level": "49",
+    "lifepoints": "4800",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "40",
+    "slayxp": "79.6",
+    "slayercat": "Basilisks",
+    "assigned_by": "Chaeldar, Sumona",
+    "max_melee": "840",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "Melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "42",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "568",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "454",
+    "defence": "30",
+    "weakness": "Air",
+    "susceptibility": "basilisk bane",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "1616",
+    "id2": "1617"
+  },
+  "_cachedAt": 1779922202406
+}

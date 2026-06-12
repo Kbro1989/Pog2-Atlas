@@ -1,0 +1,12 @@
+{
+  "title": "mahogany ladder",
+  "fetchedAt": 1779926496580,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>mahogany ladder</b> can be built in the ladder hotspot of the oubliette in a player-owned house. When built, it earns the player 700 experience in Construction.\n</p>",
+  "_cachedAt": 1779926498094
+}

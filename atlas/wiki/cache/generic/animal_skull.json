@@ -1,0 +1,12 @@
+{
+  "title": "animal skull",
+  "fetchedAt": 1779919212864,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>animal skull</b> is a scenery located in animal pens in the Warforge Dig Site that can be studied to unlock the Too Many Bones special research. Players may only study the animal skull after unlocking the Assistant qualification.\n</p>",
+  "_cachedAt": 1779919214365
+}

@@ -1,0 +1,43 @@
+{
+  "title": "teleport to house",
+  "fetchedAt": 1779925662823,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Teleport to house",
+    "examine": "A tablet containing a magic spell.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10342,
+    "quest": "No",
+    "release": "31 May 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779925662823
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Teleport to house",
+    "image": "File:Teleport to house.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Break, Modify",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A tablet containing a magic spell.",
+    "weight": "0",
+    "id": "8013"
+  },
+  "_cachedAt": 1779925662823
+}

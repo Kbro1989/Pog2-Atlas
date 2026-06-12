@@ -1,0 +1,12 @@
+{
+  "title": "eagle lectern",
+  "fetchedAt": 1779926581134,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>eagle lectern</b> is built in the study of a player-owned house. Lecterns allow players to store spells in spell tablets for later use. When a tablet is broken, the spell is released as if the player had normally cast the spell, although the animation is different. Experience is given to the player who creates the tablet, not the player who breaks it.\n</p><p>Making tablets on an eagle lectern takes 5 ticks per tablet, 1 tick faster than an oak lectern.\n</p>",
+  "_cachedAt": 1779926582631
+}

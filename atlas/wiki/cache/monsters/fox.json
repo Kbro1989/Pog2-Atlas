@@ -1,0 +1,98 @@
+{
+  "title": "fox",
+  "fetchedAt": 1779923364585,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Fox",
+    "combatLevel": 44,
+    "lifePoints": 1600,
+    "maxHit": 0,
+    "weakness": "Water",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 80,
+    "defence": 32,
+    "armour": 486,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw chicken",
+          "quantity": "1",
+          "rarity": "Uncommon",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fox pelt",
+          "quantity": "1",
+          "rarity": "Unknown",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Fox",
+    "image": "200px|Fox",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "A cunning animal.",
+    "level": "44",
+    "lifepoints": "1600",
+    "experience": "80.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "128",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "32",
+    "ranged": "0",
+    "magic": "0",
+    "necromancy": "1",
+    "acc_melee": "486",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "486",
+    "defence": "32",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1319"
+  },
+  "_cachedAt": 1779923364585
+}

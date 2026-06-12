@@ -1,0 +1,42 @@
+{
+  "title": "ashes",
+  "fetchedAt": 1779919138102,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ashes",
+    "examine": "A heap of ashes.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ashes",
+    "image": "File:Ashes.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Grind",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A heap of ashes.",
+    "weight": "0.056",
+    "id": "592"
+  },
+  "_cachedAt": 1779919138102
+}

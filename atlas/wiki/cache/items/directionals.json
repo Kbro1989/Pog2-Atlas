@@ -1,0 +1,40 @@
+{
+  "title": "directionals",
+  "fetchedAt": 1779922470790,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Directionals",
+    "examine": "The weathervane directionals should work now.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Directionals",
+    "image": "File:Directionals.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The weathervane directionals should work now.",
+    "weight": "0.001",
+    "id": "4430"
+  },
+  "_cachedAt": 1779922470790
+}

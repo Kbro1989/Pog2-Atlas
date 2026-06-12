@@ -1,0 +1,53 @@
+{
+  "title": "anger spear",
+  "fetchedAt": 1779925454464,
+  "bonuses": {
+    "tier": 10,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 223,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Anger spear",
+    "examine": "A heavy duty spear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 26,
+    "quest": "A Soul's Bane",
+    "release": "3 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Anger spear",
+    "image": "File:Anger spear.png",
+    "release": "3 April 2006",
+    "update": "A Soul's Bane",
+    "members": "No",
+    "quest": "A Soul's Bane",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "value": "26",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A heavy duty spear.",
+    "weight": "0.003",
+    "id": "7809",
+    "disassembly": "No"
+  },
+  "_cachedAt": 1779925454464
+}

@@ -1,0 +1,53 @@
+{
+  "title": "holy water",
+  "fetchedAt": 1779919305996,
+  "bonuses": {
+    "tier": 50,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 480,
+    "accuracy": 850,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Holy water",
+    "examine": "A vial of holy water, good against certain demons.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Holy water",
+    "image": "File:Holy water.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A vial of holy water, good against certain demons.",
+    "calcvalue": "{GEP¦Vial}",
+    "weight": "0",
+    "id": "732"
+  },
+  "_cachedAt": 1779919305996
+}

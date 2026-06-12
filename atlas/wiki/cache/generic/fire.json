@@ -1,0 +1,12 @@
+{
+  "title": "fire",
+  "fetchedAt": 1779922641874,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>fire</b> is a small pile of burning logs lit on fire using the Firemaking skill. To make a fire, players need logs, which can be obtained through the Woodcutting skill, by cutting trees. The log can then be set on fire using tinderbox (or a bow on completion of the Barbarian Firemaking). Uncooked foods can be cooked on fires but some foods can only be cooked on a range, such as raw potatoes, pies, or pizzas. Players can turn cooked meat into burnt meat by using it once again on the fire. When a fire burns out, ashes will appear in its place.\n</p>",
+  "_cachedAt": 1779922643358
+}

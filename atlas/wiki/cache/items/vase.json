@@ -1,0 +1,43 @@
+{
+  "title": "vase",
+  "fetchedAt": 1779919280781,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vase",
+    "examine": "An unusually shaped vase. You can see something glinting inside.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vase",
+    "image": "File:Vase.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Shake",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "An unusually shaped vase. You can see something glinting inside.",
+    "weight": "0.001",
+    "id": "3734"
+  },
+  "_cachedAt": 1779919280781
+}

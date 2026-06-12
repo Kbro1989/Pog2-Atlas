@@ -1,0 +1,40 @@
+{
+  "title": "kwuarm seed",
+  "fetchedAt": 1779922997210,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kwuarm seed",
+    "examine": "A kwuarm seed - plant in a herb patch. Used in Farming (56).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kwuarm seed",
+    "image": "File:Kwuarm seed 1.png File:Kwuarm seed 2.png File:Kwuarm seed 3.png File:Kwuarm seed 4.png File:Kwuarm seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A kwuarm seed - plant in a herb patch. Used in Farming (56).",
+    "weight": "0",
+    "id": "5299"
+  },
+  "_cachedAt": 1779922997210
+}

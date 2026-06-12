@@ -1,0 +1,12 @@
+{
+  "title": "organ",
+  "fetchedAt": 1779925881634,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>organ</b> is a piece of interactive scenery found in the church in Lumbridge. Playing the organ results in a track of organ music playing and a cutscene in which two skeletal hands (with no apparent owner) appear and start playing the organ. \n</p>",
+  "_cachedAt": 1779925882998
+}

@@ -1,0 +1,52 @@
+{
+  "title": "family gauntlets",
+  "fetchedAt": 1779919365327,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Family gauntlets",
+    "examine": "My reward for assisting the Fitzharmon family.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Family Crest",
+    "release": "9 April 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Family gauntlets",
+    "image": "File:Family gauntlets.png",
+    "release": "9 April 2002",
+    "update": "New members quest online!",
+    "members": "Yes",
+    "quest": "Family Crest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You can obtain another set of Family Gauntlets from Dimintheis.",
+    "kept": "always",
+    "examine": "My reward for assisting the Fitzharmon family.",
+    "weight": "0.226",
+    "id": "778"
+  },
+  "_cachedAt": 1779919365327
+}

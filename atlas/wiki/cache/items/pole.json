@@ -1,0 +1,40 @@
+{
+  "title": "pole",
+  "fetchedAt": 1779922505496,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pole",
+    "examine": "It's just a long stick, really.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter, Glorious Memories",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pole",
+    "image": "File:Pole.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter, Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's just a long stick, really.",
+    "weight": "0.01",
+    "id": "4494"
+  },
+  "_cachedAt": 1779922505496
+}

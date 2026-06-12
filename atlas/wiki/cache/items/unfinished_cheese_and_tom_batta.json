@@ -1,0 +1,40 @@
+{
+  "title": "unfinished cheese and tom batta",
+  "fetchedAt": 1779927853727,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished cheese and tom batta",
+    "examine": "This cheese and tom batta needs garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished cheese and tom batta",
+    "image": "File:Unfinished cheese and tom batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This cheese and tom batta needs garnishing with equa leaves.",
+    "weight": "0.25",
+    "calcvalue": "{Calcvalue¦Half made cheese and tom batta}",
+    "id": "9484"
+  },
+  "_cachedAt": 1779927853727
+}

@@ -1,0 +1,40 @@
+{
+  "title": "spirit shard pack",
+  "fetchedAt": 1779934376181,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spirit shard pack",
+    "examine": "A pack of 5,000 spirit shards.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 125000,
+    "quest": "No",
+    "release": "9 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spirit shard pack",
+    "image": "File:Spirit shard pack.png",
+    "release": "9 September 2009",
+    "update": "Forgiveness of a Chaos Dwarf",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "125000",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pack of 5,000 spirit shards.",
+    "weight": "0",
+    "id": "15262"
+  },
+  "_cachedAt": 1779934376181
+}

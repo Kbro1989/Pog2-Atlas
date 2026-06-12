@@ -1,0 +1,41 @@
+{
+  "title": "a pattern",
+  "fetchedAt": 1779929509395,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A pattern",
+    "examine": "Attach tab A to button B then fold along line C...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A pattern",
+    "image": "File:A pattern.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "10",
+    "destroy": "Ava in Draynor Manor supplied this pattern; she can replace it for me.",
+    "kept": "always",
+    "examine": "Attach tab A to button B then fold along line C...",
+    "weight": "0.05",
+    "id": "10494"
+  },
+  "_cachedAt": 1779929509395
+}

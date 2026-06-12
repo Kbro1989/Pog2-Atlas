@@ -1,0 +1,51 @@
+{
+  "title": "sailor's hat",
+  "fetchedAt": 1779931916094,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Sailor's hat",
+    "examine": "Taken from a drunken sailor in Port Sarim.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Catapult Construction",
+    "release": "13 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sailor's hat",
+    "image": "File:Sailor's hat.png",
+    "release": "13 February 2008",
+    "update": "Catapult Construction",
+    "members": "Yes",
+    "quest": "Catapult Construction",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You can always get another from the drunken sailor in Port Sarim.",
+    "kept": "always",
+    "examine": "Taken from a drunken sailor in Port Sarim.",
+    "weight": "0.2",
+    "id": "12595"
+  },
+  "_cachedAt": 1779931916094
+}

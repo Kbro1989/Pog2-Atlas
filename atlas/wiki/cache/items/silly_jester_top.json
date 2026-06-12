@@ -1,0 +1,52 @@
+{
+  "title": "silly jester top",
+  "fetchedAt": 1779929732113,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silly jester top",
+    "examine": "A jester's jangly top.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 6.803,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silly jester top",
+    "image": "File:Silly jester top.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "Fremennik Isles",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "Are you sure? You can find another in King Sorvott's chest.",
+    "kept": "always",
+    "examine": "A jester's jangly top.",
+    "weight": "6.803",
+    "id": "10837"
+  },
+  "_cachedAt": 1779929732113
+}

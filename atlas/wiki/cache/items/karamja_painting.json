@@ -1,0 +1,41 @@
+{
+  "title": "karamja painting",
+  "fetchedAt": 1779925641000,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Karamja painting",
+    "examine": "The tropical coast of Karamja.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Karamja painting",
+    "image": "File:Karamja painting.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2000",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The tropical coast of Karamja.",
+    "weight": "1",
+    "calcvalue": "2000",
+    "id": "8001"
+  },
+  "_cachedAt": 1779925641000
+}

@@ -1,0 +1,42 @@
+{
+  "title": "bagged evergreen",
+  "fetchedAt": 1779934347376,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bagged evergreen",
+    "examine": "You can plant this in your garden.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "18 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bagged evergreen",
+    "image": "File:Bagged evergreen.png",
+    "release": "18 August 2009",
+    "update": "Menagerie, Familiar Controls and Butlers",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "45000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "You can plant this in your garden.",
+    "weight": "10",
+    "id": "15239",
+    "estvalue": "45000"
+  },
+  "_cachedAt": 1779934347376
+}

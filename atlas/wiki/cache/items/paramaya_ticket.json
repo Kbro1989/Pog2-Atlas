@@ -1,0 +1,39 @@
+{
+  "title": "paramaya ticket",
+  "fetchedAt": 1779919171140,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Paramaya ticket",
+    "examine": "Allows you to rest in the luxurious Paramayer Inn.{{sic}}",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "No",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Paramaya ticket",
+    "image": "File:Paramaya ticket.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Allows you to rest in the luxurious Paramayer Inn.{{sic}}",
+    "weight": "0.004",
+    "id": "619"
+  },
+  "_cachedAt": 1779919171140
+}

@@ -1,0 +1,43 @@
+{
+  "title": "ruined dragon armour slice",
+  "fetchedAt": 1779933667400,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ruined dragon armour slice",
+    "examine": "A badly damaged slice of dragon metal.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 227067,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779933667399
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruined dragon armour slice",
+    "image": "File:Ruined dragon armour slice.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "30000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A badly damaged slice of dragon metal.",
+    "weight": "10",
+    "id": "14474"
+  },
+  "_cachedAt": 1779933667400
+}

@@ -1,0 +1,12 @@
+{
+  "title": "flame pit",
+  "fetchedAt": 1779926487007,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>flame pit</b> is an oubliette trap. It takes 77 Construction to build. A flame pit hits constant 100-300s on any players in the trap.\n</p><p>As player-owned houses are considered safe, flame pits are used as a quick and easy way to cause death, allowing players to reset drained stats and recharge prayer/summoning points within their home.\n</p>",
+  "_cachedAt": 1779926488518
+}

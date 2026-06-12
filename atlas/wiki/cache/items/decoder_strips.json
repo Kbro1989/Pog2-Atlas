@@ -1,0 +1,42 @@
+{
+  "title": "decoder strips",
+  "fetchedAt": 1779934174401,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Decoder strips",
+    "examine": "A collection of decoder strips.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav   Ritual of the Mahjarrat",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Decoder strips",
+    "image": "File:Decoder strips.png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav   Ritual of the Mahjarrat",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to get a replacement from the table in Zemouregal's base.",
+    "kept": "always",
+    "examine": "A collection of decoder strips.",
+    "weight": "0.001",
+    "id": "15115"
+  },
+  "_cachedAt": 1779934174401
+}

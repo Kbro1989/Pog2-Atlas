@@ -1,0 +1,40 @@
+{
+  "title": "silver pot",
+  "fetchedAt": 1779920247214,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver pot",
+    "examine": "Frank's shiny silver coated pot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver pot",
+    "image": "File:Silver pot.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Frank's shiny silver coated pot.",
+    "weight": "0.907",
+    "id": "1806"
+  },
+  "_cachedAt": 1779920247215
+}

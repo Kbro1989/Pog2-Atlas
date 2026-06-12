@@ -1,0 +1,40 @@
+{
+  "title": "dyed orange",
+  "fetchedAt": 1779925205797,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dyed orange",
+    "examine": "Orange slices which have been dyed, but it looks more like they died.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dyed orange",
+    "image": "File:Dyed orange.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Orange slices which have been dyed, but it looks more like they died.",
+    "weight": "0.001",
+    "id": "7514"
+  },
+  "_cachedAt": 1779925205797
+}

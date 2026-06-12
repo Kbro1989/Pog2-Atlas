@@ -1,0 +1,41 @@
+{
+  "title": "balloon toad",
+  "fetchedAt": 1779925243249,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Balloon toad",
+    "examine": "An inflated toad tied to a rock like a balloon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Skrach Uglogwee",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Balloon toad",
+    "image": "File:Balloon toad.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Skrach Uglogwee",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Drop, Release-all, Release",
+    "value": "1",
+    "destroy": "Release",
+    "kept": "reclaimable",
+    "examine": "An inflated toad tied to a rock like a balloon.",
+    "weight": "4",
+    "id": "7564",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779925243249
+}

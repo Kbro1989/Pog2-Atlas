@@ -1,0 +1,40 @@
+{
+  "title": "yommi totem",
+  "fetchedAt": 1779919332672,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yommi totem",
+    "examine": "A well carved totem pole made from the trunk of a Yommi tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yommi totem",
+    "image": "File:Yommi totem.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A well carved totem pole made from the trunk of a Yommi tree.",
+    "weight": "3",
+    "id": "749"
+  },
+  "_cachedAt": 1779919332672
+}

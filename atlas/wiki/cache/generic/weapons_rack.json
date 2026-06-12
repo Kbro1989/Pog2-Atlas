@@ -1,0 +1,12 @@
+{
+  "title": "weapons rack",
+  "fetchedAt": 1779925703376,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>weapons rack</b> is a piece of furniture that can be constructed in the combat room of a player-owned house. It is similar to a glove rack, but provides a wooden sword and a wooden shield along with the boxing gloves. The wooden sword provides minor damage and accuracy bonuses, but the wooden shield and boxing gloves are purely cosmetic and offer no bonuses. A weapons rack requires level 44 Construction and 2 teak planks, and when built, grants the player 180 Construction experience.\n</p>",
+  "_cachedAt": 1779925704880
+}

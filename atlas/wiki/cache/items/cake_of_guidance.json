@@ -1,0 +1,41 @@
+{
+  "title": "cake of guidance",
+  "fetchedAt": 1779925237648,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cake of guidance",
+    "examine": "Imbued with knowledge itself.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "Recipe for Disaster: Freeing the Lumbridge Sage",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cake of guidance",
+    "image": "File:Cake of guidance.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing the Lumbridge Sage",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "50",
+    "destroy": "Maybe Traiborn will have another.",
+    "kept": "always",
+    "examine": "Imbued with knowledge itself.",
+    "weight": "0.3",
+    "id": "7542",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779925237648
+}

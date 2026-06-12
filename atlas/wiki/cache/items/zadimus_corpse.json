@@ -1,0 +1,41 @@
+{
+  "title": "zadimus corpse",
+  "fetchedAt": 1779919163507,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zadimus corpse",
+    "examine": "The remains of Zadimus.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shilo Village",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zadimus corpse",
+    "image": "File:Zadimus corpse.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "Shilo Village",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Bury",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The remains of Zadimus.",
+    "weight": "0.5",
+    "id": "610"
+  },
+  "_cachedAt": 1779919163507
+}

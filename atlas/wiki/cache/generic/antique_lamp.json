@@ -1,0 +1,12 @@
+{
+  "title": "antique lamp",
+  "fetchedAt": 1779922486320,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Antique lamps</b> are rewards from miniquests, quests, and achievements. Like regular lamps, these lamps grant a player experience in a chosen skill, and the skill chosen must usually be over a certain level which is unboostable. The 500 experience lamp given from Myths of the White Lands does not require a level. All lamps except the one from Recipe for Disaster and the three from A Tail of Two Cats and A Fairy Tale II - Cure a Queen cannot be banked.\n</p>",
+  "_cachedAt": 1779922487828
+}

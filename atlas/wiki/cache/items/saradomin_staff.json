@@ -1,0 +1,52 @@
+{
+  "title": "saradomin staff",
+  "fetchedAt": 1779920721135,
+  "bonuses": {
+    "tier": 60,
+    "slot": "2h",
+    "class": "magic",
+    "style": "spell",
+    "damage": 0,
+    "accuracy": 1132,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Saradomin staff",
+    "examine": "A magical staff imbued with the power of Saradomin.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 80000,
+    "quest": "No",
+    "release": "22 September 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin staff",
+    "image": "File:Saradomin staff.png",
+    "release": "22 September 2003",
+    "update": "Mage Arena",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wield",
+    "disassembly": "No",
+    "value": "80000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A magical staff imbued with the power of Saradomin.",
+    "exchange": "",
+    "weight": "2.267",
+    "id": "2415"
+  },
+  "_cachedAt": 1779920721135
+}

@@ -1,0 +1,12 @@
+{
+  "title": "falador shield",
+  "fetchedAt": 1779933727645,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Falador shields</b> are several shields given as rewards for completing Falador achievements:\n</p>\n<ul><li>Falador shield 1, for completing the Easy Falador achievements.</li>\n<li>Falador shield 2, for completing the Medium Falador achievements.</li>\n<li>Falador shield 3, for completing the Hard Falador achievements.</li>\n<li>Falador shield 4, for completing the Elite Falador achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Falador shield 2 is required to get Falador shield 3.\n</p>",
+  "_cachedAt": 1779933729103
+}

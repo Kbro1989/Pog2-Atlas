@@ -1,0 +1,231 @@
+{
+  "title": "ice strykewyrm",
+  "fetchedAt": 1779934829907,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Ice strykewyrm",
+    "combatLevel": 106,
+    "lifePoints": 25000,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "slayerLevel": 93,
+    "slayerCategory": "Ice strykewyrms",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "Melee, magic",
+    "members": true,
+    "experience": 1250,
+    "defence": 76,
+    "armour": 1566,
+    "affinityMelee": 40,
+    "affinityRanged": 30,
+    "affinityMagic": 10,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Staff of light",
+          "quantity": "1",
+          "rarity": "1/2000",
+          "isMembers": false,
+          "notes": "{{DropNote|1/512 during a Slayer assignment; 1/2,000 otherwise. Both rates are improved by 3% with tier 3 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "20",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blood rune",
+          "quantity": "15",
+          "rarity": "5/101",
+          "isMembers": false,
+          "notes": "{{DropNote|Blood runes are dropped alongside a seed.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Kwuarm seed",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super defence (3)",
+          "quantity": "1",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Shark",
+          "quantity": "1-2",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Shark",
+          "quantity": "1-3",
+          "rarity": "1/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "1",
+          "rarity": "4/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magic wood spirit",
+          "quantity": "5",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "{{DropNote|Magic wood spirits are always dropped alongside 200 coins.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "200",
+          "rarity": "11/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "660",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "4100-8199",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Crushed nest",
+          "quantity": "5-9 (noted)",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Inert adrenaline crystal",
+          "quantity": "1 (noted)",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spirit weed seed",
+          "quantity": "2",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water talisman",
+          "quantity": "3 (noted)",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "10/1280",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (elite)",
+          "quantity": "1",
+          "rarity": "297/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite|There's a 1% chance an elite clue scroll will be upgraded to a master clue scroll.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (master)",
+          "quantity": "1",
+          "rarity": "3/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Ice strykewyrm",
+    "image": "150px",
+    "release": "8 February 2010",
+    "update": "Strykewyrms",
+    "members": "Yes",
+    "options": "Investigate, Attack",
+    "examine": "Now that's just cold.",
+    "level": "106",
+    "lifepoints": "25000",
+    "experience": "1250.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "93",
+    "slayxp": "693.2",
+    "slayercat": "Ice strykewyrms, Strykewyrms",
+    "max_melee": "729",
+    "max_ranged": "729",
+    "max_magic": "729",
+    "max_necromancy": "0",
+    "max_spec": "2000",
+    "style": "Melee, magic",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "76",
+    "ranged": "76",
+    "magic": "76",
+    "necromancy": "1",
+    "acc_melee": "2125",
+    "acc_ranged": "2125",
+    "acc_magic": "2125",
+    "acc_necromancy": "0",
+    "armour": "1566",
+    "defence": "76",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "40",
+    "aff_ranged": "30",
+    "aff_magic": "10",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "9463"
+  },
+  "_cachedAt": 1779934829907
+}

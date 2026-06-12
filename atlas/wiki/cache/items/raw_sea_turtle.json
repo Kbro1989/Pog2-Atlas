@@ -1,0 +1,41 @@
+{
+  "title": "raw sea turtle",
+  "fetchedAt": 1779919008395,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw sea turtle",
+    "examine": "Looks wrinkly.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw sea turtle",
+    "image": "File:Raw sea turtle.png",
+    "release": "28 July 2003",
+    "update": "Trawler mini game",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Looks wrinkly.",
+    "weight": "0.4",
+    "id": "395"
+  },
+  "_cachedAt": 1779919008395
+}

@@ -1,0 +1,41 @@
+{
+  "title": "headless arrow",
+  "fetchedAt": 1779917383006,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Headless arrow",
+    "examine": "A wooden arrow shaft with flights attached.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Headless arrow",
+    "image": "File:Headless arrow 1.png File:Headless arrow 2.png File:Headless arrow 3.png File:Headless arrow 4.png File:Headless arrow 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Tip",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A wooden arrow shaft with flights attached.",
+    "weight": "0",
+    "id": "53"
+  },
+  "_cachedAt": 1779917383006
+}

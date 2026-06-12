@@ -1,0 +1,42 @@
+{
+  "title": "weather report",
+  "fetchedAt": 1779922474417,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Weather report",
+    "examine": "Clear skies ahead, with some chance of showers, thunderstorms, ice and hail.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Weather report",
+    "image": "File:Weather report.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Clear skies ahead, with some chance of showers, thunderstorms, ice and hail.",
+    "exchange": "",
+    "weight": "0.03",
+    "id": "4435"
+  },
+  "_cachedAt": 1779922474417
+}

@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Item\n|name = Inky paper\n|image = [[File:Inky paper.png]]\n|release = [[11 June]] [[2008]]\n|update = Rocking Out\n|members = Yes\n|quest = [[Rocking Out]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|disassembly = No\n|actions = Destroy\n|value = 0\n|alchable = No\n|destroy = If you drop this paper you will need to call to the guards to replace it and the ink.\n|kept = always\n|examine = It's got ink all over it.\n|weight = 0.006\n|id = 13313\n}}\n[[File:Inky paper detail.png|left|100px]]\n'''Inky paper''' is a sticky piece of paper used in the [[Rocking Out]] quest. It can be made by using an [[ink bottle]] with [[paper]], and is then used on the accordion to make a [[vacuum pump]].\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Rocking Out|date=11 June 2008}}\n** Added to game.\n}}\n\n{{Rocking Out}}",
+  "_cachedAt": 1779932452768
+}

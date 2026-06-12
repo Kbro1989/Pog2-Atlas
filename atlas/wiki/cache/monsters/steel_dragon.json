@@ -1,0 +1,311 @@
+{
+  "title": "steel dragon",
+  "fetchedAt": 1779926091091,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Steel dragon",
+    "combatLevel": 100,
+    "lifePoints": 10000,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerCategory": "Steel dragons",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee, dragonfire",
+    "members": false,
+    "experience": 500,
+    "defence": 72,
+    "armour": 1566,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Dragon bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated steel salvage",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon platelegs",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/506 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dragon plateskirt",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/506 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire battlestaff",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune javelin",
+          "quantity": "7",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune dart",
+          "quantity": "12",
+          "rarity": "7/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand rune dart",
+          "quantity": "12",
+          "rarity": "7/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune knife",
+          "quantity": "7",
+          "rarity": "3/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand rune knife",
+          "quantity": "7",
+          "rarity": "3/256",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Soul rune",
+          "quantity": "5",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune bolts",
+          "quantity": "2-12",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super attack (3)",
+          "quantity": "1",
+          "rarity": "13/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super defence (2)",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curry",
+          "quantity": "1-2",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated adamant salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky rune salvage",
+          "quantity": "1",
+          "rarity": "19/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny blunt rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed rune salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated rune salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "470",
+          "rarity": "17/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "650",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Steel dragon tail-bone",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during the Fur 'n Seek wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ferocious ring (5)",
+          "quantity": "1",
+          "rarity": "1/100",
+          "isMembers": false,
+          "notes": "{{DropNote|Only in Kuradal's Dungeon.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "14/896",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (elite)",
+          "quantity": "1",
+          "rarity": "198/89600",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite|This drop only attempts to roll should you fail to roll a hard clue. Should you get this item, there's a 1% chance it'll be upgraded to a sealed clue scroll (master).}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (master)",
+          "quantity": "1",
+          "rarity": "2/89600",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Draconic visage",
+          "quantity": "1",
+          "rarity": "1/10000",
+          "isMembers": false,
+          "notes": "{{DropNote|1/9,700 with tier 2 luck or higher.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Steel dragon",
+    "image": "250px",
+    "release": "17 January 2005",
+    "update": "Karamja Dungeon",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "Its scales seem to be made of steel.",
+    "level": "100",
+    "lifepoints": "10000",
+    "experience": "500",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "1",
+    "slayxp": "350",
+    "slayercat": "Dragons, steel dragons",
+    "max_melee": "508",
+    "max_ranged": "0",
+    "max_magic": "508",
+    "max_spec": "2100",
+    "style": "melee, dragonfire",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "72",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "max_necromancy": "0",
+    "acc_necromancy": "0",
+    "acc_melee": "1566",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "armour": "1566",
+    "defence": "72",
+    "weakness": "Water",
+    "susceptibility": "dragon bane, dragon slayer",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1592"
+  },
+  "_cachedAt": 1779926091091
+}

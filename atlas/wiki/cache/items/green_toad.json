@@ -1,0 +1,40 @@
+{
+  "title": "green toad",
+  "fetchedAt": 1779923910158,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green toad",
+    "examine": "A green dye filled toad.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.75,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green toad",
+    "image": "File:Green toad.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "The toad pops as you drop it on the floor.",
+    "kept": "always",
+    "examine": "A green dye filled toad.",
+    "weight": "0.75",
+    "id": "6092"
+  },
+  "_cachedAt": 1779923910158
+}

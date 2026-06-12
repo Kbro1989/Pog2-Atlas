@@ -1,0 +1,12 @@
+{
+  "title": "bone in vinegar",
+  "fetchedAt": 1779925460727,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Bone in vinegar</b> is an item that players use during the quest Rag and Bone Man, and for the wish lists of both Rag and Bone Man and Fur 'n Seek. It is made by using certain one-time drop bones (such as a wolf bone) with a pot of vinegar, and is used on the pot boiler to clean the bone.\n</p><p>All the bones in vinegar look identical. However, they do not stack in the bank (thus taking up a lot of space to store) and the examine text differs for each one. For example:\n</p>\n<ul><li><i>There is a cave goblin skull in here.</i></li>\n<li><i>There is a seagull wing in here.</i></li>\n<li><i>There is a ghoul bone in here.</i></li></ul>\n<p>Take care not to accidentally empty the pot during your quest or when cleaning the bones. You will be left with only the empty pot, forcing you to retrieve the bone all over again.\n</p>",
+  "_cachedAt": 1779925462298
+}

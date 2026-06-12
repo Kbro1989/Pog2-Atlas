@@ -1,0 +1,39 @@
+{
+  "title": "old chipped vase",
+  "fetchedAt": 1779930138685,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Old chipped vase",
+    "examine": "An old vase with Saradominist markings - it has been chipped.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "29 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Old chipped vase",
+    "image": "File:Old chipped vase.png",
+    "release": "29 May 2007",
+    "update": "Varrock's New Look",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "An old vase with Saradominist markings - it has been chipped.",
+    "weight": "0.001",
+    "id": "11183"
+  },
+  "_cachedAt": 1779930138685
+}

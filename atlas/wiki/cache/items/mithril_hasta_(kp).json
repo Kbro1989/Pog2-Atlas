@@ -1,0 +1,53 @@
+{
+  "title": "mithril hasta (kp)",
+  "fetchedAt": 1779930295910,
+  "bonuses": {
+    "tier": 30,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 367,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Mithril hasta",
+    "examine": "A mithril-tipped, one-handed hasta.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril hasta",
+    "image": "File:Mithril hasta.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wield",
+    "value": "845",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A mithril-tipped, one-handed hasta.",
+    "weight": "1.814",
+    "id": "11373"
+  },
+  "_cachedAt": 1779930295910
+}

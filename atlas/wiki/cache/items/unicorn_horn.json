@@ -1,0 +1,42 @@
+{
+  "title": "unicorn horn",
+  "fetchedAt": 1779918860310,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unicorn horn",
+    "examine": "This horn has restorative properties. Used in Herblore (13), Summoning (88).",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unicorn horn",
+    "image": "File:Unicorn horn.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Grind",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This horn has restorative properties. Used in Herblore (13), Summoning (88).",
+    "weight": "0.007",
+    "id": "237"
+  },
+  "_cachedAt": 1779918860310
+}

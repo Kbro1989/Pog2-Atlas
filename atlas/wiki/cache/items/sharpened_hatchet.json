@@ -1,0 +1,40 @@
+{
+  "title": "sharpened hatchet",
+  "fetchedAt": 1779922482396,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sharpened hatchet",
+    "examine": "A jungle forester's super sharp hatchet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 56,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sharpened hatchet",
+    "image": "File:Sharpened hatchet.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "56",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A jungle forester's super sharp hatchet.",
+    "weight": "1.36",
+    "id": "4444"
+  },
+  "_cachedAt": 1779922482396
+}

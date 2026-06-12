@@ -1,0 +1,12 @@
+{
+  "title": "stained glass",
+  "fetchedAt": 1779925872522,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Stained Glass Windows</b> can be built in the window hotspot of the Chapel in a player-owned house. It requires 89 Construction and 16 molten glass to build. When built, it earns the player 5 experience. Boosts such as the Crystal saw and Spicy stew can be used to build this item.\n</p><p>The window's glass changes according to the Icon you have; for instance, if you have an Icon of Saradomin, the window will depict Saradomin's symbol.\n</p><p>Building one stained glass window will automatically build the other hotspots in the Chapel.\n</p><p>Despite the examine text, the light that shines through the window is monochromatic; all shadows in Runescape are rendered without colour.\n</p>",
+  "_cachedAt": 1779925873969
+}

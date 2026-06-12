@@ -1,0 +1,320 @@
+{
+  "title": "tzkal wes",
+  "fetchedAt": 1779910433538,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "TzKal-Zuk",
+    "combatLevel": 14000,
+    "lifePoints": 0,
+    "maxHit": 0,
+    "weakness": "none",
+    "slayerLevel": 0,
+    "slayerCategory": "None",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee, magic",
+    "members": true,
+    "experience": 0,
+    "defence": 80,
+    "armour": 1924,
+    "affinityMelee": 55,
+    "affinityRanged": 55,
+    "affinityMagic": 65,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Scripture of Ful",
+          "quantity": "1",
+          "rarity": "1/100",
+          "isMembers": false,
+          "notes": "{{DropNote|name=EPSR EXT|Drop rate increased by 2% after upgrading to enriched pontifex shadow ring.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magma Tempest ability codex",
+          "quantity": "1",
+          "rarity": "1/100",
+          "isMembers": false,
+          "notes": "{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Scripture of Ful",
+          "quantity": "1",
+          "rarity": "1/50",
+          "isMembers": false,
+          "notes": "{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magma Tempest ability codex",
+          "quantity": "1",
+          "rarity": "1/50",
+          "isMembers": false,
+          "notes": "{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Alchemist's key",
+          "quantity": "18, 24",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Kwuarm seed",
+          "quantity": "18",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx dust",
+          "quantity": "180, 240",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut onyx",
+          "quantity": "1",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Onyx bolt tips",
+          "quantity": "180, 240",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge bladed orikalkum salvage",
+          "quantity": "24, 36",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Eternal magic wood spirit",
+          "quantity": "15-25",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wine of Saradomin",
+          "quantity": "28, 36",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wine of Zamorak",
+          "quantity": "75, 100",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Irit seed",
+          "quantity": "18",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cadantine seed",
+          "quantity": "18",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Hydrix bolt tips",
+          "quantity": "120, 180",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Resonant anima of Ful",
+          "quantity": "30-78",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "{{DropNote|name=anima|Untradeable version dropped until the player has upgraded their Pontifex shadow ring with 1,000 total anima of Ful.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Resonant anima of Ful (tradeable)",
+          "quantity": "30-78",
+          "rarity": "Common",
+          "isMembers": false,
+          "notes": "{{DropNote|name=anima}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Elder Trove (Ful, T1)",
+          "quantity": "1",
+          "rarity": "Varies",
+          "isMembers": false,
+          "notes": "{{DropNote|name=AQ|Requires completion of Azzanadra's Quest.}}{{DropNote|name=trove|Elder Trove hourly drop limit varies depending on the tier of the Pontifex shadow ring.}}{{DropNote|Only obtainable when the Pontifex shadow ring is not upgraded, overcharged or worn.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Elder Trove (Ful, T2)",
+          "quantity": "1",
+          "rarity": "Varies",
+          "isMembers": false,
+          "notes": "{{DropNote|name=AQ}}{{DropNote|name=trove}}{{DropNote|Only obtainable once the Pontifex shadow ring has been upgraded to tier 3 or higher. Replaces the T1 Trove.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Elder Trove (Ful, T3)",
+          "quantity": "1",
+          "rarity": "Varies",
+          "isMembers": false,
+          "notes": "{{DropNote|name=AQ}}{{DropNote|name=trove}}{{DropNote|Only obtainable once the Pontifex shadow ring has been upgraded to tier 5 or higher. Replaces the T2 Trove.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos die reroll token",
+          "quantity": "1",
+          "rarity": "10/120",
+          "isMembers": false,
+          "notes": "{{DropNote|name=TotG|Only obtainable if Twilight of the Gods is completed.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos die reroll token",
+          "quantity": "1",
+          "rarity": "10/70",
+          "isMembers": false,
+          "notes": "{{DropNote|name=TotG}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Manuscript of Ful",
+          "quantity": "1",
+          "rarity": "Uncommon",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Igneous stone",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|The entire encounter has to be cleared without using a single checkpoint.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Obsidian blade",
+          "quantity": "1",
+          "rarity": "1/90",
+          "isMembers": false,
+          "notes": "{{DropNote|name=hm|The chance for any Ek-ZekKil piece is 1/30. A random piece is dropped first, then the next 2 rolls on this table guarantee the other two pieces in either order. Drop rate for any piece increases to 1/27 in a no-checkpoint run.}}{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Magma core",
+          "quantity": "1",
+          "rarity": "1/90",
+          "isMembers": false,
+          "notes": "{{DropNote|name=hm}}{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ancient hilt",
+          "quantity": "1",
+          "rarity": "1/90",
+          "isMembers": false,
+          "notes": "{{DropNote|name=hm}}{{DropNote|name=EPSR EXT}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "TzKal-Zuk's armour piece",
+          "quantity": "1",
+          "rarity": "1/500",
+          "isMembers": false,
+          "notes": "{{DropNote|Has a base drop rate of 1/500 in normal mode, with a threshold of 100.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "TzKal-Zuk's armour piece",
+          "quantity": "1",
+          "rarity": "1/300",
+          "isMembers": false,
+          "notes": "{{DropNote|Has a base drop rate of 1/300 in hard mode, with a threshold of 100.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Normal Mode",
+    "version2": "Hard Mode",
+    "name": "TzKal-Zuk",
+    "image": "File:TzKal-Zuk.png",
+    "release": "25 October 2021",
+    "update": "This Week In RuneScape: The TzekHaar Front",
+    "members": "Yes",
+    "options": "Attack",
+    "race": "Human",
+    "examine": "The first champion of the Fight Kiln.",
+    "level": "14000",
+    "lifepoints1": "600,000",
+    "lifepoints2": "1,200,000",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "max_melee": "1837",
+    "max_ranged": "1837",
+    "max_magic": "1837",
+    "max_necromancy": "0",
+    "max_spec": "15,000",
+    "style": "melee, magic",
+    "primarystyle": "melee",
+    "speed": "3",
+    "attack": "140",
+    "ranged": "140",
+    "magic": "100",
+    "necromancy": "1",
+    "acc_melee": "6988",
+    "acc_ranged": "6988",
+    "acc_magic": "3100",
+    "acc_necromancy": "0",
+    "armour": "1924",
+    "defence": "80",
+    "weakness": "none",
+    "aff_weakness": "90",
+    "aff_melee": "55",
+    "aff_ranged": "55",
+    "aff_magic": "65",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "Yes",
+    "immune_to_stun": "Yes",
+    "dropversion1": "Normal mode",
+    "dropversion2": "Hard mode",
+    "id": "28527"
+  },
+  "_cachedAt": 1779910433538
+}

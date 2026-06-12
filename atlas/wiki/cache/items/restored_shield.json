@@ -1,0 +1,43 @@
+{
+  "title": "restored shield",
+  "fetchedAt": 1779930119831,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Restored shield",
+    "examine": "Complete Shield of Arrav.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shield of Arrav, Defender of Varrock",
+    "release": "29 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Restored shield",
+    "image": "File:Restored shield.png",
+    "aka": "Shield of Arrav",
+    "release": "29 May 2007",
+    "update": "Varrock's New Look",
+    "members": "No",
+    "quest": "Shield of Arrav, Defender of Varrock",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "{{*}} You will need to recover the two halves of the Shield of Arrav from the Phoenix Gang and Black Arm Gang. {{*}} You'll need to get it back from Captain Rovin.",
+    "kept": "always",
+    "examine": "Complete Shield of Arrav.",
+    "weight": "5.443",
+    "id": "11164"
+  },
+  "_cachedAt": 1779930119831
+}

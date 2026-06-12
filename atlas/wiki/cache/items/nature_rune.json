@@ -1,0 +1,43 @@
+{
+  "title": "nature rune",
+  "fetchedAt": 1779919109650,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nature rune",
+    "examine": "Used for alchemy spells.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nature rune",
+    "image": "File:Nature rune.png",
+    "aka": "Nat",
+    "release": "24 May 2001",
+    "update": "New magic system online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "372",
+    "alchmultiplier": "0.2",
+    "convert": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for alchemy spells.",
+    "weight": "0",
+    "id": "561"
+  },
+  "_cachedAt": 1779919109650
+}

@@ -1,0 +1,41 @@
+{
+  "title": "burnt pie",
+  "fetchedAt": 1779920630720,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt pie",
+    "examine": "I think I left it on the stove too long.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "17 March 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt pie",
+    "image": "File:Burnt pie.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty Dish",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "I think I left it on the stove too long.",
+    "weight": "0",
+    "id": "2329"
+  },
+  "_cachedAt": 1779920630720
+}

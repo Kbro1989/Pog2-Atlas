@@ -1,0 +1,53 @@
+{
+  "title": "void knight mace",
+  "fetchedAt": 1779927321693,
+  "bonuses": {
+    "tier": 42,
+    "slot": "weapon",
+    "class": "magic",
+    "style": "Spell",
+    "damage": 0,
+    "accuracy": 668,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 3,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Void knight mace",
+    "examine": "A mace used by the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12000,
+    "quest": "No",
+    "release": "6 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight mace",
+    "image": "File:Void knight mace.png",
+    "aka": "VKM",
+    "release": "6 June 2006",
+    "update": "Pest Control update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "12000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "2500000",
+    "examine": "A mace used by the order of the Void Knights.",
+    "weight": "1.814",
+    "id": "8841"
+  },
+  "_cachedAt": 1779927321693
+}

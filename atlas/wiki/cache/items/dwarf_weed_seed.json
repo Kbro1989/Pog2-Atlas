@@ -1,0 +1,41 @@
+{
+  "title": "dwarf weed seed",
+  "fetchedAt": 1779923003246,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwarf weed seed",
+    "examine": "A dwarf weed seed - plant in a herb patch. Used in Farming (79).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwarf weed seed",
+    "image": "File:Dwarf weed seed 1.png File:Dwarf weed seed 2.png File:Dwarf weed seed 3.png File:Dwarf weed seed 4.png File:Dwarf weed seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A dwarf weed seed - plant in a herb patch. Used in Farming (79).",
+    "options": "Use, Drop, Examine",
+    "weight": "0",
+    "id": "5303"
+  },
+  "_cachedAt": 1779923003246
+}

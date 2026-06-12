@@ -1,0 +1,41 @@
+{
+  "title": "observatory lens",
+  "fetchedAt": 1779919151615,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Observatory lens",
+    "examine": "A perfectly circular disc of glass.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Observatory Quest",
+    "release": "17 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Observatory lens",
+    "image": "File:Observatory lens.png",
+    "release": "17 March 2003",
+    "update": "Observatory Quest online!",
+    "members": "Yes",
+    "quest": "Observatory Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "actions": "Destroy",
+    "destroy": "You'll have to get another mould and piece of molten glass.",
+    "kept": "always",
+    "examine": "A perfectly circular disc of glass.",
+    "weight": "0.003",
+    "id": "603"
+  },
+  "_cachedAt": 1779919151615
+}

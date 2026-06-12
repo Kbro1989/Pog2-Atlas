@@ -1,0 +1,52 @@
+{
+  "title": "orb of oculus",
+  "fetchedAt": 1779934818101,
+  "bonuses": {
+    "tier": 0,
+    "slot": "2h",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Orb of oculus",
+    "examine": "An orb of mystical excellence.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "No",
+    "release": "1 February 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orb of oculus",
+    "image": "File:Orb of oculus.png",
+    "release": "1 February 2010",
+    "update": "Machinima Tool – The Orb of Oculus",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Gaze into, Wield, Selfie, Use, Visualise",
+    "options_equipped": "Gaze into, Selfie",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "An orb of mystical excellence.",
+    "weight": "2",
+    "id": "15484"
+  },
+  "_cachedAt": 1779934818101
+}

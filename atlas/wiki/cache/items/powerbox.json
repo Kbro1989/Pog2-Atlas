@@ -1,0 +1,41 @@
+{
+  "title": "powerbox",
+  "fetchedAt": 1779929927347,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Powerbox",
+    "examine": "A broken powerbox.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Powerbox",
+    "image": "File:Powerbox.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "0",
+    "destroy": "You destroy it. (It is immediately removed from your inventory)",
+    "kept": "never",
+    "examine": "A broken powerbox.",
+    "weight": "3",
+    "id": "10994"
+  },
+  "_cachedAt": 1779929927347
+}

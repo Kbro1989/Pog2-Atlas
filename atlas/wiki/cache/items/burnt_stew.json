@@ -1,0 +1,41 @@
+{
+  "title": "burnt stew",
+  "fetchedAt": 1779920449106,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt stew",
+    "examine": "Eew, it's horribly burnt.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt stew",
+    "image": "File:Burnt stew.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty Bowl",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Eew, it's horribly burnt.",
+    "weight": "0",
+    "id": "2005"
+  },
+  "_cachedAt": 1779920449106
+}

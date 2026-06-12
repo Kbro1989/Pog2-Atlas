@@ -1,0 +1,40 @@
+{
+  "title": "black cog",
+  "fetchedAt": 1779917343764,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black cog",
+    "examine": "A cog from some machinery.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Clock Tower",
+    "release": "17 June 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black cog",
+    "image": "File:Black cog.png",
+    "release": "17 June 2002",
+    "update": "Latest RuneScape News (17 June 2002)",
+    "members": "Yes",
+    "quest": "Clock Tower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A cog from some machinery.",
+    "weight": "1",
+    "id": "21",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779917343764
+}

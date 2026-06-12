@@ -1,0 +1,41 @@
+{
+  "title": "notes on pressure",
+  "fetchedAt": 1779933634673,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Notes on pressure",
+    "examine": "A collection of notes made by an absent-minded fellow.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Notes on pressure",
+    "image": "File:Notes on pressure.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Look-at, Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You found these notes in Movario's basement. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "A collection of notes made by an absent-minded fellow.",
+    "weight": "0.2",
+    "id": "14463"
+  },
+  "_cachedAt": 1779933634673
+}

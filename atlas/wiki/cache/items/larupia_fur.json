@@ -1,0 +1,43 @@
+{
+  "title": "larupia fur",
+  "fetchedAt": 1779929142322,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Larupia fur",
+    "examine": "It's a perfect-looking larupia fur.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60668,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929142321
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Larupia fur",
+    "image": "File:Larupia fur.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "96",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It's a perfect-looking larupia fur.",
+    "weight": "2",
+    "id": "10095"
+  },
+  "_cachedAt": 1779929142322
+}

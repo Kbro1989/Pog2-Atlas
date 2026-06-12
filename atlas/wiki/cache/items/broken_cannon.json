@@ -1,0 +1,41 @@
+{
+  "title": "broken cannon",
+  "fetchedAt": 1779924887710,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken cannon",
+    "examine": "Not likely to work again.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 32,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cabin Fever",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken cannon",
+    "image": "File:Broken cannon.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "Cabin Fever",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Not likely to work again.",
+    "weight": "32",
+    "id": "7146"
+  },
+  "_cachedAt": 1779924887710
+}

@@ -1,0 +1,42 @@
+{
+  "title": "acne potion",
+  "fetchedAt": 1779917624900,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Acne potion",
+    "examine": "This is meant to be good for spots.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Acne potion",
+    "image": "File:Acne potion.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "None",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This is meant to be good for spots.",
+    "weight": "0.025",
+    "id": "195"
+  },
+  "_cachedAt": 1779917624900
+}

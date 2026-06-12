@@ -1,0 +1,42 @@
+{
+  "title": "bucket of salty water",
+  "fetchedAt": 1779922715297,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of salty water",
+    "examine": "It's a bucket of salty water.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Icthlarin's Little Helper",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of salty water",
+    "image": "File:Bucket of salty water.png",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's a bucket of salty water.",
+    "exchange": "",
+    "weight": "3",
+    "id": "4693"
+  },
+  "_cachedAt": 1779922715297
+}

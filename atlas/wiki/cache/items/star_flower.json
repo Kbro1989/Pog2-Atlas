@@ -1,0 +1,41 @@
+{
+  "title": "star flower",
+  "fetchedAt": 1779927519176,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Star flower",
+    "examine": "A flower with magical properties.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 75,
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "release": "11 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Star flower",
+    "image": "File:Star flower.png",
+    "release": "11 July 2006",
+    "update": "Fairy Tale II - Cure a Queen",
+    "members": "Yes",
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "75",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A flower with magical properties.",
+    "weight": "0.001",
+    "id": "9017"
+  },
+  "_cachedAt": 1779927519176
+}

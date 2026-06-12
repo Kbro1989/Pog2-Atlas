@@ -1,0 +1,40 @@
+{
+  "title": "big swordfish",
+  "fetchedAt": 1779922944413,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Big swordfish",
+    "examine": "Whopper! I should get this stuffed!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2500,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Big swordfish",
+    "image": "File:Big swordfish.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Whopper! I should get this stuffed!",
+    "weight": "0.5",
+    "id": "7991"
+  },
+  "_cachedAt": 1779922944413
+}

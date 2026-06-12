@@ -1,0 +1,43 @@
+{
+  "title": "pot lid",
+  "fetchedAt": 1779922476274,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pot lid",
+    "examine": "This should fit on a normal-sized pot.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.198,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 18,
+    "quest": "No",
+    "release": "28 February 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922476273
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pot lid",
+    "image": "File:Pot lid.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This should fit on a normal-sized pot.",
+    "weight": "0.198",
+    "id": "4440"
+  },
+  "_cachedAt": 1779922476274
+}

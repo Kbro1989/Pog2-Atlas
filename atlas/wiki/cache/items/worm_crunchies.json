@@ -1,0 +1,43 @@
+{
+  "title": "worm crunchies",
+  "fetchedAt": 1779920551550,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Worm crunchies",
+    "examine": "It actually smells quite good.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Worm crunchies",
+    "image": "File:Worm crunchies.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It actually smells quite good.",
+    "weight": "0.25",
+    "id": "2205"
+  },
+  "_cachedAt": 1779920551550
+}

@@ -1,0 +1,42 @@
+{
+  "title": "pot of cornflour",
+  "fetchedAt": 1779925120915,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pot of cornflour",
+    "examine": "It's cornflour in a pot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pot of cornflour",
+    "image": "File:Pot of cornflour.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's cornflour in a pot.",
+    "weight": "1.36",
+    "id": "7468"
+  },
+  "_cachedAt": 1779925120915
+}

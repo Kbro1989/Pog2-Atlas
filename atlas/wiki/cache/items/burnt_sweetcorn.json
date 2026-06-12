@@ -1,0 +1,41 @@
+{
+  "title": "burnt sweetcorn",
+  "fetchedAt": 1779923801028,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt sweetcorn",
+    "examine": "This sweetcorn has been cooked for too long.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt sweetcorn",
+    "image": "File:Burnt sweetcorn.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "This sweetcorn has been cooked for too long.",
+    "weight": "0",
+    "id": "5990"
+  },
+  "_cachedAt": 1779923801028
+}

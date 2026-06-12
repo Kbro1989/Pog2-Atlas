@@ -1,0 +1,41 @@
+{
+  "title": "burnt potato",
+  "fetchedAt": 1779924431697,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt potato",
+    "examine": "This potato doesn't look edible.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt potato",
+    "image": "File:Burnt potato.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "This potato doesn't look edible.",
+    "weight": "0",
+    "id": "6699"
+  },
+  "_cachedAt": 1779924431697
+}

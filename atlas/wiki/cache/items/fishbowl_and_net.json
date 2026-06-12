@@ -1,0 +1,41 @@
+{
+  "title": "fishbowl and net",
+  "fetchedAt": 1779924395279,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishbowl and net",
+    "examine": "An empty fishbowl in a net.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rum Deal",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishbowl and net",
+    "image": "File:Fishbowl and net.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Untangle",
+    "value": "0",
+    "destroy": "drop",
+    "kept": "reclaimable",
+    "examine": "An empty fishbowl in a net.",
+    "weight": "2.267",
+    "id": "6673"
+  },
+  "_cachedAt": 1779924395279
+}

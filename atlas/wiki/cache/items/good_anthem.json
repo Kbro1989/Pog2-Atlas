@@ -1,0 +1,40 @@
+{
+  "title": "good anthem",
+  "fetchedAt": 1779921974429,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Good anthem",
+    "examine": "Much better.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Throne of Miscellania",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Good anthem",
+    "image": "File:Good anthem.png",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "Throne of Miscellania",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "The anthem is caught by a gust of wind and flies out of sight.",
+    "kept": "always",
+    "examine": "Much better.",
+    "weight": "0.005",
+    "id": "3895"
+  },
+  "_cachedAt": 1779921974429
+}

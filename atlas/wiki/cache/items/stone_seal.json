@@ -1,0 +1,43 @@
+{
+  "title": "stone seal",
+  "fetchedAt": 1779927551584,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stone seal",
+    "examine": "Simon Templeton at the Agility Pyramid will give me 150 coins for this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 830,
+    "quest": "No",
+    "release": "17 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927551584
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stone seal",
+    "image": "File:Stone seal.png",
+    "release": "17 July 2006",
+    "update": "Pyramid Plunder",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Simon Templeton at the Agility Pyramid will give me 150 coins for this.",
+    "weight": "0.01",
+    "id": "9042"
+  },
+  "_cachedAt": 1779927551585
+}

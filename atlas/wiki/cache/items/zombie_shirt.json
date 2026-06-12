@@ -1,0 +1,51 @@
+{
+  "title": "zombie shirt",
+  "fetchedAt": 1779925271021,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Zombie shirt",
+    "examine": "Aside from the braaaains on the lapel, it's still quite good.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2000,
+    "quest": "No",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zombie shirt",
+    "image": "File:Zombie shirt.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "2000",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Aside from the braaaains on the lapel, it's still quite good.",
+    "weight": "0.003",
+    "id": "7592"
+  },
+  "_cachedAt": 1779925271021
+}

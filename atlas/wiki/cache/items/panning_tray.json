@@ -1,0 +1,41 @@
+{
+  "title": "panning tray",
+  "fetchedAt": 1779919226849,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Panning tray",
+    "examine": "An empty tray for panning.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Panning tray",
+    "image": "File:Panning tray.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Use, Search, Drop, Examine",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An empty tray for panning.",
+    "weight": "0.085",
+    "id": "677"
+  },
+  "_cachedAt": 1779919226849
+}

@@ -1,0 +1,52 @@
+{
+  "title": "bomber jacket",
+  "fetchedAt": 1779928348536,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Bomber jacket",
+    "examine": "For all your flying needs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enlightened Journey",
+    "release": "6 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bomber jacket",
+    "image": "File:Bomber jacket.png",
+    "release": "6 November 2006",
+    "update": "Enlightened Journey",
+    "members": "Yes",
+    "quest": "Enlightened Journey",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You'll have to visit Auguste on Entrana to get a new jacket.",
+    "kept": "always",
+    "examine": "For all your flying needs.",
+    "weight": "0.001",
+    "id": "9944"
+  },
+  "_cachedAt": 1779928348536
+}

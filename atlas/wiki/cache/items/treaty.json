@@ -1,0 +1,40 @@
+{
+  "title": "treaty",
+  "fetchedAt": 1779921976345,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Treaty",
+    "examine": "Just needs the King's signature.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Throne of Miscellania",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Treaty",
+    "image": "File:Treaty.png",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "Throne of Miscellania",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Just needs the King's signature.",
+    "weight": "0.005",
+    "id": "3896"
+  },
+  "_cachedAt": 1779921976346
+}

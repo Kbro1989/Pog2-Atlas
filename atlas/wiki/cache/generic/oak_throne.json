@@ -1,0 +1,12 @@
+{
+  "title": "oak throne",
+  "fetchedAt": 1779926652081,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak throne</b> can be built in the throne hotspot of the throne room in a player-owned house. It requires 60 Construction, 5 oak planks, 1 marble block to build. When built, it earns the player 800 experience. A throne can be sat upon by any player who has access to the house in which it was built.\n</p><p>The oak throne is a large oak chair with a spiked top and a marble base.\n</p>",
+  "_cachedAt": 1779926653589
+}

@@ -1,0 +1,43 @@
+{
+  "title": "cocktail shaker",
+  "fetchedAt": 1779920462863,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cocktail shaker",
+    "examine": "Used for mixing cocktails.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cocktail shaker",
+    "image": "File:Cocktail shaker.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Mix-cocktail",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Used for mixing cocktails.",
+    "weight": "0.15",
+    "calcvalue": "2",
+    "id": "2025"
+  },
+  "_cachedAt": 1779920462863
+}

@@ -1,0 +1,53 @@
+{
+  "title": "lunar staff",
+  "fetchedAt": 1779927607868,
+  "bonuses": {
+    "tier": 50,
+    "slot": "2h",
+    "class": "magic",
+    "style": "spell",
+    "damage": 0,
+    "accuracy": 850,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Lunar staff",
+    "examine": "A Moonclan staff.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar staff",
+    "image": "File:Lunar staff.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wield, Destroy",
+    "value": "1",
+    "destroy": "The Oneiromancer might be able to help you get another.",
+    "kept": "reclaimable",
+    "ikod": "30000",
+    "examine": "A Moonclan staff.",
+    "weight": "2.267",
+    "id": "9084"
+  },
+  "_cachedAt": 1779927607868
+}

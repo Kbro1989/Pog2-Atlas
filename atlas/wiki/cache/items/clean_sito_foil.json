@@ -1,0 +1,39 @@
+{
+  "title": "clean sito foil",
+  "fetchedAt": 1779920055398,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean sito foil",
+    "examine": "A fresh herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Jungle Potion",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean sito foil",
+    "image": "File:Clean sito foil.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "1530"
+  },
+  "_cachedAt": 1779920055398
+}

@@ -1,0 +1,43 @@
+{
+  "title": "skull piece",
+  "fetchedAt": 1779923989891,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Skull piece",
+    "examine": "A fearsome looking skull.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1986,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923989891
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Skull piece",
+    "image": "File:Skull piece.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A fearsome looking skull.",
+    "weight": "3.175",
+    "id": "6163"
+  },
+  "_cachedAt": 1779923989891
+}

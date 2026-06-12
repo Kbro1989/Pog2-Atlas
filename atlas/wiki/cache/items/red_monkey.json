@@ -1,0 +1,42 @@
+{
+  "title": "red monkey",
+  "fetchedAt": 1779927440635,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red monkey",
+    "examine": "A well red monkey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red monkey",
+    "image": "File:Red monkey.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Talk to",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "death": "",
+    "exchange": "No",
+    "examine": "A well red monkey.",
+    "weight": "0.003",
+    "id": "8946,8947,8948"
+  },
+  "_cachedAt": 1779927440635
+}

@@ -1,0 +1,12 @@
+{
+  "title": "notes",
+  "fetchedAt": 1779934545746,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Notes</b> feature was released with the Mobilising Armies update of 8 July 2009. It is a part of the interface that allows players to add up to 30 notes in plain text, with a maximum of 50 characters each, for a total of 1500 characters. Players can add a note by pressing the button at the bottom of the interface, which is marked with a plus symbol (+), and then typing on the keyboard.\n</p><p>Players can customise an individual note by right-clicking it. This allows them to change the colour of the note's text to any of four different colours — red, green, amber, and white — with white being the default. They can also edit the text of any note, using the caret to select certain parts of the note to go back to. A note can be deleted by right-clicking it and selecting \"Delete\".\n</p><p>The Notes feature is useful for keeping track of daily tasks, item prices or writing down lists of things to procure for quests or tasks. It could also be used in quests that require the player to remember a word or phrase.\n</p><p>This feature can also be used on Quick Chat worlds. It can be found in the \"Options Menu\" > \"Community\" > \"Social\" tab.\n</p>",
+  "_cachedAt": 1779934547231
+}

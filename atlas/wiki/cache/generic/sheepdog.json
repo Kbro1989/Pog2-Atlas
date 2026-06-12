@@ -1,0 +1,12 @@
+{
+  "title": "sheepdog",
+  "fetchedAt": 1779931849151,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Sheepdog</b> is a pet dog that can be bought from any pet store for 500 coins. It is a non-combat pet that simply follows the player around. It has two stages, puppy and adult. Sheepdogs come in three different colours: light grey, dark grey and brown. Players need level 4 Summoning to buy a sheepdog puppy. The Sheepdog is very slow to mature: it grows by 14% every hour, therefore in total it takes seven hours and 8.5 minutes to become full-grown. Note that the puppy will not grow if stored in the Inventory or Bank but only when being walked. Sheepdogs eat raw meat, but not fish or chicken or bird. At level 14 Summoning, players can talk to the sheepdog. The Sheepdog appears to be based on the Bearded Collie or Old English Sheepdog.\n</p>",
+  "_cachedAt": 1779931850474
+}

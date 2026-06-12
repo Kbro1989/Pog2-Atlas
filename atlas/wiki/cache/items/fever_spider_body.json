@@ -1,0 +1,40 @@
+{
+  "title": "fever spider body",
+  "fetchedAt": 1779924452536,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fever spider body",
+    "examine": "A diseased deceased Fever Spider. Handle with care.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rum Deal",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fever spider body",
+    "image": "File:Fever spider body.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A diseased deceased Fever Spider. Handle with care.",
+    "weight": "0.8",
+    "id": "6718"
+  },
+  "_cachedAt": 1779924452536
+}

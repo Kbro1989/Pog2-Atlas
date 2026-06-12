@@ -1,0 +1,40 @@
+{
+  "title": "odd bird seed",
+  "fetchedAt": 1779929214064,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Odd bird seed",
+    "examine": "It looks like birdseed, but it's not quite right somehow.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Odd bird seed",
+    "image": "File:Odd bird seed.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "examine": "It looks like birdseed, but it's not quite right somehow.",
+    "weight": "0",
+    "id": "10178"
+  },
+  "_cachedAt": 1779929214064
+}

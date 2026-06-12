@@ -1,0 +1,40 @@
+{
+  "title": "broken staff",
+  "fetchedAt": 1779919242067,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken staff",
+    "examine": "I pity the poor person beaten with this!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken staff",
+    "image": "File:Broken staff.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "I pity the poor person beaten with this!",
+    "weight": "1.814",
+    "id": "689"
+  },
+  "_cachedAt": 1779919242067
+}

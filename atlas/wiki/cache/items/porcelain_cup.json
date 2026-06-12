@@ -1,0 +1,40 @@
+{
+  "title": "porcelain cup",
+  "fetchedAt": 1779922287464,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Porcelain cup",
+    "examine": "A porcelain cup.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Ghosts Ahoy",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Porcelain cup",
+    "image": "File:Porcelain cup.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "Ghosts Ahoy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A porcelain cup.",
+    "weight": "0.05",
+    "id": "4244"
+  },
+  "_cachedAt": 1779922287464
+}

@@ -1,0 +1,43 @@
+{
+  "title": "dwellberries",
+  "fetchedAt": 1779920504806,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwellberries",
+    "examine": "Some rather pretty blue berries picked from a dwellberry bush.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.014,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwellberries",
+    "image": "File:Dwellberries.png",
+    "release": "27 August 2002",
+    "update": "Multi-part quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Some rather pretty blue berries picked from a dwellberry bush.",
+    "weight": "0.014",
+    "id": "2126"
+  },
+  "_cachedAt": 1779920504806
+}

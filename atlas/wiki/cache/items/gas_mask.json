@@ -1,0 +1,52 @@
+{
+  "title": "gas mask",
+  "fetchedAt": 1779920027433,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Gas mask",
+    "examine": "Stops me from breathing nasty stuff!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.255,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Plague City",
+    "release": "27 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gas mask",
+    "image": "File:Gas mask.png",
+    "aka": "Deathguard mask",
+    "release": "27 August 2002",
+    "update": "Multi-part quest",
+    "members": "Yes",
+    "quest": "Plague City",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Stops me from breathing nasty stuff!",
+    "weight": "0.255",
+    "id": "1506"
+  },
+  "_cachedAt": 1779920027433
+}

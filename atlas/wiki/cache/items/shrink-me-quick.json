@@ -1,0 +1,41 @@
+{
+  "title": "shrink-me-quick",
+  "fetchedAt": 1779930172218,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shrink-me-quick",
+    "examine": "Apparently it shrinks you. Very fast.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shrink-me-quick",
+    "image": "File:Shrink-me-quick.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Drink, Empty, Destroy",
+    "value": "1",
+    "destroy": "You will need to make another shrinking potion if you destroy this.",
+    "kept": "always",
+    "examine": "Apparently it shrinks you. Very fast.",
+    "disassembly": "Yes",
+    "weight": "0.035",
+    "id": "11204"
+  },
+  "_cachedAt": 1779930172218
+}

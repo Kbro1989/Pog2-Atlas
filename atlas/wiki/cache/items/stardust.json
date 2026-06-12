@@ -1,0 +1,41 @@
+{
+  "title": "stardust",
+  "fetchedAt": 1779932827034,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stardust",
+    "examine": "Small, shiny bits of rock.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stardust",
+    "image": "File:Stardust 1.png File:Stardust 25.png File:Stardust 75.png File:Stardust 125.png File:Stardust 175.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Add to currency pouch, Use, Teleport, Destroy, Examine",
+    "options_currency_pouch": "Favourite, Teleport, Withdraw, Examine",
+    "value": "50",
+    "destroy": "You can mine more if you find another crashed star.",
+    "kept": "always",
+    "examine": "Small, shiny bits of rock.",
+    "weight": "0",
+    "id": "13727"
+  },
+  "_cachedAt": 1779932827034
+}

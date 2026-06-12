@@ -1,0 +1,42 @@
+{
+  "title": "gianne's cook book",
+  "fetchedAt": 1779920534262,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gianne's cook book",
+    "examine": "Aluft Gianne's favorite{{sic}} dishes.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gianne's cook book",
+    "image": "File:Gianne's cook book.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Read",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "Not sold",
+    "examine": "Aluft Gianne's favorite{{sic}} dishes.",
+    "weight": "0.51",
+    "id": "2167"
+  },
+  "_cachedAt": 1779920534262
+}

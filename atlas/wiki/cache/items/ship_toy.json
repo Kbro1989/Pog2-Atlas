@@ -1,0 +1,43 @@
+{
+  "title": "ship toy",
+  "fetchedAt": 1779921823471,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ship toy",
+    "examine": "Might be fun to play with in the bath.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ship toy",
+    "image": "File:Ship toy.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "You'll have to find another from within the building.",
+    "kept": "never",
+    "examine": "Might be fun to play with in the bath.",
+    "weight": "0.4",
+    "id": "3721"
+  },
+  "_cachedAt": 1779921823472
+}

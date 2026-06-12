@@ -1,0 +1,43 @@
+{
+  "title": "spice",
+  "fetchedAt": 1779920449331,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spice",
+    "examine": "This could liven up an otherwise bland stew.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4241,
+    "quest": "No",
+    "release": "30 April 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920449330
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spice",
+    "image": "File:Spice.png",
+    "release": "30 April 2002",
+    "update": "Latest RuneScape News (30 April 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "230",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This could liven up an otherwise bland stew.",
+    "weight": "0.2",
+    "id": "2007"
+  },
+  "_cachedAt": 1779920449331
+}

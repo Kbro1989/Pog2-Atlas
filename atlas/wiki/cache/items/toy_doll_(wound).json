@@ -1,0 +1,42 @@
+{
+  "title": "toy doll (wound)",
+  "fetchedAt": 1779925417538,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toy doll (wound)",
+    "examine": "Nice bit of crafting!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toy doll (wound)",
+    "image": "File:Toy doll (wound).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Release",
+    "value": "10",
+    "destroy": "Release",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Nice bit of crafting!",
+    "weight": "1",
+    "id": "7765"
+  },
+  "_cachedAt": 1779925417539
+}

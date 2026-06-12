@@ -1,0 +1,42 @@
+{
+  "title": "windswept logs",
+  "fetchedAt": 1779929976763,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Windswept logs",
+    "examine": "Logs taken from the exotic-looking windswept tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Olaf's Quest",
+    "release": "10 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Windswept logs",
+    "image": "File:Windswept logs.png",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "quest": "Olaf's Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "These logs will be destroyed if you drop them and you will need to chop more from the windswept tree.",
+    "kept": "always",
+    "examine": "Logs taken from the exotic-looking windswept tree.",
+    "weight": "0.05",
+    "id": "11035"
+  },
+  "_cachedAt": 1779929976763
+}

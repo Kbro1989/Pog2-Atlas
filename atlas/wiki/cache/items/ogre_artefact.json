@@ -1,0 +1,40 @@
+{
+  "title": "ogre artefact",
+  "fetchedAt": 1779922793919,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ogre artefact",
+    "examine": "An ancient ogre artefact - resembling a heavy large helm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Zogre Flesh Eaters",
+    "release": "17 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ogre artefact",
+    "image": "File:Ogre artefact.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "Zogre Flesh Eaters",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ancient ogre artefact - resembling a heavy large helm.",
+    "weight": "0.8",
+    "id": "4818"
+  },
+  "_cachedAt": 1779922793919
+}

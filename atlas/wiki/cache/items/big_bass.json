@@ -1,0 +1,40 @@
+{
+  "title": "big bass",
+  "fetchedAt": 1779922945923,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Big bass",
+    "examine": "Whopper! I should get this stuffed!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Big bass",
+    "image": "File:Big bass.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Whopper! I should get this stuffed!",
+    "weight": "0.4",
+    "id": "7989"
+  },
+  "_cachedAt": 1779922945923
+}

@@ -1,0 +1,40 @@
+{
+  "title": "sealed letter",
+  "fetchedAt": 1779919234489,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sealed letter",
+    "examine": "A sealed letter of recommendation.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sealed letter",
+    "image": "File:Sealed letter.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A sealed letter of recommendation.",
+    "weight": "0.02",
+    "id": "683"
+  },
+  "_cachedAt": 1779919234489
+}

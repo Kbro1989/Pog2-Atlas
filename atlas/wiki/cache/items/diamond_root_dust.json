@@ -1,0 +1,42 @@
+{
+  "title": "diamond root dust",
+  "fetchedAt": 1779933853474,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Diamond root dust",
+    "examine": "The dust of a finely ground extinct plant.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Glorious Memories",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diamond root dust",
+    "image": "File:Diamond root dust.png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you throw this away, you will need to get some more from Asleif's herb pouch, found in the icy yeti cave.",
+    "kept": "always",
+    "examine": "The dust of a finely ground extinct plant.",
+    "weight": "0.007",
+    "id": "14704"
+  },
+  "_cachedAt": 1779933853474
+}

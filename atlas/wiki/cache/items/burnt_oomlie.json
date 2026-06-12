@@ -1,0 +1,41 @@
+{
+  "title": "burnt oomlie",
+  "fetchedAt": 1779920725204,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt oomlie",
+    "examine": "Oh dear, it's totally burnt!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt oomlie",
+    "image": "File:Burnt oomlie.png",
+    "release": "9 March 2004",
+    "update": "RS2 Beta update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oh dear, it's totally burnt!",
+    "weight": "0",
+    "id": "2426"
+  },
+  "_cachedAt": 1779920725204
+}

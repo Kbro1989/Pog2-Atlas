@@ -1,0 +1,40 @@
+{
+  "title": "goblin symbol book",
+  "fetchedAt": 1779922897170,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goblin symbol book",
+    "examine": "A book about the ancient goblin tribes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Lost Tribe",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goblin symbol book",
+    "image": "File:Goblin symbol book.png",
+    "release": "31 May 2005",
+    "update": "New Appointment in Lumbridge",
+    "members": "Yes",
+    "quest": "The Lost Tribe",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A book about the ancient goblin tribes.",
+    "weight": "1",
+    "id": "5009"
+  },
+  "_cachedAt": 1779922897170
+}

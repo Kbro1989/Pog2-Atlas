@@ -1,0 +1,52 @@
+{
+  "title": "lumberjack top",
+  "fetchedAt": 1779929861258,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lumberjack top",
+    "examine": "You'll certainly be alright wearing this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "13 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lumberjack top",
+    "image": "File:Lumberjack top.png",
+    "release": "13 March 2007",
+    "update": "Burgh de Rott Ramble",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Are you sure you want to destroy this? You can reclaim it from Diango in Draynor.",
+    "kept": "reclaimable",
+    "examine": "You'll certainly be alright wearing this.",
+    "weight": "1.36",
+    "id": "10939"
+  },
+  "_cachedAt": 1779929861258
+}

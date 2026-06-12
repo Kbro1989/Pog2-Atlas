@@ -1,0 +1,24 @@
+{
+  "title": "pack yak pouch",
+  "fetchedAt": 1779931010920,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Spirit yak (unchecked)",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "{{DropNote|Dropped when making a pack yak pouch after completing the player-owned farm tutorial.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {},
+  "_cachedAt": 1779931010920
+}

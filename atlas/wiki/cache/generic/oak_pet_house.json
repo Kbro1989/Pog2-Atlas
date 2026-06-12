@@ -1,0 +1,12 @@
+{
+  "title": "oak pet house",
+  "fetchedAt": 1779934313904,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak pet house</b> is built in the Menagerie of a player-owned house. It can hold up to 5 adult pets provided that an oak pet feeder or better is present. If no pet feeder is present, then no pets can be stored in the pet house. The Oak pet house is built with 4 oak planks and level 37 Construction. Simply use your pet on the house to store it, and to retrieve it, use the right-click \"Store House\" option.\n</p>",
+  "_cachedAt": 1779934315411
+}

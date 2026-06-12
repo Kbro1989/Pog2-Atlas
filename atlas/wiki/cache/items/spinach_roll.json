@@ -1,0 +1,41 @@
+{
+  "title": "spinach roll",
+  "fetchedAt": 1779920423992,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spinach roll",
+    "examine": "A home made spinach thing.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spinach roll",
+    "image": "File:Spinach roll.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A home made spinach thing.",
+    "weight": "0.1",
+    "id": "1969"
+  },
+  "_cachedAt": 1779920423992
+}

@@ -1,0 +1,40 @@
+{
+  "title": "unfinished veg bowl",
+  "fetchedAt": 1779927865657,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished veg bowl",
+    "examine": "This unfinished veg ball needs garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.275,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished veg bowl",
+    "image": "File:Unfinished veg bowl.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This unfinished veg ball needs garnishing with equa leaves.",
+    "weight": "0.275",
+    "calcvalue": "{Calcvalue¦Half made veg bowl}",
+    "id": "9562"
+  },
+  "_cachedAt": 1779927865657
+}

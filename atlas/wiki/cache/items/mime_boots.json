@@ -1,0 +1,51 @@
+{
+  "title": "mime boots",
+  "fetchedAt": 1779921329189,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mime boots",
+    "examine": "A mime would wear these.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "2 August 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mime boots",
+    "image": "File:Mime boots.png",
+    "release": "2 August 2004",
+    "update": "New Random Events!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A mime would wear these.",
+    "weight": "0.34",
+    "id": "3061"
+  },
+  "_cachedAt": 1779921329189
+}

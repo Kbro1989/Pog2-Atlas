@@ -1,0 +1,12 @@
+{
+  "title": "teapot",
+  "fetchedAt": 1779925393415,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Teapot</b> is an item used to make a cup of tea in the kitchen of a player-owned house allowing the player to temporarily boost Construction by up to 3 levels. To obtain this item, players may take an infinite number from any type of kitchen shelf. This item can be used with tea leaves to create a teapot with leaves. Complete directions on how to make tea can be found here.\n</p><p>If a player leaves the house in any way, then this item will disappear from their inventory.\n</p><p>A teapot comes in three different colours depending on the shelf that it was taken from. Despite the different teapots, the boost only depends on the type of cup used.\n</p>",
+  "_cachedAt": 1779925394925
+}

@@ -1,0 +1,42 @@
+{
+  "title": "tome of glorious deeds",
+  "fetchedAt": 1779933861870,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tome of glorious deeds",
+    "examine": "It has been passed down Manni's family.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Glorious Memories",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tome of glorious deeds",
+    "image": "File:Tome of glorious deeds.png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you throw this away, Manni will give you another.",
+    "kept": "always",
+    "examine": "It has been passed down Manni's family.",
+    "weight": "0.226",
+    "id": "14710"
+  },
+  "_cachedAt": 1779933861870
+}

@@ -1,0 +1,41 @@
+{
+  "title": "papyrus",
+  "fetchedAt": 1779919529353,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Papyrus",
+    "examine": "Used for making notes.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Papyrus",
+    "image": "File:Papyrus.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for making notes.",
+    "weight": "0.02",
+    "id": "970"
+  },
+  "_cachedAt": 1779919529353
+}

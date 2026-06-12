@@ -1,0 +1,41 @@
+{
+  "title": "steel bar",
+  "fetchedAt": 1779920651355,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel bar",
+    "examine": "Used in Smithing (20).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel bar",
+    "image": "File:Steel bar.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "84",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Used in Smithing (20).",
+    "weight": "1.814",
+    "id": "2353"
+  },
+  "_cachedAt": 1779920651355
+}

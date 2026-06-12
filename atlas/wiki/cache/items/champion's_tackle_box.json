@@ -1,0 +1,42 @@
+{
+  "title": "champion's tackle box",
+  "fetchedAt": 1779935049224,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Champion's tackle box",
+    "examine": "Stores fishing equipment, bait and gloves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "23 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Champion's tackle box",
+    "image": "File:Champion's tackle box.png",
+    "release": "23 March 2010",
+    "update": "Fish Flingers",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open, Check time, Telebank fish in, Empty, Destroy",
+    "actions_bank": "Deposit fish in, Empty",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "I can get a replacement - free of charge - from one of the fishermen throughout Gielinor, such as at Catherby beach, Lumbridge Swamp, and inside the Fishing Guild.",
+    "kept": "always",
+    "examine": "Stores fishing equipment, bait and gloves.",
+    "weight": "0.001",
+    "id": "15670"
+  },
+  "_cachedAt": 1779935049224
+}

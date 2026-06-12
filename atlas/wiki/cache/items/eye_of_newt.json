@@ -1,0 +1,43 @@
+{
+  "title": "eye of newt",
+  "fetchedAt": 1779917644614,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Eye of newt",
+    "examine": "It seems to be looking at me. Used in Herblore (3).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "No",
+    "release": "6 April 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779917644613
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Eye of newt",
+    "image": "File:Eye of newt.png",
+    "release": "6 April 2001",
+    "update": "Massive update!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "It seems to be looking at me. Used in Herblore (3).",
+    "weight": "0.007",
+    "id": "221"
+  },
+  "_cachedAt": 1779917644614
+}

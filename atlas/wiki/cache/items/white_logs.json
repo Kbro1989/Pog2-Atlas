@@ -1,0 +1,42 @@
+{
+  "title": "white logs",
+  "fetchedAt": 1779929282236,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White logs",
+    "examine": "A number of chemical-covered wooden logs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "5 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White logs",
+    "image": "File:White logs.png",
+    "release": "5 December 2006",
+    "update": "Treasure Trails, spiders and sheep",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Craft, Light",
+    "actions_ground": "Take, Light, Examine",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A number of chemical-covered wooden logs.",
+    "weight": "0.003",
+    "id": "10328",
+    "calcvalue": "{GETotal¦Logs¦White firelighter}"
+  },
+  "_cachedAt": 1779929282237
+}

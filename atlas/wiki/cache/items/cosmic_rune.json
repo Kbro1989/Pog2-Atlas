@@ -1,0 +1,41 @@
+{
+  "title": "cosmic rune",
+  "fetchedAt": 1779919114214,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cosmic rune",
+    "examine": "Used for enchant spells.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cosmic rune",
+    "image": "File:Cosmic rune.png",
+    "release": "24 May 2001",
+    "update": "New magic system online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "232",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for enchant spells.",
+    "weight": "0",
+    "id": "564"
+  },
+  "_cachedAt": 1779919114214
+}

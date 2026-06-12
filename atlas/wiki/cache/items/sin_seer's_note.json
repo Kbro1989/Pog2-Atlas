@@ -1,0 +1,40 @@
+{
+  "title": "sin seer's note",
+  "fetchedAt": 1779929771740,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sin seer's note",
+    "examine": "Her writing is too scrawled to make out what it says.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sin seer's note",
+    "image": "File:Sin seer's note.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "5",
+    "destroy": "You will need to speak to Sin Seer in Seers' Village to get another one.",
+    "kept": "always",
+    "examine": "Her writing is too scrawled to make out what it says.",
+    "weight": "0.028",
+    "id": "10856"
+  },
+  "_cachedAt": 1779929771740
+}

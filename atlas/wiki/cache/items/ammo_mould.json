@@ -1,0 +1,43 @@
+{
+  "title": "ammo mould",
+  "fetchedAt": 1779917321596,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ammo mould",
+    "examine": "Used to make cannon ammunition.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4.535,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ammo mould",
+    "image": "File:Ammo mould.png",
+    "aka": "Cannonball mould",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Add to tool belt",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Used to make cannon ammunition.",
+    "exchange": "",
+    "weight": "4.535",
+    "id": "4"
+  },
+  "_cachedAt": 1779917321596
+}

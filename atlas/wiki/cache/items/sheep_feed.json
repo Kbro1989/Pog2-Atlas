@@ -1,0 +1,40 @@
+{
+  "title": "sheep feed",
+  "fetchedAt": 1779918902189,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sheep feed",
+    "examine": "Councillor Halgrive gave me this to kill some sheep.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Sheep Herder",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sheep feed",
+    "image": "File:Sheep feed.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "Sheep Herder",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Councillor Halgrive gave me this to kill some sheep.",
+    "weight": "2.267",
+    "id": "279"
+  },
+  "_cachedAt": 1779918902189
+}

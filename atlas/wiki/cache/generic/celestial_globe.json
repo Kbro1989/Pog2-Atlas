@@ -1,0 +1,12 @@
+{
+  "title": "celestial globe",
+  "fetchedAt": 1779926611315,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>celestial globe</b> can be built in the study of a player-owned house. It has no uses and is purely cosmetic.\n</p>",
+  "_cachedAt": 1779926612815
+}

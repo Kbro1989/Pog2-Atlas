@@ -1,0 +1,41 @@
+{
+  "title": "black knight helm",
+  "fetchedAt": 1779930653602,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black knight helm",
+    "examine": "A black helm, too small for your head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "King's Ransom",
+    "release": "24 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black knight helm",
+    "image": "File:Black knight helm.png",
+    "release": "24 July 2007",
+    "update": "King's Ransom",
+    "members": "Yes",
+    "quest": "King's Ransom",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You'll need to visit the Sinclair Mansion to get another one.",
+    "kept": "always",
+    "examine": "A black helm, too small for your head.",
+    "weight": "2.721",
+    "id": "11678",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779930653602
+}

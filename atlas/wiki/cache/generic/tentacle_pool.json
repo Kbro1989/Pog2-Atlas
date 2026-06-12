@@ -1,0 +1,12 @@
+{
+  "title": "tentacle pool",
+  "fetchedAt": 1779926483993,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>tentacle pool</b> is a pool of slimy water that can be built in an oubliette of a player-owned house. When challenge mode is on in the dungeon, players who fall in the dungeon will be attacked by a tentacle-like creature, and it can inflict from 0-40 life points. It cannot be attacked back. If challenge mode is not on, however, the player will just 'swim' in the pool.\n</p>",
+  "_cachedAt": 1779926485507
+}

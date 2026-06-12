@@ -1,0 +1,41 @@
+{
+  "title": "oxidised chainbody",
+  "fetchedAt": 1779930939757,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oxidised chainbody",
+    "examine": "It has been oxidised.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 6.803,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oxidised chainbody",
+    "image": "File:Oxidised chainbody.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can make another one by using camel dung on a bronze chainbody.",
+    "kept": "always",
+    "examine": "It has been oxidised.",
+    "weight": "6.803",
+    "id": "12002"
+  },
+  "_cachedAt": 1779930939757
+}

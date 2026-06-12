@@ -1,0 +1,41 @@
+{
+  "title": "water rune",
+  "fetchedAt": 1779919101722,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Water rune",
+    "examine": "One of the four basic elemental runes. Used in Magic (5).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Water rune",
+    "image": "File:Water rune.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "17",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "One of the four basic elemental runes. Used in Magic (5).",
+    "weight": "0",
+    "id": "555"
+  },
+  "_cachedAt": 1779919101722
+}

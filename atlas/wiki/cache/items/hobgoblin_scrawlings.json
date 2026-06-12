@@ -1,0 +1,42 @@
+{
+  "title": "hobgoblin scrawlings",
+  "fetchedAt": 1779935140554,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hobgoblin scrawlings",
+    "examine": "This was written by a hobgoblin.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 April 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hobgoblin scrawlings",
+    "image": "File:Hobgoblin scrawlings.png",
+    "release": "12 April 2010",
+    "update": "Dungeoneering Skill!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "restriction": "dungeoneering",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can read this book at any time by visiting the Dungeoneering Tutor.",
+    "kept": "safe",
+    "examine": "This was written by a hobgoblin.",
+    "weight": "1",
+    "id": "15733"
+  },
+  "_cachedAt": 1779935140554
+}

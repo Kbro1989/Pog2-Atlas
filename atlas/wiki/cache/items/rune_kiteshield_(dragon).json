@@ -1,0 +1,53 @@
+{
+  "title": "rune kiteshield (dragon)",
+  "fetchedAt": 1779927117189,
+  "bonuses": {
+    "tier": 50,
+    "slot": "off-hand",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 170,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Rune kiteshield (dragon)",
+    "examine": "A shield with a picture of a dragon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1668,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune kiteshield (dragon)",
+    "image": "File:Rune kiteshield (dragon).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1668",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "{{#expr:{{GEP|Rune kiteshield}}+200}}",
+    "examine": "A shield with a picture of a dragon.",
+    "weight": "5.443",
+    "id": "8720"
+  },
+  "_cachedAt": 1779927117189
+}

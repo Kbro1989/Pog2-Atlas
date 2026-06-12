@@ -1,0 +1,41 @@
+{
+  "title": "magic stone",
+  "fetchedAt": 1779922728181,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magic stone",
+    "examine": "A magic stone to make high-level furniture.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magic stone",
+    "image": "File:Magic stone.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "975000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A magic stone to make high-level furniture.",
+    "weight": "1",
+    "id": "8788"
+  },
+  "_cachedAt": 1779922728181
+}

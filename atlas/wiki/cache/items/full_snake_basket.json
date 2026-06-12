@@ -1,0 +1,40 @@
+{
+  "title": "full snake basket",
+  "fetchedAt": 1779922613857,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Full snake basket",
+    "examine": "This basket contains a snake.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Feud",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Full snake basket",
+    "image": "File:Full snake basket.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "The Feud",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This basket contains a snake.",
+    "weight": "1",
+    "id": "4607"
+  },
+  "_cachedAt": 1779922613857
+}

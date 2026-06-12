@@ -1,0 +1,40 @@
+{
+  "title": "mind bar",
+  "fetchedAt": 1779928065115,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mind bar",
+    "examine": "An elemental mind ingot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop II",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mind bar",
+    "image": "File:Mind bar.png",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "Elemental Workshop II",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "An elemental mind ingot.",
+    "weight": "1.814",
+    "id": "9728"
+  },
+  "_cachedAt": 1779928065115
+}

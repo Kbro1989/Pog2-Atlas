@@ -1,0 +1,43 @@
+{
+  "title": "nail beast nails",
+  "fetchedAt": 1779929859805,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nail beast nails",
+    "examine": "The claws from a nail beast.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 611,
+    "quest": "No",
+    "release": "13 March 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929859804
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nail beast nails",
+    "image": "File:Nail beast nails.png",
+    "release": "13 March 2007",
+    "update": "Burgh de Rott Ramble",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The claws from a nail beast.",
+    "weight": "0.02",
+    "id": "10937"
+  },
+  "_cachedAt": 1779929859805
+}

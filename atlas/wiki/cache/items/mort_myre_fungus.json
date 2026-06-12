@@ -1,0 +1,41 @@
+{
+  "title": "mort myre fungus",
+  "fetchedAt": 1779921197505,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mort myre fungus",
+    "examine": "A mushroom from the swamps of Mort Myre.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "13 July 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mort myre fungus",
+    "image": "File:Mort myre fungus.png",
+    "release": "13 July 2004",
+    "update": "Nature Spirit Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A mushroom from the swamps of Mort Myre.",
+    "weight": "0.01",
+    "id": "2970"
+  },
+  "_cachedAt": 1779921197505
+}

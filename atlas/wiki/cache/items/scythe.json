@@ -1,0 +1,52 @@
+{
+  "title": "scythe",
+  "fetchedAt": 1779919944674,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Crushing",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Scythe",
+    "examine": "It's a Scythe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 October 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scythe",
+    "image": "File:Scythe.png",
+    "release": "31 October 2003",
+    "update": "Halloween Drop",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a Scythe.",
+    "weight": "3.175",
+    "restriction": "limited",
+    "id": "1419"
+  },
+  "_cachedAt": 1779919944674
+}

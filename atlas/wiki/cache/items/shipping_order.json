@@ -1,0 +1,40 @@
+{
+  "title": "shipping order",
+  "fetchedAt": 1779929818078,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shipping order",
+    "examine": "A shipping order list.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Great Brain Robbery",
+    "release": "6 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shipping order",
+    "image": "File:Shipping order.png",
+    "release": "6 March 2007",
+    "update": "Great Brain Robbery",
+    "members": "Yes",
+    "quest": "The Great Brain Robbery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A shipping order list.",
+    "weight": "0.001",
+    "id": "10897"
+  },
+  "_cachedAt": 1779929818078
+}

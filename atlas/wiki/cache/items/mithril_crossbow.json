@@ -1,0 +1,53 @@
+{
+  "title": "mithril crossbow",
+  "fetchedAt": 1779927676181,
+  "bonuses": {
+    "tier": 30,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Bolts",
+    "damage": 0,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Mithril crossbow",
+    "examine": "A mithril crossbow.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril crossbow",
+    "image": "File:Mithril crossbow.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wield",
+    "value": "783",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A mithril crossbow.",
+    "weight": "2",
+    "id": "9181"
+  },
+  "_cachedAt": 1779927676181
+}

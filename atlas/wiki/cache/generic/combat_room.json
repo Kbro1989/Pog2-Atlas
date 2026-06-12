@@ -1,0 +1,12 @@
+{
+  "title": "combat room",
+  "fetchedAt": 1779926750193,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>combat room</b> is a room in Player-owned house, that can be built with 32 Construction and 25,000 coins.\n</p><p>The main feature of this room is the combat arena, where a player can freely fight anyone within the arena without losing their items. If a player dies in the arena, they are simply teleported out of it to another place in the room.\n</p>",
+  "_cachedAt": 1779926751692
+}

@@ -1,0 +1,51 @@
+{
+  "title": "lord marshal skirt",
+  "fetchedAt": 1779934127554,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lord marshal skirt",
+    "examine": "For the more feminine army.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20800,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lord marshal skirt",
+    "image": "File:Lord marshal skirt.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "20800",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "For the more feminine army.",
+    "weight": "0.5",
+    "id": "15042"
+  },
+  "_cachedAt": 1779934127554
+}

@@ -1,0 +1,40 @@
+{
+  "title": "sturdy boots",
+  "fetchedAt": 1779921800360,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sturdy boots",
+    "examine": "A pair of sturdy custom made boots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sturdy boots",
+    "image": "File:Sturdy boots.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pair of sturdy custom made boots.",
+    "weight": "0.34",
+    "id": "3700"
+  },
+  "_cachedAt": 1779921800360
+}

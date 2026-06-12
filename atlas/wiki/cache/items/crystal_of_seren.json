@@ -1,0 +1,42 @@
+{
+  "title": "crystal of seren",
+  "fetchedAt": 1779922356913,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crystal of seren",
+    "examine": "A book on elven crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "22 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crystal of seren",
+    "image": "File:Crystal of seren.png",
+    "aka": "Crystal Singing for Beginners",
+    "release": "22 February 2005",
+    "update": "Wilderness Capes, and Changes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A book on elven crystal.",
+    "weight": "0.51",
+    "id": "4313"
+  },
+  "_cachedAt": 1779922356913
+}

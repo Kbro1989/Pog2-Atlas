@@ -1,0 +1,41 @@
+{
+  "title": "diamond dust potion (unfinished)",
+  "fetchedAt": 1779933858037,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Diamond dust potion (unfinished)",
+    "examine": "A glass vial containing Asleif's spring water, irit and enchanted diamond root dust.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Glorious Memories",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diamond dust potion (unfinished)",
+    "image": "File:Diamond dust potion (unfinished).png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "If you throw this away, you will need to make it again with the diamond root from Asleif's herb pouch, found in the icy yeti cave.",
+    "kept": "always",
+    "examine": "A glass vial containing Asleif's spring water, irit and enchanted diamond root dust.",
+    "weight": "0.015",
+    "id": "14707"
+  },
+  "_cachedAt": 1779933858037
+}

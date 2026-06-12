@@ -1,0 +1,43 @@
+{
+  "title": "shrunk ogleroot",
+  "fetchedAt": 1779930173081,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shrunk ogleroot",
+    "examine": "A shrunk ogleroot! How odd...",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 111,
+    "quest": "Grim Tales",
+    "release": "4 June 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930173080
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shrunk ogleroot",
+    "image": "File:Shrunk ogleroot 1.png File:Shrunk ogleroot 2.png File:Shrunk ogleroot 3.png File:Shrunk ogleroot 4.png File:Shrunk ogleroot 5.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "options": "Eat",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A shrunk ogleroot! How odd...",
+    "weight": "0",
+    "disassembly": "yes",
+    "id": "11205"
+  },
+  "_cachedAt": 1779930173081
+}

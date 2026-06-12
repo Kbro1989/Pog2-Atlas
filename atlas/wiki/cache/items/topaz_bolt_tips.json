@@ -1,0 +1,43 @@
+{
+  "title": "topaz bolt tips",
+  "fetchedAt": 1779927682245,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Topaz bolt tips",
+    "examine": "Red Topaz bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 72,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927682244
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Topaz bolt tips",
+    "image": "File:Topaz bolt tips 1.png File:Topaz bolt tips 2.png File:Topaz bolt tips 3.png File:Topaz bolt tips 4.png File:Topaz bolt tips 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Tip",
+    "value": "13",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Red Topaz bolt tips.",
+    "weight": "0",
+    "id": "9188"
+  },
+  "_cachedAt": 1779927682245
+}

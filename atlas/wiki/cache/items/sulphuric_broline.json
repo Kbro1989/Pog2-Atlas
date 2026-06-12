@@ -1,0 +1,40 @@
+{
+  "title": "sulphuric broline",
+  "fetchedAt": 1779919027557,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sulphuric broline",
+    "examine": "It's highly poisonous.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sulphuric broline",
+    "image": "File:Sulphuric broline.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Biohazard",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's highly poisonous.",
+    "weight": "0.03",
+    "id": "417"
+  },
+  "_cachedAt": 1779919027557
+}

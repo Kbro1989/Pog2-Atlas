@@ -1,0 +1,51 @@
+{
+  "title": "smouldering tansymum",
+  "fetchedAt": 1779931906184,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Smouldering tansymum",
+    "examine": "Slowly-burning, spicy-smelling tansymum.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "As a First Resort",
+    "release": "29 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smouldering tansymum",
+    "image": "File:Smouldering tansymum.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "As a First Resort",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "options": "Wield, Extinguish",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "Slowly-burning, spicy-smelling tansymum.",
+    "weight": "0.01",
+    "id": "12580"
+  },
+  "_cachedAt": 1779931906184
+}

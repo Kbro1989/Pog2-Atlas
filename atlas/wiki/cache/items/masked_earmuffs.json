@@ -1,0 +1,53 @@
+{
+  "title": "masked earmuffs",
+  "fetchedAt": 1779932398028,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Masked earmuffs",
+    "examine": "More of that crazy Slayer headgear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.113,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 400,
+    "quest": "Smoking Kills",
+    "release": "5 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Masked earmuffs",
+    "image": "File:Masked earmuffs.png",
+    "release": "5 June 2008",
+    "update": "Smoking Kills",
+    "members": "Yes",
+    "quest": "Smoking Kills",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Disassemble",
+    "actions_bank": "Disassemble",
+    "value": "400",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "More of that crazy Slayer headgear.",
+    "weight": "0.113",
+    "id": "13277"
+  },
+  "_cachedAt": 1779932398028
+}

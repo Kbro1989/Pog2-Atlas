@@ -1,0 +1,41 @@
+{
+  "title": "full folder",
+  "fetchedAt": 1779929946346,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Full folder",
+    "examine": "A full folder. You should take this back to Rat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "What Lies Below",
+    "release": "27 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Full folder",
+    "image": "File:Full folder.png",
+    "release": "27 March 2007",
+    "update": "What Lies Below",
+    "members": "Yes",
+    "quest": "What Lies Below",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "10",
+    "destroy": "You will need to get a new folder from Rat and search for 5 more papers if you destroy this.",
+    "kept": "always",
+    "examine": "A full folder. You should take this back to Rat.",
+    "weight": "0.001",
+    "id": "11007"
+  },
+  "_cachedAt": 1779929946346
+}

@@ -1,0 +1,42 @@
+{
+  "title": "explosive potion",
+  "fetchedAt": 1779922122265,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Explosive potion",
+    "examine": "I can use this to destroy catapults, ballistas and barricades.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "13 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Explosive potion",
+    "image": "File:Explosive potion.png",
+    "release": "13 December 2004",
+    "update": "Castle Wars",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "I can use this to destroy catapults, ballistas and barricades.",
+    "weight": "0.035",
+    "id": "4045"
+  },
+  "_cachedAt": 1779922122265
+}

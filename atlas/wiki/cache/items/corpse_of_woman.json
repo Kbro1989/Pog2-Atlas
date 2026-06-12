@@ -1,0 +1,41 @@
+{
+  "title": "corpse of woman",
+  "fetchedAt": 1779922502244,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Corpse of woman",
+    "examine": "The corpse of a woman who died long ago.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Corpse of woman",
+    "image": "File:Corpse of woman.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Bury",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The corpse of a woman who died long ago.",
+    "weight": "1",
+    "id": "4488"
+  },
+  "_cachedAt": 1779922502244
+}

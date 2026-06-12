@@ -1,0 +1,53 @@
+{
+  "title": "flame gloves",
+  "fetchedAt": 1779932651758,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Flame gloves",
+    "examine": "The hottest gloves in town.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 200,
+    "quest": "No",
+    "release": "26 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flame gloves",
+    "image": "File:Flame gloves.png",
+    "release": "26 August 2008",
+    "update": "All Fired Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "200",
+    "alchable": "No",
+    "destroy": "If you destroy your last pair, you can reclaim your Flame Gloves by talking to King Roald.",
+    "kept": "always",
+    "examine": "The hottest gloves in town.",
+    "exchange": "",
+    "weight": "0.226",
+    "id": "13660"
+  },
+  "_cachedAt": 1779932651758
+}

@@ -1,0 +1,41 @@
+{
+  "title": "toban's key",
+  "fetchedAt": 1779920674044,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toban's key",
+    "examine": "Formerly the property of the ogre, Toban. (Watchtower)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toban's key",
+    "image": "File:Toban's key.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "This item will likely break if you put it down here, and you will have to go looking for another.",
+    "kept": "always",
+    "examine": "Formerly the property of the ogre, Toban. (Watchtower)",
+    "weight": "0.01",
+    "id": "2378"
+  },
+  "_cachedAt": 1779920674044
+}

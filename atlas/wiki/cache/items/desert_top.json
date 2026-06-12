@@ -1,0 +1,53 @@
+{
+  "title": "desert top",
+  "fetchedAt": 1779924137891,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Desert top",
+    "examine": "A bit itchy.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Desert top",
+    "image": "File:Desert top.png",
+    "release": "15 August 2005",
+    "update": "Rogue Trader",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A bit itchy.",
+    "weight": "0.005",
+    "id": "6384"
+  },
+  "_cachedAt": 1779924137891
+}

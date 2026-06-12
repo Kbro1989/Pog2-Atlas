@@ -1,0 +1,12 @@
+{
+  "title": "throne room",
+  "fetchedAt": 1779926768291,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>throne room</b> is a room that is used to 'rule' a player-owned house, and can be built at level 60 Construction with 150,000 coins.\nThe throne room has only one entrance, but perhaps two exits.\n</p>",
+  "_cachedAt": 1779926769810
+}

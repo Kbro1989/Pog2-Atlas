@@ -1,0 +1,42 @@
+{
+  "title": "tin cup",
+  "fetchedAt": 1779932461415,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tin cup",
+    "examine": "A standard prison-issue tin cup.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tin cup",
+    "image": "File:Tin cup.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this cup it will be destroyed and you will have to pick up another.",
+    "kept": "always",
+    "examine": "A standard prison-issue tin cup.",
+    "weight": "0.3",
+    "id": "13319, 13320"
+  },
+  "_cachedAt": 1779932461415
+}

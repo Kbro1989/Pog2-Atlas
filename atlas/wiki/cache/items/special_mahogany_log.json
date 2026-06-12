@@ -1,0 +1,42 @@
+{
+  "title": "special mahogany log",
+  "fetchedAt": 1779934403313,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Special mahogany log",
+    "examine": "Someone who specialises in turning logs to planks might be interested in this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "23 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Special mahogany log",
+    "image": "File:Special mahogany log.png",
+    "release": "23 September 2009",
+    "update": "Woodcutting Rebalance",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Destroy",
+    "value": "100",
+    "ikod": "429",
+    "destroy": "You will need to chop down another special log if you destroy this one.",
+    "kept": "reclaimable",
+    "examine": "Someone who specialises in turning logs to planks might be interested in this.",
+    "weight": "1.4",
+    "id": "15290"
+  },
+  "_cachedAt": 1779934403313
+}

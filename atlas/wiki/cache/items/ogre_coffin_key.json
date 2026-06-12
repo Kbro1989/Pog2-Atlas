@@ -1,0 +1,43 @@
+{
+  "title": "ogre coffin key",
+  "fetchedAt": 1779922833612,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ogre coffin key",
+    "examine": "A key that opens coffins. (Zogre Flesh Eaters)",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.055,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2023,
+    "quest": "No",
+    "release": "17 May 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922833612
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ogre coffin key",
+    "image": "File:Ogre coffin key.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A key that opens coffins. (Zogre Flesh Eaters)",
+    "weight": "0.055",
+    "id": "4850"
+  },
+  "_cachedAt": 1779922833612
+}

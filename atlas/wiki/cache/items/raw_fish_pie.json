@@ -1,0 +1,43 @@
+{
+  "title": "raw fish pie",
+  "fetchedAt": 1779924921373,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw fish pie",
+    "examine": "Raw fish is risky, better cook it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 7646,
+    "quest": "No",
+    "release": "20 February 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924921372
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw fish pie",
+    "image": "File:Raw fish pie.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Raw fish is risky, better cook it.",
+    "weight": "0.001",
+    "id": "7186"
+  },
+  "_cachedAt": 1779924921373
+}

@@ -1,0 +1,12 @@
+{
+  "title": "teak chest",
+  "fetchedAt": 1779926111098,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak chest</b> is a crate that can be built in the treasure room in a player-owned house. To build one, the player requires at least 83 Construction. It gives 530 Construction experience.\n</p><p>It can only be opened when the treasure room guardian is defeated. It can hold up to 100,000 coins. A player must wait five minutes before adding treasure to their chest.\n</p>",
+  "_cachedAt": 1779926112609
+}

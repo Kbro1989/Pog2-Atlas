@@ -1,0 +1,42 @@
+{
+  "title": "fire key",
+  "fetchedAt": 1779933700484,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fire key",
+    "examine": "An elemental key of fire. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fire key",
+    "image": "File:Fire key.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You found this in the Chasm of Tears by using an{{sic}} fire-orb on an etched wall section.",
+    "kept": "always",
+    "examine": "An elemental key of fire. (While Guthix Sleeps)",
+    "weight": "1",
+    "id": "14517"
+  },
+  "_cachedAt": 1779933700484
+}

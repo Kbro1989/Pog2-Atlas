@@ -1,0 +1,42 @@
+{
+  "title": "beer-soaked hand",
+  "fetchedAt": 1779924699383,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Beer-soaked hand",
+    "examine": "A severed hand dripping with beer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Beer-soaked hand",
+    "image": "File:Beer-soaked hand.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Speak to the Guard Captain in Yanille to get another beer soaked hand.",
+    "kept": "always",
+    "examine": "A severed hand dripping with beer.",
+    "weight": "0.5",
+    "id": "6946"
+  },
+  "_cachedAt": 1779924699383
+}

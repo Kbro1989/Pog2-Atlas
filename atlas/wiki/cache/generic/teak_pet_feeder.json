@@ -1,0 +1,12 @@
+{
+  "title": "teak pet feeder",
+  "fetchedAt": 1779934335052,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>teak pet feeder</b> requires 52 Construction to build in a menagerie in a player-owned house. It comes along with the teak pet house and since this furniture is made with the <b>Upgrade</b> option, it requires the oak pet feeder to have been built.\n</p>",
+  "_cachedAt": 1779934336544
+}

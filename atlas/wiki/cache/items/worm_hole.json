@@ -1,0 +1,43 @@
+{
+  "title": "worm hole",
+  "fetchedAt": 1779920543608,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Worm hole",
+    "examine": "It actually smells quite good.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Worm hole",
+    "image": "File:Worm hole.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "It actually smells quite good.",
+    "weight": "0.35",
+    "id": "2191"
+  },
+  "_cachedAt": 1779920543608
+}

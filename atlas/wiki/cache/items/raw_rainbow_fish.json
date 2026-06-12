@@ -1,0 +1,41 @@
+{
+  "title": "raw rainbow fish",
+  "fetchedAt": 1779929173927,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw rainbow fish",
+    "examine": "A colourful fish, attracted to colourful flies.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw rainbow fish",
+    "image": "File:Raw rainbow fish.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "120",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A colourful fish, attracted to colourful flies.",
+    "weight": "0.45",
+    "disassembly": "Yes",
+    "id": "10138"
+  },
+  "_cachedAt": 1779929173927
+}

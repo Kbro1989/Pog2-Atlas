@@ -1,0 +1,40 @@
+{
+  "title": "tarnished key",
+  "fetchedAt": 1779923887689,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tarnished key",
+    "examine": "This key has seen a lot of use. (Mourning's End Part I)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part I   Within the Light",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tarnished key",
+    "image": "File:Tarnished key.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I   Within the Light",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This key has seen a lot of use. (Mourning's End Part I)",
+    "weight": "0.01",
+    "id": "6083"
+  },
+  "_cachedAt": 1779923887689
+}

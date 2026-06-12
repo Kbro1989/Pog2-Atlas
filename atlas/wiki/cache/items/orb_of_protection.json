@@ -1,0 +1,40 @@
+{
+  "title": "orb of protection",
+  "fetchedAt": 1779919132833,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orb of protection",
+    "examine": "A strange glowing green orb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tree Gnome Village",
+    "release": "23 July 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orb of protection",
+    "image": "File:Orb of protection.png",
+    "release": "23 July 2002",
+    "update": "Members' quests",
+    "members": "Yes",
+    "quest": "Tree Gnome Village",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A strange glowing green orb.",
+    "weight": "1",
+    "id": "587"
+  },
+  "_cachedAt": 1779919132833
+}

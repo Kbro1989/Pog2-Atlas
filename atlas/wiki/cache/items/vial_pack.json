@@ -1,0 +1,40 @@
+{
+  "title": "vial pack",
+  "fetchedAt": 1779934612009,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vial pack",
+    "examine": "A pack of 50 noted vials.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vial pack",
+    "image": "File:Vial pack.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pack of 50 noted vials.",
+    "weight": "0",
+    "id": "15362"
+  },
+  "_cachedAt": 1779934612009
+}

@@ -1,0 +1,41 @@
+{
+  "title": "burnt batta",
+  "fetchedAt": 1779920577374,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt batta",
+    "examine": "This batta has been burnt to a cinder.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt batta",
+    "image": "File:Burnt batta.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty Tin",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "This batta has been burnt to a cinder.",
+    "weight": "0",
+    "id": "2247"
+  },
+  "_cachedAt": 1779920577374
+}

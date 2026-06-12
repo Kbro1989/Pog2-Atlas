@@ -1,0 +1,43 @@
+{
+  "title": "uncooked pizza",
+  "fetchedAt": 1779920591976,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncooked pizza",
+    "examine": "This needs cooking.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3196,
+    "quest": "No",
+    "release": "11 June 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920591976
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncooked pizza",
+    "image": "File:Uncooked pizza.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This needs cooking.",
+    "weight": "0.8",
+    "id": "2287"
+  },
+  "_cachedAt": 1779920591976
+}

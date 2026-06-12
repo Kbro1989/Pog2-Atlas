@@ -1,0 +1,41 @@
+{
+  "title": "gilded totem",
+  "fetchedAt": 1779919334458,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gilded totem",
+    "examine": "A gilded totem pole from the Kharazi tribe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gilded totem",
+    "image": "File:Gilded totem.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Look-at",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A gilded totem pole from the Kharazi tribe.",
+    "weight": "3",
+    "id": "750"
+  },
+  "_cachedAt": 1779919334458
+}

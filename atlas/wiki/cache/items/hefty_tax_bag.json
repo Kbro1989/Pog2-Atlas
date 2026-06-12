@@ -1,0 +1,42 @@
+{
+  "title": "hefty tax bag",
+  "fetchedAt": 1779929727069,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hefty tax bag",
+    "examine": "A hefty tax bag.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hefty tax bag",
+    "image": "File:Hefty tax bag.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Check tax, Destroy",
+    "value": "1",
+    "destroy": "Are you sure? You can replace it by talking to King Sorvott.",
+    "kept": "always",
+    "examine": "A hefty tax bag.",
+    "weight": "5.443",
+    "id": "10834"
+  },
+  "_cachedAt": 1779929727069
+}

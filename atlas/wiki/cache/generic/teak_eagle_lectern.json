@@ -1,0 +1,12 @@
+{
+  "title": "teak eagle lectern",
+  "fetchedAt": 1779926587178,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak eagle lectern</b> is built in the study of a player-owned house and requires level 57 Construction to build. Lecterns allow players to store spells in spell tablets for later use. When a tablet is broken, the spell is released.\n</p><p>Making tablets on a teak eagle lectern takes 4 ticks per tablet, 2 ticks faster than an oak lectern.\n</p>",
+  "_cachedAt": 1779926588661
+}

@@ -1,0 +1,12 @@
+{
+  "title": "fremennik sea boots",
+  "fetchedAt": 1779933724577,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Fremennik sea boots</b> are several pairs of boots given as rewards for completing Fremennik achievements:\n</p>\n<ul><li>Fremennik sea boots 1, for completing the Easy Fremennik achievements.</li>\n<li>Fremennik sea boots 2, for completing the Medium Fremennik achievements.</li>\n<li>Fremennik sea boots 3, for completing the Hard Fremennik achievements.</li>\n<li>Fremennik sea boots 4, for completing the Elite Fremennik achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Fremennik sea boots 2 is required to get Fremennik sea boots 3.\n</p>",
+  "_cachedAt": 1779933726088
+}

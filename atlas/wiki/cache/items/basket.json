@@ -1,0 +1,43 @@
+{
+  "title": "basket",
+  "fetchedAt": 1779923099673,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Basket",
+    "examine": "An empty fruit basket.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Basket",
+    "image": "File:Basket.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Fill",
+    "options_bank": "Fill",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An empty fruit basket.",
+    "weight": "0.028",
+    "id": "5376"
+  },
+  "_cachedAt": 1779923099674
+}

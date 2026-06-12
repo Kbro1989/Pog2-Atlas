@@ -1,0 +1,40 @@
+{
+  "title": "receipt",
+  "fetchedAt": 1779922609126,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Receipt",
+    "examine": "A receipt for one 'Camelus Horribleus'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Feud",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Receipt",
+    "image": "File:Receipt.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "The Feud",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A receipt for one 'Camelus Horribleus'.",
+    "weight": "0.02",
+    "id": "4603"
+  },
+  "_cachedAt": 1779922609126
+}

@@ -1,0 +1,43 @@
+{
+  "title": "random event gift",
+  "fetchedAt": 1779924005001,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Random event gift",
+    "examine": "Open the box and choose a gift.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 60,
+    "lowAlch": 40,
+    "geValue": 1,
+    "quest": "No",
+    "release": "25 February 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Random event gift",
+    "image": "File:Random event gift.png",
+    "release": "25 February 2009",
+    "update": "Random Event Update and More",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "high": "60",
+    "low": "40",
+    "actions": "Open",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Open the box and choose a gift.",
+    "weight": "2",
+    "restriction": "limited",
+    "id": "6183, 14664"
+  },
+  "_cachedAt": 1779924005001
+}

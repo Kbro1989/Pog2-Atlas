@@ -1,0 +1,41 @@
+{
+  "title": "rose-tinted lens",
+  "fetchedAt": 1779924713620,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rose-tinted lens",
+    "examine": "This lens has a pinkish tinge to it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand, While Guthix Sleeps",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rose-tinted lens",
+    "image": "File:Rose-tinted lens.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand, While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Speak to Betty in Port Sarim to get another bottle to make the lens again.",
+    "kept": "always",
+    "examine": "This lens has a pinkish tinge to it.",
+    "weight": "0.05",
+    "id": "6956"
+  },
+  "_cachedAt": 1779924713620
+}

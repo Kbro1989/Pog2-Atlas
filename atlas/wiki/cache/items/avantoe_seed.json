@@ -1,0 +1,41 @@
+{
+  "title": "avantoe seed",
+  "fetchedAt": 1779922995711,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Avantoe seed",
+    "examine": "An avantoe seed - plant in a herb patch. Used in Farming (50).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Avantoe seed",
+    "image": "File:Avantoe seed 1.png File:Avantoe seed 2.png File:Avantoe seed 3.png File:Avantoe seed 4.png File:Avantoe seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An avantoe seed - plant in a herb patch. Used in Farming (50).",
+    "options": "Use, Drop, Examine",
+    "weight": "0",
+    "id": "5298"
+  },
+  "_cachedAt": 1779922995711
+}

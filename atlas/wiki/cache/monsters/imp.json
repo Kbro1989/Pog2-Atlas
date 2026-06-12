@@ -1,0 +1,287 @@
+{
+  "title": "imp",
+  "fetchedAt": 1779928364429,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Imp",
+    "combatLevel": 5,
+    "lifePoints": 200,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerCategory": "Demons",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 10,
+    "defence": 4,
+    "armour": 140,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Impious ashes",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Imphide",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black bead",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Red bead",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "White bead",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Yellow bead",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Body rune",
+          "quantity": "5",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard robe top",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard robe skirt",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(30/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard hat",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Burnt meat",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cabbage",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ashes",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Acne potion",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chef's hat",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Flier",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wheat",
+          "quantity": "1",
+          "rarity": "1/{{#expr:1/(60/128 * 1/8) round 2}}",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bread",
+          "quantity": "2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Clay",
+          "quantity": "2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy guam",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Imp Champion's scroll",
+          "quantity": "1",
+          "rarity": "1/5000",
+          "isMembers": true,
+          "notes": "{{DropNote|Only dropped if you have access to the Champions' Guild and you have not defeated the Imp Champion in Champion's Challenge. Chance increased to 1/4000 if a champion scroll enhancer is active.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Imp",
+    "image": "300px",
+    "release": "16 February 2001",
+    "update": "New quest, and more fixes",
+    "members": "No",
+    "options": "Attack, Examine",
+    "examine": "A cheeky little imp.",
+    "level": "5",
+    "lifepoints": "200",
+    "experience": "10.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "1",
+    "slayxp": "6.6",
+    "slayercat": "Demons",
+    "assigned_by": "laniakea",
+    "max_melee": "16",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "4",
+    "ranged": "0",
+    "magic": "0",
+    "necromancy": "1",
+    "acc_melee": "140",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "140",
+    "defence": "4",
+    "weakness": "Water",
+    "susceptibility": "Demon slayer",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "708"
+  },
+  "_cachedAt": 1779928364429
+}

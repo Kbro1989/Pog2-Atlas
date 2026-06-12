@@ -1,0 +1,51 @@
+{
+  "title": "lord marshal boots",
+  "fetchedAt": 1779934128875,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lord marshal boots",
+    "examine": "For standing to attention.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 16150,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lord marshal boots",
+    "image": "File:Lord marshal boots.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "16150",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "For standing to attention.",
+    "weight": "0.5",
+    "id": "15043"
+  },
+  "_cachedAt": 1779934128875
+}

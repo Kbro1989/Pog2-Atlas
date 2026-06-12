@@ -1,0 +1,12 @@
+{
+  "title": "oak bed",
+  "fetchedAt": 1779925712431,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak bed</b> can be built in the bed hotspot of the bedroom in a player-owned house. It requires 30 Construction, 3 oak planks, and 2 bolts of cloth to build. When built, it earns the player 210 experience.\n</p>",
+  "_cachedAt": 1779925713943
+}

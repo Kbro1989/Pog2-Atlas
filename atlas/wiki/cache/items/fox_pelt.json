@@ -1,0 +1,40 @@
+{
+  "title": "fox pelt",
+  "fetchedAt": 1779934251988,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fox pelt",
+    "examine": "This needs to be prepared.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fox pelt",
+    "image": "File:Fox pelt.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs to be prepared.",
+    "weight": "0.6",
+    "id": "15190"
+  },
+  "_cachedAt": 1779934251988
+}

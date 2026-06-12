@@ -1,0 +1,41 @@
+{
+  "title": "unsanitary swill",
+  "fetchedAt": 1779924454858,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unsanitary swill",
+    "examine": "Sorry, I mean a bucket of 'rum'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rum Deal",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unsanitary swill",
+    "image": "File:Unsanitary swill.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Yes",
+    "kept": "always",
+    "examine": "Sorry, I mean a bucket of 'rum'.",
+    "weight": "0.007",
+    "id": "6719"
+  },
+  "_cachedAt": 1779924454858
+}

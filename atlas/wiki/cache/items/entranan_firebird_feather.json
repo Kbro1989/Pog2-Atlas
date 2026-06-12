@@ -1,0 +1,41 @@
+{
+  "title": "entranan firebird feather",
+  "fetchedAt": 1779920090142,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Entranan firebird feather",
+    "examine": "A feather retrieved from a firebird found on Entrana. (Heroes' Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Entranan firebird feather",
+    "image": "File:Entranan firebird feather.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "You will have to defeat the firebird on Entrana again.",
+    "kept": "always",
+    "examine": "A feather retrieved from a firebird found on Entrana. (Heroes' Quest)",
+    "weight": "0.002",
+    "id": "1583"
+  },
+  "_cachedAt": 1779920090142
+}

@@ -1,0 +1,12 @@
+{
+  "title": "marble fireplace",
+  "fetchedAt": 1779926555440,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>marble fireplace</b> can be built in the fireplace space of the parlour, bedroom, and dining room in a player-owned house. Players may light the fireplace with a single set of logs earning 80 Firemaking experience. If the player leaves their house, the fireplace will be put out and the player must add more logs to light it again.\n</p>",
+  "_cachedAt": 1779926557135
+}

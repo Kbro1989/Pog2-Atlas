@@ -1,0 +1,41 @@
+{
+  "title": "polished big frog leg",
+  "fetchedAt": 1779925563591,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Polished big frog leg",
+    "examine": "This belongs in a museum!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Polished big frog leg",
+    "image": "File:Polished big frog leg.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "seller": "No",
+    "examine": "This belongs in a museum!",
+    "weight": "0.907",
+    "id": "7910"
+  },
+  "_cachedAt": 1779925563591
+}

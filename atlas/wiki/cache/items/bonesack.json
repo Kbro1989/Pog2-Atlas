@@ -1,0 +1,53 @@
+{
+  "title": "bonesack",
+  "fetchedAt": 1779925574229,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "N/A",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Bonesack",
+    "examine": "The bonesack is a little old item that protects like leather.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bonesack",
+    "image": "File:Bonesack.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "The bonesack looks like it will fall apart if you drop it. You would have to go to the Odd Old Man for a replacement.",
+    "kept": "reclaimable",
+    "examine": "The bonesack is a little old item that protects like leather.",
+    "weight": "0.003",
+    "id": "7918"
+  },
+  "_cachedAt": 1779925574229
+}

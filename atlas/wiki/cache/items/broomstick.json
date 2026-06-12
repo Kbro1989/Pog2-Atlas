@@ -1,0 +1,53 @@
+{
+  "title": "broomstick",
+  "fetchedAt": 1779933072317,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 74,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Broomstick",
+    "examine": "A threat to dusty corners everywhere.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 25,
+    "quest": "Swept Away",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broomstick",
+    "image": "File:Broomstick.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Swept Away",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Sweep, Wield, Teleport, Destroy",
+    "actions_equipped": "Sweep, Sorceress's Garden",
+    "value": "25",
+    "destroy": "You can obtain another by talking to Maggie the witch.",
+    "kept": "always",
+    "examine": "A threat to dusty corners everywhere.",
+    "weight": "1.814",
+    "id": "14057"
+  },
+  "_cachedAt": 1779933072317
+}

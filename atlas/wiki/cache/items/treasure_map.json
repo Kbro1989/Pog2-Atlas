@@ -1,0 +1,42 @@
+{
+  "title": "treasure map",
+  "fetchedAt": 1779922324222,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Treasure map",
+    "examine": "A complete treasure map.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Ghosts Ahoy",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Treasure map",
+    "image": "File:Treasure map.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "Ghosts Ahoy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Follow",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A complete treasure map.",
+    "exchange": "",
+    "weight": "0.01",
+    "id": "4277"
+  },
+  "_cachedAt": 1779922324222
+}

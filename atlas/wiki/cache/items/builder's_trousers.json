@@ -1,0 +1,52 @@
+{
+  "title": "builder's trousers",
+  "fetchedAt": 1779929781382,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Builder's trousers",
+    "examine": "Slightly tatty in my opinion.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Builder's trousers",
+    "image": "File:Builder's trousers.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "You'll have to find another within the Tower of Life!",
+    "kept": "reclaimable",
+    "examine": "Slightly tatty in my opinion.",
+    "weight": "1",
+    "id": "10864"
+  },
+  "_cachedAt": 1779929781382
+}

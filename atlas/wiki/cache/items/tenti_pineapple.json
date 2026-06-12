@@ -1,0 +1,42 @@
+{
+  "title": "tenti pineapple",
+  "fetchedAt": 1779920308834,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tenti pineapple",
+    "examine": "The most delicious of pineapples.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tenti pineapple",
+    "image": "File:Tenti pineapple.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The most delicious of pineapples.",
+    "weight": "0.907",
+    "id": "1851"
+  },
+  "_cachedAt": 1779920308834
+}

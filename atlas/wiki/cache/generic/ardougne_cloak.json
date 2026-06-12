@@ -1,0 +1,12 @@
+{
+  "title": "ardougne cloak",
+  "fetchedAt": 1779934550269,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Ardougne cloaks</b> are several capes given as rewards for completing Ardougne achievements:\n</p>\n<ul><li>Ardougne cloak 1, for completing the Easy Ardougne achievements.</li>\n<li>Ardougne cloak 2, for completing the Medium Ardougne achievements.</li>\n<li>Ardougne cloak 3, for completing the Hard Ardougne achievements.</li>\n<li>Ardougne cloak 4, for completing the Elite Ardougne achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Ardougne cloak 2 is required to get Ardougne cloak 3.\n</p>",
+  "_cachedAt": 1779934551762
+}

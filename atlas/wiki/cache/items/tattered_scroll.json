@@ -1,0 +1,41 @@
+{
+  "title": "tattered scroll",
+  "fetchedAt": 1779919158837,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tattered scroll",
+    "examine": "An ancient tattered scroll.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shilo Village",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tattered scroll",
+    "image": "File:Tattered scroll.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "Shilo Village",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "options": "Read",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ancient tattered scroll.",
+    "weight": "0.02",
+    "id": "607"
+  },
+  "_cachedAt": 1779919158837
+}

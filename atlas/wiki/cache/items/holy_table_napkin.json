@@ -1,0 +1,41 @@
+{
+  "title": "holy table napkin",
+  "fetchedAt": 1779917334910,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Holy table napkin",
+    "examine": "A cloth given to me by Sir Galahad.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Holy Grail",
+    "release": "23 July 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Holy table napkin",
+    "image": "File:Holy table napkin.png",
+    "release": "23 July 2002",
+    "update": "Members' quests",
+    "members": "Yes",
+    "quest": "Holy Grail",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A cloth given to me by Sir Galahad.",
+    "weight": "0.028",
+    "id": "15"
+  },
+  "_cachedAt": 1779917334910
+}

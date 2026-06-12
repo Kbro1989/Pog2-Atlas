@@ -1,0 +1,257 @@
+{
+  "title": "nechryael",
+  "fetchedAt": 1779922218361,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Nechryael",
+    "combatLevel": 96,
+    "lifePoints": 8000,
+    "maxHit": 0,
+    "weakness": "Crushing",
+    "slayerLevel": 80,
+    "slayerCategory": "Nechryael",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 400,
+    "defence": 69,
+    "armour": 1447,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Infernal ashes",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated rune salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|1/124 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "10",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "37",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fellstalk seed",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Morchella mushroom spore",
+          "quantity": "4",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "11",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "44",
+          "rarity": "29/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "132",
+          "rarity": "17/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "220",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "460",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed steel salvage",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium bladed steel salvage",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated mithril salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated adamant salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated rune salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated rune salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Rolls separately, first.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tuna",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gold stone spirit",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Thread",
+          "quantity": "10",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Congealed blood",
+          "quantity": "3-14",
+          "rarity": "1/15",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Nechryael",
+    "image": "200px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "An evil death demon.",
+    "level": "96",
+    "lifepoints": "8000",
+    "experience": "400.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "80",
+    "slayxp": "251.6",
+    "slayercat": "Nechryael",
+    "assigned_by": "Sumona, Lapalok, Kuradal, Morvran",
+    "max_melee": "276",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "69",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "1447",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "1447",
+    "defence": "69",
+    "weakness": "Crush",
+    "susceptibility": "Demon",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1613"
+  },
+  "_cachedAt": 1779922218361
+}

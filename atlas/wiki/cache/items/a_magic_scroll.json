@@ -1,0 +1,42 @@
+{
+  "title": "a magic scroll",
+  "fetchedAt": 1779920024384,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A magic scroll",
+    "examine": "Maybe I should read it...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Plague City",
+    "release": "27 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A magic scroll",
+    "image": "File:A magic scroll.png",
+    "release": "27 August 2002",
+    "update": "Multi-part quest",
+    "members": "Yes",
+    "quest": "Plague City",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Maybe I should read it...",
+    "weight": "0.02",
+    "id": "1505"
+  },
+  "_cachedAt": 1779920024384
+}

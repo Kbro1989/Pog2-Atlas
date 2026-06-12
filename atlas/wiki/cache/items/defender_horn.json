@@ -1,0 +1,42 @@
+{
+  "title": "defender horn",
+  "fetchedAt": 1779929547507,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Defender horn",
+    "examine": "A horn for communicating with your team members.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Defender horn",
+    "image": "File:Defender horn.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "actions": "Tell tofu, Tell worms, Tell meat, Medic",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A horn for communicating with your team members.",
+    "weight": "0.001",
+    "id": "10538"
+  },
+  "_cachedAt": 1779929547507
+}

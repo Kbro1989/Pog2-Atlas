@@ -1,0 +1,53 @@
+{
+  "title": "zamorak team cape",
+  "fetchedAt": 1779922528924,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Zamorak team cape",
+    "examine": "A Castle Wars cape in Zamorak red.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zamorak team cape",
+    "image": "File:Zamorak team cape.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear",
+    "disassembly": "No",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A Castle Wars cape in Zamorak red.",
+    "exchange": "",
+    "weight": "0.453",
+    "id": "4516"
+  },
+  "_cachedAt": 1779922528924
+}

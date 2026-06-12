@@ -1,0 +1,40 @@
+{
+  "title": "ground mud runes",
+  "fetchedAt": 1779927899670,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground mud runes",
+    "examine": "Mud runes ground into a powder.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground mud runes",
+    "image": "File:Ground mud runes.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Mud runes ground into a powder.",
+    "exchange": "gemw",
+    "weight": "0",
+    "id": "9594"
+  },
+  "_cachedAt": 1779927899670
+}

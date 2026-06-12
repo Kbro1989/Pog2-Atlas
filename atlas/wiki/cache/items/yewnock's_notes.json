@@ -1,0 +1,41 @@
+{
+  "title": "yewnock's notes",
+  "fetchedAt": 1779930717916,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yewnock's notes",
+    "examine": "Notes written by Yewnock while copying Oaknock's machine.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Path of Glouphrie",
+    "release": "3 September 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yewnock's notes",
+    "image": "File:Yewnock's notes.png",
+    "release": "3 September 2007",
+    "update": "The Path of Glouphrie",
+    "members": "Yes",
+    "quest": "The Path of Glouphrie",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "There may be another in the chest where you found this.",
+    "kept": "always",
+    "examine": "Notes written by Yewnock while copying Oaknock's machine.",
+    "weight": "0.001",
+    "id": "11750"
+  },
+  "_cachedAt": 1779930717916
+}

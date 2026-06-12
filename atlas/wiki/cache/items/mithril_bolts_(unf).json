@@ -1,0 +1,43 @@
+{
+  "title": "mithril bolts (unf)",
+  "fetchedAt": 1779927783491,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mithril bolts (unf)",
+    "examine": "Unfeathered mithril crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 61,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927783491
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril bolts (unf)",
+    "image": "File:Mithril bolts (unf) 1.png File:Mithril bolts (unf) 2.png File:Mithril bolts (unf) 3.png File:Mithril bolts (unf) 4.png File:Mithril bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Unfeathered mithril crossbow bolts.",
+    "weight": "0",
+    "id": "9379"
+  },
+  "_cachedAt": 1779927783492
+}

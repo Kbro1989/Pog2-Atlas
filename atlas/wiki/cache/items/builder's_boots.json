@@ -1,0 +1,52 @@
+{
+  "title": "builder's boots",
+  "fetchedAt": 1779929782234,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Builder's boots",
+    "examine": "They'll offer good protection for my toes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Builder's boots",
+    "image": "File:Builder's boots.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "destroy": "You'll have to find another within the Tower of Life!",
+    "kept": "reclaimable",
+    "examine": "They'll offer good protection for my toes.",
+    "weight": "0.45",
+    "id": "10865"
+  },
+  "_cachedAt": 1779929782234
+}

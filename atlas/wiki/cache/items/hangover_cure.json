@@ -1,0 +1,40 @@
+{
+  "title": "hangover cure",
+  "fetchedAt": 1779920023550,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hangover cure",
+    "examine": "It doesn't look very tasty.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Plague City",
+    "release": "27 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hangover cure",
+    "image": "File:Hangover cure.png",
+    "release": "27 August 2002",
+    "update": "Multi-part quest",
+    "members": "Yes",
+    "quest": "Plague City",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It doesn't look very tasty.",
+    "weight": "2.2",
+    "id": "1504"
+  },
+  "_cachedAt": 1779920023550
+}

@@ -1,0 +1,12 @@
+{
+  "title": "shaving stand",
+  "fetchedAt": 1779925768292,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>shaving stand</b> is a piece of furniture that can be built in the bedroom of a player-owned house with the Construction skill. Building a shaving stand requires at least 21 Construction, 1 plank, 1 nail of any type and 1 molten glass. Building the shaving stand grants 30 experience.\n</p>",
+  "_cachedAt": 1779925769796
+}

@@ -1,0 +1,53 @@
+{
+  "title": "lunar helm",
+  "fetchedAt": 1779927633636,
+  "bonuses": {
+    "tier": 60,
+    "slot": "head",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 196,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lunar helm",
+    "examine": "A mystical helmet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar helm",
+    "image": "File:Lunar helm.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "100",
+    "destroy": "The Oneiromancer might be able to help you get another.",
+    "kept": "reclaimable",
+    "ikod": "15000",
+    "examine": "A mystical helmet.",
+    "weight": "0.907",
+    "id": "9096"
+  },
+  "_cachedAt": 1779927633636
+}

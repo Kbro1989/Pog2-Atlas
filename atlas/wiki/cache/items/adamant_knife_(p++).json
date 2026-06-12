@@ -1,0 +1,52 @@
+{
+  "title": "adamant knife (p++)",
+  "fetchedAt": 1779923444979,
+  "bonuses": {
+    "tier": 40,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 384,
+    "accuracy": 628,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Adamant knife",
+    "examine": "A finely balanced throwing knife.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant knife",
+    "image": "File:Adamant knife.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "66",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A finely balanced throwing knife.",
+    "weight": "0",
+    "id": "867"
+  },
+  "_cachedAt": 1779923444979
+}

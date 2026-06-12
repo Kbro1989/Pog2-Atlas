@@ -1,0 +1,41 @@
+{
+  "title": "raw rabbit",
+  "fetchedAt": 1779921470634,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw rabbit",
+    "examine": "Might taste better cooked.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.17,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw rabbit",
+    "image": "File:Raw rabbit.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "67",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Might taste better cooked.",
+    "weight": "0.17",
+    "id": "3226"
+  },
+  "_cachedAt": 1779921470634
+}

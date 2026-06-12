@@ -1,0 +1,40 @@
+{
+  "title": "fremennik ballad",
+  "fetchedAt": 1779921798973,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fremennik ballad",
+    "examine": "A hauntingly beautiful love ballad.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fremennik ballad",
+    "image": "File:Fremennik ballad.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A hauntingly beautiful love ballad.",
+    "weight": "0.005",
+    "id": "3699"
+  },
+  "_cachedAt": 1779921798973
+}

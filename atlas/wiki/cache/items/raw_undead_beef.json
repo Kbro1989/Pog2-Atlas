@@ -1,0 +1,43 @@
+{
+  "title": "raw undead beef",
+  "fetchedAt": 1779922331859,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw undead beef",
+    "examine": "This raw beef is rancid.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.283,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 421,
+    "quest": "No",
+    "release": "15 February 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779922331858
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw undead beef",
+    "image": "File:Raw undead beef.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This raw beef is rancid.",
+    "weight": "0.283",
+    "id": "4287"
+  },
+  "_cachedAt": 1779922331859
+}

@@ -1,0 +1,40 @@
+{
+  "title": "frank's print",
+  "fetchedAt": 1779920269370,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frank's print",
+    "examine": "An imprint of Frank's fingerprint.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frank's print",
+    "image": "File:Frank's print.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An imprint of Frank's fingerprint.",
+    "weight": "0.01",
+    "id": "1821"
+  },
+  "_cachedAt": 1779920269370
+}

@@ -1,0 +1,43 @@
+{
+  "title": "uncooked cake",
+  "fetchedAt": 1779920339283,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncooked cake",
+    "examine": "Now all I need to do is cook it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3468,
+    "quest": "No",
+    "release": "11 June 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920339282
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncooked cake",
+    "image": "File:Uncooked cake.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Now all I need to do is cook it.",
+    "weight": "0.5",
+    "id": "1889"
+  },
+  "_cachedAt": 1779920339284
+}

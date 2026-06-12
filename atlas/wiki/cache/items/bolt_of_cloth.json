@@ -1,0 +1,43 @@
+{
+  "title": "bolt of cloth",
+  "fetchedAt": 1779927311344,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bolt of cloth",
+    "examine": "A bolt of ordinary cloth.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 799,
+    "quest": "No",
+    "release": "31 May 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927311344
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bolt of cloth",
+    "image": "File:Bolt of cloth.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "650",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A bolt of ordinary cloth.",
+    "weight": "1",
+    "id": "8790"
+  },
+  "_cachedAt": 1779927311344
+}

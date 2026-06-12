@@ -1,0 +1,40 @@
+{
+  "title": "guam seed",
+  "fetchedAt": 1779922985085,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guam seed",
+    "examine": "A guam seed - plant in a herb patch. Used in Farming (9).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guam seed",
+    "image": "File:Guam seed 1.png File:Guam seed 2.png File:Guam seed 3.png File:Guam seed 4.png File:Guam seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A guam seed - plant in a herb patch. Used in Farming (9).",
+    "weight": "0",
+    "id": "5291"
+  },
+  "_cachedAt": 1779922985085
+}

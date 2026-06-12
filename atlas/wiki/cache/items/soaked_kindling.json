@@ -1,0 +1,41 @@
+{
+  "title": "soaked kindling",
+  "fetchedAt": 1779927633337,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soaked kindling",
+    "examine": "Magic wood soaked with a potion of waking sleep. Groovy.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soaked kindling",
+    "image": "File:Soaked kindling.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "disassembly": "Yes",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Magic wood soaked with a potion of waking sleep. Groovy.",
+    "weight": "0.5",
+    "id": "9095"
+  },
+  "_cachedAt": 1779927633337
+}

@@ -1,0 +1,53 @@
+{
+  "title": "tri-jester scarf",
+  "fetchedAt": 1779924656144,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Tri-jester scarf",
+    "examine": "A woolly jester scarf.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "19 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tri-jester scarf",
+    "image": "File:Tri-jester scarf.png",
+    "release": "19 December 2005",
+    "update": "Christmas update for all players",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "You can obtain another jester scarf from Diango in the Draynor Market.",
+    "kept": "always",
+    "examine": "A woolly jester scarf.",
+    "exchange": "",
+    "weight": "0.25",
+    "restriction": "limited",
+    "id": "6861"
+  },
+  "_cachedAt": 1779924656144
+}

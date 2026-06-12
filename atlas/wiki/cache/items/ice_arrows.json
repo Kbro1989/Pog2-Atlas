@@ -1,0 +1,52 @@
+{
+  "title": "ice arrows",
+  "fetchedAt": 1779917407205,
+  "bonuses": {
+    "tier": 40,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 384,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ice arrows",
+    "examine": "An ice arrow.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Temple of Ikov, Desert Treasure",
+    "release": "17 June 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ice arrows",
+    "image": "File:Ice arrows 1.png File:Ice arrows 2.png File:Ice arrows 3.png File:Ice arrows 4.png File:Ice arrows 5.png",
+    "release": "17 June 2002",
+    "update": "Latest RuneScape News (17 June 2002)",
+    "members": "Yes",
+    "quest": "Temple of Ikov, Desert Treasure",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "An ice arrow.",
+    "weight": "0",
+    "id": "78"
+  },
+  "_cachedAt": 1779917407205
+}

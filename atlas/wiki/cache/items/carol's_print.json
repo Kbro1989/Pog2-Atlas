@@ -1,0 +1,40 @@
+{
+  "title": "carol's print",
+  "fetchedAt": 1779920264290,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Carol's print",
+    "examine": "An imprint of Carol's fingerprint.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Carol's print",
+    "image": "File:Carol's print.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An imprint of Carol's fingerprint.",
+    "weight": "0.01",
+    "id": "1818",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779920264290
+}

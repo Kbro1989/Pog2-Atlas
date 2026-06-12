@@ -1,0 +1,53 @@
+{
+  "title": "lunar legs",
+  "fetchedAt": 1779927636686,
+  "bonuses": {
+    "tier": 60,
+    "slot": "legs",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 216,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lunar legs",
+    "examine": "These should protect my legs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar legs",
+    "image": "File:Lunar legs.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "100",
+    "destroy": "The Oneiromancer might be able to help you get another.",
+    "kept": "reclaimable",
+    "ikod": "80000",
+    "examine": "These should protect my legs.",
+    "weight": "3.628",
+    "id": "9098"
+  },
+  "_cachedAt": 1779927636686
+}

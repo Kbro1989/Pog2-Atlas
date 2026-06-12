@@ -1,0 +1,42 @@
+{
+  "title": "clean guam",
+  "fetchedAt": 1779918869309,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean guam",
+    "examine": "A fresh herb.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean guam",
+    "image": "File:Clean guam.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Grind",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "249"
+  },
+  "_cachedAt": 1779918869309
+}

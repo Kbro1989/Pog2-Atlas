@@ -1,0 +1,12 @@
+{
+  "title": "oak lectern",
+  "fetchedAt": 1779926578087,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak lectern</b> is built in the study of a player-owned house and requires level 40 Construction and 1 oak plank to build. Lecterns allow players to store spells in Magic tablets for later use. When a tablet is broken, the spell is released as if the player had normally cast the spell.\n</p><p>Making tablets on an oak lectern takes 6 ticks per tablet.\n</p>",
+  "_cachedAt": 1779926579604
+}

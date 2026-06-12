@@ -1,0 +1,12 @@
+{
+  "title": "magic tree",
+  "fetchedAt": 1779926197362,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Magic trees</b> are rare trees that can be found in select members-only areas, and they are shown on the minimap by a <i>rare tree</i> mark - <span typeof=\"mw:File\"></span>. Level 80 Woodcutting is required to chop down these trees, and each magic log gives 365 Woodcutting experience.\n</p>",
+  "_cachedAt": 1779926198597
+}

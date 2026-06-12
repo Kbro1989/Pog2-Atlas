@@ -1,0 +1,41 @@
+{
+  "title": "flag",
+  "fetchedAt": 1779931944161,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Flag",
+    "examine": "A flag to put in the ground.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "19 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flag",
+    "image": "File:Flag.png",
+    "release": "19 February 2008",
+    "update": "Vinesweeper and Amulet of Nature Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "You will need to obtain more flags from Mrs. Winkin or Farmer Blinkin if you have lost all of the flags you have.",
+    "kept": "never",
+    "examine": "A flag to put in the ground.",
+    "weight": "0",
+    "id": "12625"
+  },
+  "_cachedAt": 1779931944161
+}

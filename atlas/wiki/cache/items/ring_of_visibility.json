@@ -1,0 +1,53 @@
+{
+  "title": "ring of visibility",
+  "fetchedAt": 1779922650170,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ring of visibility",
+    "examine": "A ring that allows you to see things that are normally invisible...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 350,
+    "quest": "Desert Treasure",
+    "release": "18 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of visibility",
+    "image": "File:Ring of visibility.png",
+    "release": "18 April 2005",
+    "update": "Desert Treasure",
+    "members": "Yes",
+    "quest": "Desert Treasure",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "350",
+    "destroy": "This item can be reclaimed from Rasolo the merchant. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "A ring that allows you to see things that are normally invisible...",
+    "exchange": "",
+    "weight": "0.004",
+    "id": "4657"
+  },
+  "_cachedAt": 1779922650170
+}

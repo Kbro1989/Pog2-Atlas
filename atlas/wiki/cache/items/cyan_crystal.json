@@ -1,0 +1,43 @@
+{
+  "title": "cyan crystal",
+  "fetchedAt": 1779924357807,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cyan crystal",
+    "examine": "A cyan crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cyan crystal",
+    "image": "File:Cyan crystal.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Resetting the light maze will generate a new crystal.",
+    "kept": "always",
+    "examine": "A cyan crystal.",
+    "weight": "0.015",
+    "id": "6643"
+  },
+  "_cachedAt": 1779924357807
+}

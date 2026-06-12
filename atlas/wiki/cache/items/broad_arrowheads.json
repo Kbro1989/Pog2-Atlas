@@ -1,0 +1,43 @@
+{
+  "title": "broad arrowheads",
+  "fetchedAt": 1779932398909,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broad arrowheads",
+    "examine": "For use against turoth and kurasks.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 42,
+    "quest": "No",
+    "release": "5 June 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779932398908
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broad arrowheads",
+    "image": "File:Broad arrowheads 1.png File:Broad arrowheads 2.png File:Broad arrowheads 3.png File:Broad arrowheads 4.png File:Broad arrowheads 5.png",
+    "release": "5 June 2008",
+    "update": "Smoking Kills",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "options": "Tip",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "For use against turoth and kurasks.",
+    "weight": "0",
+    "id": "13278"
+  },
+  "_cachedAt": 1779932398909
+}

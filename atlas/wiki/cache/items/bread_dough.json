@@ -1,0 +1,41 @@
+{
+  "title": "bread dough",
+  "fetchedAt": 1779920613199,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bread dough",
+    "examine": "Some uncooked dough.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bread dough",
+    "image": "File:Bread dough.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Some uncooked dough.",
+    "weight": "0.6",
+    "id": "2307"
+  },
+  "_cachedAt": 1779920613199
+}

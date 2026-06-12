@@ -1,0 +1,183 @@
+{
+  "title": "molanisk",
+  "fetchedAt": 1779929933605,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Molanisk",
+    "combatLevel": 44,
+    "lifePoints": 6150,
+    "maxHit": 0,
+    "weakness": "Crushing",
+    "slayerLevel": 39,
+    "slayerCategory": "Molanisks",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 307,
+    "defence": 38,
+    "armour": 590,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "1-20",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "1-14",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cosmic rune",
+          "quantity": "1-7",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "1-5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mud rune",
+          "quantity": "1-15",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp weed",
+          "quantity": "1-4",
+          "rarity": "27/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp weed",
+          "quantity": "1-8",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1-75",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wergali seed",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mole claw",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Molanisk",
+    "image": "130px",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "actions": "Attack",
+    "examine": "A strange mole-like being.",
+    "level": "44",
+    "lifepoints": "6150",
+    "experience": "307.5",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "39",
+    "slayxp": "49.6",
+    "slayercat": "Molanisks",
+    "max_melee": "0",
+    "max_ranged": "500",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "25",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged": "281",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "590",
+    "defence": "38",
+    "weakness": "Crush",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "5751"
+  },
+  "_cachedAt": 1779929933605
+}

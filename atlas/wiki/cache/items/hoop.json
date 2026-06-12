@@ -1,0 +1,52 @@
+{
+  "title": "hoop",
+  "fetchedAt": 1779925364333,
+  "bonuses": {
+    "tier": 0,
+    "slot": "weapon",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Hoop",
+    "examine": "Try to throw it over the stick.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hoop",
+    "image": "File:Hoop.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Try to throw it over the stick.",
+    "weight": "1.36",
+    "id": "7682"
+  },
+  "_cachedAt": 1779925364333
+}

@@ -1,0 +1,43 @@
+{
+  "title": "pugel",
+  "fetchedAt": 1779925361623,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pugel",
+    "examine": "A good tool for bashing someone.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pugel",
+    "image": "File:Pugel.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A good tool for bashing someone.",
+    "weight": "1.36",
+    "id": "7679"
+  },
+  "_cachedAt": 1779925361623
+}

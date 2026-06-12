@@ -1,0 +1,40 @@
+{
+  "title": "monkey corpse",
+  "fetchedAt": 1779921409035,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Monkey corpse",
+    "examine": "It's the body of a dead monkey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tai Bwo Wannai Trio   Monkey Madness",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkey corpse",
+    "image": "File:Monkey corpse.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio   Monkey Madness",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's the body of a dead monkey.",
+    "weight": "1",
+    "id": "3166"
+  },
+  "_cachedAt": 1779921409035
+}

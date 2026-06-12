@@ -1,0 +1,41 @@
+{
+  "title": "burnt cave eel",
+  "fetchedAt": 1779922889952,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt cave eel",
+    "examine": "It's no longer slimy, or edible.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt cave eel",
+    "image": "File:Burnt cave eel.png",
+    "release": "31 May 2005",
+    "update": "New Appointment in Lumbridge",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "It's no longer slimy, or edible.",
+    "weight": "0",
+    "id": "5002"
+  },
+  "_cachedAt": 1779922889952
+}

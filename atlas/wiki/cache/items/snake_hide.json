@@ -1,0 +1,42 @@
+{
+  "title": "snake hide",
+  "fetchedAt": 1779924086566,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snake hide",
+    "examine": "Scaly but not slimy!",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snake hide",
+    "image": "File:Snake hide.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Use, Drop, Examine",
+    "value": "35",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Scaly but not slimy!",
+    "weight": "0.5",
+    "id": "6287"
+  },
+  "_cachedAt": 1779924086566
+}

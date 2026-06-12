@@ -1,0 +1,42 @@
+{
+  "title": "frozen key",
+  "fetchedAt": 1779921867776,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frozen key",
+    "examine": "A small, cold key.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.04,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20000,
+    "quest": "No",
+    "release": "10 January 2011"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frozen key",
+    "image": "File:Frozen key.png",
+    "release": "10 January 2011",
+    "update": "God Wars Dungeon - The Ancient Prison",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Check-uses, Destroy",
+    "value": "20000",
+    "alchable": "No",
+    "destroy": "This key is very fragile and will break if dropped.",
+    "kept": "always",
+    "examine": "A small, cold key.",
+    "weight": "0.04",
+    "id": "20120"
+  },
+  "_cachedAt": 1779921867776
+}

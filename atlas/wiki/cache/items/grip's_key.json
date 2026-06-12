@@ -1,0 +1,42 @@
+{
+  "title": "grip's key",
+  "fetchedAt": 1779920094270,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grip's key",
+    "examine": "The key I got from Grip. (Heroes' Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grip's key",
+    "image": "File:Grip's key.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Grip in Scarface Pete's mansion in Brimhaven carries this key.",
+    "kept": "always",
+    "examine": "The key I got from Grip. (Heroes' Quest)",
+    "weight": "0.025",
+    "id": "1588"
+  },
+  "_cachedAt": 1779920094270
+}

@@ -1,0 +1,40 @@
+{
+  "title": "half made toad batta",
+  "fetchedAt": 1779927850496,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made toad batta",
+    "examine": "This toad batta just requires baking to complete.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made toad batta",
+    "image": "File:Half made toad batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This toad batta just requires baking to complete.",
+    "weight": "0.25",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked batta} + {GETotalqty¦name1=Toad's legs¦qty1=1¦name2=Equa leaves¦qty2=1¦name3=Cheese¦qty3=1} }",
+    "id": "9482"
+  },
+  "_cachedAt": 1779927850496
+}

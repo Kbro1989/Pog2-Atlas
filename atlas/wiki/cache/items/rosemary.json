@@ -1,0 +1,41 @@
+{
+  "title": "rosemary",
+  "fetchedAt": 1779923818057,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rosemary",
+    "examine": "Some rosemary.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rosemary",
+    "image": "File:Rosemary.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Some rosemary.",
+    "weight": "0.028",
+    "id": "6014"
+  },
+  "_cachedAt": 1779923818057
+}

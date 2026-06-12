@@ -1,0 +1,41 @@
+{
+  "title": "horogothgar key",
+  "fetchedAt": 1779930763349,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Horogothgar key",
+    "examine": "Some sort of key with a tribal goblin symbol on it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "30 March 2020"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Horogothgar key",
+    "image": "File:Horogothgar key.png",
+    "release": "30 March 2020",
+    "update": "Game Update: The New Skill Archaeology is here!",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "If you destroy this, you can reclaim it from Zanik at the Warforge Dig Site base camp.",
+    "kept": "always",
+    "examine": "Some sort of key with a tribal goblin symbol on it.",
+    "weight": "0.001",
+    "id": "50137"
+  },
+  "_cachedAt": 1779930763349
+}

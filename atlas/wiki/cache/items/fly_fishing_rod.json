@@ -1,0 +1,42 @@
+{
+  "title": "fly fishing rod",
+  "fetchedAt": 1779918944396,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fly fishing rod",
+    "examine": "Useful for catching salmon or trout.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fly fishing rod",
+    "image": "File:Fly fishing rod.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for catching salmon or trout.",
+    "weight": "1.36",
+    "id": "309"
+  },
+  "_cachedAt": 1779918944396
+}

@@ -1,0 +1,42 @@
+{
+  "title": "third age melee set",
+  "fetchedAt": 1779930826719,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Third age melee set",
+    "examine": "Grand Exchange set containing a helm, body, legs and kiteshield.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Third age melee set",
+    "image": "File:Third age melee set.png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Grand Exchange set containing a helm, body, legs and kiteshield.",
+    "weight": "2.267",
+    "id": "11858"
+  },
+  "_cachedAt": 1779930826719
+}

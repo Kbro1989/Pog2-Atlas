@@ -1,0 +1,42 @@
+{
+  "title": "big fishing net",
+  "fetchedAt": 1779918941317,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Big fishing net",
+    "examine": "Useful for catching lots of fish.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 8.164,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Big fishing net",
+    "image": "File:Big fishing net.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for catching lots of fish.",
+    "weight": "8.164",
+    "id": "305"
+  },
+  "_cachedAt": 1779918941317
+}

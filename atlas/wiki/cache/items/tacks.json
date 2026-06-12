@@ -1,0 +1,41 @@
+{
+  "title": "tacks",
+  "fetchedAt": 1779924890705,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tacks",
+    "examine": "Useful for pinning up paintings.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cabin Fever",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tacks",
+    "image": "File:Tacks 1.png File:Tacks 2.png File:Tacks 3.png File:Tacks 4.png File:Tacks 5.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "Cabin Fever",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Useful for pinning up paintings.",
+    "weight": "0",
+    "id": "7150"
+  },
+  "_cachedAt": 1779924890705
+}

@@ -1,0 +1,41 @@
+{
+  "title": "castle wars ticket (gold)",
+  "fetchedAt": 1779922133152,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Castle wars ticket (gold)",
+    "examine": "I can exchange these for Castle Wars rewards.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 April 2013"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Castle wars ticket (gold)",
+    "image": "File:Castle wars ticket (gold).png",
+    "release": "9 April 2013",
+    "update": "Castle Wars: Revamped",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "options": "Add to currency pouch",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I can exchange these for Castle Wars rewards.",
+    "weight": "0",
+    "id": "4067"
+  },
+  "_cachedAt": 1779922133152
+}

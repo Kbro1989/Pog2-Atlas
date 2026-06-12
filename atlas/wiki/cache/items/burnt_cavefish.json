@@ -1,0 +1,41 @@
+{
+  "title": "burnt cavefish",
+  "fetchedAt": 1779934383409,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt cavefish",
+    "examine": "Oops!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "17 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt cavefish",
+    "image": "File:Burnt cavefish.png",
+    "release": "17 September 2009",
+    "update": "Living Rock Caverns",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oops!",
+    "weight": "0",
+    "id": "15268"
+  },
+  "_cachedAt": 1779934383409
+}

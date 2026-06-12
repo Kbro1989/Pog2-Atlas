@@ -1,0 +1,40 @@
+{
+  "title": "acorn",
+  "fetchedAt": 1779923016819,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Acorn",
+    "examine": "Plant this in a plantpot of soil to grow a sapling. Used in Farming (15).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Acorn",
+    "image": "File:Acorn 1.png File:Acorn 2.png File:Acorn 3.png File:Acorn 4.png File:Acorn 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Plant this in a plantpot of soil to grow a sapling. Used in Farming (15).",
+    "weight": "0",
+    "id": "5312"
+  },
+  "_cachedAt": 1779923016819
+}

@@ -1,0 +1,43 @@
+{
+  "title": "firework",
+  "fetchedAt": 1779921238762,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Firework",
+    "examine": "Keep out of reach of children and familiars.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "19 April 2011"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Firework",
+    "image": "File:Firework.png",
+    "release": "19 April 2011",
+    "update": "Holly and Hawthorn (Easter 2011)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Light, Use, Drop, Examine",
+    "options_ground": "Light, Take, Examine",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Keep out of reach of children and familiars.",
+    "weight": "0.08",
+    "id": "20720"
+  },
+  "_cachedAt": 1779921238762
+}

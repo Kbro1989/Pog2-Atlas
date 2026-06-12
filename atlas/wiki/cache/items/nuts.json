@@ -1,0 +1,43 @@
+{
+  "title": "nuts",
+  "fetchedAt": 1779931038308,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nuts",
+    "examine": "Mmmm...nuts.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1606,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931038308
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nuts",
+    "image": "File:Nuts.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Mmmm...nuts.",
+    "weight": "0.002",
+    "id": "12130"
+  },
+  "_cachedAt": 1779931038308
+}

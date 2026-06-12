@@ -1,0 +1,40 @@
+{
+  "title": "chunk of crystal",
+  "fetchedAt": 1779919314263,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chunk of crystal",
+    "examine": "It looks like it's been snapped off of something.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chunk of crystal",
+    "image": "File:Chunk of crystal.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It looks like it's been snapped off of something.",
+    "weight": "0.05",
+    "disassembly": "Yes",
+    "id": "741"
+  },
+  "_cachedAt": 1779919314263
+}

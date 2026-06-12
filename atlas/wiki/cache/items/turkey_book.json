@@ -1,0 +1,43 @@
+{
+  "title": "turkey book",
+  "fetchedAt": 1779933713256,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Turkey book",
+    "examine": "Notes on the locations of turkeys.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Turkey book",
+    "image": "File:Turkey book.png",
+    "aka": "Turkey Hide and Seek",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "During event: You can reclaim this book from the Cook's brother in Lumbridge. \nOutside event: You can reclaim this book from a bookcase in your player-owned house.",
+    "kept": "never",
+    "examine": "Notes on the locations of turkeys.",
+    "weight": "0.01",
+    "restriction": "limited",
+    "id": "14536"
+  },
+  "_cachedAt": 1779933713256
+}

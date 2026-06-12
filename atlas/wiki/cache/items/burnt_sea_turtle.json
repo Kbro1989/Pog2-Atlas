@@ -1,0 +1,41 @@
+{
+  "title": "burnt sea turtle",
+  "fetchedAt": 1779919012094,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt sea turtle",
+    "examine": "Oops!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt sea turtle",
+    "image": "File:Burnt sea turtle.png",
+    "release": "28 July 2003",
+    "update": "Trawler mini game",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oops!",
+    "weight": "0",
+    "id": "399"
+  },
+  "_cachedAt": 1779919012094
+}

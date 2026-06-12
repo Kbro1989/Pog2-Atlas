@@ -1,0 +1,42 @@
+{
+  "title": "jug of vinegar",
+  "fetchedAt": 1779925458377,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jug of vinegar",
+    "examine": "This wine clearly did not age well.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man Rag and Bone Man wish list Fur 'n Seek wish list",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jug of vinegar",
+    "image": "File:Jug of vinegar.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man Rag and Bone Man wish list Fur 'n Seek wish list",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This wine clearly did not age well.",
+    "weight": "1",
+    "calcvalue": "1",
+    "id": "7810"
+  },
+  "_cachedAt": 1779925458377
+}

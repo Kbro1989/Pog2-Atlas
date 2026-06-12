@@ -1,0 +1,42 @@
+{
+  "title": "green power crystal",
+  "fetchedAt": 1779935175639,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green power crystal",
+    "examine": "Used to power some ancient device.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "12 April 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green power crystal",
+    "image": "File:Green power crystal.png",
+    "release": "12 April 2010",
+    "update": "Dungeoneering Skill!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "restriction": "dungeoneering",
+    "noteable": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "safe",
+    "exchange": "No",
+    "examine": "Used to power some ancient device.",
+    "weight": "2",
+    "id": "15751"
+  },
+  "_cachedAt": 1779935175639
+}

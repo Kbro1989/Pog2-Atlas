@@ -1,0 +1,42 @@
+{
+  "title": "goulash",
+  "fetchedAt": 1779933073752,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goulash",
+    "examine": "What a curious and ghoulish smell!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Swept Away",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goulash",
+    "image": "File:Goulash.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Swept Away",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink, Destroy",
+    "value": "2",
+    "destroy": "If you drop the goulash, it will be destroyed. You can get some more by dipping a bowl into Maggie's cauldron.",
+    "kept": "always",
+    "examine": "What a curious and ghoulish smell!",
+    "weight": "0.453",
+    "id": "14058"
+  },
+  "_cachedAt": 1779933073752
+}

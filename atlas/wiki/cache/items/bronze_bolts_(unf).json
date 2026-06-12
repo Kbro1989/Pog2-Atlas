@@ -1,0 +1,43 @@
+{
+  "title": "bronze bolts (unf)",
+  "fetchedAt": 1779927777241,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bronze bolts (unf)",
+    "examine": "Unfeathered bronze crossbow bolts. Used in Fletching (9).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 33,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927777240
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze bolts (unf)",
+    "image": "File:Bronze bolts (unf) 1.png File:Bronze bolts (unf) 2.png File:Bronze bolts (unf) 3.png File:Bronze bolts (unf) 4.png File:Bronze bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Unfeathered bronze crossbow bolts. Used in Fletching (9).",
+    "weight": "0",
+    "id": "9375"
+  },
+  "_cachedAt": 1779927777241
+}

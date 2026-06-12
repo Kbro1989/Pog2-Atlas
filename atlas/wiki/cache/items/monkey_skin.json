@@ -1,0 +1,40 @@
+{
+  "title": "monkey skin",
+  "fetchedAt": 1779921412333,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Monkey skin",
+    "examine": "It's the skin of a (hopefully) dead monkey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkey skin",
+    "image": "File:Monkey skin.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's the skin of a (hopefully) dead monkey.",
+    "weight": "0.3",
+    "id": "3167"
+  },
+  "_cachedAt": 1779921412333
+}

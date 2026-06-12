@@ -1,0 +1,41 @@
+{
+  "title": "burnt shrimp",
+  "fetchedAt": 1779925595502,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt shrimp",
+    "examine": "Oops!",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt shrimp",
+    "image": "File:Burnt shrimp.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oops!",
+    "weight": "0",
+    "id": "7954"
+  },
+  "_cachedAt": 1779925595502
+}

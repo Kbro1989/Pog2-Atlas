@@ -1,0 +1,43 @@
+{
+  "title": "cocktail guide",
+  "fetchedAt": 1779920462631,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cocktail guide",
+    "examine": "A book on tree gnome cocktails.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cocktail guide",
+    "image": "File:Cocktail guide.png",
+    "aka": "The Blurberry Cocktail Guide",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Read",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A book on tree gnome cocktails.",
+    "weight": "0.51",
+    "id": "2023",
+    "exchange": "gemw"
+  },
+  "_cachedAt": 1779920462631
+}

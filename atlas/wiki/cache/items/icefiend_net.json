@@ -1,0 +1,52 @@
+{
+  "title": "icefiend net",
+  "fetchedAt": 1779932375615,
+  "bonuses": {
+    "tier": 0,
+    "slot": "weapon",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Icefiend net",
+    "examine": "Professor Arblenap gave you this net to catch the baby icefiends on Ice Mountain.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Perils of Ice Mountain",
+    "release": "7 May 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Icefiend net",
+    "image": "File:Icefiend net.png",
+    "release": "7 May 2008",
+    "update": "Perils of Ice Mountain",
+    "members": "No",
+    "quest": "Perils of Ice Mountain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield, Destroy",
+    "value": "1",
+    "destroy": "You can get another net from Professor Arblenap on Ice Mountain.",
+    "kept": "always",
+    "examine": "Professor Arblenap gave you this net to catch the baby icefiends on Ice Mountain.",
+    "weight": "0.1",
+    "id": "13230"
+  },
+  "_cachedAt": 1779932375615
+}

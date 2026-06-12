@@ -1,0 +1,42 @@
+{
+  "title": "toolkit",
+  "fetchedAt": 1779917315821,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toolkit",
+    "examine": "Good for repairing broken cannons.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toolkit",
+    "image": "File:Toolkit.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "I got this from Captain Lawgof.",
+    "kept": "always",
+    "examine": "Good for repairing broken cannons.",
+    "exchange": "",
+    "weight": "0.453",
+    "id": "1"
+  },
+  "_cachedAt": 1779917315821
+}

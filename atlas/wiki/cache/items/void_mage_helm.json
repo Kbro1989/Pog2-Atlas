@@ -1,0 +1,52 @@
+{
+  "title": "void mage helm",
+  "fetchedAt": 1779930647625,
+  "bonuses": {
+    "tier": 42,
+    "slot": "head",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 133,
+    "lifeBonus": 420,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Void knight mage helm",
+    "examine": "A mage helm from the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9851,
+    "quest": "No",
+    "release": "17 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight mage helm",
+    "image": "File:Void knight mage helm.png",
+    "release": "17 July 2007",
+    "update": "Pest Control Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "9851",
+    "destroy": "No",
+    "kept": "reclaimable",
+    "ikod": "2000000",
+    "examine": "A mage helm from the order of the Void Knights.",
+    "weight": "0.453",
+    "id": "11663"
+  },
+  "_cachedAt": 1779930647625
+}

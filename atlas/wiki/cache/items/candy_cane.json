@@ -1,0 +1,53 @@
+{
+  "title": "candy cane",
+  "fetchedAt": 1779934709202,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 48,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Candy cane",
+    "examine": "A must-have Christmas accessory.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "21 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Candy cane",
+    "image": "File:Candy cane.png",
+    "release": "21 December 2009",
+    "update": "A Christmas Warble (Christmas 2009)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "actions_equipped": "Spin",
+    "value": "1",
+    "destroy": "You can get another from Diango in Draynor Village.",
+    "kept": "always",
+    "examine": "A must-have Christmas accessory.",
+    "weight": "3.175",
+    "restriction": "limited",
+    "id": "15426"
+  },
+  "_cachedAt": 1779934709202
+}

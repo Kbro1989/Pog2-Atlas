@@ -1,0 +1,52 @@
+{
+  "title": "bronze bolts (p++)",
+  "fetchedAt": 1779923859901,
+  "bonuses": {
+    "tier": 5,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 48,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Bronze bolts",
+    "examine": "Bronze ammunition for crossbows. Used with the Ranged skill (1).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze bolts",
+    "image": "File:Bronze bolts 1.png File:Bronze bolts 2.png File:Bronze bolts 3.png File:Bronze bolts 4.png File:Bronze bolts 5.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Bronze ammunition for crossbows. Used with the Ranged skill (1).",
+    "weight": "0",
+    "id": "877"
+  },
+  "_cachedAt": 1779923859901
+}

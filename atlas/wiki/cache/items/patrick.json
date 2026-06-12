@@ -1,0 +1,42 @@
+{
+  "title": "patrick",
+  "fetchedAt": 1779931879217,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Patrick",
+    "examine": "A most unlikely creature.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "As a First Resort",
+    "release": "29 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Patrick",
+    "image": "File:Patrick.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "As a First Resort",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "alchable": "No",
+    "noteable": "No",
+    "actions": "Release, Examine",
+    "value": "0",
+    "destroy": "Release",
+    "kept": "always",
+    "examine": "A most unlikely creature.",
+    "weight": "1",
+    "id": "12554"
+  },
+  "_cachedAt": 1779931879217
+}

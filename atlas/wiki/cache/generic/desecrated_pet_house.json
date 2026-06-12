@@ -1,0 +1,12 @@
+{
+  "title": "desecrated pet house",
+  "fetchedAt": 1779934325979,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>desecrated pet house</b> is the highest level of pet house able to be constructed in the menagerie of a player-owned house, tied with the consecrated pet house and natural pet house. It can hold up to 30 adult pets provided a mahogany pet feeder is also present. If only a oak pet feeder or teak pet feeder is present, then the Consecrated pet house will only be able to store 3 or 6 pets respectively. If no pet feeder is present, then no pets can be stored in the pet house. \n</p><p>The desecrated pet house is built by upgrading an existing mahogany pet house with 4 mahogany planks, 1 magic stone, and level 92 Construction. This is done by using the right-click \"Upgrade\" option while in building mode. Thus, the total materials to make this pet house are 4 oak planks, 4 teak planks, 8 mahogany planks, and 1 magic stone if building it from scratch.\n</p>",
+  "_cachedAt": 1779934327486
+}

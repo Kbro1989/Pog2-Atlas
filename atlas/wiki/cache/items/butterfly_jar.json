@@ -1,0 +1,43 @@
+{
+  "title": "butterfly jar",
+  "fetchedAt": 1779929063415,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Butterfly jar",
+    "examine": "Useful for moths too!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 528,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929063414
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Butterfly jar",
+    "image": "File:Butterfly jar.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for moths too!",
+    "weight": "0",
+    "id": "10012"
+  },
+  "_cachedAt": 1779929063415
+}

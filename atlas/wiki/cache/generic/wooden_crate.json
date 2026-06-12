@@ -1,0 +1,12 @@
+{
+  "title": "wooden crate",
+  "fetchedAt": 1779926105072,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>wooden crate</b> is used to hold the treasure in the treasure room of a player-owned house. It holds 1500 coins at a time.\n</p>",
+  "_cachedAt": 1779926106560
+}

@@ -1,0 +1,42 @@
+{
+  "title": "sandy hand",
+  "fetchedAt": 1779924697689,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sandy hand",
+    "examine": "A severed hand covered with sand.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand One Foot in the Grave (miniquest)",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sandy hand",
+    "image": "File:Sandy hand.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand One Foot in the Grave (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Speak to Bert in Yanille to get another sandy hand.",
+    "kept": "always",
+    "examine": "A severed hand covered with sand.",
+    "weight": "0.5",
+    "id": "6945"
+  },
+  "_cachedAt": 1779924697689
+}

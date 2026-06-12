@@ -1,0 +1,257 @@
+{
+  "title": "warped tortoise",
+  "fetchedAt": 1779930720433,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Warped tortoise",
+    "combatLevel": 72,
+    "lifePoints": 5200,
+    "maxHit": 0,
+    "weakness": "Bolt",
+    "slayerLevel": 56,
+    "slayerCategory": "Warped tortoises",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "magic",
+    "members": true,
+    "experience": 260,
+    "defence": 52,
+    "armour": 901,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tortoise shell",
+          "quantity": "1-3",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Perfect shell",
+          "quantity": "1-3",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium blunt mithril salvage",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed adamant salvage",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated mithril salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium spiky rune salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium blunt rune salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "3-6",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Adamantite stone spirit",
+          "quantity": "1",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coal stone spirit",
+          "quantity": "6-14",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "30-180",
+          "rarity": "45/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp tar",
+          "quantity": "10-32",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Law rune",
+          "quantity": "3-6",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tangled toads' legs",
+          "quantity": "1-3",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Cabbage",
+          "quantity": "2-52 (noted)",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Law talisman",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Humerus bone",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during the Fur 'n Seek wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5000",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Starved ancient effigy",
+          "quantity": "1",
+          "rarity": "Very rare",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rare drop table",
+          "quantity": "1",
+          "rarity": "Rare",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Immune",
+    "version2": "Vulnerable",
+    "name": "Warped tortoise",
+    "image1": "Warped tortoise.png",
+    "image2": "Warped tortoise (vulnerable).png",
+    "release": "3 September 2007",
+    "update": "The Path of Glouphrie",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "You don't think you can harm this creature.",
+    "examine2": "This tortoise looks a little more vulnerable now.",
+    "level": "72",
+    "lifepoints": "5200",
+    "experience": "260.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "56",
+    "slayxp": "95",
+    "slayercat": "Warped tortoises",
+    "max_melee": "156",
+    "max_ranged": "0",
+    "max_magic": "208",
+    "max_spec": "0",
+    "style": "magic",
+    "primarystyle": "magic",
+    "speed": "4",
+    "attack": "39",
+    "ranged": "0",
+    "magic": "52",
+    "acc_melee": "609",
+    "acc_ranged": "0",
+    "acc_magic": "901",
+    "armour": "901",
+    "defence": "52",
+    "weakness": "Bolts",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "6296",
+    "id2": "6297"
+  },
+  "_cachedAt": 1779930720433
+}

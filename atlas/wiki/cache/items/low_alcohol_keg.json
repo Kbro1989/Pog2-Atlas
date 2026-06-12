@@ -1,0 +1,40 @@
+{
+  "title": "low alcohol keg",
+  "fetchedAt": 1779921818806,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Low alcohol keg",
+    "examine": "Suspiciously close to beer, but without the side effects.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 20,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Low alcohol keg",
+    "image": "File:Low alcohol keg.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Suspiciously close to beer, but without the side effects.",
+    "weight": "20",
+    "id": "3712"
+  },
+  "_cachedAt": 1779921818806
+}

@@ -1,0 +1,41 @@
+{
+  "title": "weird gloop",
+  "fetchedAt": 1779927898151,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Weird gloop",
+    "examine": "This doesn't look like it will do anything interesting.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Eyes of Glouphrie",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Weird gloop",
+    "image": "File:Weird gloop.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "The Eyes of Glouphrie",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This doesn't look like it will do anything interesting.",
+    "weight": "2.5",
+    "id": "9593"
+  },
+  "_cachedAt": 1779927898151
+}

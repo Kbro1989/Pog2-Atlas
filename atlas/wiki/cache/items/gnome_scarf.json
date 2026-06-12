@@ -1,0 +1,53 @@
+{
+  "title": "gnome scarf",
+  "fetchedAt": 1779927837735,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Gnome scarf",
+    "examine": "A scarf. You feel your upper lip stiffening.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gnome scarf",
+    "image": "File:Gnome scarf.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A scarf. You feel your upper lip stiffening.",
+    "weight": "0.01",
+    "id": "9470"
+  },
+  "_cachedAt": 1779927837735
+}

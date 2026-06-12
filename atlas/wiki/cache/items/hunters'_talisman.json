@@ -1,0 +1,41 @@
+{
+  "title": "hunters' talisman",
+  "fetchedAt": 1779921794854,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hunters' talisman",
+    "examine": "Talisman to bind the Draugen.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hunters' talisman",
+    "image": "File:Hunters' talisman.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Locate",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Talisman to bind the Draugen.",
+    "weight": "0.015",
+    "id": "3697"
+  },
+  "_cachedAt": 1779921794854
+}

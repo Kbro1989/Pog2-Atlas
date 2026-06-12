@@ -1,0 +1,12 @@
+{
+  "title": "garden",
+  "fetchedAt": 1779926797153,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Garden</b> is one of two types of rooms in a player-owned house a player can build starting at level 1 Construction. Building a garden costs 1,000 coins. Most items required for the garden can be bought from the Garden Centre run by the Garden supplier at Falador Park.\n</p><p>At level 55 Construction, players have the option to build a formal garden. It serves the same purpose as a garden but has many more centrepieces, flowers, and hedges to choose from.\n</p><p>Since every player-owned house is required to have an exit portal, all players will have at least one garden (or formal garden) in their house. Trying to remove the garden with the exit portal with result in the following message: <i>Your house must have at least one exit portal.</i> It is possible to have more than one exit portal. Players can use any portal to teleport out but will always use the latest one built to teleport in.\n</p>",
+  "_cachedAt": 1779926798459
+}

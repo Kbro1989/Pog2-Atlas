@@ -1,0 +1,52 @@
+{
+  "title": "phasmatys flag",
+  "fetchedAt": 1779927477195,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 114,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Phasmatys flag",
+    "examine": "The flag of The Phasmatys Pride.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 600,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Phasmatys flag",
+    "image": "File:Phasmatys flag.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wield",
+    "value": "600",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The flag of The Phasmatys Pride.",
+    "weight": "2.267",
+    "disassembly": "Yes",
+    "id": "8971"
+  },
+  "_cachedAt": 1779927477195
+}

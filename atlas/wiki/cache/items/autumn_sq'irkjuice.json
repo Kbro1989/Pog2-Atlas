@@ -1,0 +1,41 @@
+{
+  "title": "autumn sq'irkjuice",
+  "fetchedAt": 1779929750783,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Autumn sq'irkjuice",
+    "examine": "Made from 3 autumn sq'irks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Autumn sq'irkjuice",
+    "image": "File:Autumn sq'irkjuice.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Made from 3 autumn sq'irks.",
+    "weight": "0.05",
+    "id": "10850"
+  },
+  "_cachedAt": 1779929750783
+}

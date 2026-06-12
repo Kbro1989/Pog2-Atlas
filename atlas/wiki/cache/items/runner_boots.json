@@ -1,0 +1,53 @@
+{
+  "title": "runner boots",
+  "fetchedAt": 1779929577624,
+  "bonuses": {
+    "tier": 50,
+    "slot": "feet",
+    "class": "ranged",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 42,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Runner boots",
+    "examine": "Boots made from a Penance runner.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12500,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Runner boots",
+    "image": "File:Runner boots.png",
+    "aka": "Penance boots",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "12500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Boots made from a Penance runner.",
+    "weight": "0.34",
+    "id": "10552",
+    "ikod": "400000"
+  },
+  "_cachedAt": 1779929577624
+}

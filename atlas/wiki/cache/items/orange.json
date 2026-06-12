@@ -1,0 +1,43 @@
+{
+  "title": "orange",
+  "fetchedAt": 1779920491212,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Orange",
+    "examine": "A common fruit.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.11,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Orange",
+    "image": "File:Orange.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat, Slice",
+    "value": "70",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A common fruit.",
+    "weight": "0.11",
+    "id": "2108"
+  },
+  "_cachedAt": 1779920491212
+}

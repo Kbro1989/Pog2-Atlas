@@ -1,0 +1,12 @@
+{
+  "title": "zamorak icon",
+  "fetchedAt": 1779925810430,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Zamorak icon</b> is used in a chapel, aligning the player's chapel toward Zamorak. Building one requires 4 teak planks and 2 gold leaves, granting 960 experience.\n</p><p>Construction of this icon in a chapel will prevent the altar in that chapel from blessing extra fine sand into blessed sand for use in crafting a blessed flask.\n</p><p>It seems to have blood dripping from it. There is also a ruby placed over the Zamorakian symbol, in keeping with the fact that red is symbolic of Zamorak. However, no ruby is required to build it.\n</p>",
+  "_cachedAt": 1779925812076
+}

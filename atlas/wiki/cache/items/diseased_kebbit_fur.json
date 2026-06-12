@@ -1,0 +1,43 @@
+{
+  "title": "diseased kebbit fur",
+  "fetchedAt": 1779931892846,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Diseased kebbit fur",
+    "examine": "It's a slightly sickly-looking fur.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 99,
+    "quest": "As a First Resort",
+    "release": "29 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931892845
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diseased kebbit fur",
+    "image": "File:Diseased kebbit fur.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "As a First Resort",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It's a slightly sickly-looking fur.",
+    "weight": "2",
+    "id": "12567"
+  },
+  "_cachedAt": 1779931892846
+}

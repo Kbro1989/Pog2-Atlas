@@ -1,0 +1,42 @@
+{
+  "title": "scabaras research",
+  "fetchedAt": 1779930918865,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scabaras research",
+    "examine": "A book of research on Scabarite history.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scabaras research",
+    "image": "File:Scabaras research.png",
+    "aka": "My Notes, Archaeological exploration and the cult of Scabaras",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "I can obtain another one from the archaeologist near Sophanem.",
+    "kept": "always",
+    "examine": "A book of research on Scabarite history.",
+    "weight": "1",
+    "id": "11973"
+  },
+  "_cachedAt": 1779930918865
+}

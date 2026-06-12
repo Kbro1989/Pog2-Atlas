@@ -1,0 +1,256 @@
+{
+  "title": "cave horror",
+  "fetchedAt": 1779927398449,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Cave horror",
+    "combatLevel": 77,
+    "lifePoints": 5000,
+    "maxHit": 0,
+    "weakness": "Air",
+    "slayerLevel": 58,
+    "slayerCategory": "Cave horrors",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 250,
+    "defence": 55,
+    "armour": 983,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black mask (10)",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/496 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy ranarr",
+          "quantity": "2 (noted)",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy lantadyme",
+          "quantity": "1 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy dwarf weed",
+          "quantity": "1 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2250-3750",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3750-6250",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "7500-12500",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak logs",
+          "quantity": "6-10 (noted)",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mahogany logs",
+          "quantity": "2-6 (noted)",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Weapon poison+ (2)",
+          "quantity": "1",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Big bones",
+          "quantity": "13-17 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Monkey bones",
+          "quantity": "2 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw swordfish",
+          "quantity": "7-9 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ruby ring",
+          "quantity": "3 (noted)",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ruby necklace",
+          "quantity": "2 (noted)",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Poison ivy berries",
+          "quantity": "2 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coconut",
+          "quantity": "1 (noted)",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Foot bone",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only during the Fur 'n Seek wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5012.5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Cave horror",
+    "image": "250px",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "level": "77",
+    "experience": "250.0",
+    "lifepoints": "5000",
+    "slaylvl": "58",
+    "slayxp": "99.4",
+    "slayercat": "Cave horrors",
+    "assigned_by": "Chaeldar, Sumona",
+    "members": "Yes",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "immune_to_poison": "No",
+    "immune_to_stun": "No",
+    "immune_to_deflect": "No",
+    "immune_to_drain": "No",
+    "style": "melee",
+    "speed": "4",
+    "max_melee": "220",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_spec": "0",
+    "weakness": "Air",
+    "options": "Attack",
+    "examine": "A horrible, emaciated ape like creature with beady red eyes.",
+    "attack": "55",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "max_necromancy": "0",
+    "acc_necromancy": "0",
+    "defence": "55",
+    "armour": "983",
+    "acc_melee": "983",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "primarystyle": "melee",
+    "id": "4355"
+  },
+  "_cachedAt": 1779927398449
+}

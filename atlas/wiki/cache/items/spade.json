@@ -1,0 +1,42 @@
+{
+  "title": "spade",
+  "fetchedAt": 1779919513873,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spade",
+    "examine": "A slightly muddy spade.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spade",
+    "image": "File:Spade.png",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Dig, Add to tool belt",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A slightly muddy spade.",
+    "weight": "1.814",
+    "id": "952"
+  },
+  "_cachedAt": 1779919513873
+}

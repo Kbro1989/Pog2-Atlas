@@ -1,0 +1,53 @@
+{
+  "title": "taupe afro",
+  "fetchedAt": 1779933928684,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Taupe afro",
+    "examine": "Perfect for parties!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "28 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Taupe afro",
+    "image": "File:Taupe afro.png",
+    "release": "28 April 2009",
+    "update": "Summoning Upgrade and Hairstyles",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "50",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "Perfect for parties!",
+    "weight": "0.2",
+    "id": "14789"
+  },
+  "_cachedAt": 1779933928684
+}

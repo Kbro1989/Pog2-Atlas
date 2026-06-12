@@ -1,0 +1,41 @@
+{
+  "title": "third age carafe",
+  "fetchedAt": 1779934062888,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Third age carafe",
+    "examine": "A very old clay carafe.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Third age carafe",
+    "image": "File:Third age carafe.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "10000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A very old clay carafe.",
+    "weight": "1",
+    "id": "14891"
+  },
+  "_cachedAt": 1779934062888
+}

@@ -1,0 +1,40 @@
+{
+  "title": "stone bowl",
+  "fetchedAt": 1779922731894,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stone bowl",
+    "examine": "A magic stone bowl for catching the tears of Guthix.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tears of Guthix",
+    "release": "4 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stone bowl",
+    "image": "File:Stone bowl.png",
+    "release": "4 May 2005",
+    "update": "Earthquake Rocks Lumbridge",
+    "members": "Yes",
+    "quest": "Tears of Guthix",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A magic stone bowl for catching the tears of Guthix.",
+    "weight": "1.814",
+    "id": "4704"
+  },
+  "_cachedAt": 1779922731894
+}

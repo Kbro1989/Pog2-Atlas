@@ -1,0 +1,42 @@
+{
+  "title": "base plans",
+  "fetchedAt": 1779934163421,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Base plans",
+    "examine": "Some rolled up plans.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Base plans",
+    "image": "File:Base plans.png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Study, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to get a new one behind the tapestry in Zemouregal's fortress.",
+    "kept": "always",
+    "examine": "Some rolled up plans.",
+    "weight": "0.001",
+    "id": "15107",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779934163421
+}

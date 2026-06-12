@@ -1,0 +1,41 @@
+{
+  "title": "rotten barrel",
+  "fetchedAt": 1779929979057,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten barrel",
+    "examine": "Looks like it might still float...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Olaf's Quest",
+    "release": "10 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten barrel",
+    "image": "File:Rotten barrel.png",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "quest": "Olaf's Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "0",
+    "destroy": "This barrel will be destroyed if you drop it and you will need to pick up another from Sven's cave.",
+    "kept": "never",
+    "examine": "Looks like it might still float...",
+    "weight": "0.001",
+    "id": "11045"
+  },
+  "_cachedAt": 1779929979057
+}

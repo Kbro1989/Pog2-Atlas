@@ -1,0 +1,40 @@
+{
+  "title": "weeds",
+  "fetchedAt": 1779923853831,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Weeds",
+    "examine": "A handful of weeds.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Weeds",
+    "image": "File:Weeds.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "A handful of weeds.",
+    "weight": "0",
+    "id": "6055"
+  },
+  "_cachedAt": 1779923853831
+}

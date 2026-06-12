@@ -1,0 +1,42 @@
+{
+  "title": "ground fishing bait",
+  "fetchedAt": 1779931036771,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground fishing bait",
+    "examine": "Good for feeding birds.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931036771
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground fishing bait",
+    "image": "File:Ground fishing bait.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Good for feeding birds.",
+    "weight": "0",
+    "id": "12129"
+  },
+  "_cachedAt": 1779931036771
+}

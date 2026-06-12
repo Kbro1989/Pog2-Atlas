@@ -1,0 +1,42 @@
+{
+  "title": "tail",
+  "fetchedAt": 1779934292768,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tail",
+    "examine": "A sad, sorry but fairly restless tail.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tail",
+    "image": "File:Tail.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A sad, sorry but fairly restless tail.",
+    "weight": "1",
+    "id": "15219"
+  },
+  "_cachedAt": 1779934292768
+}

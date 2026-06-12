@@ -1,0 +1,12 @@
+{
+  "title": "mahogany portal",
+  "fetchedAt": 1779926561476,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>mahogany portal</b> can be built in the portal chamber of a player-owned house. It is the second portal able to be built; the first being the teak portal, and the third being marble portal. It can be assigned to teleport the player to various locations.\n</p><p>Removing an old portal frame to upgrade it to a better one will not delete the teleport. The teleport will automatically be reassigned to the new frame.\n</p>",
+  "_cachedAt": 1779926562967
+}

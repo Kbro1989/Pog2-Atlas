@@ -1,0 +1,43 @@
+{
+  "title": "swamp weed",
+  "fetchedAt": 1779929916529,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Swamp weed",
+    "examine": "Swamp weed found in the caves near Dorgesh-Kaan.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 660,
+    "quest": "No",
+    "release": "20 March 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929916528
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Swamp weed",
+    "image": "File:Swamp weed.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Swamp weed found in the caves near Dorgesh-Kaan.",
+    "weight": "0.2",
+    "id": "10978"
+  },
+  "_cachedAt": 1779929916529
+}

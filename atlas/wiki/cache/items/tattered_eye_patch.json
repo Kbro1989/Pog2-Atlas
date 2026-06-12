@@ -1,0 +1,40 @@
+{
+  "title": "tattered eye patch",
+  "fetchedAt": 1779920685627,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tattered eye patch",
+    "examine": "Useless as an eye patch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.006,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tattered eye patch",
+    "image": "File:Tattered eye patch.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Useless as an eye patch.",
+    "weight": "0.006",
+    "id": "2388"
+  },
+  "_cachedAt": 1779920685627
+}

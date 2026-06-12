@@ -1,0 +1,40 @@
+{
+  "title": "sextant",
+  "fetchedAt": 1779920845379,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sextant",
+    "examine": "Used by navigators to find their position in RuneScape.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "5 May 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sextant",
+    "image": "File:Sextant.png",
+    "release": "5 May 2004",
+    "update": "Bigger Banks & Treasure Trails",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Look through, Add to tool belt",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Used by navigators to find their position in RuneScape.",
+    "weight": "0.2",
+    "id": "2574"
+  },
+  "_cachedAt": 1779920845379
+}

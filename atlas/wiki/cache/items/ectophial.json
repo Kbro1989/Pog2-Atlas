@@ -1,0 +1,42 @@
+{
+  "title": "ectophial",
+  "fetchedAt": 1779922293080,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ectophial",
+    "examine": "The Ectophial.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Ghosts Ahoy",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ectophial",
+    "image": "File:Ectophial.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "Ghosts Ahoy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty, Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "The Ectophial will smash if you drop it. Velorina can replace it. You can also reclaim it from the quest storage chest.",
+    "kept": "always",
+    "examine": "The Ectophial.",
+    "exchange": "",
+    "weight": "0.035",
+    "id": "4251"
+  },
+  "_cachedAt": 1779922293080
+}

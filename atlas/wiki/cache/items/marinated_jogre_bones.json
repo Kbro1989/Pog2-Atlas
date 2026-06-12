@@ -1,0 +1,41 @@
+{
+  "title": "marinated jogre bones",
+  "fetchedAt": 1779921383594,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Marinated jogre bones",
+    "examine": "Burnt Jogre bones marinated in a lovely Karambwanji sauce. Perfect.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Marinated jogre bones",
+    "image": "File:Marinated jogre bones.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Burnt Jogre bones marinated in a lovely Karambwanji sauce. Perfect.",
+    "weight": "0.8",
+    "id": "3130"
+  },
+  "_cachedAt": 1779921383594
+}

@@ -1,0 +1,40 @@
+{
+  "title": "ranarr seed",
+  "fetchedAt": 1779922991359,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ranarr seed",
+    "examine": "A ranarr seed - plant in a herb patch. Used in Farming (32).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ranarr seed",
+    "image": "File:Ranarr seed 1.png File:Ranarr seed 2.png File:Ranarr seed 3.png File:Ranarr seed 4.png File:Ranarr seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "19",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A ranarr seed - plant in a herb patch. Used in Farming (32).",
+    "weight": "0",
+    "id": "5295"
+  },
+  "_cachedAt": 1779922991359
+}

@@ -1,0 +1,40 @@
+{
+  "title": "giant nib",
+  "fetchedAt": 1779921977937,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Giant nib",
+    "examine": "For making a giant pen.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Throne of Miscellania",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Giant nib",
+    "image": "File:Giant nib.png",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "Throne of Miscellania",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "For making a giant pen.",
+    "weight": "0.035",
+    "id": "3897"
+  },
+  "_cachedAt": 1779921977937
+}

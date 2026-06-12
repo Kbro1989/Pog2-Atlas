@@ -1,0 +1,43 @@
+{
+  "title": "fibula piece",
+  "fetchedAt": 1779923992911,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fibula piece",
+    "examine": "An interesting looking bone shard.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4210,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923992910
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fibula piece",
+    "image": "File:Fibula piece.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An interesting looking bone shard.",
+    "weight": "3.175",
+    "id": "6167"
+  },
+  "_cachedAt": 1779923992911
+}

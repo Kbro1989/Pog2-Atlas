@@ -1,0 +1,43 @@
+{
+  "title": "frozen bucket",
+  "fetchedAt": 1779921843339,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frozen bucket",
+    "examine": "This bucket of water is frozen solid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frozen bucket",
+    "image": "File:Frozen bucket.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to find another from within the building.",
+    "kept": "never",
+    "examine": "This bucket of water is frozen solid.",
+    "weight": "0.001",
+    "id": "3728"
+  },
+  "_cachedAt": 1779921843339
+}

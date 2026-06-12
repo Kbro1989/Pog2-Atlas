@@ -1,0 +1,41 @@
+{
+  "title": "stake hammer",
+  "fetchedAt": 1779934689887,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stake hammer",
+    "examine": "Specially made for driving stakes into vampyres.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 13,
+    "quest": "Vampyre Slayer",
+    "release": "15 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stake hammer",
+    "image": "File:Stake hammer.png",
+    "release": "15 December 2009",
+    "update": "Patch Notes (15 December 2009)",
+    "members": "No",
+    "quest": "Vampyre Slayer",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "13",
+    "destroy": "You can get another from Dr Harlow in the Blue Moon inn of Varrock.",
+    "kept": "always",
+    "examine": "Specially made for driving stakes into vampyres.",
+    "weight": "0.907",
+    "id": "15417"
+  },
+  "_cachedAt": 1779934689887
+}

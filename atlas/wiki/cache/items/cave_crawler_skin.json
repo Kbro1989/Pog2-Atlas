@@ -1,0 +1,40 @@
+{
+  "title": "cave crawler skin",
+  "fetchedAt": 1779934274430,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cave crawler skin",
+    "examine": "This needs to be prepared.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cave crawler skin",
+    "image": "File:Cave crawler skin.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs to be prepared.",
+    "weight": "0.6",
+    "id": "15205",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779934274430
+}

@@ -1,0 +1,40 @@
+{
+  "title": "pharmakos berries",
+  "fetchedAt": 1779930776776,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pharmakos berries",
+    "examine": "You can combine these with a toadflax to make a goblin transformation potion.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Land of the Goblins",
+    "release": "12 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pharmakos berries",
+    "image": "File:Pharmakos berries.png",
+    "release": "12 November 2007",
+    "update": "Land of the Goblins",
+    "members": "Yes",
+    "quest": "Land of the Goblins",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "You can combine these with a toadflax to make a goblin transformation potion.",
+    "weight": "0.005",
+    "id": "11807"
+  },
+  "_cachedAt": 1779930776776
+}

@@ -1,0 +1,43 @@
+{
+  "title": "bronze limbs",
+  "fetchedAt": 1779927795565,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bronze limbs",
+    "examine": "A pair of bronze crossbow limbs.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 328,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927795564
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze limbs",
+    "image": "File:Bronze limbs.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A pair of bronze crossbow limbs.",
+    "weight": "1",
+    "id": "9420"
+  },
+  "_cachedAt": 1779927795565
+}

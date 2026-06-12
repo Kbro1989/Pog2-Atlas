@@ -1,0 +1,43 @@
+{
+  "title": "dial",
+  "fetchedAt": 1779923334257,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tetracompass piece (dial)",
+    "examine": "Where does it point to?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10000,
+    "quest": "No",
+    "release": "30 March 2020"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tetracompass piece (dial)",
+    "image": "File:Tetracompass piece (dial).png",
+    "release": "30 March 2020",
+    "update": "Game Update: The New Skill Archaeology is here!",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Inspect, Use, Destroy, Examine",
+    "value": "10000",
+    "alchable": "No",
+    "destroy": "You will have to find another through Archaeology.",
+    "kept": "alwaysinclwild",
+    "examine": "Where does it point to?",
+    "weight": "0.453",
+    "id": "49954",
+    "calcvalue": "{#expr: ({AncientCasketValue} - {GETotal¦Malachite green¦Cadmium red¦Cobalt blue¦Armadylean yellow¦Tyrian purple}*30)/4 }"
+  },
+  "_cachedAt": 1779923334257
+}

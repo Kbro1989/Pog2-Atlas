@@ -1,0 +1,42 @@
+{
+  "title": "toy train",
+  "fetchedAt": 1779931950768,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toy train",
+    "examine": "A wooden toy train.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Kennith's Concerns",
+    "release": "11 March 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toy train",
+    "image": "File:Toy train.png",
+    "release": "11 March 2008",
+    "update": "Kennith's Concerns",
+    "members": "Yes",
+    "quest": "Kennith's Concerns",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "The train is tiny - if you drop it you will lose it. You'll be able to find a new train somewhere around Witchaven if you look hard enough.",
+    "kept": "always",
+    "examine": "A wooden toy train.",
+    "weight": "0.05",
+    "id": "12631"
+  },
+  "_cachedAt": 1779931950768
+}

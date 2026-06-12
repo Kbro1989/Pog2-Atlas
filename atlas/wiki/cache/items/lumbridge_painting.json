@@ -1,0 +1,41 @@
+{
+  "title": "lumbridge painting",
+  "fetchedAt": 1779925642732,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lumbridge painting",
+    "examine": "Oxtable's famous painting of the Lumbridge water mill.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lumbridge painting",
+    "image": "File:Lumbridge painting.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2000",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Oxtable's famous painting of the Lumbridge water mill.",
+    "weight": "1",
+    "calcvalue": "2000",
+    "id": "8002"
+  },
+  "_cachedAt": 1779925642732
+}

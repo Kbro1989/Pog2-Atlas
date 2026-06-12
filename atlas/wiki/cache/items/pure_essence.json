@@ -1,0 +1,42 @@
+{
+  "title": "pure essence",
+  "fetchedAt": 1779925580945,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pure essence",
+    "examine": "An uncharged Rune Stone of extra capability. Used in Runecrafting for training and production.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pure essence",
+    "image": "File:Pure essence.png",
+    "release": "20 April 2006",
+    "update": "Rune Essence adjustment",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "options": "Chisel, Use, Drop, Examine",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An uncharged Rune Stone of extra capability. Used in Runecrafting for training and production.",
+    "weight": "0.002",
+    "id": "7936"
+  },
+  "_cachedAt": 1779925580945
+}

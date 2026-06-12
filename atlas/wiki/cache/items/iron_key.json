@@ -1,0 +1,40 @@
+{
+  "title": "iron key",
+  "fetchedAt": 1779921167675,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iron key",
+    "examine": "A key made of solid Iron. (Priest in Peril)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Priest in Peril",
+    "release": "29 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron key",
+    "image": "File:Iron key.png",
+    "release": "29 June 2004",
+    "update": "Priest In Peril Quest",
+    "members": "No",
+    "quest": "Priest in Peril",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "To get another you will need to retrieve it from under Paterdomus.",
+    "kept": "always",
+    "examine": "A key made of solid Iron. (Priest in Peril)",
+    "weight": "0.01",
+    "id": "2945"
+  },
+  "_cachedAt": 1779921167675
+}

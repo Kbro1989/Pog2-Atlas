@@ -1,0 +1,42 @@
+{
+  "title": "blank teleport crystal",
+  "fetchedAt": 1779934545012,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blank teleport crystal",
+    "examine": "A tiny unenchanted crystal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Within the Light",
+    "release": "13 October 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blank teleport crystal",
+    "image": "File:Blank teleport crystal.png",
+    "release": "13 October 2009",
+    "update": "Within the Light",
+    "members": "Yes",
+    "quest": "Within the Light",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Chant-to, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Arianwyn will probably have a replacement one.",
+    "kept": "always",
+    "examine": "A tiny unenchanted crystal.",
+    "weight": "0.001",
+    "id": "15341"
+  },
+  "_cachedAt": 1779934545013
+}

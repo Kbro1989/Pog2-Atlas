@@ -1,0 +1,39 @@
+{
+  "title": "ex-parrot",
+  "fetchedAt": 1779932474173,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ex-parrot",
+    "examine": "A very dead rotten parrot.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ex-parrot",
+    "image": "File:Ex-parrot.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "0",
+    "destroy": "If you drop this dead parrot, there is a chance that bad, bad things will happen to you - unless you see 50 Ships Mufassah for a replacement.",
+    "kept": "never",
+    "examine": "A very dead rotten parrot.",
+    "weight": "1.5",
+    "id": "13331"
+  },
+  "_cachedAt": 1779932474173
+}

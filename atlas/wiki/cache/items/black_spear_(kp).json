@@ -1,0 +1,41 @@
+{
+  "title": "black spear (kp)",
+  "fetchedAt": 1779922578306,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black spear (kp)",
+    "examine": "A Karambwan poisoned black tipped spear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 650,
+    "quest": "Tai Bwo Wannai Trio",
+    "release": "21 - 29 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black spear (kp)",
+    "image": "File:Black spear (kp).png",
+    "release": "21 - 29 March 2005",
+    "update": "",
+    "members": "Yes",
+    "quest": "Tai Bwo Wannai Trio",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drop",
+    "value": "650",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A Karambwan poisoned black tipped spear.",
+    "weight": "2.267",
+    "id": "4584"
+  },
+  "_cachedAt": 1779922578306
+}

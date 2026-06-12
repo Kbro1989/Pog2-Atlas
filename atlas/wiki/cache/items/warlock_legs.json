@@ -1,0 +1,53 @@
+{
+  "title": "warlock legs",
+  "fetchedAt": 1779933101262,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Warlock legs",
+    "examine": "Tattered but trendy.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "No",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Warlock legs",
+    "image": "File:Warlock legs.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "15",
+    "destroy": "You can get another set of warlock legs from Diango in Draynor Village.",
+    "kept": "never",
+    "examine": "Tattered but trendy.",
+    "exchange": "",
+    "weight": "0.907",
+    "restriction": "limited",
+    "id": "14077"
+  },
+  "_cachedAt": 1779933101263
+}

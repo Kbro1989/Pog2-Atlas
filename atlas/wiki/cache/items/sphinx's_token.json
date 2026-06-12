@@ -1,0 +1,40 @@
+{
+  "title": "sphinx's token",
+  "fetchedAt": 1779922714350,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sphinx's token",
+    "examine": "Miniature golden statue of a sphinx.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Icthlarin's Little Helper",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sphinx's token",
+    "image": "File:Sphinx's token.png",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Miniature golden statue of a sphinx.",
+    "weight": "0.8",
+    "id": "4691"
+  },
+  "_cachedAt": 1779922714350
+}

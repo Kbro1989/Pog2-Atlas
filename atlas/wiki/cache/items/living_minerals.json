@@ -1,0 +1,42 @@
+{
+  "title": "living minerals",
+  "fetchedAt": 1779934376555,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Living minerals",
+    "examine": "These minerals appear to be alive.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 162,
+    "quest": "No",
+    "release": "17 September 2009",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779934376554
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Living minerals",
+    "image": "File:Living minerals.png",
+    "release": "17 September 2009",
+    "update": "Living Rock Caverns",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "These minerals appear to be alive.",
+    "weight": "0",
+    "id": "15263"
+  },
+  "_cachedAt": 1779934376555
+}

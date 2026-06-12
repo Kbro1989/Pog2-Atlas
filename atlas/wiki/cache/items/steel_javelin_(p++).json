@@ -1,0 +1,52 @@
+{
+  "title": "steel javelin (p++)",
+  "fetchedAt": 1779923422843,
+  "bonuses": {
+    "tier": 20,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 298,
+    "accuracy": 316,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Steel javelin",
+    "examine": "A steel tipped javelin.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel javelin",
+    "image": "File:Steel javelin.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "37",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A steel tipped javelin.",
+    "weight": "0",
+    "id": "827"
+  },
+  "_cachedAt": 1779923422843
+}

@@ -1,0 +1,40 @@
+{
+  "title": "herbal tincture",
+  "fetchedAt": 1779922444052,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Herbal tincture",
+    "examine": "A strong medicinal brew for heavy chests.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Herbal tincture",
+    "image": "File:Herbal tincture.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A strong medicinal brew for heavy chests.",
+    "weight": "0.15",
+    "id": "4416"
+  },
+  "_cachedAt": 1779922444052
+}

@@ -1,0 +1,43 @@
+{
+  "title": "fur",
+  "fetchedAt": 1779924637332,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fur",
+    "examine": "This would make warm clothing.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1035,
+    "quest": "No",
+    "release": "12 December 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924637331
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fur",
+    "image": "File:Fur.png",
+    "release": "12 December 2005",
+    "update": "Champions, Wyverns and Granite",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This would make warm clothing.",
+    "weight": "3",
+    "disassembly": "Yes",
+    "id": "6814"
+  },
+  "_cachedAt": 1779924637332
+}

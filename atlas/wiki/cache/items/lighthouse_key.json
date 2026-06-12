@@ -1,0 +1,40 @@
+{
+  "title": "lighthouse key",
+  "fetchedAt": 1779921919340,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lighthouse key",
+    "examine": "The key to the front door of the lighthouse. (Horror from the Deep)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Horror from the Deep",
+    "release": "17 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lighthouse key",
+    "image": "File:Lighthouse key.png",
+    "release": "17 November 2004",
+    "update": "Horror From The Deep",
+    "members": "Yes",
+    "quest": "Horror from the Deep",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The key to the front door of the lighthouse. (Horror from the Deep)",
+    "weight": "0.01",
+    "id": "3848"
+  },
+  "_cachedAt": 1779921919340
+}

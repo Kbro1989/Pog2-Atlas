@@ -1,0 +1,12 @@
+{
+  "title": "varrock armour",
+  "fetchedAt": 1779930722465,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Varrock armours</b> are several pieces of chest armour given as rewards for completing Varrock achievements:\n</p>\n<ul><li>Varrock armour 1, for completing the Easy Varrock achievements.</li>\n<li>Varrock armour 2, for completing the Medium Varrock achievements.</li>\n<li>Varrock armour 3, for completing the Hard Varrock achievements.</li>\n<li>Varrock armour 4, for completing the Elite Varrock achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Varrock armour 2 is required to get Varrock armour 3.\n</p><p>Completing the Easy, Medium, Hard, and Elite New Varrock achievements also gives additional benefits to the Varrock armour.\n</p>",
+  "_cachedAt": 1779930723970
+}

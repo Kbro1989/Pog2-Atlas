@@ -1,0 +1,41 @@
+{
+  "title": "newspaper",
+  "fetchedAt": 1779930120095,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Newspaper",
+    "examine": "A collection of written news on paper!",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "29 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Newspaper",
+    "aka": "Varrock Herald",
+    "image": "File:Newspaper.png",
+    "release": "29 May 2007",
+    "update": "Varrock's New Look",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "disassembly": "Yes",
+    "stackable": "No",
+    "options": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A collection of written news on paper!",
+    "weight": "0.02",
+    "id": "11169, 11171"
+  },
+  "_cachedAt": 1779930120095
+}

@@ -1,0 +1,41 @@
+{
+  "title": "battered book",
+  "fetchedAt": 1779921142645,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Battered book",
+    "examine": "Book of the elemental shield.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.113,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Elemental Workshop I",
+    "release": "2 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Battered book",
+    "image": "File:Battered book.png",
+    "aka": "Book of the elemental shield",
+    "release": "2 June 2004",
+    "update": "Elemental Workshop Quest",
+    "members": "Yes",
+    "quest": "Elemental Workshop I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Cut-open",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Book of the elemental shield.",
+    "weight": "0.113",
+    "id": "2886"
+  },
+  "_cachedAt": 1779921142645
+}

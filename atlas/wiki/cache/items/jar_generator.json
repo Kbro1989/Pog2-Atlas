@@ -1,0 +1,41 @@
+{
+  "title": "jar generator",
+  "fetchedAt": 1779930218947,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Jar generator",
+    "examine": "Creates butterfly and impling jars.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 600,
+    "quest": "No",
+    "release": "11 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jar generator",
+    "image": "File:Jar generator.png",
+    "release": "11 June 2007",
+    "update": "Impetuous Impulses",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Butterfly-jar, Impling-jar, Check, Destroy",
+    "value": "600",
+    "destroy": "You will have to trade with Elnock to get a new jar generator.",
+    "kept": "reclaimable",
+    "examine": "Creates butterfly and impling jars.",
+    "weight": "1",
+    "id": "11258"
+  },
+  "_cachedAt": 1779930218947
+}

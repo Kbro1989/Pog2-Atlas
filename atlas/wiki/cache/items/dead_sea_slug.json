@@ -1,0 +1,41 @@
+{
+  "title": "dead sea slug",
+  "fetchedAt": 1779928027295,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dead sea slug",
+    "examine": "Dead sea slug, very sticky.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "The Slug Menace",
+    "release": "20 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dead sea slug",
+    "image": "File:Dead sea slug.png",
+    "release": "20 September 2006",
+    "update": "Slug Menace",
+    "members": "Yes",
+    "quest": "The Slug Menace",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Dead sea slug, very sticky.",
+    "weight": "0.01",
+    "id": "9683"
+  },
+  "_cachedAt": 1779928027295
+}

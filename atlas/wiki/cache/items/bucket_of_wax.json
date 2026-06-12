@@ -1,0 +1,41 @@
+{
+  "title": "bucket of wax",
+  "fetchedAt": 1779917356724,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of wax",
+    "examine": "It's a bucket of wax.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of wax",
+    "image": "File:Bucket of wax.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "options": "Use, Empty, Drop, Examine",
+    "kept": "always",
+    "examine": "It's a bucket of wax.",
+    "weight": "2.500",
+    "id": "30",
+    "calcvalue": "{GEP¦Bucket}"
+  },
+  "_cachedAt": 1779917356724
+}

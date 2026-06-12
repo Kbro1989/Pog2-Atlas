@@ -1,0 +1,41 @@
+{
+  "title": "empty light orb",
+  "fetchedAt": 1779929918658,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Empty light orb",
+    "examine": "Add a wire to complete it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Empty light orb",
+    "image": "File:Empty light orb.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Add a wire to complete it.",
+    "weight": "0.001",
+    "id": "10980",
+    "calcvalue": "{GEP¦Molten glass}"
+  },
+  "_cachedAt": 1779929918658
+}

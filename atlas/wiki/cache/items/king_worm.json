@@ -1,0 +1,43 @@
+{
+  "title": "king worm",
+  "fetchedAt": 1779920526308,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "King worm",
+    "examine": "They're a gnome delicacy apparently.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "King worm",
+    "image": "File:King worm.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "They're a gnome delicacy apparently.",
+    "weight": "0.12",
+    "id": "2162"
+  },
+  "_cachedAt": 1779920526308
+}

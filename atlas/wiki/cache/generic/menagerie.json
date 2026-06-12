@@ -1,0 +1,12 @@
+{
+  "title": "menagerie",
+  "fetchedAt": 1779934295824,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Menagerie</b> is a room in a player-owned house where players can store pets. Building a Menagerie requires level 37 Construction and 30,000 coins. Players may only build one, but players can move it for the original cost. The move option is triggered by trying to build a second Menagerie. If moving a menagerie with pets still stored in the pet house, the pets will not be lost. A menagerie can house a maximum of three, six, fifteen, or thirty pets depending on what kind of pet feeders and pet houses are built.\n</p><p>The Menagerie can only be built on the ground level.\n</p><p>All types of pets can be kept in Menageries and can roam around players' houses. Pets must be fully grown in order to be placed in a shelter. Players can change the basic look of the Menagerie by changing the habitat. Players can also recharge their Summoning points if they've built an obelisk in the available hotspot.\n</p><p>There are 4 types of hotspots available:\n</p>\n<ul><li><b>Small obelisk</b> - Gives players an option to recharge their summoning points.</li>\n<li><b>Pet house</b> - Holds any full grown pets the player has.</li>\n<li><b>Pet feeder</b> - Feeds any hungry pets that a player has in their inventory.</li>\n<li><b>Habitat</b> - The basic look and scenery of the Menagerie.</li></ul>",
+  "_cachedAt": 1779934297291
+}

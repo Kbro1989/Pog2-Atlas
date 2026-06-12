@@ -1,0 +1,41 @@
+{
+  "title": "michael's letter",
+  "fetchedAt": 1779933824220,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Michael's letter",
+    "examine": "You stole this letter from a H.A.M. agent in Sigmund's H.A.M. base.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Michael's letter",
+    "image": "File:Michael's letter.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Before completing the quest: Michael might have a spare. After completing the quest: You tear up the letter as you won't need it any more.",
+    "kept": "always",
+    "examine": "You stole this letter from a H.A.M. agent in Sigmund's H.A.M. base.",
+    "weight": "0.001",
+    "id": "14677"
+  },
+  "_cachedAt": 1779933824220
+}

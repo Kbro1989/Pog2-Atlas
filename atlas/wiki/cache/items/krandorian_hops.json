@@ -1,0 +1,41 @@
+{
+  "title": "krandorian hops",
+  "fetchedAt": 1779923807485,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Krandorian hops",
+    "examine": "A handful of Krandorian Hops.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Krandorian hops",
+    "image": "File:Krandorian hops.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A handful of Krandorian Hops.",
+    "weight": "0.028",
+    "id": "6000"
+  },
+  "_cachedAt": 1779923807485
+}

@@ -1,0 +1,40 @@
+{
+  "title": "basket pack",
+  "fetchedAt": 1779934617951,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Basket pack",
+    "examine": "A pack of 50 noted baskets.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "9 November 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Basket pack",
+    "image": "File:Basket pack.png",
+    "release": "9 November 2009",
+    "update": "Champions' Challenge Update and Hairstyles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Open, Open-All",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pack of 50 noted baskets.",
+    "weight": "0",
+    "id": "15366"
+  },
+  "_cachedAt": 1779934617951
+}

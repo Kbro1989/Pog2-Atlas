@@ -1,0 +1,40 @@
+{
+  "title": "worm",
+  "fetchedAt": 1779919507695,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Worm",
+    "examine": "Ugh! It's wriggling!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Worm",
+    "image": "File:Worm.png",
+    "release": "24 March 2004",
+    "update": "RS2 Launched!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Ugh! It's wriggling!",
+    "weight": "0.003",
+    "id": "943"
+  },
+  "_cachedAt": 1779919507695
+}

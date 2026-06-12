@@ -1,0 +1,41 @@
+{
+  "title": "burnt shark",
+  "fetchedAt": 1779919003187,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt shark",
+    "examine": "Oops!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt shark",
+    "image": "File:Burnt shark.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oops!",
+    "weight": "0",
+    "id": "387"
+  },
+  "_cachedAt": 1779919003187
+}

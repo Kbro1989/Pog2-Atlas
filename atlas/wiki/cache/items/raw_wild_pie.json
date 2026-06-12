@@ -1,0 +1,43 @@
+{
+  "title": "raw wild pie",
+  "fetchedAt": 1779924936457,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw wild pie",
+    "examine": "Good as it looks, I'd better cook it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 26704,
+    "quest": "No",
+    "release": "20 February 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924936455
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw wild pie",
+    "image": "File:Raw wild pie.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "91",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Good as it looks, I'd better cook it.",
+    "weight": "0.001",
+    "id": "7206"
+  },
+  "_cachedAt": 1779924936457
+}

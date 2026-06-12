@@ -1,0 +1,41 @@
+{
+  "title": "morytania painting",
+  "fetchedAt": 1779925643993,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Morytania painting",
+    "examine": "A painting of the spooky forests of Morytania.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Morytania painting",
+    "image": "File:Morytania painting.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2000",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A painting of the spooky forests of Morytania.",
+    "weight": "1",
+    "calcvalue": "2000",
+    "id": "8003"
+  },
+  "_cachedAt": 1779925643993
+}

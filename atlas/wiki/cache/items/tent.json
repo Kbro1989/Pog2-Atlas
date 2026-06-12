@@ -1,0 +1,41 @@
+{
+  "title": "tent",
+  "fetchedAt": 1779932380340,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tent",
+    "examine": "The remains of the Oracle's tent on Ice Mountain.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Perils of Ice Mountain",
+    "release": "7 May 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tent",
+    "image": "File:Tent.png",
+    "release": "7 May 2008",
+    "update": "Perils of Ice Mountain",
+    "members": "No",
+    "quest": "Perils of Ice Mountain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "It will reappear at the bottom of Ice Mountain.",
+    "kept": "always",
+    "examine": "The remains of the Oracle's tent on Ice Mountain.",
+    "weight": "30",
+    "id": "13232"
+  },
+  "_cachedAt": 1779932380340
+}

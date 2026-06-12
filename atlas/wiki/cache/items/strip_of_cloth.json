@@ -1,0 +1,43 @@
+{
+  "title": "strip of cloth",
+  "fetchedAt": 1779921469257,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strip of cloth",
+    "examine": "Can be used to craft wizard armour.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5366,
+    "quest": "No",
+    "release": "20 September 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921469256
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strip of cloth",
+    "image": "File:Strip of cloth.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Craft",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Can be used to craft wizard armour.",
+    "weight": "0.34",
+    "id": "3224"
+  },
+  "_cachedAt": 1779921469257
+}

@@ -1,0 +1,41 @@
+{
+  "title": "weapon poison++ (unfinished)",
+  "fetchedAt": 1779923725745,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Weapon poison++ (unfinished)",
+    "examine": "A vial of coconut milk and some deadly nightshade.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 14,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Weapon poison++ (unfinished)",
+    "image": "File:Weapon poison++ (unfinished).png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A vial of coconut milk and some deadly nightshade.",
+    "weight": "0.035",
+    "calcvalue": "{GETotal¦Cave nightshade seed¦Coconut milk}",
+    "id": "5939"
+  },
+  "_cachedAt": 1779923725745
+}

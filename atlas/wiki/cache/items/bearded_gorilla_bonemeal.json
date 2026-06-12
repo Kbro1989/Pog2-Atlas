@@ -1,0 +1,42 @@
+{
+  "title": "bearded gorilla bonemeal",
+  "fetchedAt": 1779922313757,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bearded gorilla bonemeal",
+    "examine": "A pot of crushed bearded gorilla monkey bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bearded gorilla bonemeal",
+    "image": "File:Bearded gorilla bonemeal.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pot of crushed bearded gorilla monkey bones.",
+    "exchange": "",
+    "weight": "1.5",
+    "id": "4266"
+  },
+  "_cachedAt": 1779922313757
+}

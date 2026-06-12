@@ -1,0 +1,43 @@
+{
+  "title": "soft clay",
+  "fetchedAt": 1779920212380,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soft clay",
+    "examine": "Clay soft enough to mould. Used in Crafting (1).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 February 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soft clay",
+    "image": "File:Soft clay.png",
+    "release": "28 February 2001",
+    "update": "Yet another new quest, and new options menu",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Mould",
+    "value": "2",
+    "convert": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Clay soft enough to mould. Used in Crafting (1).",
+    "weight": "0.907",
+    "id": "1761"
+  },
+  "_cachedAt": 1779920212380
+}

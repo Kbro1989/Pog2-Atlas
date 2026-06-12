@@ -1,0 +1,41 @@
+{
+  "title": "barley",
+  "fetchedAt": 1779923812004,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barley",
+    "examine": "A handful of Barley.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barley",
+    "image": "File:Barley.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A handful of Barley.",
+    "weight": "0.028",
+    "id": "6006"
+  },
+  "_cachedAt": 1779923812004
+}

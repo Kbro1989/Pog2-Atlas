@@ -1,0 +1,40 @@
+{
+  "title": "yanillian seed",
+  "fetchedAt": 1779923012262,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yanillian seed",
+    "examine": "A Yanillian hop seed - plant in a hops patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yanillian seed",
+    "image": "File:Yanillian seed 1.png File:Yanillian seed 2.png File:Yanillian seed 3.png File:Yanillian seed 4.png File:Yanillian seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "210",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A Yanillian hop seed - plant in a hops patch.",
+    "weight": "0",
+    "id": "5309"
+  },
+  "_cachedAt": 1779923012262
+}

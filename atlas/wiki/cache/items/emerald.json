@@ -1,0 +1,42 @@
+{
+  "title": "emerald",
+  "fetchedAt": 1779920107295,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Emerald",
+    "examine": "This looks valuable.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Emerald",
+    "image": "File:Emerald.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This looks valuable.",
+    "weight": "0.002",
+    "id": "1605"
+  },
+  "_cachedAt": 1779920107295
+}

@@ -1,0 +1,12 @@
+{
+  "title": "sink",
+  "fetchedAt": 1779926336107,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>sink</b> is a piece of furniture that can be built in the kitchen of a player-owned house with level 47 in the Construction skill. When made, it grants 300 experience. Players can use an empty bucket or other such item to receive water from the sink. Building a sink requires at least 47 Construction. The difference between this and a pump and drain is purely cosmetic.\n</p>",
+  "_cachedAt": 1779926337612
+}

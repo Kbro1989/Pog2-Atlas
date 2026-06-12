@@ -1,0 +1,43 @@
+{
+  "title": "yew logs",
+  "fetchedAt": 1779920039747,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yew logs",
+    "examine": "Logs cut from a yew tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 798,
+    "quest": "No",
+    "release": "25 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920039747
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yew logs",
+    "image": "File:Yew logs.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "160",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Logs cut from a yew tree.",
+    "weight": "2",
+    "id": "1515"
+  },
+  "_cachedAt": 1779920039747
+}

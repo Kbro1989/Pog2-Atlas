@@ -1,0 +1,41 @@
+{
+  "title": "mirror",
+  "fetchedAt": 1779921190518,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mirror",
+    "examine": "A small mirror, probably used for grooming.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Nature Spirit",
+    "release": "13 July 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mirror",
+    "image": "File:Mirror.png",
+    "release": "13 July 2004",
+    "update": "Nature Spirit Quest",
+    "members": "Yes",
+    "quest": "Nature Spirit",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "examine": "A small mirror, probably used for grooming.",
+    "weight": "0.226",
+    "id": "2966"
+  },
+  "_cachedAt": 1779921190518
+}

@@ -1,0 +1,43 @@
+{
+  "title": "divine sigil",
+  "fetchedAt": 1779932838234,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Divine sigil",
+    "examine": "A sigil in the shape of a divine symbol.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10010465,
+    "quest": "No",
+    "release": "15 September 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779932838234
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Divine sigil",
+    "image": "File:Divine sigil.png",
+    "release": "15 September 2008",
+    "update": "Summer's End",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A sigil in the shape of a divine symbol.",
+    "weight": "0.2",
+    "id": "13748"
+  },
+  "_cachedAt": 1779932838234
+}

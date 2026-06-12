@@ -1,0 +1,42 @@
+{
+  "title": "a brooch",
+  "fetchedAt": 1779932575875,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A brooch",
+    "examine": "Some ladies jewellery.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Meeting History",
+    "release": "5 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A brooch",
+    "image": "File:A brooch.png",
+    "release": "5 August 2008",
+    "update": "Meeting History",
+    "members": "Yes",
+    "quest": "Meeting History",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Hopefully, you can find another.",
+    "kept": "never",
+    "actions": "Destroy",
+    "examine": "Some ladies jewellery.",
+    "weight": "0.001",
+    "id": "13592",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779932575875
+}

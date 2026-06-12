@@ -1,0 +1,40 @@
+{
+  "title": "large cog",
+  "fetchedAt": 1779928059392,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Large cog",
+    "examine": "A large cog.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop II",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Large cog",
+    "image": "File:Large cog.png",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "Elemental Workshop II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A large cog.",
+    "weight": "2.721",
+    "id": "9724"
+  },
+  "_cachedAt": 1779928059392
+}

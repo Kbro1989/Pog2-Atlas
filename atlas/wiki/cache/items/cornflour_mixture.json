@@ -1,0 +1,41 @@
+{
+  "title": "cornflour mixture",
+  "fetchedAt": 1779925121620,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cornflour mixture",
+    "examine": "A mixture of milk, cream and cornflour.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cornflour mixture",
+    "image": "File:Cornflour mixture.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty, Destroy",
+    "value": "1",
+    "destroy": "I'll have to get all the ingredients again.",
+    "kept": "always",
+    "examine": "A mixture of milk, cream and cornflour.",
+    "weight": "1.36",
+    "id": "7470"
+  },
+  "_cachedAt": 1779925121620
+}

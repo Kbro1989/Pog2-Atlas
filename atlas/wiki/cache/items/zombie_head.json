@@ -1,0 +1,42 @@
+{
+  "title": "zombie head",
+  "fetchedAt": 1779924456237,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zombie head",
+    "examine": "Alas...I hardly knew him.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zombie head",
+    "image": "File:Zombie head.png",
+    "release": "31 October 2005",
+    "update": "Halloween Update!!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Talk-At, Display, Question",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Alas...I hardly knew him.",
+    "weight": "2.721",
+    "restriction": "limited",
+    "id": "6722"
+  },
+  "_cachedAt": 1779924456237
+}

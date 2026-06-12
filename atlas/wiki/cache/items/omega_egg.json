@@ -1,0 +1,43 @@
+{
+  "title": "omega egg",
+  "fetchedAt": 1779929545555,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Omega egg",
+    "examine": "A heated, poisoned, spiky egg. Pass to the Collector for loading.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Omega egg",
+    "image": "File:Omega egg.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You wouldn't do this!",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A heated, poisoned, spiky egg. Pass to the Collector for loading.",
+    "weight": "0.02",
+    "id": "10537"
+  },
+  "_cachedAt": 1779929545555
+}

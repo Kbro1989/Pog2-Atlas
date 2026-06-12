@@ -1,0 +1,41 @@
+{
+  "title": "trolley",
+  "fetchedAt": 1779924201001,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Trolley",
+    "examine": "I can use this to move heavy objects.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Trolley",
+    "image": "File:Trolley.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another trolley from Queen Ellamaria in Varrock.",
+    "kept": "always",
+    "examine": "I can use this to move heavy objects.",
+    "weight": "0.08",
+    "id": "6478"
+  },
+  "_cachedAt": 1779924201001
+}

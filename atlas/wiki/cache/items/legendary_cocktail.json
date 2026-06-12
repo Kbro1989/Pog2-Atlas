@@ -1,0 +1,40 @@
+{
+  "title": "legendary cocktail",
+  "fetchedAt": 1779921810963,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Legendary cocktail",
+    "examine": "Probably the greatest cocktail in the world.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.45,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Legendary cocktail",
+    "image": "File:Legendary cocktail.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Probably the greatest cocktail in the world.",
+    "weight": "0.45",
+    "id": "3707"
+  },
+  "_cachedAt": 1779921810963
+}

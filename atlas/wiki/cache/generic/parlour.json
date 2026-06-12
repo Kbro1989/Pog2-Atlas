@@ -1,0 +1,12 @@
+{
+  "title": "parlour",
+  "fetchedAt": 1779926735102,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Parlour</b> in a player-owned house is one of the only two types of rooms a player can build starting at level 1 Construction. Every player's first house starts with this room and a garden. Building this room will cost the player 1,000 coins.\n</p><p>This room is initially for low-level training, and later its main useful item are bookcases. Utilising bookcases save bank space as every reference book unlocked by the player can be stored making it readily accessible by players. This means that books held in the bank are no longer needed. However, once a study or a quest hall is built, these rooms also contain bookshelves and therefore the parlour can be removed without loss of utility, especially if players are short of rooms. The only other practical use for a parlour is the experience gained from lighting a fire in the fireplace.\n</p><p>Material for most objects can be bought from shops run by suppliers such as Construction supplies (run by the sawmill operator in Varrock) and Keldagrim stonemason (run by the stonemason in Keldagrim).\n</p>",
+  "_cachedAt": 1779926736591
+}

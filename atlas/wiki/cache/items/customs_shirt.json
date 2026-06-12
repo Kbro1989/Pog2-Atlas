@@ -1,0 +1,53 @@
+{
+  "title": "customs shirt",
+  "fetchedAt": 1779932431179,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Customs shirt",
+    "examine": "The top of a Customs Officer's uniform.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Customs shirt",
+    "image": "File:Customs shirt.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this shirt you will need to kill another Customs officer for a replacement.",
+    "kept": "never",
+    "examine": "The top of a Customs Officer's uniform.",
+    "weight": "1",
+    "id": "13297"
+  },
+  "_cachedAt": 1779932431179
+}

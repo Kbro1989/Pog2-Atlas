@@ -1,0 +1,18 @@
+{
+  "title": "fremennik shirt",
+  "fetchedAt": 1779921889358,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "tier": "n/a",
+    "requirements": "None",
+    "class": "None",
+    "slot": "torso",
+    "image": "Fremennik shirt (grey) equipped (male).png"
+  },
+  "pageType": "equipment",
+  "extract": "<p><b>Fremennik shirts</b> can be bought from Yrsa's Accoutrements in Rellekka and Miscellanian Clothes Shop in Miscellania and Etceteria dungeon.\n</p>\n<ul><li><span><span typeof=\"mw:File\"></span></span>Fremennik shirt (blue)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Fremennik shirt (brown)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Fremennik shirt (grey)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Fremennik shirt (red)</li>\n<li><span><span typeof=\"mw:File\"></span></span>Fremennik shirt (tan)</li></ul>",
+  "_cachedAt": 1779921890880
+}

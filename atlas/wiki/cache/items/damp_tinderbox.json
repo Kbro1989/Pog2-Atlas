@@ -1,0 +1,41 @@
+{
+  "title": "damp tinderbox",
+  "fetchedAt": 1779922142579,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Damp tinderbox",
+    "examine": "Not so useful for lighting a fire.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Damp tinderbox",
+    "image": "File:Damp tinderbox.png",
+    "release": "21 December 2004",
+    "update": "The Haunted Mine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "Not so useful for lighting a fire.",
+    "weight": "0.035",
+    "id": "4073"
+  },
+  "_cachedAt": 1779922142579
+}

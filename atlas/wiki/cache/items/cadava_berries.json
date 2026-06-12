@@ -1,0 +1,41 @@
+{
+  "title": "cadava berries",
+  "fetchedAt": 1779919336072,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cadava berries",
+    "examine": "Poisonous berries.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cadava berries",
+    "image": "File:Cadava berries.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Poisonous berries.",
+    "weight": "0.007",
+    "id": "753"
+  },
+  "_cachedAt": 1779919336072
+}

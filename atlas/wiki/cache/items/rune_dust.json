@@ -1,0 +1,39 @@
+{
+  "title": "rune dust",
+  "fetchedAt": 1779924183577,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rune dust",
+    "examine": "Crushed rune essence.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune dust",
+    "image": "File:Rune dust.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Crushed rune essence.",
+    "weight": "0.002",
+    "id": "6467"
+  },
+  "_cachedAt": 1779924183577
+}

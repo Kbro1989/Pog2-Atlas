@@ -1,0 +1,12 @@
+{
+  "title": "page",
+  "fetchedAt": 1779928027815,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Page</b> may refer to:\n</p>\n<ul><li>Pages</li>\n<li>A journal page</li>\n<li>Ancient pages</li>\n<li>Book pages\n<ul><li>Book page 1</li>\n<li>Book page 2</li>\n<li>Book page 3</li></ul></li>\n<li>Codex page</li>\n<li>God pages\n<ul><li>Ancient pages</li>\n<li>Armadyl pages</li>\n<li>Bandos pages</li>\n<li>Guthix pages</li>\n<li>Zamorak pages</li>\n<li>Saradomin pages</li></ul></li>\n<li>Order journal pages</li>\n<li>Slug Menace\n<ul><li>Page 1</li>\n<li>Page 2</li>\n<li>Page 3</li></ul></li>\n<li>Torn page</li></ul>",
+  "_cachedAt": 1779928029311
+}

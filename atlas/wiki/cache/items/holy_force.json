@@ -1,0 +1,41 @@
+{
+  "title": "holy force",
+  "fetchedAt": 1779919331223,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Holy force",
+    "examine": "A powerful spell for good.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Holy force",
+    "image": "File:Holy force.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Cast Spell",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A powerful spell for good.",
+    "weight": "0.02",
+    "id": "748"
+  },
+  "_cachedAt": 1779919331223
+}

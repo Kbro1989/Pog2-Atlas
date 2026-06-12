@@ -1,0 +1,43 @@
+{
+  "title": "chocolate chip crunchies",
+  "fetchedAt": 1779927858226,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chocchip crunchies",
+    "examine": "Yum... smells good.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chocchip crunchies",
+    "image": "File:Chocchip crunchies.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Yum... smells good.",
+    "weight": "0.25",
+    "id": "2209"
+  },
+  "_cachedAt": 1779927858226
+}

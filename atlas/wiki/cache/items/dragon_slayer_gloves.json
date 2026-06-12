@@ -1,0 +1,53 @@
+{
+  "title": "dragon slayer gloves",
+  "fetchedAt": 1779932257257,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dragon slayer gloves",
+    "examine": "A pair of mystical gloves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon slayer gloves",
+    "image": "File:Dragon slayer gloves.png",
+    "release": "9 April 2008",
+    "update": "Fist of Guthix",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Inspect, Destroy",
+    "options_equipped": "Inspect",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pair of mystical gloves.",
+    "weight": "0.226",
+    "id": "12862"
+  },
+  "_cachedAt": 1779932257257
+}

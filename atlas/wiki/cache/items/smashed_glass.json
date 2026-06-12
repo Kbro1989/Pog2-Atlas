@@ -1,0 +1,39 @@
+{
+  "title": "smashed glass",
+  "fetchedAt": 1779919306974,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Smashed glass",
+    "examine": "Fragments of a broken container.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smashed glass",
+    "image": "File:Smashed glass.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Fragments of a broken container.",
+    "weight": "0.002",
+    "id": "733"
+  },
+  "_cachedAt": 1779919306974
+}

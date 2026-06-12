@@ -1,0 +1,43 @@
+{
+  "title": "diamond bolt tips",
+  "fetchedAt": 1779927688318,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Diamond bolt tips",
+    "examine": "Diamond bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 76,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927688318
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diamond bolt tips",
+    "image": "File:Diamond bolt tips 1.png File:Diamond bolt tips 2.png File:Diamond bolt tips 3.png File:Diamond bolt tips 4.png File:Diamond bolt tips 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "actions": "Tip",
+    "value": "133",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Diamond bolt tips.",
+    "weight": "0",
+    "id": "9192"
+  },
+  "_cachedAt": 1779927688318
+}

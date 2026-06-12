@@ -1,0 +1,41 @@
+{
+  "title": "yo-yo",
+  "fetchedAt": 1779922147854,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yo-yo",
+    "examine": "A gift from Santa.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "21 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yo-yo",
+    "image": "File:Yo-yo.png",
+    "release": "21 December 2004",
+    "update": "Santa, Flax and Castlewars",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Play, Loop, Walk, Crazy",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A gift from Santa.",
+    "weight": "0.01",
+    "restriction": "limited",
+    "id": "4079"
+  },
+  "_cachedAt": 1779922147854
+}

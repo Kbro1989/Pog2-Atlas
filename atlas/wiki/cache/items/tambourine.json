@@ -1,0 +1,52 @@
+{
+  "title": "tambourine",
+  "fetchedAt": 1779932668498,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 48,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Tambourine",
+    "examine": "For making a happy noise.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tambourine",
+    "image": "File:Tambourine.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to speak to the ringmaster to get another.",
+    "kept": "always",
+    "examine": "For making a happy noise.",
+    "weight": "0.5",
+    "id": "13671"
+  },
+  "_cachedAt": 1779932668498
+}

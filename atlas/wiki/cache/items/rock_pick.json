@@ -1,0 +1,39 @@
+{
+  "title": "rock pick",
+  "fetchedAt": 1779919225214,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rock pick",
+    "examine": "A small pick for digging.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 July 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rock pick",
+    "image": "File:Rock pick.png",
+    "release": "9 July 2003",
+    "update": "New Digsite Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A small pick for digging.",
+    "weight": "0.056",
+    "id": "675"
+  },
+  "_cachedAt": 1779919225214
+}

@@ -1,0 +1,40 @@
+{
+  "title": "book of portraiture",
+  "fetchedAt": 1779922794054,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Book of portraiture",
+    "examine": "A book explaining the art of portraiture.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Zogre Flesh Eaters",
+    "release": "17 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Book of portraiture",
+    "image": "File:Book of portraiture.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "Zogre Flesh Eaters",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A book explaining the art of portraiture.",
+    "weight": "1",
+    "id": "4817"
+  },
+  "_cachedAt": 1779922794054
+}

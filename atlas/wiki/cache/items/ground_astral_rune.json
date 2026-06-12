@@ -1,0 +1,43 @@
+{
+  "title": "ground astral rune",
+  "fetchedAt": 1779930111425,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground astral rune",
+    "examine": "A ground astral rune.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Dream Mentor",
+    "release": "15 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground astral rune",
+    "image": "File:Ground astral rune.png",
+    "release": "15 May 2007",
+    "update": "Dream Mentor",
+    "members": "Yes",
+    "quest": "Dream Mentor",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "You'll have to grind an astral rune to get another.",
+    "kept": "always",
+    "examine": "A ground astral rune.",
+    "exchange": "",
+    "weight": "0.004",
+    "id": "11155"
+  },
+  "_cachedAt": 1779930111425
+}

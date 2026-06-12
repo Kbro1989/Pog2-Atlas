@@ -1,0 +1,42 @@
+{
+  "title": "dramen branch",
+  "fetchedAt": 1779919357093,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dramen branch",
+    "examine": "A limb of the fabled Dramen tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 15,
+    "quest": "Lost City, Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dramen branch",
+    "image": "File:Dramen branch.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Lost City, Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Craft, Destroy",
+    "value": "15",
+    "destroy": "You can get another branch if you chop the dramen tree underneath Entrana again.",
+    "kept": "always",
+    "examine": "A limb of the fabled Dramen tree.",
+    "weight": "2.267",
+    "id": "771"
+  },
+  "_cachedAt": 1779919357093
+}

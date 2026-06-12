@@ -1,0 +1,42 @@
+{
+  "title": "base key",
+  "fetchedAt": 1779934164872,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Base key",
+    "examine": "A key which may be for Zemouregal's base. (The Curse of Arrav)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Base key",
+    "image": "File:Base key.png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to get a new one behind the tapestry in Zemouregal's fortress.",
+    "kept": "always",
+    "examine": "A key which may be for Zemouregal's base. (The Curse of Arrav)",
+    "weight": "0.001",
+    "id": "15108",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779934164872
+}

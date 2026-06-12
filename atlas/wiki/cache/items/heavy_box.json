@@ -1,0 +1,41 @@
+{
+  "title": "heavy box",
+  "fetchedAt": 1779925599994,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Heavy box",
+    "examine": "A box full of stolen Etceterian items.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Royal Trouble",
+    "release": "22 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Heavy box",
+    "image": "File:Heavy box.png",
+    "release": "22 May 2006",
+    "update": "Royal Trouble",
+    "members": "Yes",
+    "quest": "Royal Trouble",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "10",
+    "destroy": "You can get your box back by talking to the guard by the dungeon entrance in Etceteria.",
+    "kept": "always",
+    "examine": "A box full of stolen Etceterian items.",
+    "weight": "0.01",
+    "id": "7959"
+  },
+  "_cachedAt": 1779925599994
+}

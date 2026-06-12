@@ -1,0 +1,39 @@
+{
+  "title": "m'speak amulet",
+  "fetchedAt": 1779922087251,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "M'speak amulet",
+    "examine": "It's an unstrung amulet of monkeyspeak. It makes vague chattering noises.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "Monkey Madness",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "M'speak amulet",
+    "image": "File:M'speak amulet.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's an unstrung amulet of monkeyspeak. It makes vague chattering noises.",
+    "weight": "1.36",
+    "id": "4022"
+  },
+  "_cachedAt": 1779922087251
+}

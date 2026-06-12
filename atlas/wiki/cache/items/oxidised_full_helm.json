@@ -1,0 +1,41 @@
+{
+  "title": "oxidised full helm",
+  "fetchedAt": 1779930934896,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oxidised full helm",
+    "examine": "It has been oxidised.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oxidised full helm",
+    "image": "File:Oxidised full helm.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "I can make another one by using camel dung on a bronze full helmet.",
+    "kept": "always",
+    "examine": "It has been oxidised.",
+    "weight": "2.721",
+    "id": "12000"
+  },
+  "_cachedAt": 1779930934896
+}

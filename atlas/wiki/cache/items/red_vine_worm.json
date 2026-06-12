@@ -1,0 +1,40 @@
+{
+  "title": "red vine worm",
+  "fetchedAt": 1779917350067,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red vine worm",
+    "examine": "Wormy.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fishing Contest",
+    "release": "28 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red vine worm",
+    "image": "File:Red vine worm.png",
+    "release": "28 May 2002",
+    "update": "Latest RuneScape News (28 May 2002)",
+    "members": "Yes",
+    "quest": "Fishing Contest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Wormy.",
+    "weight": "0",
+    "id": "25"
+  },
+  "_cachedAt": 1779917350067
+}

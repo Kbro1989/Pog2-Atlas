@@ -1,0 +1,41 @@
+{
+  "title": "raw cave eel",
+  "fetchedAt": 1779922886370,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw cave eel",
+    "examine": "It's incredibly slimy.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw cave eel",
+    "image": "File:Raw cave eel.png",
+    "release": "31 May 2005",
+    "update": "New Appointment in Lumbridge",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "Gemw",
+    "examine": "It's incredibly slimy.",
+    "weight": "0.5",
+    "id": "5001"
+  },
+  "_cachedAt": 1779922886370
+}

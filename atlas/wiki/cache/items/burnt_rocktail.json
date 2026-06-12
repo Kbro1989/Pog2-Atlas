@@ -1,0 +1,41 @@
+{
+  "title": "burnt rocktail",
+  "fetchedAt": 1779934386289,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt rocktail",
+    "examine": "Oops!",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "17 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt rocktail",
+    "image": "File:Burnt rocktail.png",
+    "release": "17 September 2009",
+    "update": "Living Rock Caverns",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oops!",
+    "weight": "0",
+    "id": "15274"
+  },
+  "_cachedAt": 1779934386289
+}

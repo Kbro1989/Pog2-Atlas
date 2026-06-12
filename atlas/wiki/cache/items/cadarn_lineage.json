@@ -1,0 +1,40 @@
+{
+  "title": "cadarn lineage",
+  "fetchedAt": 1779922272088,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cadarn lineage",
+    "examine": "A book on Cadarn clan history.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Roving Elves",
+    "release": "7 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cadarn lineage",
+    "image": "File:Cadarn lineage.png",
+    "release": "7 February 2005",
+    "update": "Roving Elves",
+    "members": "Yes",
+    "quest": "Roving Elves",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A book on Cadarn clan history.",
+    "weight": "0.51",
+    "id": "4209"
+  },
+  "_cachedAt": 1779922272088
+}

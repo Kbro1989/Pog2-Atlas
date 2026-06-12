@@ -1,0 +1,12 @@
+{
+  "title": "hallvar",
+  "fetchedAt": 1779918055532,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Hallvar</b> can be found wandering the small rocky outcrop in the Jatizso troll cave below Jatizso. He is enclosed in a small area which contains 4 Banite ore rocks. Hallvar is able to note ore, which makes this spot the best for gathering banite ore in large quantities.\n</p><p>Inside the dungeon, Hallvar is located at the south east corner, a short distance east of the stairs, on the other side of a chasm. In order to reach him, players have to cross a slippery log. He can only be accessed by players who are wearing Fremennik sea boots 4, without wearing the boots players will get the message \"<i>You'll need some special boots to cross that log.</i>\"\n</p><p>A right click \"cert-ore\" option on Hallvar quickly turns all the ores in your inventory into notes. Alternatively, a player can go through a short, slightly humorous conversation, after which Hallvar exchanges your ores for \"paper.\"\n</p><p>Hallvar is unable to note tuned banite ore even though it can be gathered within his area by using the Tune Banite Ore spell directly on the banite ore rocks.\n</p>",
+  "_cachedAt": 1779918056912
+}

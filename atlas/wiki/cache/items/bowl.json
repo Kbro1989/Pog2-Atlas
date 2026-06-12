@@ -1,0 +1,41 @@
+{
+  "title": "bowl",
+  "fetchedAt": 1779920385930,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bowl",
+    "examine": "Useful for mixing things.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bowl",
+    "image": "File:Bowl.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for mixing things.",
+    "weight": "0.453",
+    "id": "1923"
+  },
+  "_cachedAt": 1779920385930
+}

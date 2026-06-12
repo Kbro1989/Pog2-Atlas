@@ -1,0 +1,40 @@
+{
+  "title": "basilisk head",
+  "fetchedAt": 1779925623097,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Basilisk head",
+    "examine": "I should get it stuffed!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Basilisk head",
+    "image": "File:Basilisk head.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "4000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I should get it stuffed!",
+    "weight": "10",
+    "id": "7977"
+  },
+  "_cachedAt": 1779925623097
+}

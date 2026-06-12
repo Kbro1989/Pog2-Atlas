@@ -1,0 +1,41 @@
+{
+  "title": "miazrqa's pendant",
+  "fetchedAt": 1779930162411,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Miazrqa's pendant",
+    "examine": "The pendant belonging to Miazrqa.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Miazrqa's pendant",
+    "image": "File:Miazrqa's pendant.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You will need to try and find another pendant in the mouse hole if you destroy this.",
+    "kept": "always",
+    "examine": "The pendant belonging to Miazrqa.",
+    "weight": "0.01",
+    "id": "11197"
+  },
+  "_cachedAt": 1779930162411
+}

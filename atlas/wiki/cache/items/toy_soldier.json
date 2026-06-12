@@ -1,0 +1,42 @@
+{
+  "title": "toy soldier",
+  "fetchedAt": 1779925411572,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toy soldier",
+    "examine": "Nice bit of crafting!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toy soldier",
+    "image": "File:Toy soldier.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wind",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Nice bit of crafting!",
+    "weight": "1",
+    "id": "7759"
+  },
+  "_cachedAt": 1779925411572
+}

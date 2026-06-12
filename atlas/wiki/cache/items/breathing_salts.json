@@ -1,0 +1,40 @@
+{
+  "title": "breathing salts",
+  "fetchedAt": 1779922479971,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Breathing salts",
+    "examine": "An airtight pot with something inside, most likely breathing salts.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Small Favour",
+    "release": "28 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Breathing salts",
+    "image": "File:Breathing salts.png",
+    "release": "28 February 2005",
+    "update": "One Small Favour",
+    "members": "Yes",
+    "quest": "One Small Favour",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An airtight pot with something inside, most likely breathing salts.",
+    "weight": "0.001",
+    "id": "4442",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779922479971
+}

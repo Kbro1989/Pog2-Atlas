@@ -1,0 +1,41 @@
+{
+  "title": "rubium",
+  "fetchedAt": 1779931949360,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rubium",
+    "examine": "Be careful with this near water!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Kennith's Concerns",
+    "release": "11 March 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rubium",
+    "image": "File:Rubium.png",
+    "release": "11 March 2008",
+    "update": "Kennith's Concerns",
+    "members": "Yes",
+    "quest": "Kennith's Concerns",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Destroy",
+    "value": "0",
+    "destroy": "Rubium is very unstable - if you drop it, it will disintegrate. Are you sure you want to do this?",
+    "disassembly": "Yes",
+    "kept": "reclaimable",
+    "examine": "Be careful with this near water!",
+    "weight": "1",
+    "id": "12630"
+  },
+  "_cachedAt": 1779931949360
+}

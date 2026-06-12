@@ -1,0 +1,42 @@
+{
+  "title": "charcoal",
+  "fetchedAt": 1779919530840,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Charcoal",
+    "examine": "A lump of charcoal.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Charcoal",
+    "image": "File:Charcoal.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Grind",
+    "value": "45",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A lump of charcoal.",
+    "weight": "0.005",
+    "id": "973"
+  },
+  "_cachedAt": 1779919530840
+}

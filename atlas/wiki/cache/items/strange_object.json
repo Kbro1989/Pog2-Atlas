@@ -1,0 +1,42 @@
+{
+  "title": "strange object",
+  "fetchedAt": 1779921820117,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strange object",
+    "examine": "It's some kind of weird little parcel thing.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strange object",
+    "image": "File:Strange object.png",
+    "aka": "Cherry bomb",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Light",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's some kind of weird little parcel thing.",
+    "weight": "0.001",
+    "id": "3713"
+  },
+  "_cachedAt": 1779921820117
+}

@@ -1,0 +1,12 @@
+{
+  "title": "volcanic habitat",
+  "fetchedAt": 1779934310887,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Volcanic habitat</b> is the highest-level Habitat the player can build in the Menagerie of a Player-owned house. It requires 100 lava runes, 5 stone slabs, 1 bagged dead tree and Construction level of 77 to be built, and grants 77 experience upon completion. It is purely ornamental and has no practical uses. Even though the habitat is technically not a piece of furniture, it still requires a saw and hammer to build.\n</p><p>The fact that Stone slabs are one of the building materials makes TokTz-Ket-Dill quest a requirement to build the habitat. It is also the first use of stone slabs outside the quest.\n</p><p>This habitat will make the menagerie resemble the Wilderness; it has a small bubbling volcano, scorched ground and a burning tree.\n</p><p>Despite being the highest-levelled habitat, this is also the cheapest to make, costing only <span>85,900</span> coins based on current GE prices for the lava runes and assuming that the bagged dead tree is bought from the garden supplier in Falador.\n</p>",
+  "_cachedAt": 1779934312436
+}

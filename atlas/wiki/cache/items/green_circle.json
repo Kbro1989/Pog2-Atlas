@@ -1,0 +1,40 @@
+{
+  "title": "green circle",
+  "fetchedAt": 1779927920823,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Green circle",
+    "examine": "A green circular crystalline disc.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Eyes of Glouphrie   The Path of Glouphrie",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green circle",
+    "image": "File:Green circle.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "The Eyes of Glouphrie   The Path of Glouphrie",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A green circular crystalline disc.",
+    "weight": "0",
+    "id": "9609"
+  },
+  "_cachedAt": 1779927920823
+}

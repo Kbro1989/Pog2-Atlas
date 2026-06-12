@@ -1,0 +1,41 @@
+{
+  "title": "shortcut key",
+  "fetchedAt": 1779928001562,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shortcut key",
+    "examine": "A key allowing a shortcut into the Sanguinesti region. (Darkness of Hallowvale)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.055,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Darkness of Hallowvale",
+    "release": "4 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shortcut key",
+    "image": "File:Shortcut key.png",
+    "release": "4 September 2006",
+    "update": "Myreque Pt III - Darkness of Hallowvale",
+    "members": "Yes",
+    "quest": "The Darkness of Hallowvale",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to keyring, Destroy",
+    "value": "1",
+    "destroy": "Safalaan gave you this key as a reward for helping out in Meiyerditch, you can get another key from him.",
+    "kept": "always",
+    "examine": "A key allowing a shortcut into the Sanguinesti region. (Darkness of Hallowvale)",
+    "weight": "0.055",
+    "id": "9662"
+  },
+  "_cachedAt": 1779928001562
+}

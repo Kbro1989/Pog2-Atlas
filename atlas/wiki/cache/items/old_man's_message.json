@@ -1,0 +1,40 @@
+{
+  "title": "old man's message",
+  "fetchedAt": 1779923278926,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Old man's message",
+    "examine": "The Wise Old Man of Draynor Village asked you to take this to someone.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.07,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Old man's message",
+    "image": "File:Old man's message.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The Wise Old Man of Draynor Village asked you to take this to someone.",
+    "weight": "0.07",
+    "id": "5506"
+  },
+  "_cachedAt": 1779923278926
+}

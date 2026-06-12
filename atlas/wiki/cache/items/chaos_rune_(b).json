@@ -1,0 +1,41 @@
+{
+  "title": "chaos rune (b)",
+  "fetchedAt": 1779935996851,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chaos rune",
+    "examine": "A medium level catalytic rune.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chaos rune",
+    "image": "File:Chaos rune.png",
+    "release": "24 May 2001",
+    "update": "New magic system online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "140",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A medium level catalytic rune.",
+    "weight": "0",
+    "id": "562"
+  },
+  "_cachedAt": 1779935996851
+}

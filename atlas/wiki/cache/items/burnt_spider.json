@@ -1,0 +1,41 @@
+{
+  "title": "burnt spider",
+  "fetchedAt": 1779924095376,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt spider",
+    "examine": "A badly burnt spider threaded onto a charred skewer stick.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt spider",
+    "image": "File:Burnt spider.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A badly burnt spider threaded onto a charred skewer stick.",
+    "weight": "0",
+    "id": "6301"
+  },
+  "_cachedAt": 1779924095376
+}

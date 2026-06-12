@@ -1,0 +1,42 @@
+{
+  "title": "guthans armor",
+  "fetchedAt": 1779910399482,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barrows - Guthan's set",
+    "examine": "Grand Exchange set containing Guthan's helm, body, chainskirt and warspear.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barrows - Guthan's set",
+    "image": "File:Barrows - Guthan's set.png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Grand Exchange set containing Guthan's helm, body, chainskirt and warspear.",
+    "weight": "2.267",
+    "id": "11850"
+  },
+  "_cachedAt": 1779910399482
+}

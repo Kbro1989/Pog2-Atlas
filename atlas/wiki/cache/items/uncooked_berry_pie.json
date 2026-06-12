@@ -1,0 +1,43 @@
+{
+  "title": "uncooked berry pie",
+  "fetchedAt": 1779920623805,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncooked berry pie",
+    "examine": "This would be much more appetising cooked.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3068,
+    "quest": "No",
+    "release": "17 March 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920623804
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncooked berry pie",
+    "image": "File:Uncooked berry pie.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This would be much more appetising cooked.",
+    "weight": "0.5",
+    "id": "2321"
+  },
+  "_cachedAt": 1779920623805
+}

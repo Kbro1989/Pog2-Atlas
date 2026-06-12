@@ -1,0 +1,41 @@
+{
+  "title": "damp planks",
+  "fetchedAt": 1779929970177,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Damp planks",
+    "examine": "A number of dripping, waterlogged planks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Olaf's Quest",
+    "release": "10 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Damp planks",
+    "image": "File:Damp planks.png",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "quest": "Olaf's Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "0",
+    "destroy": "These logs will be destroyed if you drop them and you will need to see Olaf Hradson to get some more.",
+    "kept": "always",
+    "examine": "A number of dripping, waterlogged planks.",
+    "weight": "0.2",
+    "id": "11031"
+  },
+  "_cachedAt": 1779929970177
+}

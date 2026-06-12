@@ -1,0 +1,43 @@
+{
+  "title": "dragon arrowheads",
+  "fetchedAt": 1779930201625,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragon arrowheads",
+    "examine": "Dragon talons, usable as arrowheads.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 303,
+    "quest": "No",
+    "release": "11 June 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930201625
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon arrowheads",
+    "image": "File:Dragon arrowheads 1.png File:Dragon arrowheads 2.png File:Dragon arrowheads 3.png File:Dragon arrowheads 4.png File:Dragon arrowheads 5.png",
+    "release": "11 June 2007",
+    "update": "The Dark Bow",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Tip",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Dragon talons, usable as arrowheads.",
+    "weight": "0",
+    "id": "11237"
+  },
+  "_cachedAt": 1779930201625
+}

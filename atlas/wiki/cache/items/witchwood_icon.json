@@ -1,0 +1,51 @@
+{
+  "title": "witchwood icon",
+  "fetchedAt": 1779927424847,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 1,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Witchwood icon",
+    "examine": "A stick on a string... pure style.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 900,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Witchwood icon",
+    "image": "File:Witchwood icon.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "900",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A stick on a string... pure style.",
+    "weight": "0.007",
+    "id": "8923"
+  },
+  "_cachedAt": 1779927424847
+}

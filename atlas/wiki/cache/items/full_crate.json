@@ -1,0 +1,41 @@
+{
+  "title": "full crate",
+  "fetchedAt": 1779930915859,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Full crate",
+    "examine": "A crate full of gear.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dealing with Scabaras",
+    "release": "2 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Full crate",
+    "image": "File:Full crate.png",
+    "release": "2 January 2008",
+    "update": "Dealing with Scabaras",
+    "members": "Yes",
+    "quest": "Dealing with Scabaras",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty, Destroy",
+    "value": "1",
+    "destroy": "I can obtain another one from the archaeologists near Sophanem.",
+    "kept": "always",
+    "examine": "A crate full of gear.",
+    "weight": "30",
+    "id": "11971"
+  },
+  "_cachedAt": 1779930915859
+}

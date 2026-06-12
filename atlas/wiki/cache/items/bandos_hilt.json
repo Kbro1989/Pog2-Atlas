@@ -1,0 +1,43 @@
+{
+  "title": "bandos hilt",
+  "fetchedAt": 1779930681467,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bandos hilt",
+    "examine": "Brimming with potential.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 377506,
+    "quest": "No",
+    "release": "28 August 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930681467
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bandos hilt",
+    "image": "File:Bandos hilt.png",
+    "release": "28 August 2007",
+    "update": "God Wars Dungeon",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "500000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Brimming with potential.",
+    "weight": "2.5",
+    "id": "11704"
+  },
+  "_cachedAt": 1779930681467
+}

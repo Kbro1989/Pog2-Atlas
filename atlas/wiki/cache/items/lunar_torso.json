@@ -1,0 +1,53 @@
+{
+  "title": "lunar torso",
+  "fetchedAt": 1779927635296,
+  "bonuses": {
+    "tier": 60,
+    "slot": "body",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 226,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lunar torso",
+    "examine": "Provides good protection.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4.535,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar torso",
+    "image": "File:Lunar torso.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "100",
+    "destroy": "The Oneiromancer might be able to help you get another.",
+    "kept": "reclaimable",
+    "ikod": "120000",
+    "examine": "Provides good protection.",
+    "weight": "4.535",
+    "id": "9097"
+  },
+  "_cachedAt": 1779927635296
+}

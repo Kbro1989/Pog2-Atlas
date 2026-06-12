@@ -1,0 +1,12 @@
+{
+  "title": "raven",
+  "fetchedAt": 1779931803519,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Raven</b> is a pet a player may have at level 50 Summoning. Ravens have to be hatched from a Raven egg by using the egg on an incubator located in any pet shop. Players can talk to ravens, but can only understand them at level 60 Summoning. Ravens have two growth stages, unlike god birds which have three. As of 2022 ravens and raven chicks can no longer be fed.\n</p><p>Raven eggs are found in Bird's nests randomly obtained during Woodcutting and found in nests obtained by the Evil tree Distraction and Diversion. They can be found in nests obtained by Managing Miscellania, but <b>not</b> in nests obtained from Wyson the gardener in exchange for Mole skins or Mole claws.\n</p><p>The first egg hatched will return a baby raven which you can toggle into its adult variant via the pet interface. Incubate subsequent eggs to unlock the next five variants. These eggs will not return a pet but will add the variant to the Pet Interface. A total of six eggs must be incubated to unlock the base raven and all its variants.\n</p>",
+  "_cachedAt": 1779931805041
+}

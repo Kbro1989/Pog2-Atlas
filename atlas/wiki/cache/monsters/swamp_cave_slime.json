@@ -1,0 +1,216 @@
+{
+  "title": "swamp cave slime",
+  "fetchedAt": 1779922538627,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Cave slime",
+    "combatLevel": 22,
+    "lifePoints": 3150,
+    "maxHit": 0,
+    "weakness": "Slash",
+    "slayerLevel": 17,
+    "slayerCategory": "Cave slimes",
+    "aggressive": false,
+    "poisonous": true,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 157,
+    "defence": 19,
+    "armour": 304,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Swamp tar",
+          "quantity": "1-6",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky iron salvage",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated iron salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated bronze salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated iron salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bronze hatchet",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "15",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "4",
+          "rarity": "30/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "10",
+          "rarity": "39/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "22",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "46",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Rolls separately, first.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Unlit torch",
+          "quantity": "1",
+          "rarity": "11/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Oil lantern frame",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gold stone spirit",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Cave slime",
+    "image": "150px",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "options": "Attack",
+    "examine": "A foul-smelling blob of protoplasm.",
+    "level": "22",
+    "lifepoints": "3150",
+    "slaylvl": "17",
+    "slayxp": "29",
+    "experience": "157.5",
+    "aggressive": "No",
+    "poisonous": "Yes",
+    "slayercat": "Cave slimes",
+    "assigned_by": "turael, jacquelyn, vannaka",
+    "max_melee": "0",
+    "max_ranged": "240",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "12",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged": "123",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "304",
+    "defence": "19",
+    "weakness": "Slash",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "1831"
+  },
+  "_cachedAt": 1779922538627
+}

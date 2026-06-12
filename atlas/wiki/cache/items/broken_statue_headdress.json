@@ -1,0 +1,41 @@
+{
+  "title": "broken statue headdress",
+  "fetchedAt": 1779934064342,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken statue headdress",
+    "examine": "This was once part of a big statue.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken statue headdress",
+    "image": "File:Broken statue headdress.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "5000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "This was once part of a big statue.",
+    "weight": "1.8",
+    "id": "14892"
+  },
+  "_cachedAt": 1779934064342
+}

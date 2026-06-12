@@ -1,0 +1,51 @@
+{
+  "title": "salve amulet (e)",
+  "fetchedAt": 1779929602718,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 3,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Salve amulet (e)",
+    "examine": "Increases the wearer's damage and accuracy by 20% when fighting the undead.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "No",
+    "release": "22 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Salve amulet (e)",
+    "image": "File:Salve amulet (e).png",
+    "release": "22 January 2007",
+    "update": "The Lair of Tarn Razorlor",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Increases the wearer's damage and accuracy by 20% when fighting the undead.",
+    "weight": "0.007",
+    "id": "10588"
+  },
+  "_cachedAt": 1779929602718
+}

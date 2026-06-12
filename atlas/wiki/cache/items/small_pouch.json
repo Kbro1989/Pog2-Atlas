@@ -1,0 +1,43 @@
+{
+  "title": "small pouch",
+  "fetchedAt": 1779923283644,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Small pouch",
+    "examine": "A small pouch used for storing essence.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "No",
+    "release": "13 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Small pouch",
+    "image": "File:Small pouch.png",
+    "release": "13 June 2005",
+    "update": "RuneCraft Update and Tweaks",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Fill, Empty, Check, Use, Configure, Destroy, Examine",
+    "options_bank": "Fill, Empty",
+    "value": "150",
+    "alchable": "no",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable. (See Dark mage for replacement.)",
+    "kept": "never",
+    "examine": "A small pouch used for storing essence.",
+    "exchange": "",
+    "weight": "1",
+    "id": "5509"
+  },
+  "_cachedAt": 1779923283644
+}

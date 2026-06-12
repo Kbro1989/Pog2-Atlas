@@ -1,0 +1,41 @@
+{
+  "title": "right boot",
+  "fetchedAt": 1779922923977,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Right boot",
+    "examine": "A good looking boot, for the right foot. Literally.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Giant Dwarf",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Right boot",
+    "image": "File:Right boot.png",
+    "release": "31 May 2005",
+    "update": "Keldagrim - The Dwarven City",
+    "members": "Yes",
+    "quest": "The Giant Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "You drop the boot on the ground and lose sight of it.",
+    "kept": "always",
+    "examine": "A good looking boot, for the right foot. Literally.",
+    "weight": "0.5",
+    "id": "5063"
+  },
+  "_cachedAt": 1779922923977
+}

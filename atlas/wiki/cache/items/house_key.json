@@ -1,0 +1,42 @@
+{
+  "title": "house key",
+  "fetchedAt": 1779920711643,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "House key",
+    "examine": "A key to the witch's house's front door. (Witch's House)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Witch's House   Grim Tales",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "House key",
+    "image": "File:House key.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "Witch's House   Grim Tales",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "This can be found again beneath a pot outside the witch's house in Taverley.",
+    "kept": "always",
+    "examine": "A key to the witch's house's front door. (Witch's House)",
+    "exchange": "",
+    "weight": "0.01",
+    "id": "2409"
+  },
+  "_cachedAt": 1779920711643
+}

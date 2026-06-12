@@ -1,0 +1,52 @@
+{
+  "title": "pet rock",
+  "fetchedAt": 1779921793350,
+  "bonuses": {
+    "tier": 0,
+    "slot": "2h",
+    "class": "None",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Pet rock",
+    "examine": "The lowest maintenance pet you will ever have.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pet rock",
+    "image": "File:Pet rock.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Interact, Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The lowest maintenance pet you will ever have.",
+    "weight": "1.36",
+    "id": "3695"
+  },
+  "_cachedAt": 1779921793350
+}

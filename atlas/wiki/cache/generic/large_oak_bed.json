@@ -1,0 +1,12 @@
+{
+  "title": "large oak bed",
+  "fetchedAt": 1779925715452,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>large oak bed</b> can be built in the bed hotspot of the Bedroom in a player-owned house. It requires level 34 Construction, 5 oak planks and 2 bolts of cloth to build. When built, it earns the player 330 experience.\n</p>",
+  "_cachedAt": 1779925717092
+}

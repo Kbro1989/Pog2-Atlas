@@ -1,0 +1,53 @@
+{
+  "title": "cape of legends",
+  "fetchedAt": 1779919579088,
+  "bonuses": {
+    "tier": 50,
+    "slot": "cape",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 16,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Cape of legends",
+    "examine": "The cape worn by members of the Legends' Guild.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 450,
+    "quest": "No",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cape of legends",
+    "image": "File:Cape of legends.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Teleport, Toggle destination",
+    "options_equipped": "Teleport, Toggle destination",
+    "value": "450",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The cape worn by members of the Legends' Guild.",
+    "weight": "1.814",
+    "id": "1052",
+    "calcvalue": "450"
+  },
+  "_cachedAt": 1779919579088
+}

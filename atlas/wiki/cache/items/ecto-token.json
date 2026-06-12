@@ -1,0 +1,40 @@
+{
+  "title": "ecto-token",
+  "fetchedAt": 1779922326412,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ecto-token",
+    "examine": "A token with ectoplasm on it.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ecto-token",
+    "image": "File:Ecto-token 1.png File:Ecto-token 2.png File:Ecto-token 3.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "0",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A token with ectoplasm on it.",
+    "weight": "0",
+    "id": "4278"
+  },
+  "_cachedAt": 1779922326412
+}

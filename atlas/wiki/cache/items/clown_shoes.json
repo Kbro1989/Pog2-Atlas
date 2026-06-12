@@ -1,0 +1,52 @@
+{
+  "title": "clown shoes",
+  "fetchedAt": 1779932667072,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Clown shoes",
+    "examine": "For helping clowns stay upright.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clown shoes",
+    "image": "File:Clown shoes.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to speak to the ringmaster to get another.",
+    "kept": "always",
+    "examine": "For helping clowns stay upright.",
+    "weight": "0.5",
+    "id": "13670"
+  },
+  "_cachedAt": 1779932667072
+}

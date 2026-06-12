@@ -1,0 +1,43 @@
+{
+  "title": "rock-shell chunk",
+  "fetchedAt": 1779923985369,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rock-shell chunk",
+    "examine": "A spherical chunk of rock-shell.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2450,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923985368
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rock-shell chunk",
+    "image": "File:Rock-shell chunk.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A spherical chunk of rock-shell.",
+    "weight": "3.175",
+    "id": "6157"
+  },
+  "_cachedAt": 1779923985369
+}

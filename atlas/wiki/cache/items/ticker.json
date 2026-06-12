@@ -1,0 +1,42 @@
+{
+  "title": "ticker",
+  "fetchedAt": 1779934139192,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ticker",
+    "examine": "It helps you count things.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ticker",
+    "image": "File:Ticker.png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Tick, Read",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "It helps you count things.",
+    "weight": "0.05",
+    "id": "15056"
+  },
+  "_cachedAt": 1779934139192
+}

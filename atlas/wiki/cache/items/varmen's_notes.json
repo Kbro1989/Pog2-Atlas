@@ -1,0 +1,42 @@
+{
+  "title": "varmen's notes",
+  "fetchedAt": 1779922622996,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Varmen's notes",
+    "examine": "An archaeologist's notes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Golem",
+    "release": "11 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Varmen's notes",
+    "image": "File:Varmen's notes.png",
+    "aka": "The Ruins of Uzer",
+    "release": "11 April 2005",
+    "update": "The Golem",
+    "members": "Yes",
+    "quest": "The Golem",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An archaeologist's notes.",
+    "exchange": "",
+    "weight": "1",
+    "id": "4616"
+  },
+  "_cachedAt": 1779922622996
+}

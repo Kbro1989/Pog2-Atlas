@@ -1,0 +1,12 @@
+{
+  "title": "gilded bench",
+  "fetchedAt": 1779926017401,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>gilded bench</b> can be built in a seating space hotspot of the dining room or throne room in a player-owned house. It requires 61 Construction, 4 mahogany planks and 4 gold leaves per seating space hotspot to build. When built, it earns the player 1760 experience.\n</p>",
+  "_cachedAt": 1779926018902
+}

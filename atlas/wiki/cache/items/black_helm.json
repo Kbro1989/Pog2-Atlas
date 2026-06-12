@@ -1,0 +1,53 @@
+{
+  "title": "black helm",
+  "fetchedAt": 1779919665284,
+  "bonuses": {
+    "tier": 23,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 70,
+    "lifeBonus": 230,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black helm",
+    "examine": "A medium sized helmet.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black helm",
+    "image": "File:Black helm.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "576",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A medium sized helmet.",
+    "weight": "1.814",
+    "id": "1151"
+  },
+  "_cachedAt": 1779919665284
+}

@@ -1,0 +1,53 @@
+{
+  "title": "holy symbol",
+  "fetchedAt": 1779920177786,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 8,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Holy symbol",
+    "examine": "A blessed holy symbol of Saradomin.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 July 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Holy symbol",
+    "image": "File:Holy symbol.png",
+    "release": "12 July 2001",
+    "update": "Improved prayer system and more!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "300",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A blessed holy symbol of Saradomin.",
+    "weight": "0.007",
+    "id": "1718"
+  },
+  "_cachedAt": 1779920177786
+}

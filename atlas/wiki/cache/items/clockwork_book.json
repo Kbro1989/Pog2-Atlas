@@ -1,0 +1,41 @@
+{
+  "title": "clockwork book",
+  "fetchedAt": 1779929610545,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clockwork book",
+    "examine": "A book about clockwork mechanisms.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cold War",
+    "release": "29 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clockwork book",
+    "image": "File:Clockwork book.png",
+    "aka": "Clockwork Toys - A Clockwork Mechanism, Chapter 1.0",
+    "release": "29 January 2007",
+    "update": "What's black and white and goes green when it's finished?",
+    "members": "Yes",
+    "quest": "Cold War",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can get another from Chuck in the Ardougne Zoo.",
+    "kept": "always",
+    "examine": "A book about clockwork mechanisms.",
+    "weight": "1",
+    "id": "10594"
+  },
+  "_cachedAt": 1779929610545
+}

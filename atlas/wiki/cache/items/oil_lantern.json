@@ -1,0 +1,42 @@
+{
+  "title": "oil lantern",
+  "fetchedAt": 1779922551680,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oil lantern",
+    "examine": "It lights your way through the dark places of the earth.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 125,
+    "quest": "No",
+    "release": "14 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oil lantern",
+    "image": "File:Oil lantern.png",
+    "release": "14 March 2005",
+    "update": "Lumbridge Swamp Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Extinguish",
+    "disassembly": "No",
+    "value": "125",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It lights your way through the dark places of the earth.",
+    "exchange": "",
+    "weight": "0.907",
+    "id": "4539"
+  },
+  "_cachedAt": 1779922551680
+}

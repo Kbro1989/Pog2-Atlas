@@ -1,0 +1,41 @@
+{
+  "title": "saradomin statuette",
+  "fetchedAt": 1779934047020,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Saradomin statuette",
+    "examine": "An angel statuette dedicated to Saradomin.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.95,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin statuette",
+    "image": "File:Saradomin statuette.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "400000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "An angel statuette dedicated to Saradomin.",
+    "weight": "0.95",
+    "id": "14880"
+  },
+  "_cachedAt": 1779934047020
+}

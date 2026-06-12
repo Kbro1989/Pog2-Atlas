@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{Infobox Scenery\n|version1 = 1\n|version2 = 2\n|name = Footprint\n|image1 = [[File:Footprint.png]]\n|image2 = \n|release = [[8 July]] [[2019]] \n|update = Land Out of Time - The journey begins!\n|members = Yes\n|quest = No\n|location = [[Anachronia]]\n|examine = It's huge!\n|options = Inspect, Examine\n|id1 = 113901\n|id2 = 113902\n}}\n'''Footprints''' are found all over the beach at [[Anachronia]] when the player first lands there. When the prints on the beach are examined, [[Laniakea]] remarks that they are similar to a dragon.\n\n==Transcript==\n{{Hasdialogue|scenery}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Land Out of Time - The journey begins!|date=8 July 2019}}\n** Added to game.\n}}\n\n{{Anachronia}}",
+  "_cachedAt": 1779928360564
+}

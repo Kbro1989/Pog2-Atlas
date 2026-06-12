@@ -1,0 +1,12 @@
+{
+  "title": "mahogany lever",
+  "fetchedAt": 1779926679274,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>mahogany lever</b> is a lever which may be built in the throne room of a player-owned house. It is used to operate the trap in your throne room (if there is one), and also controls challenge mode in the dungeon. Left clicking on the lever will activate the trap in the throne room, while right clicking on the lever gives you the option to activate challenge or PvP challenge mode. The challenge or PvP challenge mode will end if you right click on the lever again.\n</p><p>Building one of these requires 88 construction, and grants 700 Construction experience.\n</p><p>This, along with teak and oak lever, shares the same base as their telescope versions. Only difference is lever/telescope.\n</p>",
+  "_cachedAt": 1779926680775
+}

@@ -1,0 +1,42 @@
+{
+  "title": "ruby",
+  "fetchedAt": 1779920105710,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ruby",
+    "examine": "This looks valuable.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruby",
+    "image": "File:Ruby.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "This looks valuable.",
+    "weight": "0.002",
+    "id": "1603"
+  },
+  "_cachedAt": 1779920105710
+}

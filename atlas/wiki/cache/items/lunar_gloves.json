@@ -1,0 +1,53 @@
+{
+  "title": "lunar gloves",
+  "fetchedAt": 1779927638259,
+  "bonuses": {
+    "tier": 60,
+    "slot": "hands",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 49,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Lunar gloves",
+    "examine": "These should keep my hands safe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar gloves",
+    "image": "File:Lunar gloves.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "100",
+    "destroy": "The Oneiromancer might be able to help you get another.",
+    "kept": "reclaimable",
+    "ikod": "10000",
+    "examine": "These should keep my hands safe.",
+    "weight": "0.907",
+    "id": "9099"
+  },
+  "_cachedAt": 1779927638259
+}

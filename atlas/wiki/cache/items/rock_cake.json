@@ -1,0 +1,41 @@
+{
+  "title": "rock cake",
+  "fetchedAt": 1779920675936,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rock cake",
+    "examine": "Handy if you want to break all your teeth.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rock cake",
+    "image": "File:Rock cake.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat, Destroy",
+    "value": "1",
+    "destroy": "This item will likely break if you put it down here, and you will have to go looking for another.",
+    "kept": "always",
+    "examine": "Handy if you want to break all your teeth.",
+    "weight": "0.025",
+    "id": "2379"
+  },
+  "_cachedAt": 1779920675936
+}

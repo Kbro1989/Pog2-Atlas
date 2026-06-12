@@ -1,0 +1,53 @@
+{
+  "title": "rune heraldic helm (money)",
+  "fetchedAt": 1779926917525,
+  "bonuses": {
+    "tier": 50,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 170,
+    "lifeBonus": 500,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Rune heraldic helm (money)",
+    "examine": "The colours represent money.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 35200,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune heraldic helm (money)",
+    "image": "File:Rune heraldic helm (money).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "35200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "{{#expr:{{GEP|Rune full helm}}+100}}",
+    "examine": "The colours represent money.",
+    "weight": "2.721",
+    "id": "8486"
+  },
+  "_cachedAt": 1779926917525
+}

@@ -1,0 +1,40 @@
+{
+  "title": "snake basket",
+  "fetchedAt": 1779922614145,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snake basket",
+    "examine": "This is used to hold snakes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Feud",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snake basket",
+    "image": "File:Snake basket.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "The Feud",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This is used to hold snakes.",
+    "weight": "0.5",
+    "id": "4606"
+  },
+  "_cachedAt": 1779922614145
+}

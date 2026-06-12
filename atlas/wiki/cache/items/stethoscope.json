@@ -1,0 +1,39 @@
+{
+  "title": "stethoscope",
+  "fetchedAt": 1779923328905,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stethoscope",
+    "examine": "A useful hearing aid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "22 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stethoscope",
+    "image": "File:Stethoscope.png",
+    "release": "22 June 2005",
+    "update": "Rogues Den + Tweaks",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A useful hearing aid.",
+    "weight": "0.453",
+    "id": "5560"
+  },
+  "_cachedAt": 1779923328905
+}

@@ -1,0 +1,53 @@
+{
+  "title": "desert disguise",
+  "fetchedAt": 1779922619193,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Desert disguise",
+    "examine": "A disguise suitable for the desert.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.04,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Desert disguise",
+    "image": "File:Desert disguise.png",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A disguise suitable for the desert.",
+    "exchange": "",
+    "weight": "0.04",
+    "id": "4611"
+  },
+  "_cachedAt": 1779922619193
+}

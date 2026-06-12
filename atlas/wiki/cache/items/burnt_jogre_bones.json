@@ -1,0 +1,41 @@
+{
+  "title": "burnt jogre bones",
+  "fetchedAt": 1779921381878,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt jogre bones",
+    "examine": "These blackened Jogre bones have been somehow burnt.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt jogre bones",
+    "image": "File:Burnt jogre bones.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "These blackened Jogre bones have been somehow burnt.",
+    "weight": "0.8",
+    "id": "3127"
+  },
+  "_cachedAt": 1779921381878
+}

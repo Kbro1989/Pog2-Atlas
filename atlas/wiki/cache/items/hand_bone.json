@@ -1,0 +1,40 @@
+{
+  "title": "hand bone",
+  "fetchedAt": 1779934200575,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hand bone",
+    "examine": "This needs a good polish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hand bone",
+    "image": "File:Hand bone.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs a good polish.",
+    "weight": "0.453",
+    "id": "15140"
+  },
+  "_cachedAt": 1779934200575
+}

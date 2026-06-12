@@ -1,0 +1,40 @@
+{
+  "title": "ethenea",
+  "fetchedAt": 1779919024791,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ethenea",
+    "examine": "An expensive colourless liquid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ethenea",
+    "image": "File:Ethenea.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Biohazard",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An expensive colourless liquid.",
+    "weight": "0.03",
+    "id": "415"
+  },
+  "_cachedAt": 1779919024791
+}

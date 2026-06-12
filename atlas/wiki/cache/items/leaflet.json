@@ -1,0 +1,41 @@
+{
+  "title": "leaflet",
+  "fetchedAt": 1779934401653,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Leaflet",
+    "examine": "A beginner's guide to using a bank.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "17 September 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Leaflet",
+    "image": "File:Leaflet.png",
+    "release": "17 September 2009",
+    "update": "Advisors and Objectives",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A beginner's guide to using a bank.",
+    "weight": "0",
+    "restriction": "limited",
+    "id": "15287"
+  },
+  "_cachedAt": 1779934401653
+}

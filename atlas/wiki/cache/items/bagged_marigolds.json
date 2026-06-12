@@ -1,0 +1,42 @@
+{
+  "title": "bagged marigolds",
+  "fetchedAt": 1779926822136,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bagged marigolds",
+    "examine": "You can plant this in your garden.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bagged marigolds",
+    "image": "File:Bagged marigolds.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "10000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "You can plant this in your garden.",
+    "weight": "10",
+    "id": "8459",
+    "estvalue": "10000"
+  },
+  "_cachedAt": 1779926822136
+}

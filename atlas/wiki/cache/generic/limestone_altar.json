@@ -1,0 +1,12 @@
+{
+  "title": "limestone altar",
+  "fetchedAt": 1779925831703,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>limestone altar</b> is a piece of furniture that can be built in the chapel of a player-owned house with level 64 Construction. It gives 190% Prayer experience when bones or demonic ashes are offered at it. With one incense burner lit it gives 240% Prayer experience, while with two lit incense burners it will give 290% experience.\n</p><p>Players may prefer building this altar instead of the higher-level marble altar and gilded altar, as the limestone altar is the highest-level altar that does not require marble blocks to construct.\n</p>",
+  "_cachedAt": 1779925833217
+}

@@ -1,0 +1,43 @@
+{
+  "title": "keg of beer",
+  "fetchedAt": 1779921816069,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Keg of beer",
+    "examine": "Beer in a barrel - a specialty of the Fremennik Province.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 20,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Keg of beer",
+    "image": "File:Keg of beer.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Drink",
+    "value": "325",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Beer in a barrel - a specialty of the Fremennik Province.",
+    "weight": "20",
+    "id": "3801"
+  },
+  "_cachedAt": 1779921816069
+}

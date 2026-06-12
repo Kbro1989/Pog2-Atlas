@@ -1,0 +1,53 @@
+{
+  "title": "spiked helmet",
+  "fetchedAt": 1779932331602,
+  "bonuses": {
+    "tier": 5,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 30,
+    "lifeBonus": 50,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Spiked helmet",
+    "examine": "Spikier than normal.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spiked helmet",
+    "image": "File:Spiked helmet.png",
+    "release": "15 April 2008",
+    "update": "Treasure Trail Expansion",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Spikier than normal.",
+    "weight": "2.267",
+    "id": "13105"
+  },
+  "_cachedAt": 1779932331602
+}

@@ -1,0 +1,12 @@
+{
+  "title": "picket fence",
+  "fetchedAt": 1779926257654,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>picket fence</b> is a piece of furniture that can be built in the formal garden of a player-owned house with the Construction skill.\nCurrently there are no known uses for the fence, save for decoration.\n</p><p>Building a picket fence requires at least 71 Construction, 10 oak planks and 2 steel bars.\n</p>",
+  "_cachedAt": 1779926259146
+}

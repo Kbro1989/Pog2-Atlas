@@ -1,0 +1,40 @@
+{
+  "title": "summer sq'irk",
+  "fetchedAt": 1779929743017,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Summer sq'irk",
+    "examine": "A slightly sq'irky, I mean quirky, fruit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Summer sq'irk",
+    "image": "File:Summer sq'irk.png",
+    "release": "12 February 2007",
+    "update": "A sq'irk a day...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Squeeze",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A slightly sq'irky, I mean quirky, fruit.",
+    "weight": "0.01",
+    "id": "10845"
+  },
+  "_cachedAt": 1779929743017
+}

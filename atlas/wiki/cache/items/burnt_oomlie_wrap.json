@@ -1,0 +1,41 @@
+{
+  "title": "burnt oomlie wrap",
+  "fetchedAt": 1779920646084,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt oomlie wrap",
+    "examine": "Burnt oomlie meat in a palm leaf pouch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt oomlie wrap",
+    "image": "File:Burnt oomlie wrap.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Burnt oomlie meat in a palm leaf pouch.",
+    "weight": "0",
+    "id": "2345"
+  },
+  "_cachedAt": 1779920646084
+}

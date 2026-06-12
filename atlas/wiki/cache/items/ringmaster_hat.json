@@ -1,0 +1,52 @@
+{
+  "title": "ringmaster hat",
+  "fetchedAt": 1779932669681,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ringmaster hat",
+    "examine": "Very stylish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ringmaster hat",
+    "image": "File:Ringmaster hat.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to speak to the ringmaster to get another one.",
+    "kept": "always",
+    "examine": "Very stylish.",
+    "weight": "0.5",
+    "id": "13672"
+  },
+  "_cachedAt": 1779932669681
+}

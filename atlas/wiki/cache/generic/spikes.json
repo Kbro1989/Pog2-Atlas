@@ -1,0 +1,12 @@
+{
+  "title": "spikes",
+  "fetchedAt": 1779926480983,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Spikes</b> can be built on the floor hotspot in an oubliette of a player-owned house. It requires 65 construction to build. When built, the player earns 623 experience.\n</p><p>The owner of the house can trap players in the spikes by dropping the victim from the throne room above. When players are dropped, the spikes deal damage when they fall into the cage, but no more after that. This is in contrast to the tentacle pool and flame pit, which deal damage constantly to any players trapped in the cage.\n</p>",
+  "_cachedAt": 1779926482601
+}

@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{External|os}}\n{{Infobox Item\n|name = Broken crab shell\n|image = [[File:Broken crab shell.png]]\n|release = [[15 March]] [[2006]]\n|update = Hundredth Quest - Recipe for Disaster!\n|members = Yes\n|quest = No\n|tradeable = No\n|equipable = No\n|stackable = No\n|value = 1\n|destroy = Drop\n|kept = always\n|examine = Darn, it's useless now.\n|weight = 0.005\n|id = 7541\n|disassembly = yes\n}}\n[[File:Broken crab shell detail.png|left|100px]]\nThe '''broken crab shell''' is a the result of failing to craft a [[fresh crab shell]] into [[crab helmet]]. It has no purpose.\n\n==Disassembly==\n{{Disassembly|category=default|level=1}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Hundredth Quest - Recipe for Disaster!|date=15 March 2006}}\n** Added to game.\n}}\n\n[[Category:Useless items]]",
+  "_cachedAt": 1779925235327
+}

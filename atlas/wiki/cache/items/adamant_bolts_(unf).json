@@ -1,0 +1,43 @@
+{
+  "title": "adamant bolts (unf)",
+  "fetchedAt": 1779927785008,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamant bolts (unf)",
+    "examine": "Unfeathered adamantite crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 106,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927785007
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant bolts (unf)",
+    "image": "File:Adamant bolts (unf) 1.png File:Adamant bolts (unf) 2.png File:Adamant bolts (unf) 3.png File:Adamant bolts (unf) 4.png File:Adamant bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Unfeathered adamantite crossbow bolts.",
+    "weight": "0",
+    "id": "9380"
+  },
+  "_cachedAt": 1779927785008
+}

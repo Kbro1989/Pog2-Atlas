@@ -1,0 +1,41 @@
+{
+  "title": "evil chicken's egg",
+  "fetchedAt": 1779925130875,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Evil chicken's egg",
+    "examine": "What came first, the chicken or...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Evil chicken's egg",
+    "image": "File:Evil chicken's egg.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "I got this by killing the Evil Chicken. It might be hard to get another one.",
+    "kept": "always",
+    "examine": "What came first, the chicken or...",
+    "weight": "0.08",
+    "id": "7477"
+  },
+  "_cachedAt": 1779925130875
+}

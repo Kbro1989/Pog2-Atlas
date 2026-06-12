@@ -1,0 +1,41 @@
+{
+  "title": "polished foot bone",
+  "fetchedAt": 1779934189187,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Polished foot bone",
+    "examine": "This belongs in a museum!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Polished foot bone",
+    "image": "File:Polished foot bone.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "seller": "No",
+    "examine": "This belongs in a museum!",
+    "weight": "0.453",
+    "id": "15130"
+  },
+  "_cachedAt": 1779934189187
+}

@@ -1,0 +1,42 @@
+{
+  "title": "kettle",
+  "fetchedAt": 1779925371668,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kettle",
+    "examine": "The kettle is empty.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kettle",
+    "image": "File:Kettle.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "The kettle is empty.",
+    "weight": "0.001",
+    "id": "7688"
+  },
+  "_cachedAt": 1779925371668
+}

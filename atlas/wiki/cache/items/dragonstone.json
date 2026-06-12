@@ -1,0 +1,42 @@
+{
+  "title": "dragonstone",
+  "fetchedAt": 1779920114796,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragonstone",
+    "examine": "This looks valuable.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragonstone",
+    "image": "File:Dragonstone.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Craft, Grind",
+    "value": "10000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This looks valuable.",
+    "weight": "0.002",
+    "id": "1615"
+  },
+  "_cachedAt": 1779920114796
+}

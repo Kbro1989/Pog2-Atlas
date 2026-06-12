@@ -1,0 +1,40 @@
+{
+  "title": "pulley beam",
+  "fetchedAt": 1779925603675,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pulley beam",
+    "examine": "A beam with a pulley attached.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Royal Trouble",
+    "release": "22 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pulley beam",
+    "image": "File:Pulley beam.png",
+    "release": "22 May 2006",
+    "update": "Royal Trouble",
+    "members": "Yes",
+    "quest": "Royal Trouble",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A beam with a pulley attached.",
+    "weight": "0.01",
+    "id": "7969"
+  },
+  "_cachedAt": 1779925603675
+}

@@ -1,0 +1,40 @@
+{
+  "title": "half made cheese and tom batta",
+  "fetchedAt": 1779927852221,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made cheese and tom batta",
+    "examine": "This cheese and tom batta needs baking and garnishing with equa leaves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made cheese and tom batta",
+    "image": "File:Half made cheese and tom batta.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This cheese and tom batta needs baking and garnishing with equa leaves.",
+    "weight": "0.25",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked batta} + {GETotal¦Tomato¦Cheese} }",
+    "id": "9483"
+  },
+  "_cachedAt": 1779927852221
+}

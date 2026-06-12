@@ -1,0 +1,41 @@
+{
+  "title": "goutweedy lump",
+  "fetchedAt": 1779928313317,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goutweedy lump",
+    "examine": "A lump that might at some point have been a gout tuber.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "My Arm's Big Adventure",
+    "release": "23 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goutweedy lump",
+    "image": "File:Goutweedy lump.png",
+    "release": "23 October 2006",
+    "update": "Would you like to see My Arm?",
+    "members": "Yes",
+    "quest": "My Arm's Big Adventure",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "5",
+    "destroy": "There's probably another one in the cooking pot on Death Plateau.",
+    "kept": "always",
+    "examine": "A lump that might at some point have been a gout tuber.",
+    "weight": "0.1",
+    "id": "9901"
+  },
+  "_cachedAt": 1779928313317
+}

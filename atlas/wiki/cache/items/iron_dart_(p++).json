@@ -1,0 +1,52 @@
+{
+  "title": "iron dart (p++)",
+  "fetchedAt": 1779923401779,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 96,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Iron dart",
+    "examine": "A deadly throwing dart with an iron tip.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron dart",
+    "image": "File:Iron dart.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A deadly throwing dart with an iron tip.",
+    "weight": "0",
+    "id": "807"
+  },
+  "_cachedAt": 1779923401779
+}

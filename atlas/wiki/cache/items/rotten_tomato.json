@@ -1,0 +1,41 @@
+{
+  "title": "rotten tomato",
+  "fetchedAt": 1779920796133,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten tomato",
+    "examine": "Pretty smelly.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.08,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten tomato",
+    "image": "File:Rotten tomato.png",
+    "release": "25 March 2004",
+    "update": "RS2 - Duelling and Extras",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Pretty smelly.",
+    "weight": "0.08",
+    "id": "2518"
+  },
+  "_cachedAt": 1779920796133
+}

@@ -1,0 +1,42 @@
+{
+  "title": "elemental fuel",
+  "fetchedAt": 1779934711103,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elemental fuel",
+    "examine": "Looks to be mainly made from coal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Nomad's Requiem",
+    "release": "11 January 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elemental fuel",
+    "image": "File:Elemental fuel.png",
+    "release": "11 January 2010",
+    "update": "Nomad's Requiem",
+    "members": "Yes",
+    "quest": "Nomad's Requiem",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Place, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get some more from the fuel hopper.",
+    "kept": "never",
+    "examine": "Looks to be mainly made from coal.",
+    "weight": "0.001",
+    "id": "15436"
+  },
+  "_cachedAt": 1779934711103
+}

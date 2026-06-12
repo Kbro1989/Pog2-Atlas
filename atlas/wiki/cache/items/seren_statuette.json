@@ -1,0 +1,41 @@
+{
+  "title": "seren statuette",
+  "fetchedAt": 1779934043640,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Seren statuette",
+    "examine": "A small statuette that appears to be entirely made of crystal.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seren statuette",
+    "image": "File:Seren statuette.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1000000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A small statuette that appears to be entirely made of crystal.",
+    "weight": "0.3",
+    "id": "14877"
+  },
+  "_cachedAt": 1779934043640
+}

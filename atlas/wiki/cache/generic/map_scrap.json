@@ -1,0 +1,12 @@
+{
+  "title": "map scrap",
+  "fetchedAt": 1779922321979,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Map scrap</b> refers to one of three quest items found during Ghosts Ahoy. They can be used together to create the treasure map.\n</p><p>All three scraps must be in the inventory, and then any scrap can be used on another to form the complete treasure map.\n</p>",
+  "_cachedAt": 1779922323486
+}

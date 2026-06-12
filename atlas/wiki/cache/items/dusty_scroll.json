@@ -1,0 +1,41 @@
+{
+  "title": "dusty scroll",
+  "fetchedAt": 1779925289089,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dusty scroll",
+    "examine": "An ancient tattered scroll.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "In Aid of the Myreque",
+    "release": "22 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dusty scroll",
+    "image": "File:Dusty scroll.png",
+    "release": "22 March 2006",
+    "update": "In Aid of the Myreque",
+    "members": "Yes",
+    "quest": "In Aid of the Myreque",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can get another scroll by exploring near the Inn in Burgh de Rott.",
+    "kept": "always",
+    "examine": "An ancient tattered scroll.",
+    "weight": "0.02",
+    "id": "7629"
+  },
+  "_cachedAt": 1779925289089
+}

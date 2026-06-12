@@ -1,0 +1,40 @@
+{
+  "title": "silvthril chain",
+  "fetchedAt": 1779932350408,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silvthril chain",
+    "examine": "A chain made from mithril and silver.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Legacy of Seergaze",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silvthril chain",
+    "image": "File:Silvthril chain.png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "members": "Yes",
+    "quest": "Legacy of Seergaze",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A chain made from mithril and silver.",
+    "weight": "3",
+    "id": "13154"
+  },
+  "_cachedAt": 1779932350408
+}

@@ -1,0 +1,40 @@
+{
+  "title": "monkeyspeak amulet mould",
+  "fetchedAt": 1779922083002,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Monkeyspeak amulet mould",
+    "examine": "It's an amulet mould shaped like a monkey head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Monkey Madness, Do No Evil",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkeyspeak amulet mould",
+    "image": "File:Monkeyspeak amulet mould.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness, Do No Evil",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's an amulet mould shaped like a monkey head.",
+    "weight": "0.007",
+    "id": "4020"
+  },
+  "_cachedAt": 1779922083002
+}

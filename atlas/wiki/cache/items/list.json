@@ -1,0 +1,41 @@
+{
+  "title": "list",
+  "fetchedAt": 1779924204488,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "List",
+    "examine": "A list of things that I must collect for Queen Ellamaria.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "List",
+    "image": "File:List.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can get another list from Queen Ellamaria in Varrock",
+    "kept": "always",
+    "examine": "A list of things that I must collect for Queen Ellamaria.",
+    "weight": "0.001",
+    "id": "6479"
+  },
+  "_cachedAt": 1779924204488
+}

@@ -1,0 +1,53 @@
+{
+  "title": "bronze fire arrows",
+  "fetchedAt": 1779919144372,
+  "bonuses": {
+    "tier": 5,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 48,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Bronze fire arrows",
+    "examine": "An easy to make, bronze-headed fire arrow.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze fire arrows",
+    "image": "File:Bronze fire arrows (lit) 1.png File:Bronze fire arrows (lit) 2.png File:Bronze fire arrows (lit) 3.png File:Bronze fire arrows (lit) 4.png File:Bronze fire arrows (lit) 5.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "actions": "Wield",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "gemwname": "Bronze fire arrows (lit)",
+    "examine": "An easy to make, bronze-headed fire arrow.",
+    "weight": "0",
+    "id": "942"
+  },
+  "_cachedAt": 1779919144372
+}

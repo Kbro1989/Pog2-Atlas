@@ -1,0 +1,12 @@
+{
+  "title": "oak kitchen table",
+  "fetchedAt": 1779926376814,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak kitchen table</b> (also known as <b>oak table</b>) is a piece of furniture that can be built in the table hotspot of the kitchen of a player-owned house.\n</p><p>Contrary to popular belief, the table is not simply decorative in nature as items such as beer can be placed onto it. Although putting beer onto the table has no purpose, and is simply decorative in nature.\n</p><p>Building an oak table requires at least level 32 Construction and 3 oak planks. It gives 180 Construction experience when built.\n</p>",
+  "_cachedAt": 1779926378322
+}

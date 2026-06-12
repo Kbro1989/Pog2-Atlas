@@ -1,0 +1,12 @@
+{
+  "title": "marble trap",
+  "fetchedAt": 1779926099013,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>marble trap</b> can be built in the trap hotspot of the Dungeon in a player-owned house. This trap, if failed, will lower the player's Agility level temporarily by 1. If the player dodges the trap, they will gain 15 Agility experience. \n</p><p>Marble traps are less often chosen by house owners since they don't hold, damage or teleport players.\n</p>",
+  "_cachedAt": 1779926100519
+}

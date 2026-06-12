@@ -1,0 +1,41 @@
+{
+  "title": "sweetcorn",
+  "fetchedAt": 1779923797055,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sweetcorn",
+    "examine": "Raw sweetcorn.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sweetcorn",
+    "image": "File:Sweetcorn.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "9",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Raw sweetcorn.",
+    "weight": "0.028",
+    "id": "5986"
+  },
+  "_cachedAt": 1779923797055
+}

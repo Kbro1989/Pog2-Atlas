@@ -1,0 +1,40 @@
+{
+  "title": "half made worm crunchy",
+  "fetchedAt": 1779927892955,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half made worm crunchy",
+    "examine": "This worm crunchy needs baking and garnishing with gnome spices.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half made worm crunchy",
+    "image": "File:Half made worm crunchy.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This worm crunchy needs baking and garnishing with gnome spices.",
+    "weight": "0.35",
+    "calcvalue": "{#expr: {Calcvalue¦Half baked crunchy} + {GETotalqty¦name1=King worm¦qty1=2¦name2=Equa leaves¦qty2=1} }",
+    "id": "9583"
+  },
+  "_cachedAt": 1779927892955
+}

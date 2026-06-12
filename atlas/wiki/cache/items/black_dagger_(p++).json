@@ -1,0 +1,53 @@
+{
+  "title": "black dagger (p++)",
+  "fetchedAt": 1779923479437,
+  "bonuses": {
+    "tier": 25,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 240,
+    "accuracy": 381,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Black dagger",
+    "examine": "A vicious black dagger.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 December 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black dagger",
+    "image": "File:Black dagger.png",
+    "release": "8 December 2001",
+    "update": "Latest RuneScape News (8 December 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wield",
+    "value": "240",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A vicious black dagger.",
+    "weight": "0.453",
+    "id": "1217"
+  },
+  "_cachedAt": 1779923479437
+}

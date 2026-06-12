@@ -1,0 +1,40 @@
+{
+  "title": "silver needle",
+  "fetchedAt": 1779920245704,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver needle",
+    "examine": "Elizabeth's shiny silver coated needle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver needle",
+    "image": "File:Silver needle.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Elizabeth's shiny silver coated needle.",
+    "weight": "0.001",
+    "id": "1804"
+  },
+  "_cachedAt": 1779920245704
+}

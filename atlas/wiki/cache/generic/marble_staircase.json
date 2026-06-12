@@ -1,0 +1,12 @@
+{
+  "title": "marble staircase",
+  "fetchedAt": 1779926388889,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>marble staircase</b> can be built in the staircase hotspot of the dungeon, quest hall and skill hall in a player-owned house. It requires 82 Construction, 5 mahogany planks and 5 marble blocks to build. When built, it earns the player 3200 experience.\n</p><p>Building non-spiral stairs to face the desired direction is very difficult. By default, \"down\" stairs go away from the door the first room was built from, but \"up\" stairs go towards the door the room was first built from (i.e. wrong way around). To get the stairs that are desired, players have to build the room from the correct direction first.\n</p><p>The other complications associated with staircases involve adding rooms or changing the staircase.\n</p><p>A staircase added to a skill hall on the regular level will prompt the player to build it \"up\" or \"down\". When building an \"up\" staircase, then attempting to climb the staircase, the construction interface will ask the player if they want to add a room at the top of the staircase. The rooms available at the top are either a quest hall or a skill hall. If the player builds a \"down\" staircase, they have an additional option of building a dungeon.\n</p>",
+  "_cachedAt": 1779926390397
+}

@@ -1,0 +1,41 @@
+{
+  "title": "cruder carving",
+  "fetchedAt": 1779929974241,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cruder carving",
+    "examine": "Another log with some sort of bird hacked into it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Olaf's Quest",
+    "release": "10 April 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cruder carving",
+    "image": "File:Cruder carving.png",
+    "release": "10 April 2007",
+    "update": "Olaf's Quest",
+    "members": "Yes",
+    "quest": "Olaf's Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "0",
+    "destroy": "You can reclaim this item from the place you found it.",
+    "kept": "always",
+    "examine": "Another log with some sort of bird hacked into it.",
+    "weight": "0.05",
+    "id": "11033"
+  },
+  "_cachedAt": 1779929974241
+}

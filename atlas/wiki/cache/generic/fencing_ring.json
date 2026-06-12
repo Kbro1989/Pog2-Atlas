@@ -1,0 +1,12 @@
+{
+  "title": "fencing ring",
+  "fetchedAt": 1779925688306,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>fencing ring</b> is a combat ring that can be built in the Combat Room of a player-owned house. The rules are similar to those of a boxing ring; no armour, jewellery or combat spells may be used in the fencing ring, however, a player may wield a weapon in the fencing ring. A player may also cast non-combat spells in the ring. To use a fencing ring, a player must have a weapons rack and an opponent.\n</p>",
+  "_cachedAt": 1779925689792
+}

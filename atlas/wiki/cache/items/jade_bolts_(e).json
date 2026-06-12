@@ -1,0 +1,51 @@
+{
+  "title": "jade bolts (e)",
+  "fetchedAt": 1779927695574,
+  "bonuses": {
+    "tier": 35,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 336,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Jade bolts (e)",
+    "examine": "Enchanted jade-tipped blurite crossbow bolts.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 13,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Jade bolts (e)",
+    "image": "File:Jade bolts (e) 1.png File:Jade bolts (e) 2.png File:Jade bolts (e) 3.png File:Jade bolts (e) 4.png File:Jade bolts (e) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "13",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Enchanted jade-tipped blurite crossbow bolts.",
+    "weight": "0",
+    "id": "9237"
+  },
+  "_cachedAt": 1779927695574
+}

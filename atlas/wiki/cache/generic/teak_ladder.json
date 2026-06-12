@@ -1,0 +1,12 @@
+{
+  "title": "teak ladder",
+  "fetchedAt": 1779926493550,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>teak ladder</b> can be built in the ladder hotspot of the oubliette in a player-owned house. It requires 78 Construction to build. When built, it yields the player 450 experience.\n</p>",
+  "_cachedAt": 1779926495060
+}

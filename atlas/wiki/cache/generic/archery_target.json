@@ -1,0 +1,12 @@
+{
+  "title": "archery target",
+  "fetchedAt": 1779926151823,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>archery target</b> is a piece of furniture that can be built in the games room of a player-owned house with the Construction skill.\n</p><p>Here the player can challenge another player to this game. The player must use their Ranged skills to fire arrows or bolts at the target, gaining points. Whomever has the highest score after firing ten arrows/bolts is the winner.\n</p>",
+  "_cachedAt": 1779926153326
+}

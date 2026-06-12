@@ -1,0 +1,337 @@
+{
+  "title": "swamp cave bug",
+  "fetchedAt": 1779922540358,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Cave bug",
+    "combatLevel": 0,
+    "lifePoints": 0,
+    "maxHit": 0,
+    "weakness": "Crush",
+    "slayerLevel": 7,
+    "slayerCategory": "Cave bugs",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 0,
+    "defence": 0,
+    "armour": 0,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Earth rune",
+          "quantity": "6",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "8",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy guam",
+          "quantity": "1",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Unicorn horn dust",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Eye of newt",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Limpwurt root",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Snape grass",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Red spiders' eggs",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "8",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "48/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "White candle",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tinderbox",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Candle lantern (empty)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated bronze salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water battlestaff",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "1-10",
+          "rarity": "15/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "1-170",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "1-15",
+          "rarity": "13/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "1-170",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "1-20",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "1-170",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1-40",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp weed",
+          "quantity": "1-4",
+          "rarity": "21/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp weed",
+          "quantity": "1-8",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (easy)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Rolls separately, first.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated bronze salvage",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Drops along with the Water battlestaff drop.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Level 6",
+    "version2": "Level 11",
+    "name": "Cave bug",
+    "image1": "150px",
+    "image2": "150px",
+    "release1": "14 March 2005",
+    "release2": "20 March 2007",
+    "update1": "Lumbridge Swamp Caves",
+    "update2": "Dorgesh-Kaan",
+    "members": "Yes",
+    "options": "Attack, Examine",
+    "examine1": "A nasty crawling critter.",
+    "examine2": "A big, smelly cave dweller.",
+    "level1": "6",
+    "level2": "11",
+    "lifepoints1": "650",
+    "lifepoints2": "1650",
+    "experience": "",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "7",
+    "slayxp1": "18",
+    "slayxp2": "23",
+    "slayercat": "Cave bugs",
+    "assigned_by": "Spria, jacquelyn",
+    "max_melee": "0",
+    "max_ranged1": "120",
+    "max_ranged2": "180",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "1",
+    "ranged1": "6",
+    "ranged2": "9",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged1": "60",
+    "acc_ranged2": "91",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour1": "140",
+    "armour2": "171",
+    "defence1": "4",
+    "defence2": "7",
+    "weakness": "Crush",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "dropversion1": "Level 6",
+    "dropversion2": "Level 11",
+    "id1": "1832",
+    "id2": "5750"
+  },
+  "_cachedAt": 1779922540358
+}

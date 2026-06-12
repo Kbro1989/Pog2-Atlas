@@ -1,0 +1,43 @@
+{
+  "title": "spectral sigil",
+  "fetchedAt": 1779932841322,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spectral sigil",
+    "examine": "A sigil tempered with spectral powers.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 7076964,
+    "quest": "No",
+    "release": "15 September 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779932841322
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spectral sigil",
+    "image": "File:Spectral sigil.png",
+    "release": "15 September 2008",
+    "update": "Summer's End",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A sigil tempered with spectral powers.",
+    "weight": "0.2",
+    "id": "13752"
+  },
+  "_cachedAt": 1779932841322
+}

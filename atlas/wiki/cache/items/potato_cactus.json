@@ -1,0 +1,41 @@
+{
+  "title": "potato cactus",
+  "fetchedAt": 1779921388073,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Potato cactus",
+    "examine": "How am I supposed to eat that? Used in Herblore(76), Summoning(25).",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "7 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Potato cactus",
+    "image": "File:Potato cactus.png",
+    "release": "7 September 2004",
+    "update": "Situation in the Sands",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "6,668",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "How am I supposed to eat that? Used in Herblore(76), Summoning(25).",
+    "weight": "0.5",
+    "id": "3138"
+  },
+  "_cachedAt": 1779921388073
+}

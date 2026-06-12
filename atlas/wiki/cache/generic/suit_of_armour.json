@@ -1,0 +1,12 @@
+{
+  "title": "suit of armour",
+  "fetchedAt": 1779925898130,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Suits of armour</b> are scenery used all over Gielinor. They serve no purpose other than to be examined.\n</p><p>The Warriors' Guild contains more varieties of these suits of armour than any other location.\n</p>",
+  "_cachedAt": 1779925899622
+}

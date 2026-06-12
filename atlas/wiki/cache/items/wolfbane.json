@@ -1,0 +1,52 @@
+{
+  "title": "wolfbane",
+  "fetchedAt": 1779921178916,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 9,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 5,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Wolfbane",
+    "examine": "A silver dagger that can prevent werewolves changing form.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "Priest in Peril River of Blood",
+    "release": "29 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wolfbane",
+    "image": "File:Wolfbane.png",
+    "release": "29 June 2004",
+    "update": "Priest In Peril Quest",
+    "members": "No",
+    "quest": "Priest in Peril River of Blood",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "300",
+    "destroy": "You can reclaim it from Drezel/Ivan in the Paterdomus mausoleum.",
+    "kept": "reclaimable",
+    "examine": "A silver dagger that can prevent werewolves changing form.",
+    "weight": "0.453",
+    "id": "2952"
+  },
+  "_cachedAt": 1779921178916
+}

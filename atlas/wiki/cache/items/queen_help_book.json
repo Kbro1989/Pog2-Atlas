@@ -1,0 +1,41 @@
+{
+  "title": "queen help book",
+  "fetchedAt": 1779929583842,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Queen help book",
+    "examine": "A book about the Penance Queen.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Queen help book",
+    "image": "File:Queen help book.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another one from the wave 10 waiting room.",
+    "kept": "reclaimable",
+    "examine": "A book about the Penance Queen.",
+    "weight": "0.02",
+    "id": "10562"
+  },
+  "_cachedAt": 1779929583842
+}

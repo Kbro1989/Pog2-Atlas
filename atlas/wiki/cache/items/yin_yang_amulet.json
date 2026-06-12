@@ -1,0 +1,51 @@
+{
+  "title": "yin yang amulet",
+  "fetchedAt": 1779925449658,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Yin yang amulet",
+    "examine": "A non-magical copy of the make-over mage's amulet.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "28 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yin yang amulet",
+    "image": "File:Yin yang amulet.png",
+    "release": "28 March 2006",
+    "update": "Temple Trekking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A non-magical copy of the make-over mage's amulet.",
+    "weight": "0.001",
+    "id": "7803"
+  },
+  "_cachedAt": 1779925449659
+}

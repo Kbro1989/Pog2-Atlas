@@ -1,0 +1,52 @@
+{
+  "title": "spiked boots",
+  "fetchedAt": 1779921375462,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Spiked boots",
+    "examine": "Climbing boots with spikes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Death Plateau, Desert Treasure",
+    "release": "9 August 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spiked boots",
+    "image": "File:Spiked boots.png",
+    "release": "9 August 2004",
+    "update": "Death Plateau Quest",
+    "members": "No",
+    "quest": "Death Plateau, Desert Treasure",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "30",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Climbing boots with spikes.",
+    "weight": "0.34",
+    "id": "3107"
+  },
+  "_cachedAt": 1779921375462
+}

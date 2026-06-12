@@ -1,0 +1,42 @@
+{
+  "title": "blood rune",
+  "fetchedAt": 1779919115755,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blood rune",
+    "examine": "A high level catalytic rune.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "18 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blood rune",
+    "image": "File:Blood rune.png",
+    "release": "18 March 2002",
+    "update": "Latest RuneScape News (18 March 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "550",
+    "alchmultiplier": "0.2",
+    "convert": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A high level catalytic rune.",
+    "weight": "0",
+    "id": "565"
+  },
+  "_cachedAt": 1779919115755
+}

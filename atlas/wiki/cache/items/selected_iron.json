@@ -1,0 +1,41 @@
+{
+  "title": "selected iron",
+  "fetchedAt": 1779929497911,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Selected iron",
+    "examine": "An iron bar supplied by an insane old crone.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Selected iron",
+    "image": "File:Selected iron.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Hammer, Destroy",
+    "value": "10",
+    "destroy": "The Witch in Draynor supplies these bars.",
+    "kept": "always",
+    "examine": "An iron bar supplied by an insane old crone.",
+    "weight": "0.25",
+    "id": "10488"
+  },
+  "_cachedAt": 1779929497911
+}

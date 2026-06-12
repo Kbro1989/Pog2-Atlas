@@ -1,0 +1,53 @@
+{
+  "title": "grim reaper hood",
+  "fetchedAt": 1779930749776,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Grim reaper hood",
+    "examine": "Allows me to imitate the harbinger of doom, the stealer of souls, the eternal end...",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "22 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grim reaper hood",
+    "image": "File:Grim reaper hood.png",
+    "release": "22 October 2007",
+    "update": "Hallowe'en Event (2007)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You should be able to get another from Diango in Draynor.",
+    "kept": "always",
+    "examine": "Allows me to imitate the harbinger of doom, the stealer of souls, the eternal end...",
+    "weight": "0.003",
+    "restriction": "limited",
+    "id": "11789"
+  },
+  "_cachedAt": 1779930749776
+}

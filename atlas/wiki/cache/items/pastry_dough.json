@@ -1,0 +1,41 @@
+{
+  "title": "pastry dough",
+  "fetchedAt": 1779920411549,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pastry dough",
+    "examine": "Potentially pastry.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.17,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "17 March 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pastry dough",
+    "image": "File:Pastry dough.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Potentially pastry.",
+    "weight": "0.17",
+    "id": "1953",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779920411549
+}

@@ -1,0 +1,53 @@
+{
+  "title": "slender blade",
+  "fetchedAt": 1779924640570,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Slender blade",
+    "examine": "A slender two-handed sword.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Devious Minds",
+    "release": "19 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Slender blade",
+    "image": "File:Slender blade.png",
+    "release": "19 December 2005",
+    "update": "Devious Minds",
+    "members": "Yes",
+    "quest": "Devious Minds",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "You can make a replacement.",
+    "kept": "always",
+    "examine": "A slender two-handed sword.",
+    "exchange": "",
+    "weight": "3.175",
+    "id": "6817"
+  },
+  "_cachedAt": 1779924640570
+}

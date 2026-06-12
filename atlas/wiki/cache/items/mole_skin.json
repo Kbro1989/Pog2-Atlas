@@ -1,0 +1,43 @@
+{
+  "title": "mole skin",
+  "fetchedAt": 1779925090818,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mole skin",
+    "examine": "The skin of a large mole.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1442,
+    "quest": "No",
+    "release": "7 March 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779925090818
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mole skin",
+    "image": "File:Mole skin.png",
+    "release": "7 March 2006",
+    "update": "Canoeing, Zygomites and a Mole!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "400",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The skin of a large mole.",
+    "weight": "0.001",
+    "disassembly": "Yes",
+    "id": "7418"
+  },
+  "_cachedAt": 1779925090818
+}

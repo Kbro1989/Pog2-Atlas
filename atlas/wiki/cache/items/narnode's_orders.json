@@ -1,0 +1,40 @@
+{
+  "title": "narnode's orders",
+  "fetchedAt": 1779922069541,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Narnode's orders",
+    "examine": "Unreadable orders handwritten by King Narnode Shareen.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Monkey Madness",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Narnode's orders",
+    "image": "File:Narnode's orders.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Unreadable orders handwritten by King Narnode Shareen.",
+    "weight": "0.02",
+    "id": "4005"
+  },
+  "_cachedAt": 1779922069541
+}

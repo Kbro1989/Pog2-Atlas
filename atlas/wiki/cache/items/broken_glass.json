@@ -1,0 +1,40 @@
+{
+  "title": "broken glass",
+  "fetchedAt": 1779919987306,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broken glass",
+    "examine": "Smashed glass.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broken glass",
+    "image": "File:Broken glass.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Smashed glass.",
+    "weight": "0.056",
+    "id": "1469"
+  },
+  "_cachedAt": 1779919987307
+}

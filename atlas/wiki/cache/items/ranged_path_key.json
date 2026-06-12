@@ -1,0 +1,42 @@
+{
+  "title": "ranged path key",
+  "fetchedAt": 1779932393670,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ranged path key",
+    "examine": "A key obtained in Catolax's tomb. (Smoking Kills)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Smoking Kills",
+    "release": "5 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ranged path key",
+    "image": "File:Ranged path key.png",
+    "release": "5 June 2008",
+    "update": "Smoking Kills",
+    "members": "Yes",
+    "quest": "Smoking Kills",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can obtain another from the mummy guardian in the undead slayer's tomb.",
+    "kept": "always",
+    "examine": "A key obtained in Catolax's tomb. (Smoking Kills)",
+    "weight": "0.002",
+    "id": "13259"
+  },
+  "_cachedAt": 1779932393670
+}

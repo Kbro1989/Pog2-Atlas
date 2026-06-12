@@ -1,0 +1,43 @@
+{
+  "title": "clean wergali",
+  "fetchedAt": 1779934007744,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean wergali",
+    "examine": "A fresh herb.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2243,
+    "quest": "No",
+    "release": "9 June 2009",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779934007743
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean wergali",
+    "image": "File:Clean wergali.png",
+    "release": "9 June 2009",
+    "update": "Run energy upgrade",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "44",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "14854"
+  },
+  "_cachedAt": 1779934007744
+}

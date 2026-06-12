@@ -1,0 +1,41 @@
+{
+  "title": "dragon token",
+  "fetchedAt": 1779925132566,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragon token",
+    "examine": "It's got a dragon on it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon token",
+    "image": "File:Dragon token.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster: Freeing Sir Amik Varze",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Rub, Destroy",
+    "value": "1",
+    "destroy": "I got this by killing a Black Dragon. It might be hard to get another one.",
+    "kept": "always",
+    "examine": "It's got a dragon on it.",
+    "weight": "0.01",
+    "id": "7478"
+  },
+  "_cachedAt": 1779925132566
+}

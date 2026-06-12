@@ -1,0 +1,43 @@
+{
+  "title": "clean spirit weed",
+  "fetchedAt": 1779931099494,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean spirit weed",
+    "examine": "A fresh herb.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4952,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931099494
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean spirit weed",
+    "image": "File:Clean spirit weed.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "24",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A fresh herb.",
+    "weight": "0.001",
+    "id": "12172"
+  },
+  "_cachedAt": 1779931099494
+}

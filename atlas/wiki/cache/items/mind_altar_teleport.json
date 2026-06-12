@@ -1,0 +1,41 @@
+{
+  "title": "mind altar teleport",
+  "fetchedAt": 1779932582478,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mind altar teleport",
+    "examine": "A tablet containing a magic spell.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mind altar teleport",
+    "image": "File:Mind altar teleport.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "options": "Break",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tablet containing a magic spell.",
+    "weight": "0",
+    "id": "13600"
+  },
+  "_cachedAt": 1779932582478
+}

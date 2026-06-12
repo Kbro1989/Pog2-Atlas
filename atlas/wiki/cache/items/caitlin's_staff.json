@@ -1,0 +1,53 @@
+{
+  "title": "caitlin's staff",
+  "fetchedAt": 1779935038850,
+  "bonuses": {
+    "tier": 6,
+    "slot": "2h",
+    "class": "magic",
+    "style": "spell",
+    "damage": 0,
+    "accuracy": 160,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Caitlin's staff",
+    "examine": "A spell-casting aid; barely more than an ornamental stick. (The Blood Pact)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Blood Pact",
+    "release": "15 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Caitlin's staff",
+    "image": "File:Caitlin's staff.png",
+    "release": "15 March 2010",
+    "update": "The Blood Pact and Lumbridge Catacombs",
+    "members": "No",
+    "quest": "The Blood Pact",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from Xenia/Ilona in Lumbridge.",
+    "kept": "always",
+    "examine": "A spell-casting aid; barely more than an ornamental stick. (The Blood Pact)",
+    "weight": "2.267",
+    "id": "15598"
+  },
+  "_cachedAt": 1779935038850
+}

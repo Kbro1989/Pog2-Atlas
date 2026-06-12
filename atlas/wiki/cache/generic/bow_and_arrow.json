@@ -1,0 +1,12 @@
+{
+  "title": "bow and arrow",
+  "fetchedAt": 1779925367778,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>bow and arrow</b> is a piece of scenery found in various locations around Gielinor.\n</p>",
+  "_cachedAt": 1779925369284
+}

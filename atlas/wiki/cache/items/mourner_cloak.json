@@ -1,0 +1,53 @@
+{
+  "title": "mourner cloak",
+  "fetchedAt": 1779923871293,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mourner cloak",
+    "examine": "A dull brown cape.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mourner cloak",
+    "image": "File:Mourner cloak.png",
+    "aka": "Deathguard cloak",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A dull brown cape.",
+    "weight": "2.267",
+    "id": "6070"
+  },
+  "_cachedAt": 1779923871293
+}

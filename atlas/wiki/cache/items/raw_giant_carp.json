@@ -1,0 +1,40 @@
+{
+  "title": "raw giant carp",
+  "fetchedAt": 1779918969970,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw giant carp",
+    "examine": "I should try cooking this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.55,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "Fishing Contest",
+    "release": "28 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw giant carp",
+    "image": "File:Raw giant carp.png",
+    "release": "28 May 2002",
+    "update": "Latest RuneScape News (28 May 2002)",
+    "members": "Yes",
+    "quest": "Fishing Contest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "50",
+    "destroy": "Drop",
+    "disassembly": "Yes",
+    "kept": "reclaimable",
+    "examine": "I should try cooking this.",
+    "weight": "0.55",
+    "id": "338"
+  },
+  "_cachedAt": 1779918969970
+}

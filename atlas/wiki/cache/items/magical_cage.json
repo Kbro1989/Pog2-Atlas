@@ -1,0 +1,40 @@
+{
+  "title": "magical cage",
+  "fetchedAt": 1779932475415,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magical cage",
+    "examine": "It feels very cold to the touch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magical cage",
+    "image": "File:Magical cage.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "0",
+    "destroy": "If you drop this cage, you will need to see Bill Teach for a replacement.",
+    "kept": "always",
+    "examine": "It feels very cold to the touch.",
+    "weight": "10",
+    "id": "13332"
+  },
+  "_cachedAt": 1779932475415
+}

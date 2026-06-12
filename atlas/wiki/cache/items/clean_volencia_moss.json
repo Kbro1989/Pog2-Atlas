@@ -1,0 +1,39 @@
+{
+  "title": "clean volencia moss",
+  "fetchedAt": 1779920057653,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean volencia moss",
+    "examine": "A fresh herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Jungle Potion",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean volencia moss",
+    "image": "File:Clean volencia moss.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "disassembly": "Yes",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "1532"
+  },
+  "_cachedAt": 1779920057653
+}

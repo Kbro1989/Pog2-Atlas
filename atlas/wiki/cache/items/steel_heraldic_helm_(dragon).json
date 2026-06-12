@@ -1,0 +1,53 @@
+{
+  "title": "steel heraldic helm (dragon)",
+  "fetchedAt": 1779926993890,
+  "bonuses": {
+    "tier": 20,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 63,
+    "lifeBonus": 200,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Steel heraldic helm (dragon)",
+    "examine": "The colours represent a dragon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 600,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel heraldic helm (dragon)",
+    "image": "File:Steel heraldic helm (dragon).png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "600",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "{{#expr:{{GEP|Steel full helm}}+10}}",
+    "examine": "The colours represent a dragon.",
+    "weight": "2.721",
+    "id": "8688"
+  },
+  "_cachedAt": 1779926993890
+}

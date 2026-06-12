@@ -1,0 +1,42 @@
+{
+  "title": "poisoned cheese",
+  "fetchedAt": 1779924500262,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Poisoned cheese",
+    "examine": "A little more smelly than usual.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rat Catchers",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Poisoned cheese",
+    "image": "File:Poisoned cheese.png",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "Rat Catchers",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A little more smelly than usual.",
+    "weight": "0.2",
+    "id": "6768"
+  },
+  "_cachedAt": 1779924500262
+}

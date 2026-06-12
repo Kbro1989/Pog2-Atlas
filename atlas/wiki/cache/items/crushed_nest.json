@@ -1,0 +1,43 @@
+{
+  "title": "crushed nest",
+  "fetchedAt": 1779924420734,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crushed nest",
+    "examine": "A crushed bird's nest.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 228,
+    "quest": "No",
+    "release": "24 October 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924420734
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crushed nest",
+    "image": "File:Crushed nest.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A crushed bird's nest.",
+    "weight": "0.002",
+    "id": "6693"
+  },
+  "_cachedAt": 1779924420734
+}

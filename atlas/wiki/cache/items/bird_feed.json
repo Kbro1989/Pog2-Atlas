@@ -1,0 +1,40 @@
+{
+  "title": "bird feed",
+  "fetchedAt": 1779919034663,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bird feed",
+    "examine": "Birds love this stuff!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bird feed",
+    "image": "File:Bird feed.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Biohazard",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Birds love this stuff!",
+    "weight": "0.05",
+    "id": "422",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779919034663
+}

@@ -1,0 +1,40 @@
+{
+  "title": "silver bottle",
+  "fetchedAt": 1779920242676,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver bottle",
+    "examine": "Carol's shiny silver coated bottle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.09,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver bottle",
+    "image": "File:Silver bottle.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Carol's shiny silver coated bottle.",
+    "weight": "0.09",
+    "id": "1800"
+  },
+  "_cachedAt": 1779920242676
+}

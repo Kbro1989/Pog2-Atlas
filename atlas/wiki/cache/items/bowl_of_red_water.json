@@ -1,0 +1,43 @@
+{
+  "title": "bowl of red water",
+  "fetchedAt": 1779927478200,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bowl of red water",
+    "examine": "A bowl of red water.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bowl of red water",
+    "image": "File:Bowl of red water.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "A bowl of red water.",
+    "weight": "0.003",
+    "id": "8972"
+  },
+  "_cachedAt": 1779927478200
+}

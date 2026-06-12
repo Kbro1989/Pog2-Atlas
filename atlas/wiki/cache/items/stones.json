@@ -1,0 +1,41 @@
+{
+  "title": "stones",
+  "fetchedAt": 1779917332421,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stones",
+    "examine": "Explorer Jack's 'riches'. They have a suspicious look to them.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Myths of the White Lands",
+    "release": "16 December 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stones",
+    "image": "File:Stones.png",
+    "release": "16 December 2008",
+    "update": "Christmas Event and Quest",
+    "members": "No",
+    "quest": "Myths of the White Lands",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can probably get more in the last room of the yeti cave, in the Land of Snow.",
+    "kept": "always",
+    "examine": "Explorer Jack's 'riches'. They have a suspicious look to them.",
+    "weight": "2",
+    "id": "14597"
+  },
+  "_cachedAt": 1779917332421
+}

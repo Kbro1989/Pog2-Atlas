@@ -1,0 +1,12 @@
+{
+  "title": "gloves",
+  "fetchedAt": 1779921163954,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Gloves</b> are pieces of armour that players can wear in the hand slot. However, they may also refer to the gloves purchased from Barkers' Haberdashery in Canifis:\n</p>\n<ul><li>Gloves (grey)</li>\n<li>Gloves (purple)</li>\n<li>Gloves (red)</li>\n<li>Gloves (teal)</li>\n<li>Gloves (yellow)</li>\n<li>Gloves (Fremennik)</li></ul>",
+  "_cachedAt": 1779921165484
+}

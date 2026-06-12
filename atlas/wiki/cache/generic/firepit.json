@@ -1,0 +1,12 @@
+{
+  "title": "firepit",
+  "fetchedAt": 1779926299871,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>firepit</b> is a piece of furniture that can be built in the stove space of a kitchen in a player-owned house with the Construction skill. Players can prepare food on the firepit using the Cooking skill.\n</p><p>It is considered a basic eternal fire. As it is not a range, foods that require a range such as pizzas cannot be cooked on it. It does not give bonfire's 10% Cooking xp bonus, and you cannot burn logs or bones on it.\n</p>",
+  "_cachedAt": 1779926301390
+}

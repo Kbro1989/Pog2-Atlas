@@ -1,0 +1,43 @@
+{
+  "title": "mithril arrowheads",
+  "fetchedAt": 1779917369467,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mithril arrowheads",
+    "examine": "Used in the Fletching skill (45) to make mithril arrows.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 39,
+    "quest": "No",
+    "release": "25 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779917369467
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril arrowheads",
+    "image": "File:Mithril arrowheads 1.png File:Mithril arrowheads 2.png File:Mithril arrowheads 3.png File:Mithril arrowheads 4.png File:Mithril arrowheads 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "options": "Tip",
+    "value": "68",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used in the Fletching skill (45) to make mithril arrows.",
+    "weight": "0",
+    "id": "42",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779917369467
+}

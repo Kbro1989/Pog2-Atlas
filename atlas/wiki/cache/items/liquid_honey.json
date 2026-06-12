@@ -1,0 +1,40 @@
+{
+  "title": "liquid honey",
+  "fetchedAt": 1779919025509,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Liquid honey",
+    "examine": "This isn't worth much.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.03,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Biohazard",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Liquid honey",
+    "image": "File:Liquid honey.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Biohazard",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This isn't worth much.",
+    "weight": "0.03",
+    "id": "416"
+  },
+  "_cachedAt": 1779919025509
+}

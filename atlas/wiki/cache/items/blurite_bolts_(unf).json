@@ -1,0 +1,40 @@
+{
+  "title": "blurite bolts (unf)",
+  "fetchedAt": 1779927780018,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blurite bolts (unf)",
+    "examine": "Unfeathered blurite crossbow bolts.",
+    "tradeable": false,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blurite bolts (unf)",
+    "image": "File:Blurite bolts (unf) 1.png File:Blurite bolts (unf) 2.png File:Blurite bolts (unf) 3.png File:Blurite bolts (unf) 4.png File:Blurite bolts (unf) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Unfeathered blurite crossbow bolts.",
+    "weight": "0",
+    "id": "9376"
+  },
+  "_cachedAt": 1779927780018
+}

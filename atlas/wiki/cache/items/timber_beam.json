@@ -1,0 +1,42 @@
+{
+  "title": "timber beam",
+  "fetchedAt": 1779927315876,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Timber beam",
+    "examine": "A hefty beam of timber, perfect for building temples.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 17,
+    "quest": "No",
+    "release": "31 May 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927315875
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Timber beam",
+    "image": "File:Timber beam.png",
+    "release": "31 May 2006",
+    "update": "Readers' letters, bank space and game tweaks!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A hefty beam of timber, perfect for building temples.",
+    "weight": "0",
+    "id": "8837"
+  },
+  "_cachedAt": 1779927315876
+}

@@ -1,0 +1,40 @@
+{
+  "title": "fishing pass",
+  "fetchedAt": 1779917353039,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishing pass",
+    "examine": "Pass to the Hemenster fishing contest.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.006,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fishing Contest",
+    "release": "28 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishing pass",
+    "image": "File:Fishing pass.png",
+    "release": "28 May 2002",
+    "update": "Latest RuneScape News (28 May 2002)",
+    "members": "Yes",
+    "quest": "Fishing Contest",
+    "restriction": "quest",
+    "disassembly": "Yes",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Pass to the Hemenster fishing contest.",
+    "weight": "0.006",
+    "id": "27"
+  },
+  "_cachedAt": 1779917353039
+}

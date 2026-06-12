@@ -1,0 +1,52 @@
+{
+  "title": "astral tiara",
+  "fetchedAt": 1779927659224,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Astral tiara",
+    "examine": "A tiara infused with the properties of the heavens.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Astral tiara",
+    "image": "File:Astral tiara.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "placeholder": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "No",
+    "disassembly": "N/A",
+    "destroy": "Drop",
+    "options": "Wear, Use, Drop, Examine",
+    "examine": "A tiara infused with the properties of the heavens.",
+    "value": "100",
+    "weight": "1.000",
+    "id": "9106"
+  },
+  "_cachedAt": 1779927659224
+}

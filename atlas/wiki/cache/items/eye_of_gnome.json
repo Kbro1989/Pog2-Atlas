@@ -1,0 +1,39 @@
+{
+  "title": "eye of gnome",
+  "fetchedAt": 1779922074071,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Eye of gnome",
+    "examine": "It's ... the eye of a gnome! Now what on earth could one do with this?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Eye of gnome",
+    "image": "File:Eye of gnome.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's ... the eye of a gnome! Now what on earth could one do with this?",
+    "weight": "0.007",
+    "id": "4008"
+  },
+  "_cachedAt": 1779922074071
+}

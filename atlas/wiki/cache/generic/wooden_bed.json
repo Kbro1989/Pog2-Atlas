@@ -1,0 +1,12 @@
+{
+  "title": "wooden bed",
+  "fetchedAt": 1779925709428,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>wooden bed</b> can be built in the bed hotspot of the bedroom in a player-owned house. It is the most basic form of bed, and may be built by players with 20 Construction, 3 planks, 3 nails and 2 bolts of cloth. This earns 117 experience when built. A bed is needed for a servant to use.\n</p>",
+  "_cachedAt": 1779925710917
+}

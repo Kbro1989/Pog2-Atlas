@@ -1,0 +1,42 @@
+{
+  "title": "nature altar teleport",
+  "fetchedAt": 1779932594275,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nature altar teleport",
+    "examine": "A tablet containing a magic spell.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nature altar teleport",
+    "image": "File:Nature altar teleport.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "options": "Break",
+    "convert": "2000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A tablet containing a magic spell.",
+    "weight": "0",
+    "id": "13607"
+  },
+  "_cachedAt": 1779932594275
+}

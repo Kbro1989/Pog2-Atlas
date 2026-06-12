@@ -1,0 +1,41 @@
+{
+  "title": "asgarnian hops",
+  "fetchedAt": 1779923804448,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Asgarnian hops",
+    "examine": "A handful of Asgarnian Hops.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Asgarnian hops",
+    "image": "File:Asgarnian hops.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A handful of Asgarnian Hops.",
+    "weight": "0.028",
+    "id": "5996"
+  },
+  "_cachedAt": 1779923804448
+}

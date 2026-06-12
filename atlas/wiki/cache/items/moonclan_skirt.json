@@ -1,0 +1,51 @@
+{
+  "title": "moonclan skirt",
+  "fetchedAt": 1779927589127,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Moonclan skirt",
+    "examine": "This should protect my legs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Moonclan skirt",
+    "image": "File:Moonclan skirt.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This should protect my legs.",
+    "weight": "3.628",
+    "id": "9071"
+  },
+  "_cachedAt": 1779927589127
+}

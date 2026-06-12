@@ -1,0 +1,53 @@
+{
+  "title": "enchanted top",
+  "fetchedAt": 1779925069624,
+  "bonuses": {
+    "tier": 45,
+    "slot": "body",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 168,
+    "lifeBonus": 675,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Enchanted top",
+    "examine": "Enchanted wizard robes.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted top",
+    "image": "File:Enchanted top.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "120000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Enchanted wizard robes.",
+    "weight": "2.721",
+    "id": "7399"
+  },
+  "_cachedAt": 1779925069624
+}

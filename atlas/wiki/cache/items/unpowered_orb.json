@@ -1,0 +1,43 @@
+{
+  "title": "unpowered orb",
+  "fetchedAt": 1779919118885,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unpowered orb",
+    "examine": "I'd prefer it if it was powered.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 75,
+    "quest": "No",
+    "release": "18 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919118884
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unpowered orb",
+    "image": "File:Unpowered orb.png",
+    "release": "18 March 2002",
+    "update": "Latest RuneScape News (18 March 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "I'd prefer it if it was powered.",
+    "weight": "0.453",
+    "id": "567"
+  },
+  "_cachedAt": 1779919118885
+}

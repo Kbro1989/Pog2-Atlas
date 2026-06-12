@@ -1,0 +1,41 @@
+{
+  "title": "grimy key",
+  "fetchedAt": 1779918894942,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grimy key",
+    "examine": "A slightly smelly key. (Ernest the Chicken)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Ernest the Chicken",
+    "release": "21 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grimy key",
+    "image": "File:Grimy key.png",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "No",
+    "quest": "Ernest the Chicken",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "Hopefully, there's another in that compost heap at Draynor Manor.",
+    "kept": "always",
+    "examine": "A slightly smelly key. (Ernest the Chicken)",
+    "weight": "0.01",
+    "id": "275"
+  },
+  "_cachedAt": 1779918894942
+}

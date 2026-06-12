@@ -1,0 +1,40 @@
+{
+  "title": "damp cloth",
+  "fetchedAt": 1779919998061,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Damp cloth",
+    "examine": "A damp, wet cloth.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.012,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Damp cloth",
+    "image": "File:Damp cloth.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A damp, wet cloth.",
+    "weight": "0.012",
+    "id": "1485"
+  },
+  "_cachedAt": 1779919998061
+}

@@ -1,0 +1,41 @@
+{
+  "title": "saradomin amphora",
+  "fetchedAt": 1779934058756,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Saradomin amphora",
+    "examine": "A ceramic vase with a Saradomin symbol painted on it.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.85,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin amphora",
+    "image": "File:Saradomin amphora.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "40000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A ceramic vase with a Saradomin symbol painted on it.",
+    "weight": "0.85",
+    "id": "14888"
+  },
+  "_cachedAt": 1779934058756
+}

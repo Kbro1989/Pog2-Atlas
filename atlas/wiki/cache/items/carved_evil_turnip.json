@@ -1,0 +1,43 @@
+{
+  "title": "carved evil turnip",
+  "fetchedAt": 1779931070123,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Carved evil turnip",
+    "examine": "Utterly terrifying!",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.009,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 11791,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931070123
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Carved evil turnip",
+    "image": "File:Carved evil turnip.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Utterly terrifying!",
+    "weight": "0.009",
+    "id": "12153"
+  },
+  "_cachedAt": 1779931070123
+}

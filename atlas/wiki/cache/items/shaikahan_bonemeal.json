@@ -1,0 +1,41 @@
+{
+  "title": "shaikahan bonemeal",
+  "fetchedAt": 1779923371455,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Shaikahan bonemeal",
+    "examine": "A pot of crushed Shaikahan bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Shaikahan bonemeal",
+    "image": "File:Shaikahan bonemeal.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pot of crushed Shaikahan bones.",
+    "weight": "1.5",
+    "id": "5615"
+  },
+  "_cachedAt": 1779923371455
+}

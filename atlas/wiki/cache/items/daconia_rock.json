@@ -1,0 +1,41 @@
+{
+  "title": "daconia rock",
+  "fetchedAt": 1779919384853,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Daconia rock",
+    "examine": "An ancient rock with strange magical properties.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Daconia rock",
+    "image": "File:Daconia rock.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Search the roots of the Grand Tree to find another rock. After quest: You don't need this.",
+    "kept": "always",
+    "examine": "An ancient rock with strange magical properties.",
+    "weight": "0.907",
+    "id": "793"
+  },
+  "_cachedAt": 1779919384853
+}

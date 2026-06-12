@@ -1,0 +1,95 @@
+{
+  "title": "vulture",
+  "fetchedAt": 1779931126323,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Vulture",
+    "combatLevel": 53,
+    "lifePoints": 1900,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 95,
+    "defence": 38,
+    "armour": 590,
+    "affinityMelee": 55,
+    "affinityRanged": 45,
+    "affinityMagic": 65,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Vulture egg",
+          "quantity": "1",
+          "rarity": "6/150",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Vulture wing",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during the Rag and Bone Man wish list.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Vulture",
+    "image": "200px",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "actions": "Attack",
+    "race": "Bird",
+    "examine": "If you see them circling, run.",
+    "level": "53",
+    "lifepoints": "1900",
+    "experience": "95.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "152",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "speed": "4",
+    "attack": "38",
+    "ranged": "0",
+    "magic": "0",
+    "acc_melee": "590",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "armour": "590",
+    "defence": "38",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "55",
+    "aff_ranged": "45",
+    "aff_magic": "65",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "3675"
+  },
+  "_cachedAt": 1779931126323
+}

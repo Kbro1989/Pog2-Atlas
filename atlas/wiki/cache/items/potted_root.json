@@ -1,0 +1,43 @@
+{
+  "title": "potted root",
+  "fetchedAt": 1779930743078,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Potted root",
+    "examine": "A potted root.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Back to my Roots",
+    "release": "9 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Potted root",
+    "image": "File:Potted root.png",
+    "release": "9 October 2007",
+    "update": "Back to my Roots quest",
+    "members": "Yes",
+    "quest": "Back to my Roots",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "options": "Examine",
+    "options_ground": "Take, Destroy, Examine",
+    "examine": "A potted root.",
+    "weight": "0.453",
+    "id": "11776"
+  },
+  "_cachedAt": 1779930743078
+}

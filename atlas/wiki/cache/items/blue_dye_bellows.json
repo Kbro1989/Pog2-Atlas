@@ -1,0 +1,40 @@
+{
+  "title": "blue dye bellows",
+  "fetchedAt": 1779923900542,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blue dye bellows",
+    "examine": "A large pair of ogre bellows filled with blue dye.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.538,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blue dye bellows",
+    "image": "File:Blue dye bellows.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A large pair of ogre bellows filled with blue dye.",
+    "weight": "0.538",
+    "id": "6086"
+  },
+  "_cachedAt": 1779923900542
+}

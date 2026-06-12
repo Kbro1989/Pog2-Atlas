@@ -1,0 +1,42 @@
+{
+  "title": "astea frostweb's journal",
+  "fetchedAt": 1779935094128,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Astea frostweb's journal",
+    "examine": "A very old journal.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "12 April 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Astea frostweb's journal",
+    "image": "File:Astea frostweb's journal.png",
+    "release": "12 April 2010",
+    "update": "Dungeoneering Skill!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "restriction": "dungeoneering",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can read this book at any time by visiting the Dungeoneering Tutor.",
+    "kept": "safe",
+    "examine": "A very old journal.",
+    "weight": "1",
+    "id": "15726"
+  },
+  "_cachedAt": 1779935094128
+}

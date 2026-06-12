@@ -1,0 +1,611 @@
+{
+  "title": "dagannoth",
+  "fetchedAt": 1779926088530,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Dagannoth",
+    "combatLevel": 77,
+    "lifePoints": 2750,
+    "maxHit": 0,
+    "weakness": "Slashing",
+    "slayerCategory": "Dagannoth",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 140,
+    "defence": 56,
+    "armour": 1011,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik shirt (brown)",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik cloak (brown)",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gloves (Fremennik)",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril javelin",
+          "quantity": "1-5",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Steel arrow",
+          "quantity": "1-30",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spined gloves",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spined boots",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik blade",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik shield",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik helm",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Berserker helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Archer helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Farseer helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Warrior helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Seaweed",
+          "quantity": "1-10",
+          "rarity": "30/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Edible seaweed",
+          "quantity": "1-5",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Casket",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Oyster pearls",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Opal bolt tips",
+          "quantity": "1-20",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw bass",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1-140",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Flattened hide",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Stretched hide",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Circular hide",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Keg of beer",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dagannoth ribs",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during the Rag and Bone Man wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (medium)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril javelin",
+          "quantity": "3",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik shield",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik helm",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik cloak (brown)",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik blade",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fremennik shirt (brown)",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gloves (Fremennik)",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Berserker helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Archer helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Farseer helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Warrior helm",
+          "quantity": "1",
+          "rarity": "1/2048",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Steel arrow",
+          "quantity": "15",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blood rune",
+          "quantity": "1-10",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed steel salvage",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium bladed mithril salvage",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "47",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "26",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "23",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "81",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "38",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dagannoth hide",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tinderbox",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Oyster pearl",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Raw lobster",
+          "quantity": "1",
+          "rarity": "5/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Casket",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Keg of beer",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dagannoth ribs",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during the Rag and Bone Man wish list.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (medium)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Starved ancient effigy",
+          "quantity": "1",
+          "rarity": "1/48000",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Ranged (78)",
+    "version2": "Ranged (79)",
+    "version3": "Melee (78)",
+    "version4": "Melee (79)",
+    "name": "Dagannoth",
+    "image1": "200px",
+    "image2": "200px",
+    "image3": "200px",
+    "image4": "200px",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "examine1": "A spiny horror from the ocean depths...",
+    "examine2": "A spiny horror from the ocean depths...",
+    "examine3": "A darkened horror from the ocean depths...",
+    "examine4": "A darkened horror from the ocean depths...",
+    "level1": "78",
+    "level2": "79",
+    "level3": "78",
+    "level4": "79",
+    "lifepoints": "2800",
+    "lifepoints2": "2850",
+    "experience": "140.0",
+    "experience2": "142.5",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "1",
+    "slayxp": "57.6",
+    "slayxp2": "64",
+    "slayxp4": "61",
+    "slayercat": "Dagannoth",
+    "assigned_by": "Chaeldar, Sumona, Duradel, Kuradal, Morvran, Laniakea",
+    "max_melee1": "0",
+    "max_melee2": "0",
+    "max_melee": "224",
+    "max_ranged1": "224",
+    "max_ranged2": "171",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style1": "ranged",
+    "style2": "ranged",
+    "style": "melee",
+    "primarystyle1": "ranged",
+    "primarystyle2": "ranged",
+    "primarystyle": "melee",
+    "speed2": "3",
+    "speed4": "3",
+    "speed": "4",
+    "attack1": "1",
+    "attack2": "1",
+    "attack": "56",
+    "ranged1": "56",
+    "ranged2": "57",
+    "ranged": "0",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee1": "0",
+    "acc_melee2": "0",
+    "acc_melee": "1011",
+    "acc_ranged1": "1011",
+    "acc_ranged2": "1040",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour2": "1040",
+    "armour": "1011",
+    "defence2": "57",
+    "defence": "56",
+    "weakness1": "Stab",
+    "weakness2": "Stab",
+    "weakness": "Earth",
+    "susceptibility": "Balmung",
+    "aff_weakness": "90",
+    "aff_melee1": "70",
+    "aff_melee2": "70",
+    "aff_melee": "60",
+    "aff_ranged1": "60",
+    "aff_ranged2": "60",
+    "aff_ranged": "50",
+    "aff_magic1": "50",
+    "aff_magic2": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "dropversion1": "Ranged",
+    "dropversion2": "Ranged",
+    "dropversion3": "Melee",
+    "dropversion4": "Melee",
+    "id1": "2456",
+    "id2": "2887",
+    "id3": "2455",
+    "id4": "2888"
+  },
+  "_cachedAt": 1779926088530
+}

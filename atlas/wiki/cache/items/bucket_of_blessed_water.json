@@ -1,0 +1,40 @@
+{
+  "title": "bucket of blessed water",
+  "fetchedAt": 1779921182038,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of blessed water",
+    "examine": "It's a bucket of blessed water.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Priest in Peril",
+    "release": "29 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of blessed water",
+    "image": "File:Bucket of blessed water.png",
+    "release": "29 June 2004",
+    "update": "Priest In Peril Quest",
+    "members": "No",
+    "quest": "Priest in Peril",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "6",
+    "destroy": "To get another you will need to fill a bucket from the well under Paterdomus and have Drezel bless it.",
+    "kept": "always",
+    "examine": "It's a bucket of blessed water.",
+    "weight": "3",
+    "id": "2954",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779921182038
+}

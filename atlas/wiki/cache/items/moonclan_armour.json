@@ -1,0 +1,51 @@
+{
+  "title": "moonclan armour",
+  "fetchedAt": 1779927588553,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Moonclan armour",
+    "examine": "Provides good protection.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4.535,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Moonclan armour",
+    "image": "File:Moonclan armour.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Provides good protection.",
+    "weight": "4.535",
+    "id": "9070"
+  },
+  "_cachedAt": 1779927588553
+}

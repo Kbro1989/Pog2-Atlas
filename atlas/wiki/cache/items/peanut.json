@@ -1,0 +1,42 @@
+{
+  "title": "peanut",
+  "fetchedAt": 1779931885253,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Peanut",
+    "examine": "A most unlikely creature.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "As a First Resort",
+    "release": "29 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Peanut",
+    "image": "File:Peanut.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "As a First Resort",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "alchable": "No",
+    "noteable": "No",
+    "actions": "Release, Examine",
+    "value": "0",
+    "destroy": "Release",
+    "kept": "always",
+    "examine": "A most unlikely creature.",
+    "weight": "0.5",
+    "id": "12557"
+  },
+  "_cachedAt": 1779931885253
+}

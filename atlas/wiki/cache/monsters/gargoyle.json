@@ -1,0 +1,253 @@
+{
+  "title": "gargoyle",
+  "fetchedAt": 1779922214611,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Gargoyle",
+    "combatLevel": 93,
+    "lifePoints": 6700,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerLevel": 75,
+    "slayerCategory": "Gargoyles",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 0,
+    "armour": 0,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Binding contract (gargoyle)",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "{{DropNote|Requires a minimum of 75 Summoning, 75 Slayer and a binding contract.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Dark mystic robe top",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|name=t2luck|1/496 with tier 2 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Granite maul",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|name=t2luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune arrow",
+          "quantity": "40",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Adamantite stone spirit",
+          "quantity": "2",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Luminite stone spirit",
+          "quantity": "2",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated adamant salvage",
+          "quantity": "1",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated adamant salvage",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium bladed rune salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated rune salvage",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Large plated rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "11",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Always dropped alongside a sealed clue scroll (hard).}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2000-2400",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut emerald",
+          "quantity": "1",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut ruby",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mort myre fungus",
+          "quantity": "2 (noted)",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Congealed blood",
+          "quantity": "3-11",
+          "rarity": "1/15",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Ferocious ring (5)",
+          "quantity": "1",
+          "rarity": "1/180",
+          "isMembers": false,
+          "notes": "{{DropNote|Only in Kuradal's Dungeon.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "{{DropNote|Always dropped with 11 coins as well.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Regular",
+    "version2": "Wilderness",
+    "name": "Gargoyle",
+    "image": "x280px",
+    "release1": "26 January 2005",
+    "release2": "1 August 2022",
+    "update1": "Slayer Skill",
+    "update2": "Wilderness Reborn & New Quest - This Week In RuneScape",
+    "members": "Yes",
+    "options": "Attack, Smash",
+    "examine": "Flies like a rock.",
+    "level1": "93",
+    "level2": "105",
+    "lifepoints1": "6700",
+    "lifepoints2": "13500",
+    "experience1": "335.0",
+    "experience2": "675.0",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "75",
+    "slayxp": "197.4",
+    "slayercat": "Gargoyles, Demons",
+    "max_melee1": "268",
+    "max_melee2": "1080",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack1": "67",
+    "attack2": "75",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee1": "1372",
+    "acc_melee2": "1694",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour1": "1372",
+    "armour2": "1694",
+    "defence1": "67",
+    "defence2": "75",
+    "weakness": "Water",
+    "susceptibility": "Demon",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "1610",
+    "id2": "29354"
+  },
+  "_cachedAt": 1779922214611
+}

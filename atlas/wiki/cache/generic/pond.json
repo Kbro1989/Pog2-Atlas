@@ -1,0 +1,12 @@
+{
+  "title": "pond",
+  "fetchedAt": 1779926166910,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>pond</b> is a decoration that can be constructed in the centrepiece hotspot in the garden area of a player's house. It is made in the centrepiece hotspot with 10 soft clay. A pond can be constructed at level 10 Construction.\n</p><p>Although it represents a body of water, no water can be drawn from it, nor is any water required while constructing it.\n</p>",
+  "_cachedAt": 1779926168406
+}

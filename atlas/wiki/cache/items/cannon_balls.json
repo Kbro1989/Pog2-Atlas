@@ -1,0 +1,40 @@
+{
+  "title": "cannon balls",
+  "fetchedAt": 1779924889445,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cannonball",
+    "examine": "Ammo for the Dwarf Cannon.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cannonball",
+    "image": "File:Cannonball.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Ammo for the Dwarf Cannon.",
+    "weight": "0",
+    "id": "2"
+  },
+  "_cachedAt": 1779924889445
+}

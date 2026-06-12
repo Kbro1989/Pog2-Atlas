@@ -1,0 +1,40 @@
+{
+  "title": "pickled brain",
+  "fetchedAt": 1779922258399,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pickled brain",
+    "examine": "A pickled brain, submerged inside a jar of vinegar.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pickled brain",
+    "image": "File:Pickled brain.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pickled brain, submerged inside a jar of vinegar.",
+    "weight": "0.907",
+    "id": "4199"
+  },
+  "_cachedAt": 1779922258399
+}

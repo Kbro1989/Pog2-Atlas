@@ -1,0 +1,52 @@
+{
+  "title": "roddeck's pipe",
+  "fetchedAt": 1779934620848,
+  "bonuses": {
+    "tier": 0,
+    "slot": "unknown",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Roddeck's pipe",
+    "examine": "A pipe of distinction.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "Unknown"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Roddeck's pipe",
+    "image": "File:Roddeck's pipe.png",
+    "release": "",
+    "update": "",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another from Diango in Draynor Village.",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "A pipe of distinction.",
+    "weight": "0.05",
+    "id": "15373"
+  },
+  "_cachedAt": 1779934620848
+}

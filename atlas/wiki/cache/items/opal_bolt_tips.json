@@ -1,0 +1,43 @@
+{
+  "title": "opal bolt tips",
+  "fetchedAt": 1779917373955,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Opal bolt tips",
+    "examine": "Opal bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 29,
+    "quest": "No",
+    "release": "3 March 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779917373954
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Opal bolt tips",
+    "image": "File:Opal bolt tips 1.png File:Opal bolt tips 2.png File:Opal bolt tips 3.png File:Opal bolt tips 4.png File:Opal bolt tips 5.png",
+    "release": "3 March 2004",
+    "update": "RS2 Changes and fixes",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Tip",
+    "value": "7",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Opal bolt tips.",
+    "weight": "0",
+    "id": "45"
+  },
+  "_cachedAt": 1779917373955
+}

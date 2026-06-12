@@ -1,0 +1,41 @@
+{
+  "title": "burnt onion",
+  "fetchedAt": 1779924820864,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt onion",
+    "examine": "A bowl of blackened onions.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "30 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt onion",
+    "image": "File:Burnt onion.png",
+    "release": "30 January 2006",
+    "update": "Runesquares, Harpie Bugs and new potato recipes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A bowl of blackened onions.",
+    "weight": "0",
+    "id": "7092"
+  },
+  "_cachedAt": 1779924820864
+}

@@ -1,0 +1,41 @@
+{
+  "title": "cockatrice egg",
+  "fetchedAt": 1779931023150,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cockatrice egg",
+    "examine": "A stripy brown egg.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cockatrice egg",
+    "image": "File:Cockatrice egg.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A stripy brown egg.",
+    "weight": "0.02",
+    "id": "12109"
+  },
+  "_cachedAt": 1779931023150
+}

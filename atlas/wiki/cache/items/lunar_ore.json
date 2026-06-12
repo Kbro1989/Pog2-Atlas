@@ -1,0 +1,42 @@
+{
+  "title": "lunar ore",
+  "fetchedAt": 1779927596085,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lunar ore",
+    "examine": "This needs refining.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lunar ore",
+    "image": "File:Lunar ore.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "3",
+    "alchable": "No",
+    "destroy": "You'll have to mine more from the Lunar Isle Mine.",
+    "kept": "always",
+    "examine": "This needs refining.",
+    "weight": "2.267",
+    "id": "9076"
+  },
+  "_cachedAt": 1779927596085
+}

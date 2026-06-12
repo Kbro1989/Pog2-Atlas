@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{otheruses|def=no}}\n{{Infobox Item\n|name = Rod\n|image = [[File:Rod.png]]\n|release = [[9 September]] [[2009]]\n|update = Forgiveness of a Chaos Dwarf\n|members = Yes\n|quest = [[Forgiveness of a Chaos Dwarf]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|disassembly = No\n|actions = Destroy\n|value = 1\n|alchable = No\n|destroy = You can get it back from the package.\n|kept = always\n|examine = A metal rod with a handle on one end and a square tip on the other.\n|weight = 1\n|id = 15249\n}}\n[[File:Rod detail.png|left|100px]]\nA '''rod''', called '''Metal rod''' when in the [[Package]], is an item used in the [[Forgiveness of a Chaos Dwarf]] [[quest]].\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Forgiveness of a Chaos Dwarf|date=9 September 2009}}\n** Added to game.\n}}\n\n{{Forgiveness of a Chaos Dwarf}}",
+  "_cachedAt": 1779934360386
+}

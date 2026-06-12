@@ -1,0 +1,83 @@
+{
+  "title": "hero",
+  "fetchedAt": 1779918072585,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Hero",
+    "combatLevel": 51,
+    "lifePoints": 1850,
+    "maxHit": 0,
+    "weakness": "Water",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 92,
+    "defence": 37,
+    "armour": 571,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Hero",
+    "image": "150px",
+    "release": "30 April 2002",
+    "update": "Latest RuneScape News (30 April 2002)",
+    "members": "Yes",
+    "options": "Attack, Pickpocket",
+    "race": "Human",
+    "examine": "Heroic!",
+    "level": "51",
+    "lifepoints": "1850",
+    "experience": "92.5",
+    "aggressive": "no",
+    "poisonous": "no",
+    "max_melee": "185.0",
+    "max_ranged": "0.0",
+    "max_magic": "0.0",
+    "max_necromancy": "0.0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "5",
+    "attack": "37",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "571",
+    "acc_ranged": "110",
+    "acc_magic": "110",
+    "acc_necromancy": "0",
+    "armour": "571",
+    "defence": "37",
+    "weakness": "water",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "no",
+    "immune_to_deflect": "no",
+    "immune_to_stun": "no",
+    "immune_to_drain": "no",
+    "thievelvl": "80",
+    "id": "21"
+  },
+  "_cachedAt": 1779918072585
+}

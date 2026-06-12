@@ -1,0 +1,42 @@
+{
+  "title": "dwarf cannon set",
+  "fetchedAt": 1779930911633,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwarf cannon set",
+    "examine": "Grand Exchange set containing a cannon base, stand, barrels and furnace.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwarf cannon set",
+    "image": "File:Dwarf cannon set.png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Grand Exchange set containing a cannon base, stand, barrels and furnace.",
+    "weight": "2.267",
+    "id": "11967"
+  },
+  "_cachedAt": 1779930911633
+}

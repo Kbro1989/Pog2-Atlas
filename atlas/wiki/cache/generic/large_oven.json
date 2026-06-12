@@ -1,0 +1,12 @@
+{
+  "title": "large oven",
+  "fetchedAt": 1779926311960,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>large oven</b> is a piece of furniture that can be built in the kitchen of a player-owned house. It requires 29 Construction to build, earning 100 experience. Players can prepare food in the oven using the Cooking skill. Food up to a pizza can be cooked on the stove.\n</p>",
+  "_cachedAt": 1779926313471
+}

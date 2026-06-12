@@ -1,0 +1,43 @@
+{
+  "title": "bowstring",
+  "fetchedAt": 1779920224515,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bowstring",
+    "examine": "I need a bow stave to attach this to.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.014,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "25 March 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bowstring",
+    "image": "File:Bowstring.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "String",
+    "value": "100",
+    "convert": "60",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "I need a bow stave to attach this to.",
+    "weight": "0.014",
+    "id": "1777"
+  },
+  "_cachedAt": 1779920224515
+}

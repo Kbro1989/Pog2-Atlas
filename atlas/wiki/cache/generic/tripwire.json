@@ -1,0 +1,12 @@
+{
+  "title": "tripwire",
+  "fetchedAt": 1779921356531,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Tripwires</b> are located in Tirannwn. They appear as two rocks very close together with a wire running between them. There are also four miniature crossbows (twigs) pointing at them. Place the cursor between the rocks to find a tripwire, then step over. If a trap is triggered, double damage splats of up to 500+ will hit, as well as applying a poison condition. Protect from Missiles is ineffective. Wearing the Tirannwn quiver 2 will guarantee success in passing the trap. Wearing the Agility cape will also guarantee success if the 'step-over' option is used (but not when running through the trap).\n</p>",
+  "_cachedAt": 1779921358022
+}

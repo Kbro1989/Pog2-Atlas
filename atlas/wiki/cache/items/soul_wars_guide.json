@@ -1,0 +1,41 @@
+{
+  "title": "soul wars guide",
+  "fetchedAt": 1779933793970,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soul wars guide",
+    "examine": "It's full of interesting stuff.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "10 February 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soul wars guide",
+    "image": "File:Soul wars guide.png",
+    "release": "10 February 2009",
+    "update": "Soul Wars",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Game-help, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Nomad should be able to give you a new copy.",
+    "kept": "never",
+    "examine": "It's full of interesting stuff.",
+    "weight": "0.001",
+    "id": "14647"
+  },
+  "_cachedAt": 1779933793970
+}

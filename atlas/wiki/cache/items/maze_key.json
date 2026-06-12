@@ -1,0 +1,40 @@
+{
+  "title": "maze key",
+  "fetchedAt": 1779920068234,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Maze key",
+    "examine": "A key to Melzar's Maze. (Dragon Slayer)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dragon Slayer",
+    "release": "23 September 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Maze key",
+    "image": "File:Maze key.png",
+    "release": "23 September 2001",
+    "update": "Dragon quest online!",
+    "members": "No",
+    "quest": "Dragon Slayer",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Add to keyring",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A key to Melzar's Maze. (Dragon Slayer)",
+    "weight": "0.01",
+    "id": "1542"
+  },
+  "_cachedAt": 1779920068234
+}

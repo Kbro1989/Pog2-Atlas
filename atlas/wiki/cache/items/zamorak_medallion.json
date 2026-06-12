@@ -1,0 +1,42 @@
+{
+  "title": "zamorak medallion",
+  "fetchedAt": 1779934054253,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zamorak medallion",
+    "examine": "A black, metal symbol decorated with three blood red rubies.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zamorak medallion",
+    "image": "File:Zamorak medallion.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "100000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A black, metal symbol decorated with three blood red rubies.",
+    "weight": "1.05",
+    "id": "14885"
+  },
+  "_cachedAt": 1779934054253
+}

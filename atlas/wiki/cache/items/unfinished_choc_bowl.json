@@ -1,0 +1,40 @@
+{
+  "title": "unfinished choc bowl",
+  "fetchedAt": 1779927868864,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished choc bowl",
+    "examine": "This unfinished choc bomb needs two pots of cream and chocolate dust.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.275,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished choc bowl",
+    "image": "File:Unfinished choc bowl.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This unfinished choc bomb needs two pots of cream and chocolate dust.",
+    "weight": "0.275",
+    "calcvalue": "{Calcvalue¦Half made choc bowl}",
+    "id": "9564"
+  },
+  "_cachedAt": 1779927868864
+}

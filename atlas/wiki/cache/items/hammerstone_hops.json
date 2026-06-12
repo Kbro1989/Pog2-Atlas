@@ -1,0 +1,41 @@
+{
+  "title": "hammerstone hops",
+  "fetchedAt": 1779923802963,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hammerstone hops",
+    "examine": "A handful of Hammerstone Hops.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hammerstone hops",
+    "image": "File:Hammerstone hops.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A handful of Hammerstone Hops.",
+    "weight": "0.028",
+    "id": "5994"
+  },
+  "_cachedAt": 1779923802963
+}

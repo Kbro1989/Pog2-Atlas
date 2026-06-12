@@ -1,0 +1,43 @@
+{
+  "title": "sinister key",
+  "fetchedAt": 1779919546064,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sinister key",
+    "examine": "You get a sense of dread from this key.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10154,
+    "quest": "No",
+    "release": "12 December 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919546063
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sinister key",
+    "image": "File:Sinister key.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "You get a sense of dread from this key.",
+    "weight": "0.01",
+    "id": "993"
+  },
+  "_cachedAt": 1779919546064
+}

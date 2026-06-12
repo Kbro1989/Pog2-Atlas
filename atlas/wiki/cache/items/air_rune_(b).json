@@ -1,0 +1,43 @@
+{
+  "title": "air rune (b)",
+  "fetchedAt": 1779935982951,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Air rune",
+    "examine": "One of the four basic elemental runes. Used in Magic (1).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Air rune",
+    "image": "File:Air rune.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Drop",
+    "value": "17",
+    "alchmultiplier": "0.2",
+    "convert": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "One of the four basic elemental runes. Used in Magic (1).",
+    "weight": "0",
+    "id": "556"
+  },
+  "_cachedAt": 1779935982951
+}

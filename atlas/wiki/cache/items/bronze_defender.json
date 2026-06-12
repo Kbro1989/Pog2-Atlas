@@ -1,0 +1,52 @@
+{
+  "title": "bronze defender",
+  "fetchedAt": 1779927324204,
+  "bonuses": {
+    "tier": 5,
+    "slot": "off-hand weapon",
+    "class": "melee",
+    "style": "Stab",
+    "damage": 14,
+    "accuracy": 150,
+    "armour": 15,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Bronze defender",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "13 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bronze defender",
+    "image": "File:Bronze defender.png",
+    "release": "13 June 2006",
+    "update": "Warriors' Guild",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A defensive weapon that can parry attacks, reducing damage and increases the accuracy of your next hit.",
+    "weight": "0.453",
+    "id": "8844"
+  },
+  "_cachedAt": 1779927324204
+}

@@ -1,0 +1,41 @@
+{
+  "title": "burnt chompy",
+  "fetchedAt": 1779924956191,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt chompy",
+    "examine": "Overly crispy chompy.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "20 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt chompy",
+    "image": "File:Burnt chompy.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "N/A",
+    "options": "Eat, Drop",
+    "value": "1",
+    "exchange": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Overly crispy chompy.",
+    "weight": "0",
+    "id": "7226"
+  },
+  "_cachedAt": 1779924956191
+}

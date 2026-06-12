@@ -1,0 +1,40 @@
+{
+  "title": "scrying orb",
+  "fetchedAt": 1779923289896,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scrying orb",
+    "examine": "This orb apparently contains a cypher spell.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enter the Abyss",
+    "release": "13 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scrying orb",
+    "image": "File:Scrying orb.png",
+    "release": "13 June 2005",
+    "update": "RuneCraft Update and Tweaks",
+    "members": "Yes",
+    "quest": "Enter the Abyss",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This orb apparently contains a cypher spell.",
+    "weight": "0.05",
+    "id": "5519"
+  },
+  "_cachedAt": 1779923289896
+}

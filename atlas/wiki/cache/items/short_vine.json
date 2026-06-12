@@ -1,0 +1,41 @@
+{
+  "title": "short vine",
+  "fetchedAt": 1779925425070,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Short vine",
+    "examine": "A short section of vines.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "28 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Short vine",
+    "image": "File:Short vine.png",
+    "release": "28 March 2006",
+    "update": "Temple Trekking",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Tie-together",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A short section of vines.",
+    "weight": "0.453",
+    "id": "7778"
+  },
+  "_cachedAt": 1779925425070
+}

@@ -1,0 +1,40 @@
+{
+  "title": "mangled bones",
+  "fetchedAt": 1779930258510,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mangled bones",
+    "examine": "The bones of a barbarian warrior, slain by his fellow adventurers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mangled bones",
+    "image": "File:Mangled bones.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1000",
+    "destroy": "I can gather more from the caverns below the Baxtorian Lake.",
+    "kept": "reclaimable",
+    "examine": "The bones of a barbarian warrior, slain by his fellow adventurers.",
+    "weight": "12",
+    "id": "11337",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779930258510
+}

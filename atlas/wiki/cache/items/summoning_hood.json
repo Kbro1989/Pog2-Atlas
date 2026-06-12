@@ -1,0 +1,51 @@
+{
+  "title": "summoning hood",
+  "fetchedAt": 1779931098728,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Summoning hood",
+    "examine": "Summoning skillcape hood.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5000,
+    "quest": "No",
+    "release": "15 January 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Summoning hood",
+    "image": "File:Summoning hood.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Wear",
+    "value": "5000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Summoning skillcape hood.",
+    "weight": "0.453",
+    "id": "12171"
+  },
+  "_cachedAt": 1779931098728
+}

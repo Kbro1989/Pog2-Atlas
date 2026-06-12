@@ -1,0 +1,12 @@
+{
+  "title": "spike trap",
+  "fetchedAt": 1779926089997,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>spike trap</b> can be built in the trap hotspot of the dungeon in a player-owned house. It requires 72 Construction to make. When built, it earns the player 223 experience. When activated, the player takes 300-500 points of damage and jumps back. This could be fatal if many strong guardians are present.\n</p>",
+  "_cachedAt": 1779926091463
+}

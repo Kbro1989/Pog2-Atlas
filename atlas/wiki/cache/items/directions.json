@@ -1,0 +1,41 @@
+{
+  "title": "directions",
+  "fetchedAt": 1779924503916,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Directions",
+    "examine": "Jimmy Dazzler's directions.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rat Catchers",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Directions",
+    "image": "File:Directions.png",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "Rat Catchers",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can obtain another set of directions to the party by talking to Jimmy Dazzler.",
+    "kept": "always",
+    "examine": "Jimmy Dazzler's directions.",
+    "weight": "0.02",
+    "id": "6770"
+  },
+  "_cachedAt": 1779924503916
+}

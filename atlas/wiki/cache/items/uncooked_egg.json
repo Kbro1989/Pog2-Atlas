@@ -1,0 +1,43 @@
+{
+  "title": "uncooked egg",
+  "fetchedAt": 1779924808170,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncooked egg",
+    "examine": "A bowl of uncooked egg.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 74,
+    "quest": "No",
+    "release": "30 January 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924808169
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncooked egg",
+    "image": "File:Uncooked egg.png",
+    "release": "30 January 2006",
+    "update": "Runesquares, Harpie Bugs and new potato recipes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "A bowl of uncooked egg.",
+    "weight": "0.5",
+    "id": "7076"
+  },
+  "_cachedAt": 1779924808170
+}

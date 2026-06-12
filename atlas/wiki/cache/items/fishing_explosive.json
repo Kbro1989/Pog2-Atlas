@@ -1,0 +1,39 @@
+{
+  "title": "fishing explosive",
+  "fetchedAt": 1779924384467,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishing explosive",
+    "examine": "The jar keeps shaking...I'm scared.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishing explosive",
+    "image": "File:Fishing explosive.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The jar keeps shaking...I'm scared.",
+    "weight": "0",
+    "id": "6664"
+  },
+  "_cachedAt": 1779924384467
+}

@@ -1,0 +1,41 @@
+{
+  "title": "delphinium seed",
+  "fetchedAt": 1779924174275,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Delphinium seed",
+    "examine": "A delphinium seed.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Delphinium seed",
+    "image": "File:Delphinium seed 1.png File:Delphinium seed 2.png File:Delphinium seed 3.png File:Delphinium seed 4.png File:Delphinium seed 5.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get more delphinium seeds from Elstan in Falador.",
+    "kept": "always",
+    "examine": "A delphinium seed.",
+    "weight": "0",
+    "id": "6457"
+  },
+  "_cachedAt": 1779924174275
+}

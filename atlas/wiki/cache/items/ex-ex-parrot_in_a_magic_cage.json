@@ -1,0 +1,41 @@
+{
+  "title": "ex-ex-parrot in a magic cage",
+  "fetchedAt": 1779932479385,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ex-ex-parrot in a magic cage",
+    "examine": "A very alive rotten parrot in a magic cage.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 11.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ex-ex-parrot in a magic cage",
+    "image": "File:Ex-ex-parrot in a magic cage.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Remove, Destroy",
+    "value": "0",
+    "destroy": "If you drop the cage, the ex-ex-parrot will escape.",
+    "kept": "always",
+    "examine": "A very alive rotten parrot in a magic cage.",
+    "weight": "11.5",
+    "id": "13334"
+  },
+  "_cachedAt": 1779932479385
+}

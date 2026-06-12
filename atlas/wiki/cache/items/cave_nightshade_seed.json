@@ -1,0 +1,40 @@
+{
+  "title": "cave nightshade seed",
+  "fetchedAt": 1779922969980,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cave nightshade seed",
+    "examine": "Also known as Deadly Nightshade - plant in a nightshade patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cave nightshade seed",
+    "image": "File:Cave nightshade seed 1.png File:Cave nightshade seed 2.png File:Cave nightshade seed 3.png File:Cave nightshade seed 4.png File:Cave nightshade seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "177",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Also known as Deadly Nightshade - plant in a nightshade patch.",
+    "weight": "0",
+    "id": "5281"
+  },
+  "_cachedAt": 1779922969980
+}

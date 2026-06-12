@@ -1,0 +1,12 @@
+{
+  "title": "oak pet feeder",
+  "fetchedAt": 1779934332013,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>oak pet feeder</b> requires 37 Construction. It will feed the pets stored in your pet house. It will, however, only feed the pet following the owner if the owner clicks on it. It's made using 4 oak planks. The oak pet feeder is required in order to build the oak pet house, as well as all pet feeders above oak.\n</p>",
+  "_cachedAt": 1779934333538
+}

@@ -1,0 +1,51 @@
+{
+  "title": "cap and goggles",
+  "fetchedAt": 1779928352146,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Cap and goggles",
+    "examine": "For better flying vision.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cap and goggles",
+    "image": "File:Cap and goggles.png",
+    "release": "6 November 2006",
+    "update": "Enlightened Journey",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Split",
+    "value": "1",
+    "destroy": "You should split these apart first.",
+    "kept": "always",
+    "examine": "For better flying vision.",
+    "weight": "0.001",
+    "id": "9946",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779928352146
+}

@@ -1,0 +1,52 @@
+{
+  "title": "carnillean armour",
+  "fetchedAt": 1779920704211,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": "None",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Carnillean armour",
+    "examine": "Decorative armour; an heirloom of the Carnillean family.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 9.071,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 65,
+    "quest": "Hazeel Cult",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Carnillean armour",
+    "image": "File:Carnillean armour.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "Hazeel Cult",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear",
+    "disassembly": "No",
+    "value": "65",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Decorative armour; an heirloom of the Carnillean family.",
+    "exchange": "",
+    "weight": "9.071",
+    "id": "2405"
+  },
+  "_cachedAt": 1779920704211
+}

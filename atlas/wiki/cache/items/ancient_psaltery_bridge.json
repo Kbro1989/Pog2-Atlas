@@ -1,0 +1,41 @@
+{
+  "title": "ancient psaltery bridge",
+  "fetchedAt": 1779934060508,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancient psaltery bridge",
+    "examine": "A part of an old instrument.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancient psaltery bridge",
+    "image": "File:Ancient psaltery bridge.png",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "30000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A part of an old instrument.",
+    "weight": "0.15",
+    "id": "14889"
+  },
+  "_cachedAt": 1779934060508
+}

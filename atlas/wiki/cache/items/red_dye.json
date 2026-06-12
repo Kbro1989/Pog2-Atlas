@@ -1,0 +1,43 @@
+{
+  "title": "red dye",
+  "fetchedAt": 1779920213983,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red dye",
+    "examine": "A little bottle of red dye.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9147,
+    "quest": "No",
+    "release": "28 February 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920213982
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red dye",
+    "image": "File:Red dye.png",
+    "release": "28 February 2001",
+    "update": "Yet another new quest, and new options menu",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A little bottle of red dye.",
+    "weight": "0.02",
+    "id": "1763"
+  },
+  "_cachedAt": 1779920213983
+}

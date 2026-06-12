@@ -1,0 +1,42 @@
+{
+  "title": "broom ointment",
+  "fetchedAt": 1779933076767,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Broom ointment",
+    "examine": "To be used on brooms.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Swept Away",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Broom ointment",
+    "image": "File:Broom ointment.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "Swept Away",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Empty, Destroy",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "You can get another flask of broom ointment from Hetty in Rimmington.",
+    "kept": "always",
+    "examine": "To be used on brooms.",
+    "weight": "0.005",
+    "id": "14062",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779933076767
+}

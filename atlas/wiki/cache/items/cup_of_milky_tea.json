@@ -1,0 +1,41 @@
+{
+  "title": "cup of milky tea",
+  "fetchedAt": 1779922285967,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cup of milky tea",
+    "examine": "A milky cup of nettle tea.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cup of milky tea",
+    "image": "File:Cup of milky tea.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink, Empty",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A milky cup of nettle tea.",
+    "weight": "0.15",
+    "id": "4243"
+  },
+  "_cachedAt": 1779922285967
+}

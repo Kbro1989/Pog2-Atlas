@@ -1,0 +1,40 @@
+{
+  "title": "blast fusion hammer",
+  "fetchedAt": 1779933670764,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blast fusion hammer",
+    "examine": "A very powerful Smithing hammer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blast fusion hammer",
+    "image": "File:Blast fusion hammer.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A very powerful Smithing hammer.",
+    "weight": "10",
+    "id": "14478",
+    "calcvalue": "1000000"
+  },
+  "_cachedAt": 1779933670764
+}

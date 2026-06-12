@@ -1,0 +1,42 @@
+{
+  "title": "swamp paste",
+  "fetchedAt": 1779920401077,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Swamp paste",
+    "examine": "A tar-like substance mixed with flour and warmed.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "9 September 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920401077
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Swamp paste",
+    "image": "File:Swamp paste.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "31",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A tar-like substance mixed with flour and warmed.",
+    "weight": "0",
+    "id": "1941"
+  },
+  "_cachedAt": 1779920401077
+}

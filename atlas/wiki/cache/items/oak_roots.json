@@ -1,0 +1,43 @@
+{
+  "title": "oak roots",
+  "fetchedAt": 1779923833228,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oak roots",
+    "examine": "The roots of the Oak tree.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5373,
+    "quest": "No",
+    "release": "11 July 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923833227
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oak roots",
+    "image": "File:Oak roots.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The roots of the Oak tree.",
+    "weight": "0.001",
+    "id": "6043"
+  },
+  "_cachedAt": 1779923833228
+}

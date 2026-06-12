@@ -1,0 +1,52 @@
+{
+  "title": "ray",
+  "fetchedAt": 1779933968919,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Ray",
+    "examine": "Doh ray me.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Hunt for Red Raktuber",
+    "release": "2 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ray",
+    "image": "File:Ray.png",
+    "release": "2 June 2009",
+    "update": "The Hunt for Red Raktuber",
+    "members": "Yes",
+    "quest": "Hunt for Red Raktuber",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "actions": "Wear, Destroy",
+    "destroy": "You will need to return to the Penguin Outpost to get another.",
+    "kept": "never",
+    "examine": "Doh ray me.",
+    "weight": "0.5",
+    "id": "14826"
+  },
+  "_cachedAt": 1779933968919
+}

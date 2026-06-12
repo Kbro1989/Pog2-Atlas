@@ -1,0 +1,52 @@
+{
+  "title": "fixed device",
+  "fetchedAt": 1779923884236,
+  "bonuses": {
+    "tier": 0,
+    "slot": "2h",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Fixed device",
+    "examine": "A device for firing dye.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 150,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fixed device",
+    "image": "File:Fixed device.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Empty, Wield",
+    "actions_equipped": "Fire",
+    "value": "150",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A device for firing dye.",
+    "weight": "4",
+    "id": "6082"
+  },
+  "_cachedAt": 1779923884236
+}

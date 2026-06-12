@@ -1,0 +1,41 @@
+{
+  "title": "needle",
+  "fetchedAt": 1779920189767,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Needle",
+    "examine": "Used with a thread to make clothes.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "23 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Needle",
+    "image": "File:Needle.png",
+    "release": "23 June 2001",
+    "update": "New tailoring ability",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Add to tool belt",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Used with a thread to make clothes.",
+    "weight": "0",
+    "id": "1733"
+  },
+  "_cachedAt": 1779920189767
+}

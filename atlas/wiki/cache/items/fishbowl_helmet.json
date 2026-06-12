@@ -1,0 +1,53 @@
+{
+  "title": "fishbowl helmet",
+  "fetchedAt": 1779925225672,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fishbowl helmet",
+    "examine": "You'll look daft, but at least you won't drown!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "<nowiki />\n* A Clockwork Syringe\n* The Great Brain Robbery\n* Recipe for Disaster\n* Rocking Out",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishbowl helmet",
+    "image": "File:Fishbowl helmet.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "<nowiki />\n* A Clockwork Syringe\n* The Great Brain Robbery\n* Recipe for Disaster\n* Rocking Out",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "You'll look daft, but at least you won't drown!",
+    "weight": "5",
+    "id": "7534"
+  },
+  "_cachedAt": 1779925225672
+}

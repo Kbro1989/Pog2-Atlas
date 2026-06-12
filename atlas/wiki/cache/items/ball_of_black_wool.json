@@ -1,0 +1,42 @@
+{
+  "title": "ball of black wool",
+  "fetchedAt": 1779934688462,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ball of black wool",
+    "examine": "Spun from black wool. You can weave it into black cloth at a loom.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.012,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1054,
+    "quest": "No",
+    "release": "15 December 2009",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779934688461
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ball of black wool",
+    "image": "File:Ball of black wool.png",
+    "release": "15 December 2009",
+    "update": "Patch Notes (15 December 2009)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Spun from black wool. You can weave it into black cloth at a loom.",
+    "weight": "0.012",
+    "id": "15416",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779934688462
+}

@@ -1,0 +1,43 @@
+{
+  "title": "saradomin hilt",
+  "fetchedAt": 1779930682987,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Saradomin hilt",
+    "examine": "Brimming with potential.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 2.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2700120,
+    "quest": "No",
+    "release": "28 August 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930682986
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Saradomin hilt",
+    "image": "File:Saradomin hilt.png",
+    "release": "28 August 2007",
+    "update": "God Wars Dungeon",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "500000",
+    "destroy": "Use, Drop, Examine",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Brimming with potential.",
+    "weight": "2.5",
+    "id": "11706"
+  },
+  "_cachedAt": 1779930682987
+}

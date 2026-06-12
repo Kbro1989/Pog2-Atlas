@@ -1,0 +1,43 @@
+{
+  "title": "teasing stick",
+  "fetchedAt": 1779929091066,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Teasing stick",
+    "examine": "Reduces the risk of hand severage when poking large, vicious carnivores. Can also be used to flush burrows.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1973,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929091066
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Teasing stick",
+    "image": "File:Teasing stick.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Reduces the risk of hand severage when poking large, vicious carnivores. Can also be used to flush burrows.",
+    "weight": "0.453",
+    "id": "10029"
+  },
+  "_cachedAt": 1779929091066
+}

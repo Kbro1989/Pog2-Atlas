@@ -1,0 +1,42 @@
+{
+  "title": "hard leather",
+  "fetchedAt": 1779920198910,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hard leather",
+    "examine": "It's a piece of hard leather.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hard leather",
+    "image": "File:Hard leather.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Craft",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "It's a piece of hard leather.",
+    "weight": "3.175",
+    "id": "1743"
+  },
+  "_cachedAt": 1779920198911
+}

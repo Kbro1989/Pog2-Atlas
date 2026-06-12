@@ -1,0 +1,42 @@
+{
+  "title": "grubby key",
+  "fetchedAt": 1779932849450,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grubby key",
+    "examine": "A key that was found while tracking zombies. (Defender of Varrock)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Defender of Varrock",
+    "release": "29 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grubby key",
+    "image": "File:Grubby key.png",
+    "release": "29 September 2008",
+    "update": "Defender of Varrock",
+    "members": "Yes",
+    "quest": "Defender of Varrock",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "You'll have to keep searching trees near the zombie trails until you find another.",
+    "kept": "always",
+    "examine": "A key that was found while tracking zombies. (Defender of Varrock)",
+    "weight": "0.01",
+    "id": "13758"
+  },
+  "_cachedAt": 1779932849450
+}

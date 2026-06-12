@@ -1,0 +1,42 @@
+{
+  "title": "hammer",
+  "fetchedAt": 1779920646855,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hammer",
+    "examine": "Good for hitting things!",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hammer",
+    "image": "File:Hammer.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Add to tool belt",
+    "value": "13",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "GEMW",
+    "examine": "Good for hitting things!",
+    "weight": "0.907",
+    "id": "2347"
+  },
+  "_cachedAt": 1779920646855
+}

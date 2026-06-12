@@ -1,0 +1,41 @@
+{
+  "title": "auguste's sapling",
+  "fetchedAt": 1779928328153,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Auguste's sapling",
+    "examine": "This sapling is ready to be replanted in a tree patch.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Enlightened Journey",
+    "release": "6 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Auguste's sapling",
+    "image": "File:Auguste's sapling.png",
+    "release": "6 November 2006",
+    "update": "Enlightened Journey",
+    "members": "Yes",
+    "quest": "Enlightened Journey",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You'll have to buy another one from Auguste on Entrana.",
+    "kept": "always",
+    "examine": "This sapling is ready to be replanted in a tree patch.",
+    "weight": "0.907",
+    "id": "9932"
+  },
+  "_cachedAt": 1779928328153
+}

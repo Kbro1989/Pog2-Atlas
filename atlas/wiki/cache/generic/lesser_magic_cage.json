@@ -1,0 +1,12 @@
+{
+  "title": "lesser magic cage",
+  "fetchedAt": 1779926688318,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>lesser magic cage</b> can be built in the floor hotspot of the throne room in a player-owned house. If a player pulls the lever, magic rings will bind and trap any players standing on the white mat. The player who pulled the lever may then decide to drop them into the oubliette if there is one.\n</p>",
+  "_cachedAt": 1779926689838
+}

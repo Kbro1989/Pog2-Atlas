@@ -1,0 +1,53 @@
+{
+  "title": "ring of seeking (hide)",
+  "fetchedAt": 1779934155842,
+  "bonuses": {
+    "tier": null,
+    "slot": "ring",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Ring of seeking (hide)",
+    "examine": "Wear it and challenge people to find you.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ring of seeking (hide)",
+    "image": "File:Ring of seeking (hide).png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Wear it and challenge people to find you.",
+    "weight": "0.001",
+    "id": "15078"
+  },
+  "_cachedAt": 1779934155842
+}

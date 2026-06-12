@@ -1,0 +1,39 @@
+{
+  "title": "damp sticks",
+  "fetchedAt": 1779919984346,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Damp sticks",
+    "examine": "Some damp wooden sticks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Sea Slug",
+    "release": "9 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Damp sticks",
+    "image": "File:Damp sticks.png",
+    "release": "9 September 2002",
+    "update": "Sea Slug Quest",
+    "members": "Yes",
+    "quest": "Sea Slug",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Some damp wooden sticks.",
+    "weight": "0.085",
+    "id": "1467"
+  },
+  "_cachedAt": 1779919984346
+}

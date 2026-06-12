@@ -1,0 +1,40 @@
+{
+  "title": "barbarian rod",
+  "fetchedAt": 1779930245360,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Barbarian rod",
+    "examine": "A heavy barbarian Fishing rod.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "3 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Barbarian rod",
+    "image": "File:Barbarian rod.png",
+    "release": "3 July 2007",
+    "update": "Barbarian Training",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to tool belt",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A heavy barbarian Fishing rod.",
+    "weight": "1.36",
+    "id": "11323"
+  },
+  "_cachedAt": 1779930245360
+}

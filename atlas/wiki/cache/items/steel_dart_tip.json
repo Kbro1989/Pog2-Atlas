@@ -1,0 +1,43 @@
+{
+  "title": "steel dart tip",
+  "fetchedAt": 1779919418373,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel dart tip",
+    "examine": "A deadly-looking dart tip made of steel - needs feathers for flight.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 187,
+    "quest": "No",
+    "release": "14 April 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919418371
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel dart tip",
+    "image": "File:Steel dart tip.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Feather",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A deadly-looking dart tip made of steel - needs feathers for flight.",
+    "weight": "0",
+    "id": "821"
+  },
+  "_cachedAt": 1779919418373
+}

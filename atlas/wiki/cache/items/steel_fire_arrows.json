@@ -1,0 +1,53 @@
+{
+  "title": "steel fire arrows",
+  "fetchedAt": 1779920806623,
+  "bonuses": {
+    "tier": 19,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 185,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Steel fire arrows",
+    "examine": "An easy to make, steel-headed fire arrow.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel fire arrows",
+    "image": "File:Steel fire arrows (lit) 1.png File:Steel fire arrows (lit) 2.png File:Steel fire arrows (lit) 3.png File:Steel fire arrows (lit) 4.png File:Steel fire arrows (lit) 5.png",
+    "release": "15 April 2004",
+    "update": "The Underground Pass",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "yes",
+    "actions": "Wield",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "gemwname": "Steel fire arrows (lit)",
+    "examine": "An easy to make, steel-headed fire arrow.",
+    "weight": "0",
+    "id": "2535"
+  },
+  "_cachedAt": 1779920806623
+}

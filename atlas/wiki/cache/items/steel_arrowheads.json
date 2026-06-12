@@ -1,0 +1,43 @@
+{
+  "title": "steel arrowheads",
+  "fetchedAt": 1779917367920,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Steel arrowheads",
+    "examine": "Used in the Fletching skill (30) to make steel arrows.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "No",
+    "release": "25 March 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779917367920
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel arrowheads",
+    "image": "File:Steel arrowheads 1.png File:Steel arrowheads 2.png File:Steel arrowheads 3.png File:Steel arrowheads 4.png File:Steel arrowheads 5.png",
+    "release": "25 March 2002",
+    "update": "Latest RuneScape News (25 March 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "options": "Tip",
+    "value": "36",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used in the Fletching skill (30) to make steel arrows.",
+    "weight": "0",
+    "id": "41",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779917367920
+}

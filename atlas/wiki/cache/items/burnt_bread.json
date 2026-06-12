@@ -1,0 +1,41 @@
+{
+  "title": "burnt bread",
+  "fetchedAt": 1779920617370,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt bread",
+    "examine": "Nice crispy bread. Possibly too crispy.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt bread",
+    "image": "File:Burnt bread.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Nice crispy bread. Possibly too crispy.",
+    "weight": "0",
+    "id": "2311"
+  },
+  "_cachedAt": 1779920617371
+}

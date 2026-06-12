@@ -1,0 +1,41 @@
+{
+  "title": "ghrim's book",
+  "fetchedAt": 1779921981693,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ghrim's book",
+    "examine": "Managing Thine Kingdom for Noobes by A. Ghrim.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ghrim's book",
+    "image": "File:Ghrim's book.png",
+    "aka": "Managing Thine Kingdom for Noobes",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Managing Thine Kingdom for Noobes by A. Ghrim.",
+    "weight": "1",
+    "id": "3901"
+  },
+  "_cachedAt": 1779921981693
+}

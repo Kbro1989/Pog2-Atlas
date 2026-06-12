@@ -1,0 +1,40 @@
+{
+  "title": "marigold seed",
+  "fetchedAt": 1779922948927,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Marigold seed",
+    "examine": "A marigold seed - plant in a flower patch.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Marigold seed",
+    "image": "File:Marigold seed 1.png File:Marigold seed 2.png File:Marigold seed 3.png File:Marigold seed 4.png File:Marigold seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "84",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A marigold seed - plant in a flower patch.",
+    "weight": "0",
+    "id": "5096"
+  },
+  "_cachedAt": 1779922948927
+}

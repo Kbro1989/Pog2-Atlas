@@ -1,0 +1,53 @@
+{
+  "title": "tri-jester hat",
+  "fetchedAt": 1779924654944,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Tri-jester hat",
+    "examine": "A woolly triple bobble jester hat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "19 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tri-jester hat",
+    "image": "File:Tri-jester hat.png",
+    "release": "19 December 2005",
+    "update": "Christmas update for all players",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "You can obtain another hat from Diango in the Draynor Market.",
+    "kept": "always",
+    "examine": "A woolly triple bobble jester hat.",
+    "exchange": "",
+    "weight": "0.25",
+    "restriction": "limited",
+    "id": "6860"
+  },
+  "_cachedAt": 1779924654944
+}

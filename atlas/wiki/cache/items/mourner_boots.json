@@ -1,0 +1,53 @@
+{
+  "title": "mourner boots",
+  "fetchedAt": 1779923869735,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mourner boots",
+    "examine": "Comfortable leather boots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mourner boots",
+    "image": "File:Mourner boots.png",
+    "aka": "Deathguard boots",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Comfortable leather boots.",
+    "weight": "1.36",
+    "id": "6069"
+  },
+  "_cachedAt": 1779923869735
+}

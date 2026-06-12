@@ -1,0 +1,42 @@
+{
+  "title": "wizard's head",
+  "fetchedAt": 1779924715324,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wizard's head",
+    "examine": "A disembodied, sand-covered head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.628,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand One Foot in the Grave (miniquest)",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wizard's head",
+    "image": "File:Wizard's head.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand One Foot in the Grave (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Speak to Mazion near the sandpit on Entrana to find the Wizard Head again.",
+    "kept": "always",
+    "examine": "A disembodied, sand-covered head.",
+    "weight": "3.628",
+    "id": "6957"
+  },
+  "_cachedAt": 1779924715324
+}

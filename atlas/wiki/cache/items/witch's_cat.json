@@ -1,0 +1,41 @@
+{
+  "title": "witch's cat",
+  "fetchedAt": 1779920003231,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Witch's cat",
+    "examine": "A cat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Witch's cat",
+    "image": "File:Witch's cat.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "destroy": "Drop",
+    "value": "1",
+    "alchable": "No",
+    "kept": "always",
+    "examine": "A cat.",
+    "weight": "1.200",
+    "id": "1491"
+  },
+  "_cachedAt": 1779920003231
+}

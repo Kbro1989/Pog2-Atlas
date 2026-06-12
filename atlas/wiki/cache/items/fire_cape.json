@@ -1,0 +1,52 @@
+{
+  "title": "fire cape",
+  "fetchedAt": 1779924289245,
+  "bonuses": {
+    "tier": 55,
+    "slot": "cape",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 25,
+    "lifeBonus": 0,
+    "prayerBonus": 2,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fire cape",
+    "examine": "A cape of fire.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 60000,
+    "quest": "No",
+    "release": "4 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fire cape",
+    "image": "File:Fire cape.png",
+    "release": "4 October 2005",
+    "update": "TzHaar Fight Caves",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "60000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "3500000",
+    "examine": "A cape of fire.",
+    "weight": "1.814",
+    "id": "6570"
+  },
+  "_cachedAt": 1779924289245
+}

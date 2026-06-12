@@ -1,0 +1,42 @@
+{
+  "title": "asgoldian ale",
+  "fetchedAt": 1779925198862,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Asgoldian ale",
+    "examine": "There appears to be a coin in the bottom. Liked by dwarves.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.55,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Freeing the Mountain dwarf",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Asgoldian ale",
+    "image": "File:Asgoldian ale.png",
+    "aka": "Asgarnian ale (g)",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Freeing the Mountain dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "There appears to be a coin in the bottom. Liked by dwarves.",
+    "weight": "0.55",
+    "id": "7508"
+  },
+  "_cachedAt": 1779925198862
+}

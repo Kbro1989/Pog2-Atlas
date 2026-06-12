@@ -1,0 +1,52 @@
+{
+  "title": "signed oak shieldbow",
+  "fetchedAt": 1779922278766,
+  "bonuses": {
+    "tier": 10,
+    "slot": "2h",
+    "class": "ranged",
+    "style": "Arrows",
+    "damage": 53,
+    "accuracy": 202,
+    "armour": 40,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Signed oak shieldbow",
+    "examine": "This bow has been signed by Robin, Master Bowman.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 160,
+    "quest": "Ghosts Ahoy",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Signed oak shieldbow",
+    "image": "File:Signed oak shieldbow.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "Ghosts Ahoy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "160",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This bow has been signed by Robin, Master Bowman.",
+    "weight": "2.267",
+    "id": "4236"
+  },
+  "_cachedAt": 1779922278766
+}

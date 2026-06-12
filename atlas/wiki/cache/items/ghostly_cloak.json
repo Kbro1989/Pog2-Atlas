@@ -1,0 +1,52 @@
+{
+  "title": "ghostly cloak",
+  "fetchedAt": 1779923952891,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ghostly cloak",
+    "examine": "Made of a strange ghostly material...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "The Curse of Zaros (miniquest)",
+    "release": "26 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ghostly cloak",
+    "image": "File:Ghostly cloak.png",
+    "release": "26 July 2005",
+    "update": "The Forgettable Tale...",
+    "members": "Yes",
+    "quest": "The Curse of Zaros (miniquest)",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Made of a strange ghostly material...",
+    "weight": "0.001",
+    "id": "6111"
+  },
+  "_cachedAt": 1779923952891
+}

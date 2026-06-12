@@ -1,0 +1,52 @@
+{
+  "title": "training sword",
+  "fetchedAt": 1779928041593,
+  "bonuses": {
+    "tier": 5,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Stabbing",
+    "damage": 61,
+    "accuracy": 150,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Training sword",
+    "examine": "Basic training sword.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 35,
+    "quest": "No",
+    "release": "27 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Training sword",
+    "image": "File:Training sword.png",
+    "release": "27 September 2006",
+    "update": "Skill Tutors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "35",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Basic training sword.",
+    "weight": "1.814",
+    "restriction": "limited",
+    "id": "9703"
+  },
+  "_cachedAt": 1779928041594
+}

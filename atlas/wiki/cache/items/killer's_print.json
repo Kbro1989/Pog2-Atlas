@@ -1,0 +1,40 @@
+{
+  "title": "killer's print",
+  "fetchedAt": 1779920258875,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Killer's print",
+    "examine": "The fingerprints of the murderer.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Murder Mystery",
+    "release": "9 June 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Killer's print",
+    "image": "File:Killer's print.png",
+    "release": "9 June 2003",
+    "update": "New Murder Mystery Quest!",
+    "members": "Yes",
+    "quest": "Murder Mystery",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The fingerprints of the murderer.",
+    "weight": "0.01",
+    "id": "1815"
+  },
+  "_cachedAt": 1779920258875
+}

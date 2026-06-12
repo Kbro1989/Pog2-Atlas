@@ -1,0 +1,53 @@
+{
+  "title": "inferno adze",
+  "fetchedAt": 1779932652636,
+  "bonuses": {
+    "tier": 30,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 447,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Inferno adze",
+    "examine": "Danger: risk of fire.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "No",
+    "release": "26 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Inferno adze",
+    "image": "File:Inferno adze.png",
+    "release": "26 August 2008",
+    "update": "All Fired Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "actions": "Wield, Destroy",
+    "disassembly": "No",
+    "value": "300",
+    "alchable": "No",
+    "destroy": "If you destroy your last one, you can reclaim your Inferno Adze by talking to King Roald.",
+    "kept": "always",
+    "examine": "Danger: risk of fire.",
+    "weight": "2.267",
+    "id": "13661"
+  },
+  "_cachedAt": 1779932652636
+}

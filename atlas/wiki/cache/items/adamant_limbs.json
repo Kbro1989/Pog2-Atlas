@@ -1,0 +1,43 @@
+{
+  "title": "adamant limbs",
+  "fetchedAt": 1779927803099,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamant limbs",
+    "examine": "A pair of adamantite crossbow limbs.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 8432,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927803098
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant limbs",
+    "image": "File:Adamant limbs.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1600",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A pair of adamantite crossbow limbs.",
+    "weight": "3",
+    "id": "9429"
+  },
+  "_cachedAt": 1779927803099
+}

@@ -1,0 +1,41 @@
+{
+  "title": "hazelmere's scroll",
+  "fetchedAt": 1779919377573,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hazelmere's scroll",
+    "examine": "Hazelmere wrote something down on this scroll.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Grand Tree",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hazelmere's scroll",
+    "image": "File:Hazelmere's scroll.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "2",
+    "destroy": "Before speaking to King Narnode: Hazelmere will give you another copy of his message.  After speaking to King Narnode: You don't need this anymore.",
+    "kept": "always",
+    "examine": "Hazelmere wrote something down on this scroll.",
+    "weight": "0.02",
+    "id": "786"
+  },
+  "_cachedAt": 1779919377573
+}

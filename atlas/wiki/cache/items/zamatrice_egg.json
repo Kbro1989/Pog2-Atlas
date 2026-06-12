@@ -1,0 +1,43 @@
+{
+  "title": "zamatrice egg",
+  "fetchedAt": 1779931027740,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Zamatrice egg",
+    "examine": "A stripy red egg.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6536,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931027740
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Zamatrice egg",
+    "image": "File:Zamatrice egg.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A stripy red egg.",
+    "weight": "0.02",
+    "id": "12115"
+  },
+  "_cachedAt": 1779931027740
+}

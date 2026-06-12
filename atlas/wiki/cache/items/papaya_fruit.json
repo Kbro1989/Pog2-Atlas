@@ -1,0 +1,43 @@
+{
+  "title": "papaya fruit",
+  "fetchedAt": 1779923787852,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Papaya fruit",
+    "examine": "Looks delicious.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Papaya fruit",
+    "image": "File:Papaya fruit.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Looks delicious.",
+    "weight": "0.028",
+    "id": "5972"
+  },
+  "_cachedAt": 1779923787852
+}

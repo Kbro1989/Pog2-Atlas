@@ -1,0 +1,239 @@
+{
+  "title": "desert lizard",
+  "fetchedAt": 1779924425938,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Desert lizard",
+    "combatLevel": 30,
+    "lifePoints": 3600,
+    "maxHit": 0,
+    "weakness": "Water",
+    "slayerLevel": 22,
+    "slayerCategory": "Desert lizards",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 22,
+    "armour": 341,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light mystic gloves",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/496 with tier 1 luck or higher.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "5",
+          "rarity": "20/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "42",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "5",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Copper ore",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tin ore",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron ore",
+          "quantity": "1-2 (noted)",
+          "rarity": "22/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coal",
+          "quantity": "1-2 (noted)",
+          "rarity": "13/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Silver ore",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Silver bar",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril ore",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Waterskin (1)",
+          "quantity": "2",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Waterskin (2)",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Waterskin (3)",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Waterskin (4)",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Kebab",
+          "quantity": "1",
+          "rarity": "13/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Knife",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Iron gauntlets",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Green",
+    "version2": "Yellow",
+    "version3": "Orange",
+    "name": "Desert lizard",
+    "image1": "250px",
+    "image2": "250px",
+    "image3": "250px",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "options": "Attack, Cool off",
+    "examine": "A cold-blooded creature, partial to warmth.",
+    "level": "30",
+    "lifepoints": "3600",
+    "experience": "",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "22",
+    "slayxp": "21.6",
+    "slayercat": "Desert lizards",
+    "assigned_by": "Turael, Achtryn, Sumona",
+    "max_melee": "440",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "22",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "241",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "341",
+    "defence": "22",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "2804",
+    "id2": "2805",
+    "id3": "2806"
+  },
+  "_cachedAt": 1779924425938
+}

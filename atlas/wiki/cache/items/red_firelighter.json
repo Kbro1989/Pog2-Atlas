@@ -1,0 +1,43 @@
+{
+  "title": "red firelighter",
+  "fetchedAt": 1779924986750,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red firelighter",
+    "examine": "Makes firelighting a lot easier.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1729,
+    "quest": "No",
+    "release": "20 February 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924986749
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red firelighter",
+    "image": "File:Red firelighter.png",
+    "release": "20 February 2006",
+    "update": "Updates, updates and more updates...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Strike",
+    "value": "15",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Makes firelighting a lot easier.",
+    "weight": "0",
+    "id": "7329"
+  },
+  "_cachedAt": 1779924986750
+}

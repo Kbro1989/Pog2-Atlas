@@ -1,0 +1,12 @@
+{
+  "title": "wood kitchen table",
+  "fetchedAt": 1779926373809,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>wood kitchen table</b> is a piece of furniture that can be built in the table hotspot of the kitchen of a player-owned house.\n</p><p>Building a wooden table requires at least level 12 Construction, 3 planks and 3 nails of any type. It gives 87 Construction experience when made.\n</p>",
+  "_cachedAt": 1779926375303
+}

@@ -1,0 +1,41 @@
+{
+  "title": "marigolds",
+  "fetchedAt": 1779923815093,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Marigolds",
+    "examine": "A bunch of marigolds.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Marigolds",
+    "image": "File:Marigolds.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A bunch of marigolds.",
+    "weight": "0.028",
+    "id": "6010"
+  },
+  "_cachedAt": 1779923815093
+}

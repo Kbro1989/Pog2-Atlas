@@ -1,0 +1,52 @@
+{
+  "title": "ram skull helm",
+  "fetchedAt": 1779925571959,
+  "bonuses": {
+    "tier": 25,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 76,
+    "lifeBonus": 250,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ram skull helm",
+    "examine": "Makes me feel baaad to the bone.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ram skull helm",
+    "image": "File:Ram skull helm.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "1",
+    "destroy": "The ram skull helm looks like it will fall apart if you drop it. You would have to go to the Odd Old Man for a replacement.",
+    "kept": "reclaimable",
+    "examine": "Makes me feel baaad to the bone.",
+    "weight": "3.175",
+    "id": "7917"
+  },
+  "_cachedAt": 1779925571959
+}

@@ -1,0 +1,42 @@
+{
+  "title": "cedar weaving ribbon",
+  "fetchedAt": 1779933757035,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cedar weaving ribbon",
+    "examine": "Cedar twigs, fletched into ribbons of wood and ready to be woven.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "In Pyre Need",
+    "release": "6 January 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cedar weaving ribbon",
+    "image": "File:Cedar weaving ribbon.png",
+    "release": "6 January 2009",
+    "update": "In Pyre Need",
+    "members": "Yes",
+    "quest": "In Pyre Need",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "You fletched this from twigs found in the phoenix's lair. You need one to complete the dungeon.",
+    "kept": "always",
+    "examine": "Cedar twigs, fletched into ribbons of wood and ready to be woven.",
+    "weight": "0.02",
+    "id": "14614"
+  },
+  "_cachedAt": 1779933757035
+}

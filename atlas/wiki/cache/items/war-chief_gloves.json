@@ -1,0 +1,51 @@
+{
+  "title": "war-chief gloves",
+  "fetchedAt": 1779934123226,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "War-chief gloves",
+    "examine": "Smart and functional.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 13850,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "War-chief gloves",
+    "image": "File:War-chief gloves.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "13850",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "Smart and functional.",
+    "weight": "0.226",
+    "id": "15038"
+  },
+  "_cachedAt": 1779934123226
+}

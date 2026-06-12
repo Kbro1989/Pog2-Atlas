@@ -1,0 +1,52 @@
+{
+  "title": "crystal pendant",
+  "fetchedAt": 1779921453918,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Crystal pendant",
+    "examine": "Lord Iorwerth's crystal pendant.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Regicide",
+    "release": "20 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crystal pendant",
+    "image": "File:Crystal pendant.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "Yes",
+    "quest": "Regicide",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Lord Iorwerth's crystal pendant.",
+    "weight": "0.005",
+    "id": "3208"
+  },
+  "_cachedAt": 1779921453918
+}

@@ -1,0 +1,12 @@
+{
+  "title": "formal garden",
+  "fetchedAt": 1779926800038,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Formal garden</b> is a room in player-owned house, that can be built at level 55 Construction for 75,000 coins, and has different decorations than the lower level garden.\n</p><p>For planting, the player needs to be holding a watering can (with water) in the player's inventory. A magic watering can in the tool belt works. The crystal saw's invisible +3 Construction boost will not work when planting.\n</p>",
+  "_cachedAt": 1779926801481
+}

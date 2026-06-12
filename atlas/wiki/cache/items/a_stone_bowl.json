@@ -1,0 +1,40 @@
+{
+  "title": "a stone bowl",
+  "fetchedAt": 1779921144480,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A stone bowl",
+    "examine": "This is an empty stone bowl.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.141,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop I",
+    "release": "2 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A stone bowl",
+    "image": "File:A stone bowl.png",
+    "release": "2 June 2004",
+    "update": "Elemental Workshop Quest",
+    "members": "Yes",
+    "quest": "Elemental Workshop I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This is an empty stone bowl.",
+    "weight": "0.141",
+    "id": "2888"
+  },
+  "_cachedAt": 1779921144480
+}

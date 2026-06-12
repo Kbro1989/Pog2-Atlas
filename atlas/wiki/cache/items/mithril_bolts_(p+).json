@@ -1,0 +1,52 @@
+{
+  "title": "mithril bolts (p+)",
+  "fetchedAt": 1779927731649,
+  "bonuses": {
+    "tier": 30,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 288,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mithril bolts",
+    "examine": "Mithril crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril bolts",
+    "image": "File:Mithril bolts 1.png File:Mithril bolts 2.png File:Mithril bolts 3.png File:Mithril bolts 4.png File:Mithril bolts 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Mithril crossbow bolts.",
+    "weight": "0",
+    "id": "9142"
+  },
+  "_cachedAt": 1779927731649
+}

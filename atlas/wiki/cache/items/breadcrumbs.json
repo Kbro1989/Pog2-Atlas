@@ -1,0 +1,41 @@
+{
+  "title": "breadcrumbs",
+  "fetchedAt": 1779925207600,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Breadcrumbs",
+    "examine": "Glad these aren't in my bed.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Breadcrumbs",
+    "image": "File:Breadcrumbs.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Glad these aren't in my bed.",
+    "weight": "0.907",
+    "id": "7515"
+  },
+  "_cachedAt": 1779925207600
+}

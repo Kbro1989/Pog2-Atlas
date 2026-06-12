@@ -1,0 +1,42 @@
+{
+  "title": "enchanted milk",
+  "fetchedAt": 1779925241324,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enchanted milk",
+    "examine": "Guiding milk.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Freeing the Lumbridge Sage",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted milk",
+    "image": "File:Enchanted milk.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Freeing the Lumbridge Sage",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "6",
+    "destroy": "Maybe Traiborn will have another.",
+    "kept": "always",
+    "examine": "Guiding milk.",
+    "weight": "2.2",
+    "id": "7545",
+    "calcvalue": "{GEP¦Bucket of milk}"
+  },
+  "_cachedAt": 1779925241324
+}

@@ -1,0 +1,53 @@
+{
+  "title": "purple afro",
+  "fetchedAt": 1779933918371,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Purple afro",
+    "examine": "Perfect for parties!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "28 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Purple afro",
+    "image": "File:Purple afro.png",
+    "release": "28 April 2009",
+    "update": "Summoning Upgrade and Hairstyles",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wear",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "50",
+    "destroy": "Your item will be destroyed permanently and it may not be reclaimable.",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "Perfect for parties!",
+    "weight": "0.2",
+    "id": "14775"
+  },
+  "_cachedAt": 1779933918371
+}

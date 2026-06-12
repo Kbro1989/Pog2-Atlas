@@ -1,0 +1,42 @@
+{
+  "title": "sassafras twigs",
+  "fetchedAt": 1779933746833,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sassafras twigs",
+    "examine": "Aromatic twigs from a sassafras tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "In Pyre Need",
+    "release": "6 January 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sassafras twigs",
+    "image": "File:Sassafras twigs.png",
+    "release": "6 January 2009",
+    "update": "In Pyre Need",
+    "members": "Yes",
+    "quest": "In Pyre Need",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Fletch, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "You harvested these from a tree in the phoenix's lair. You need one to complete the dungeon.",
+    "kept": "always",
+    "examine": "Aromatic twigs from a sassafras tree.",
+    "weight": "0.02",
+    "id": "14607"
+  },
+  "_cachedAt": 1779933746833
+}

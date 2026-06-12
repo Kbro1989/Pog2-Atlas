@@ -1,0 +1,41 @@
+{
+  "title": "kelda hops",
+  "fetchedAt": 1779923955402,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kelda hops",
+    "examine": "A handful of Kelda Hops.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "Forgettable Tale of a Drunken Dwarf",
+    "release": "26 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kelda hops",
+    "image": "File:Kelda hops.png",
+    "release": "26 July 2005",
+    "update": "The Forgettable Tale...",
+    "members": "Yes",
+    "quest": "Forgettable Tale of a Drunken Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "4",
+    "destroy": "Return to the Keldagrim palace gardener to get your hops back.",
+    "kept": "reclaimable",
+    "examine": "A handful of Kelda Hops.",
+    "weight": "0.028",
+    "id": "6113"
+  },
+  "_cachedAt": 1779923955402
+}

@@ -1,0 +1,53 @@
+{
+  "title": "black satchel",
+  "fetchedAt": 1779929799706,
+  "bonuses": {
+    "tier": 0,
+    "slot": "off-hand",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black satchel",
+    "examine": "I can keep my grub in here!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black satchel",
+    "image": "File:Black satchel.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Inspect, Wear, Empty",
+    "options_bank": "Empty",
+    "value": "100",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I can keep my grub in here!",
+    "weight": "0.15",
+    "id": "10880"
+  },
+  "_cachedAt": 1779929799706
+}

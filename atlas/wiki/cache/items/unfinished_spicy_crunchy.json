@@ -1,0 +1,40 @@
+{
+  "title": "unfinished spicy crunchy",
+  "fetchedAt": 1779927888438,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished spicy crunchy",
+    "examine": "This spicy crunchy needs garnishing with spice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished spicy crunchy",
+    "image": "File:Unfinished spicy crunchy.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This spicy crunchy needs garnishing with spice.",
+    "weight": "0.35",
+    "calcvalue": "{Calcvalue¦Half made spicy crunchy}",
+    "id": "9580"
+  },
+  "_cachedAt": 1779927888438
+}

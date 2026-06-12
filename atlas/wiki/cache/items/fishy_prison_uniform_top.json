@@ -1,0 +1,42 @@
+{
+  "title": "fishy prison uniform top",
+  "fetchedAt": 1779932461134,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fishy prison uniform top",
+    "examine": "It's covered in fish slop.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fishy prison uniform top",
+    "image": "File:Fishy prison uniform top.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this top, you will need to speak to the guards to get it replaced, then find a way to get stew on it again.",
+    "kept": "always",
+    "examine": "It's covered in fish slop.",
+    "weight": "1",
+    "id": "13318"
+  },
+  "_cachedAt": 1779932461134
+}

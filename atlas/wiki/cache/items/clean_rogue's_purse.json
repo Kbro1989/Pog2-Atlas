@@ -1,0 +1,39 @@
+{
+  "title": "clean rogue's purse",
+  "fetchedAt": 1779920060916,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean rogue's purse",
+    "examine": "A fresh herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Jungle Potion",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean rogue's purse",
+    "image": "File:Clean rogue's purse.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "Jungle Potion",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A fresh herb.",
+    "disassembly": "Yes",
+    "weight": "0.007",
+    "id": "1534"
+  },
+  "_cachedAt": 1779920060916
+}

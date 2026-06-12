@@ -1,0 +1,41 @@
+{
+  "title": "sam's letter",
+  "fetchedAt": 1779933818924,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sam's letter",
+    "examine": "You stole this letter from a H.A.M. agent in Sigmund's H.A.M. base.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sam's letter",
+    "image": "File:Sam's letter.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "Before completing the quest: Sam might have a spare. After completing the quest: You tear up the letter as you won't need it any more.",
+    "kept": "always",
+    "examine": "You stole this letter from a H.A.M. agent in Sigmund's H.A.M. base.",
+    "weight": "0.001",
+    "id": "14674"
+  },
+  "_cachedAt": 1779933818924
+}

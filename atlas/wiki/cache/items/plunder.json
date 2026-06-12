@@ -1,0 +1,42 @@
+{
+  "title": "plunder",
+  "fetchedAt": 1779924874091,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Plunder",
+    "examine": "Looks valuable.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cabin Fever",
+    "release": "7 February 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plunder",
+    "image": "File:Plunder.png",
+    "release": "7 February 2006",
+    "update": "Cabin Fever",
+    "members": "Yes",
+    "quest": "Cabin Fever",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Looks valuable.",
+    "weight": "0.005",
+    "id": "7143"
+  },
+  "_cachedAt": 1779924874091
+}

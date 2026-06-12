@@ -1,0 +1,12 @@
+{
+  "title": "relic part",
+  "fetchedAt": 1779920668021,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Relic part</b> can refer to one of the three relic parts used in the Watchtower quest to create the Ogre relic:\n</p>\n<ul><li>Relic part 1</li>\n<li>Relic part 2</li>\n<li>Relic part 3</li></ul>",
+  "_cachedAt": 1779920669428
+}

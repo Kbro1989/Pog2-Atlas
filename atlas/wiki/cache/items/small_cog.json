@@ -1,0 +1,40 @@
+{
+  "title": "small cog",
+  "fetchedAt": 1779928062005,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Small cog",
+    "examine": "A small cog.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Elemental Workshop II",
+    "release": "2 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Small cog",
+    "image": "File:Small cog.png",
+    "release": "2 October 2006",
+    "update": "Elemental Workshop II",
+    "members": "Yes",
+    "quest": "Elemental Workshop II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A small cog.",
+    "weight": "0.907",
+    "id": "9726"
+  },
+  "_cachedAt": 1779928062005
+}

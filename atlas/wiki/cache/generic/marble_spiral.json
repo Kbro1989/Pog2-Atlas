@@ -1,0 +1,12 @@
+{
+  "title": "marble spiral",
+  "fetchedAt": 1779926394950,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>marble spiral</b> staircase can be built in the staircase hotspot of the dungeon, quest hall, and skill hall in a player-owned house. When building spiral staircases additional sets of materials are needed - one set for the base floor, and one for each floor the player wishes to access. Marble spirals require 97 Construction, 10 teak planks, and 7 marble blocks to build each floor. When built, each floor earns the player 4,400 experience.\n</p><p>When used, a spiral staircase will always ask the player whether they wish to go up or down when clicked. If the spiral staircase is built on the <span data-sort-value=\"1\"><span>ground floor</span></span> then it can connect to both a floor above and a floor below.\n</p><p>The other complications associated with staircases involve adding rooms, or changing the staircase.\n</p><p>A staircase added to a skill hall on the regular level will prompt the player to build it \"up\" or \"down\". When building an \"up\" staircase, then attempting to climb the staircase, the construction interface will ask the player if they want to add a room at the top of the staircase. The rooms available at the top are either a quest hall or a skill hall. If the player builds a \"down\" staircase, they have an additional option of building a dungeon.\n</p>",
+  "_cachedAt": 1779926396427
+}

@@ -1,0 +1,51 @@
+{
+  "title": "steel bolts (p)",
+  "fetchedAt": 1779927710597,
+  "bonuses": {
+    "tier": 31,
+    "slot": "ammo",
+    "class": "none",
+    "style": "Bolt",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Steel bolts (p)",
+    "examine": "Some poisoned steel bolts.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Steel bolts (p)",
+    "image": "File:Steel bolts (p) 1.png File:Steel bolts (p) 2.png File:Steel bolts (p) 3.png File:Steel bolts (p) 4.png File:Steel bolts (p) 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Some poisoned steel bolts.",
+    "weight": "0",
+    "id": "9288"
+  },
+  "_cachedAt": 1779927710597
+}

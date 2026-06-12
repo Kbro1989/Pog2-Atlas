@@ -1,0 +1,52 @@
+{
+  "title": "penance skirt",
+  "fetchedAt": 1779929581276,
+  "bonuses": {
+    "tier": 50,
+    "slot": "legs",
+    "class": "ranged",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 187,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Penance skirt",
+    "examine": "A skirt made from the skin of a Penance ranger.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 64000,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Penance skirt",
+    "image": "File:Penance skirt.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "64000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A skirt made from the skin of a Penance ranger.",
+    "weight": "3",
+    "id": "10555",
+    "ikod": "1500000"
+  },
+  "_cachedAt": 1779929581276
+}

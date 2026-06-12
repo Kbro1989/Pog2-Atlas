@@ -1,0 +1,40 @@
+{
+  "title": "r sigil",
+  "fetchedAt": 1779924777754,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "R sigil",
+    "examine": "A metal sigil in the shape of an R.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "no",
+    "release": "23 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "R sigil",
+    "image": "File:R sigil.png",
+    "release": "23 January 2006",
+    "update": "Enakhra's Lament",
+    "members": "Yes",
+    "quest": "no",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another R sigil from the pedestal with a silver R on.",
+    "kept": "always",
+    "examine": "A metal sigil in the shape of an R.",
+    "weight": "0.5",
+    "id": "6995"
+  },
+  "_cachedAt": 1779924777754
+}

@@ -1,0 +1,53 @@
+{
+  "title": "voting hat (blue)",
+  "fetchedAt": 1779934149732,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Voting hat (blue)",
+    "examine": "Show your support of the blue team or turn it inside out for red.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Voting hat (blue)",
+    "image": "File:Voting hat (blue).png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Wear, Turn-out",
+    "value": "6",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Show your support of the blue team or turn it inside out for red.",
+    "weight": "0.15",
+    "id": "15071"
+  },
+  "_cachedAt": 1779934149732
+}

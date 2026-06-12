@@ -1,0 +1,39 @@
+{
+  "title": "rat poison",
+  "fetchedAt": 1779917349044,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rat poison",
+    "examine": "Doesn't look very tasty.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.141,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Clock Tower   Rat Catchers",
+    "release": "17 June 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rat poison",
+    "image": "File:Rat poison.png",
+    "release": "17 June 2002",
+    "update": "Latest RuneScape News (17 June 2002)",
+    "members": "Yes",
+    "quest": "Clock Tower   Rat Catchers",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Doesn't look very tasty.",
+    "weight": "0.141",
+    "id": "24"
+  },
+  "_cachedAt": 1779917349044
+}

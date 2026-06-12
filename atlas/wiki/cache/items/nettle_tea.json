@@ -1,0 +1,41 @@
+{
+  "title": "nettle tea",
+  "fetchedAt": 1779922282929,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nettle tea",
+    "examine": "It's a bowl of nettle tea.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nettle tea",
+    "image": "File:Nettle tea.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink, Empty",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a bowl of nettle tea.",
+    "weight": "0.907",
+    "id": "4239"
+  },
+  "_cachedAt": 1779922282929
+}

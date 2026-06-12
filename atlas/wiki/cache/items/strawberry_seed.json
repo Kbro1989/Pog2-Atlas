@@ -1,0 +1,40 @@
+{
+  "title": "strawberry seed",
+  "fetchedAt": 1779923033426,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strawberry seed",
+    "examine": "A strawberry seed - plant in an allotment patch. Used in Farming (31).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strawberry seed",
+    "image": "File:Strawberry seed 1.png File:Strawberry seed 2.png File:Strawberry seed 3.png File:Strawberry seed 4.png File:Strawberry seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "18",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A strawberry seed - plant in an allotment patch. Used in Farming (31).",
+    "weight": "0",
+    "id": "5323"
+  },
+  "_cachedAt": 1779923033426
+}

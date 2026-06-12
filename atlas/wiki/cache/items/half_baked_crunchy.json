@@ -1,0 +1,42 @@
+{
+  "title": "half baked crunchy",
+  "fetchedAt": 1779920549424,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Half baked crunchy",
+    "examine": "This crunchy is in the early stages of preparation.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Half baked crunchy",
+    "image": "File:Half baked crunchy.png",
+    "release": "12 December 2002",
+    "update": "Agility_skill_online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Prepare",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "no",
+    "examine": "This crunchy is in the early stages of preparation.",
+    "weight": "0.35",
+    "calcvalue": "{GEP¦Raw crunchies}",
+    "id": "2201"
+  },
+  "_cachedAt": 1779920549424
+}

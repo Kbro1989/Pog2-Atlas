@@ -1,0 +1,42 @@
+{
+  "title": "burnt jubbly",
+  "fetchedAt": 1779925249324,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt jubbly",
+    "examine": "The burnt meat of a Jubbly bird.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt jubbly",
+    "image": "File:Burnt jubbly.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "The burnt meat of a Jubbly bird.",
+    "weight": "8",
+    "id": "7570"
+  },
+  "_cachedAt": 1779925249324
+}

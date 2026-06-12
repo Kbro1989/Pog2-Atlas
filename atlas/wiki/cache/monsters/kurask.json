@@ -1,0 +1,262 @@
+{
+  "title": "kurask",
+  "fetchedAt": 1779922215948,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Kurask",
+    "combatLevel": 78,
+    "lifePoints": 5600,
+    "maxHit": 0,
+    "weakness": "Air",
+    "slayerLevel": 70,
+    "slayerCategory": "Kurask",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 280,
+    "defence": 56,
+    "armour": 1011,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Light mystic robe top",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/496 with tier 2 or higher luck active.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Kurask boots",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|While not on an applicable Slayer task: 1/512, 1/496 with tier 2 or higher luck active. While on-task: 1/360, 1/349 with tier 2 luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Leaf-bladed sword",
+          "quantity": "1",
+          "rarity": "1/1024",
+          "isMembers": false,
+          "notes": "{{DropNote|1/512 to choose one of the two swords. 1/506 for either sword (1/1012 for specific) if tier 2 or higher luck is active.|name=lbswords}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Off-hand leaf-bladed sword",
+          "quantity": "1",
+          "rarity": "1/1024",
+          "isMembers": false,
+          "notes": "{{DropNote|name=lbswords}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated adamant salvage",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny plated rune salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium bladed rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1200-1600",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1500-2500",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Flax",
+          "quantity": "50 (noted)",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Uncut emerald",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Yew wood spirit",
+          "quantity": "3",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Limpwurt root",
+          "quantity": "2 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "White berries",
+          "quantity": "2 (noted)",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Unfinished broad bolts",
+          "quantity": "50",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Broad arrowheads",
+          "quantity": "50",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spirit weed seed",
+          "quantity": "1",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Kurask head",
+          "quantity": "1",
+          "rarity": "1/3000",
+          "isMembers": false,
+          "notes": "{{DropNote|Wearing the Mask of the Kura or the Helm of the Kuraski increases the drop chance of this item to 1/1,500. If tier 2 luck is active, drop chance is increased to 1/2910, or 1/1455 with slayer mask.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5012.5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Variant 1",
+    "version2": "Variant 2",
+    "name": "Kurask",
+    "image": "200px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "options": "Attack, Examine",
+    "examine1": "Large, heavy, with sharp things attached to its head.",
+    "examine2": "Larger, heavier, with sharper things attached to its head.",
+    "level": "78",
+    "lifepoints": "5600",
+    "experience": "280.0",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "70",
+    "slayxp": "115",
+    "slayercat": "Kurask",
+    "assigned_by": "Chaeldar,Sumona",
+    "max_melee": "224",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack": "56",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "1011",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "1011",
+    "defence": "56",
+    "weakness": "Air",
+    "susceptibility": "Leaf-bladed",
+    "derived_susceptibility": "No",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "1608",
+    "id2": "1609"
+  },
+  "_cachedAt": 1779922215948
+}

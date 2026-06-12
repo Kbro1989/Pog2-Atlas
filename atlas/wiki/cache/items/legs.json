@@ -1,0 +1,40 @@
+{
+  "title": "legs",
+  "fetchedAt": 1779922254090,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Legs",
+    "examine": "A pair of lifeless, rotting legs.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 6.35,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Legs",
+    "image": "File:Legs.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pair of lifeless, rotting legs.",
+    "weight": "6.35",
+    "id": "4196"
+  },
+  "_cachedAt": 1779922254090
+}

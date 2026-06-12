@@ -1,0 +1,53 @@
+{
+  "title": "reese's sword",
+  "fetchedAt": 1779935036281,
+  "bonuses": {
+    "tier": 6,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 61,
+    "accuracy": 160,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Reese's sword",
+    "examine": "Old, battered, and not very sharp. (The Blood Pact)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Blood Pact",
+    "release": "15 March 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Reese's sword",
+    "image": "File:Reese's sword.png",
+    "release": "15 March 2010",
+    "update": "The Blood Pact and Lumbridge Catacombs",
+    "members": "No",
+    "quest": "The Blood Pact",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another from Xenia/Ilona in Lumbridge.",
+    "kept": "always",
+    "examine": "Old, battered, and not very sharp. (The Blood Pact)",
+    "weight": "1.814",
+    "id": "15596"
+  },
+  "_cachedAt": 1779935036281
+}

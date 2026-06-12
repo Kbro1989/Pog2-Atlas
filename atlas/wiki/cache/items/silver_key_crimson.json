@@ -1,0 +1,40 @@
+{
+  "title": "silver key crimson",
+  "fetchedAt": 1779921655983,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver key crimson",
+    "examine": "A silver key with a crimson painted eyelet. (Shades of Mort'ton)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 98,
+    "quest": "No",
+    "release": "18 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver key crimson",
+    "image": "File:Silver key crimson.png",
+    "release": "18 October 2004",
+    "update": "Mortton Shades and Mage Armour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "98",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A silver key with a crimson painted eyelet. (Shades of Mort'ton)",
+    "weight": "0.01",
+    "id": "3467"
+  },
+  "_cachedAt": 1779921655983
+}

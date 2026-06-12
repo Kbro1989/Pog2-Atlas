@@ -1,0 +1,41 @@
+{
+  "title": "present",
+  "fetchedAt": 1779924266607,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Present",
+    "examine": "Thanks for all your help! Love, Bob & Neite.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Tail of Two Cats",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Present",
+    "image": "File:Present.png",
+    "release": "26 September 2005",
+    "update": "A Tail of Two Cats",
+    "members": "Yes",
+    "quest": "A Tail of Two Cats",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Open, Destroy",
+    "value": "1",
+    "destroy": "You can not get a replacement for the present. Open it to get your reward.",
+    "kept": "never",
+    "examine": "Thanks for all your help! Love, Bob & Neite.",
+    "weight": "2",
+    "id": "6542"
+  },
+  "_cachedAt": 1779924266607
+}

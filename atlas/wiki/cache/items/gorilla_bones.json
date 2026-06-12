@@ -1,0 +1,40 @@
+{
+  "title": "gorilla bones",
+  "fetchedAt": 1779921429170,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gorilla bones",
+    "examine": "These are quite large monkey bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gorilla bones",
+    "image": "File:Gorilla bones.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "These are quite large monkey bones.",
+    "weight": "0.8",
+    "id": "3181"
+  },
+  "_cachedAt": 1779921429170
+}

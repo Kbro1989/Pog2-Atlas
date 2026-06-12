@@ -1,0 +1,41 @@
+{
+  "title": "sulphur",
+  "fetchedAt": 1779921456004,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sulphur",
+    "examine": "A piece of sulphur formation.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Regicide",
+    "release": "20 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sulphur",
+    "image": "File:Sulphur.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "Yes",
+    "quest": "Regicide",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Grind",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A piece of sulphur formation.",
+    "weight": "0.01",
+    "id": "3209"
+  },
+  "_cachedAt": 1779921456004
+}

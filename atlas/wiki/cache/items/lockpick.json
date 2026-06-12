@@ -1,0 +1,41 @@
+{
+  "title": "lockpick",
+  "fetchedAt": 1779920045761,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lockpick",
+    "examine": "For picking tough locks.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lockpick",
+    "image": "File:Lockpick.png",
+    "release": "8 May 2002",
+    "update": "Latest RuneScape News (8 May 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "For picking tough locks.",
+    "weight": "0.01",
+    "id": "1523"
+  },
+  "_cachedAt": 1779920045761
+}

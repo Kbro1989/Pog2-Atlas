@@ -1,0 +1,42 @@
+{
+  "title": "tinderbox",
+  "fetchedAt": 1779919137728,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tinderbox",
+    "examine": "Useful for lighting a fire.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tinderbox",
+    "image": "File:Tinderbox.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Useful for lighting a fire.",
+    "weight": "0.035",
+    "id": "590"
+  },
+  "_cachedAt": 1779919137728
+}

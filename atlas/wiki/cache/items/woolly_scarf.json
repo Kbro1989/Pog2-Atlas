@@ -1,0 +1,52 @@
+{
+  "title": "woolly scarf",
+  "fetchedAt": 1779924657770,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Woolly scarf",
+    "examine": "A woolly tobogganing scarf.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "19 December 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Woolly scarf",
+    "image": "File:Woolly scarf.png",
+    "release": "19 December 2005",
+    "update": "Christmas update for all players",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear, Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "You can obtain another scarf from Diango in the Draynor market.",
+    "kept": "always",
+    "examine": "A woolly tobogganing scarf.",
+    "weight": "0.25",
+    "restriction": "limited",
+    "id": "6863"
+  },
+  "_cachedAt": 1779924657770
+}

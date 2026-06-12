@@ -1,0 +1,41 @@
+{
+  "title": "scroll of the dead",
+  "fetchedAt": 1779933931354,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scroll of the dead",
+    "examine": "Ancient writings recently translated.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Missing My Mummy",
+    "release": "19 May 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scroll of the dead",
+    "image": "File:Scroll of the dead.png",
+    "release": "19 May 2009",
+    "update": "Missing My Mummy",
+    "members": "Yes",
+    "quest": "Missing My Mummy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "disassembly": "Yes",
+    "stackable": "No",
+    "actions": "Read, Check-progress, Destroy",
+    "value": "1",
+    "destroy": "I can obtain another of these from the pyramid near Uzer.",
+    "kept": "always",
+    "examine": "Ancient writings recently translated.",
+    "weight": "0.453",
+    "id": "14796"
+  },
+  "_cachedAt": 1779933931354
+}

@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{External|os|rsc=Shaman robe}}\n{{Infobox Item\n|name = Shaman robe\n|image = [[File:Shaman robe.png]]\n|release = [[7 May]] [[2003]]\n|update = New - Watch Tower Quest!\n|members = Yes\n|quest = [[Watchtower]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|actions = Search\n|disassembly = Yes\n|value = 40\n|destroy = Drop\n|kept = always\n|examine = A tattered old robe.\n|exchange = \n|weight = 1.814\n|id = 2397\n}}\n[[File:Shaman robe detail.png|left|100px]]\nThe '''shaman robe''' is an item found during the [[Watchtower]] [[quest]] on the ground inside the [[Ogre Enclave]]. If the player has lost the blue [[Crystal (Watchtower)|crystal]], it can be found by searching the robe.\n\n==Disassembly==\n{{Disassembly|category=default|level=1}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=New - Watch Tower Quest!|date=7 May 2003}}\n** Added to game.\n}}\n\n{{Watchtower}}",
+  "_cachedAt": 1779920696489
+}

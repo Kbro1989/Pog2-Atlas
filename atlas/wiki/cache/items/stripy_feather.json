@@ -1,0 +1,42 @@
+{
+  "title": "stripy feather",
+  "fetchedAt": 1779929131714,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stripy feather",
+    "examine": "Attractive to other birds and hunters alike.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 95,
+    "quest": "No",
+    "release": "21 November 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779929131713
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stripy feather",
+    "image": "File:Stripy feather.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Attractive to other birds and hunters alike.",
+    "weight": "0",
+    "id": "10087"
+  },
+  "_cachedAt": 1779929131714
+}

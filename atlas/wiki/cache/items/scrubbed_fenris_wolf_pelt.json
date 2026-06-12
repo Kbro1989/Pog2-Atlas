@@ -1,0 +1,40 @@
+{
+  "title": "scrubbed fenris wolf pelt",
+  "fetchedAt": 1779934270325,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Scrubbed fenris wolf pelt",
+    "examine": "It has been scrubbed with salt.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.6,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fur 'n Seek",
+    "release": "10 August 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Scrubbed fenris wolf pelt",
+    "image": "File:Scrubbed fenris wolf pelt.png",
+    "release": "10 August 2009",
+    "update": "Fur 'n' Seek",
+    "members": "Yes",
+    "quest": "Fur 'n Seek",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It has been scrubbed with salt.",
+    "weight": "0.6",
+    "id": "15203"
+  },
+  "_cachedAt": 1779934270325
+}

@@ -1,0 +1,52 @@
+{
+  "title": "black bolts (p+)",
+  "fetchedAt": 1779932321712,
+  "bonuses": {
+    "tier": 25,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 240,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black bolts",
+    "examine": "Black crossbow bolts.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black bolts",
+    "image": "File:Black bolts 1.png File:Black bolts 2.png File:Black bolts 3.png File:Black bolts 4.png File:Black bolts 5.png",
+    "release": "15 April 2008",
+    "update": "Treasure Trail Expansion",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Black crossbow bolts.",
+    "weight": "0",
+    "id": "13083"
+  },
+  "_cachedAt": 1779932321712
+}

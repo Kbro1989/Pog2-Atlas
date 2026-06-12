@@ -1,0 +1,41 @@
+{
+  "title": "medium ninja monkey bones",
+  "fetchedAt": 1779921428230,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Medium ninja monkey bones",
+    "examine": "These are medium sized monkey bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recipe for Disaster",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Medium ninja monkey bones",
+    "image": "File:Medium ninja monkey bones.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Bury",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "These are medium sized monkey bones.",
+    "weight": "0.5",
+    "id": "3180"
+  },
+  "_cachedAt": 1779921428230
+}

@@ -1,0 +1,42 @@
+{
+  "title": "hourglass",
+  "fetchedAt": 1779923365456,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hourglass",
+    "examine": "It's an hourglass.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hourglass",
+    "image": "File:Hourglass.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "It's an hourglass.",
+    "weight": "0.1",
+    "id": "5610"
+  },
+  "_cachedAt": 1779923365456
+}

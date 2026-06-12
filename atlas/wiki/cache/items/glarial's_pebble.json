@@ -1,0 +1,39 @@
+{
+  "title": "glarial's pebble",
+  "fetchedAt": 1779918930032,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Glarial's pebble",
+    "examine": "A small pebble with elven inscription.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Waterfall Quest, Roving Elves",
+    "release": "24 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Glarial's pebble",
+    "image": "File:Glarial's pebble.png",
+    "release": "24 September 2002",
+    "update": "Tutorial island",
+    "members": "Yes",
+    "quest": "Waterfall Quest, Roving Elves",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A small pebble with elven inscription.",
+    "weight": "0.01",
+    "id": "294"
+  },
+  "_cachedAt": 1779918930032
+}

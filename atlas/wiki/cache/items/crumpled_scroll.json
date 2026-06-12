@@ -1,0 +1,41 @@
+{
+  "title": "crumpled scroll",
+  "fetchedAt": 1779919160065,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crumpled scroll",
+    "examine": "An ancient crumpled scroll.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Shilo Village",
+    "release": "27 January 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crumpled scroll",
+    "image": "File:Crumpled scroll.png",
+    "release": "27 January 2003",
+    "update": "Shilo Village Quest online",
+    "members": "Yes",
+    "quest": "Shilo Village",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ancient crumpled scroll.",
+    "weight": "0.02",
+    "id": "608"
+  },
+  "_cachedAt": 1779919160065
+}

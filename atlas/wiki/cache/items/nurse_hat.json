@@ -1,0 +1,52 @@
+{
+  "title": "nurse hat",
+  "fetchedAt": 1779924274683,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Nurse hat",
+    "examine": "A nurse's hat, but does it have healing powers?",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Tail of Two Cats",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nurse hat",
+    "image": "File:Nurse hat.png",
+    "release": "26 September 2005",
+    "update": "A Tail of Two Cats",
+    "members": "Yes",
+    "quest": "A Tail of Two Cats",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You can get another Nurse's hat from the Apothecary in Varrock.",
+    "kept": "never",
+    "examine": "A nurse's hat, but does it have healing powers?",
+    "weight": "0.2",
+    "id": "6548"
+  },
+  "_cachedAt": 1779924274683
+}

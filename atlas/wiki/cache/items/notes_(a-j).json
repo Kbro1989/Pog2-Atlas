@@ -1,0 +1,40 @@
+{
+  "title": "notes (a-j)",
+  "fetchedAt": 1779934177702,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Notes (a-j)",
+    "examine": "Some notes about various Mahjarrat.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Curse of Arrav",
+    "release": "21 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Notes (a-j)",
+    "image": "File:Notes (a-j).png",
+    "release": "21 July 2009",
+    "update": "The Curse of Arrav",
+    "members": "Yes",
+    "quest": "The Curse of Arrav",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Read, Destroy",
+    "value": "1",
+    "destroy": "You can get a replacement from the bookcase in Zemouregal's fort.",
+    "kept": "always",
+    "examine": "Some notes about various Mahjarrat.",
+    "weight": "0.005",
+    "id": "15116"
+  },
+  "_cachedAt": 1779934177702
+}

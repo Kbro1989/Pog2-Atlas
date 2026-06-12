@@ -1,0 +1,42 @@
+{
+  "title": "master thief's armband",
+  "fetchedAt": 1779920085386,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Master thief's armband",
+    "examine": "This denotes a master thief. (Heroes' Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Master thief's armband",
+    "image": "File:Master thief's armband.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "You can reclaim the armband from the leader of the Varrock gang who gave it to you.",
+    "kept": "always",
+    "examine": "This denotes a master thief. (Heroes' Quest)",
+    "weight": "0.025",
+    "id": "1579"
+  },
+  "_cachedAt": 1779920085386
+}

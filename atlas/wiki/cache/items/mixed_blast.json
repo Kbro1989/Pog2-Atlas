@@ -1,0 +1,41 @@
+{
+  "title": "mixed blast",
+  "fetchedAt": 1779927873328,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mixed blast",
+    "examine": "This Fruit Blast cocktail needs pouring and a lemon slice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mixed blast",
+    "image": "File:Mixed blast.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Pour",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This Fruit Blast cocktail needs pouring and a lemon slice.",
+    "weight": "0.15",
+    "calcvalue": "{GETotalqty¦name1=Pineapple¦qty1=1¦name2=Lemon¦qty2=1¦name3=Orange¦qty3=1}",
+    "id": "9568"
+  },
+  "_cachedAt": 1779927873328
+}

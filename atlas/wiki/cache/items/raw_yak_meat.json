@@ -1,0 +1,41 @@
+{
+  "title": "raw yak meat",
+  "fetchedAt": 1779929708310,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw yak meat",
+    "examine": "I need to cook this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw yak meat",
+    "image": "File:Raw yak meat.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I need to cook this.",
+    "weight": "0.34",
+    "id": "10816"
+  },
+  "_cachedAt": 1779929708310
+}

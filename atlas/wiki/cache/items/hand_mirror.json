@@ -1,0 +1,43 @@
+{
+  "title": "hand mirror",
+  "fetchedAt": 1779924351272,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hand mirror",
+    "examine": "A small hand mirror.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mourning's End Part II",
+    "release": "17 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hand mirror",
+    "image": "File:Hand mirror.png",
+    "release": "17 October 2005",
+    "update": "Mourning's Ends Pt II",
+    "members": "Yes",
+    "quest": "Mourning's End Part II",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Resetting the light maze will generate a new mirror.",
+    "kept": "always",
+    "examine": "A small hand mirror.",
+    "weight": "0.01",
+    "id": "6639"
+  },
+  "_cachedAt": 1779924351272
+}

@@ -1,0 +1,43 @@
+{
+  "title": "stone statuette",
+  "fetchedAt": 1779927548585,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Stone statuette",
+    "examine": "Simon Templeton at the Agility Pyramid will give me 200 coins for this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 668,
+    "quest": "No",
+    "release": "17 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927548585
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stone statuette",
+    "image": "File:Stone statuette.png",
+    "release": "17 July 2006",
+    "update": "Pyramid Plunder",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Simon Templeton at the Agility Pyramid will give me 200 coins for this.",
+    "weight": "0.1",
+    "id": "9038"
+  },
+  "_cachedAt": 1779927548585
+}

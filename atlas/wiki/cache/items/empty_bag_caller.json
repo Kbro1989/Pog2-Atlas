@@ -1,0 +1,42 @@
+{
+  "title": "empty bag caller",
+  "fetchedAt": 1779934142251,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Empty bag caller",
+    "examine": "Proves to your friends that you aren't carrying anything.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.075,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "15 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Empty bag caller",
+    "image": "File:Empty bag caller.png",
+    "release": "15 July 2009",
+    "update": "Faruq's Tools for Games",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Read-pack, Read-worn, Read-both",
+    "value": "14",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Proves to your friends that you aren't carrying anything.",
+    "weight": "0.075",
+    "id": "15059"
+  },
+  "_cachedAt": 1779934142251
+}

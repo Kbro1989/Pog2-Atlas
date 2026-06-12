@@ -1,0 +1,53 @@
+{
+  "title": "green salamander",
+  "fetchedAt": 1779929187497,
+  "bonuses": {
+    "tier": 30,
+    "slot": "2h",
+    "class": "ranged",
+    "style": "Bolts",
+    "damage": 382,
+    "accuracy": 454,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Green salamander",
+    "examine": "A very slimy and generally disgusting green lizard.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 4,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Green salamander",
+    "image": "File:Green salamander.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wield, Release all, Release",
+    "value": "50",
+    "destroy": "Release",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A very slimy and generally disgusting green lizard.",
+    "weight": "4",
+    "id": "10149"
+  },
+  "_cachedAt": 1779929187497
+}

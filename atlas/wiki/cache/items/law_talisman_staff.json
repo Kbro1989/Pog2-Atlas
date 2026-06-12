@@ -1,0 +1,51 @@
+{
+  "title": "law talisman staff",
+  "fetchedAt": 1779932629857,
+  "bonuses": {
+    "tier": 0,
+    "slot": "2h",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Law talisman staff",
+    "examine": "A staff with a talisman on top.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1500,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Law talisman staff",
+    "image": "File:Law talisman staff.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A staff with a talisman on top.",
+    "weight": "2.267",
+    "id": "13639"
+  },
+  "_cachedAt": 1779932629857
+}

@@ -1,0 +1,43 @@
+{
+  "title": "pengatrice egg",
+  "fetchedAt": 1779931029224,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pengatrice egg",
+    "examine": "A stripy grey egg.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 13512,
+    "quest": "No",
+    "release": "15 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779931029224
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pengatrice egg",
+    "image": "File:Pengatrice egg.png",
+    "release": "15 January 2008",
+    "update": "Summoning!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A stripy grey egg.",
+    "weight": "0.02",
+    "id": "12117"
+  },
+  "_cachedAt": 1779931029224
+}

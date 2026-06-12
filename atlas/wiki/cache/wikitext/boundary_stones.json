@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{External|os}}\n{{Infobox Scenery\n|name = Boundary stones\n|image = Boundary stones.png\n|release = [[31 May]] [[2006]]\n|update = PLAYER-OWNED HOUSES!\n|members = Yes\n|location = [[Player-owned house]]\n|actions = Remove\n|examine = They mark a square.\n|map = no\n|id = 13449\n}}\n'''Boundary stones''' are [[furniture]] pieces that can be built in the [[formal garden]] of a [[player-owned house]] with the [[Construction]] skill.\n\n==Creation==\n{{Infobox Recipe\n|members = Yes\n|ticks = 4\n|facility = Fencing\n|skill1 = Construction\n|skill1lvl = 55\n|skill1boostable = \n|skill1exp = 100\n|mat1 = Soft clay\n|mat1qty = 10\n|output1 = Boundary stones\n|output1img = Boundary stones icon.png\n|output1cost = no\n}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=PLAYER-OWNED HOUSES!|date=31 May 2006}}\n** Added to game.\n}}\n\n{{Formal garden}}",
+  "_cachedAt": 1779926245564
+}

@@ -1,0 +1,111 @@
+{
+  "title": "bat",
+  "fetchedAt": 1779933091235,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Bat",
+    "combatLevel": 14,
+    "lifePoints": 1000,
+    "maxHit": 0,
+    "weakness": "Earth",
+    "slayerCategory": "Bats",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "magic",
+    "members": false,
+    "experience": 50,
+    "defence": 10,
+    "armour": 202,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bat bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Batwing",
+          "quantity": "1",
+          "rarity": "1/10",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "9/10",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Bat wing",
+          "quantity": "1",
+          "rarity": "1/4",
+          "isMembers": false,
+          "notes": "{{DropNote|Only dropped during the Rag and Bone Man wish list.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Bat",
+    "image": "250px",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "options": "Attack",
+    "examine": "An annoying flappy thing.",
+    "level": "14",
+    "lifepoints": "1000",
+    "slaylvl": "1",
+    "slayxp": "8.2",
+    "experience": "50.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slayercat": "Bats",
+    "assigned_by": "turael, jacquelyn, vannaka",
+    "max_melee": "200",
+    "max_ranged": "0",
+    "max_magic": "40",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "magic",
+    "primarystyle": "magic",
+    "speed": "4",
+    "attack": "10",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee": "102",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour": "202",
+    "defence": "10",
+    "weakness": "Earth",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "412"
+  },
+  "_cachedAt": 1779933091235
+}

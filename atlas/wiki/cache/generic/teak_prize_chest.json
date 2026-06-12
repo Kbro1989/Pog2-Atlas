@@ -1,0 +1,12 @@
+{
+  "title": "teak prize chest",
+  "fetchedAt": 1779926157873,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>teak prize chest</b> is a piece of furniture that can be built in the games room of a player-owned house with the Construction skill. Building a teak chest requires at least 44 Construction. The player that wins a game can draw prizes from the chest. It can hold up to 100,000 coins.\n</p>",
+  "_cachedAt": 1779926159359
+}

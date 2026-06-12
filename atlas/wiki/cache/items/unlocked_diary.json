@@ -1,0 +1,43 @@
+{
+  "title": "unlocked diary",
+  "fetchedAt": 1779930727983,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unlocked diary",
+    "examine": "An unlocked diary.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Foot in the Grave (miniquest)",
+    "release": "9 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unlocked diary",
+    "image": "File:Unlocked diary.png",
+    "aka": "Sandy's diary",
+    "release": "9 October 2007",
+    "update": "Back to my Roots quest",
+    "members": "Yes",
+    "quest": "One Foot in the Grave (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get the diary again from Sandy's desk.",
+    "kept": "always",
+    "examine": "An unlocked diary.",
+    "weight": "0.001",
+    "id": "11762"
+  },
+  "_cachedAt": 1779930727983
+}

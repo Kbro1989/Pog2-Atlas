@@ -1,0 +1,12 @@
+{
+  "title": "wand",
+  "fetchedAt": 1779929956133,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Wands</b> are one-handed Magic weapons that are used to cast combat spells. They are wielded in the main hand slot and are Fastest speed, the same as daggers, crossbows, and many common one-handed weapons.\n</p><p>Contrary to melee and ranged weapons, there are no off-hand wands: this role is fulfilled by magical orbs and books. Either can be used with a wand to dual-wield as a mage.\n</p><p>Staves are the two-handed counterpart to wands. Staves cast at Average speed, rather than Fastest, but their auto-attacks are much stronger. The damage per second is equal between staves and dual-wielded magic weapons of the same tier. Prior to 22 July 2024, Concentrated Blast was exclusive to dual-wielded wands and orb/books.\n</p>",
+  "_cachedAt": 1779929957594
+}

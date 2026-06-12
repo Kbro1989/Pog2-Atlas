@@ -1,0 +1,43 @@
+{
+  "title": "elemental rune",
+  "fetchedAt": 1779932238937,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Elemental rune",
+    "examine": "A generic elemental rune.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Elemental rune",
+    "image": "File:Elemental rune.png",
+    "release": "9 April 2008",
+    "update": "Fist of Guthix",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "actions": "Drop",
+    "value": "2",
+    "alchable": "No",
+    "destroy": "FoG: You will be supplied with more elemental runes when you enter the game again. SC: Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A generic elemental rune.",
+    "weight": "0",
+    "disassembly": "Restricted",
+    "id": "12850"
+  },
+  "_cachedAt": 1779932238937
+}

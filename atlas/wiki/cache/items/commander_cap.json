@@ -1,0 +1,51 @@
+{
+  "title": "commander cap",
+  "fetchedAt": 1779934105584,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Commander cap",
+    "examine": "A cap displaying a middle rank.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 11500,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Commander cap",
+    "image": "File:Commander cap.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "11500",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "A cap displaying a middle rank.",
+    "weight": "0.5",
+    "id": "15027"
+  },
+  "_cachedAt": 1779934105584
+}

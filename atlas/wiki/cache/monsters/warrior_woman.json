@@ -1,0 +1,88 @@
+{
+  "title": "warrior woman",
+  "fetchedAt": 1779918064771,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Warrior woman",
+    "combatLevel": 43,
+    "lifePoints": 1550,
+    "maxHit": 0,
+    "weakness": "Water",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": false,
+    "experience": 77,
+    "defence": 31,
+    "armour": 470,
+    "affinityMelee": 55,
+    "affinityRanged": 45,
+    "affinityMagic": 65,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Undercooked mystery meat",
+          "quantity": "1",
+          "rarity": "Uncommon",
+          "isMembers": false,
+          "notes": "{{DropNote|Only when wearing the Asylum doctor's ring.}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Warrior woman",
+    "image": "x280px",
+    "release": "24 May 2001",
+    "update": "Runescape updated (24 May 2001)",
+    "members": "Yes",
+    "actions": "Attack, Pickpocket",
+    "race": "Human",
+    "examine": "A woman, who is a warrior.",
+    "level": "43",
+    "lifepoints": "1550",
+    "experience": "77.5",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "124",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "speed": "4",
+    "attack": "31",
+    "ranged": "1",
+    "magic": "1",
+    "acc_melee": "470",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "armour": "470",
+    "defence": "31",
+    "weakness": "Water",
+    "aff_weakness": "90",
+    "aff_melee": "55",
+    "aff_ranged": "45",
+    "aff_magic": "65",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "thievelvl": "25",
+    "id": "15"
+  },
+  "_cachedAt": 1779918064771
+}

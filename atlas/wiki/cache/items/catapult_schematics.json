@@ -1,0 +1,41 @@
+{
+  "title": "catapult schematics",
+  "fetchedAt": 1779931912864,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Catapult schematics",
+    "examine": "The plans for repairing the Tyras Camp catapult.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Catapult Construction",
+    "release": "13 February 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Catapult schematics",
+    "image": "File:Catapult schematics.png",
+    "release": "13 February 2008",
+    "update": "Catapult Construction",
+    "members": "Yes",
+    "quest": "Catapult Construction",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "If you need to, you can get another from the Tyras Camp catapult engineer.",
+    "kept": "always",
+    "examine": "The plans for repairing the Tyras Camp catapult.",
+    "weight": "0.1",
+    "id": "12593",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779931912864
+}

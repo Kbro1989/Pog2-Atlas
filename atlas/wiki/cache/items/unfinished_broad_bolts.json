@@ -1,0 +1,43 @@
+{
+  "title": "unfinished broad bolts",
+  "fetchedAt": 1779932400428,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished broad bolts",
+    "examine": "For use against turoth and kurasks.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 23,
+    "quest": "no",
+    "release": "5 June 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779932400428
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished broad bolts",
+    "image": "File:Unfinished broad bolts 1.png File:Unfinished broad bolts 2.png File:Unfinished broad bolts 3.png File:Unfinished broad bolts 4.png File:Unfinished broad bolts 5.png",
+    "release": "5 June 2008",
+    "update": "Smoking Kills",
+    "members": "Yes",
+    "quest": "no",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Feather",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "For use against turoth and kurasks.",
+    "weight": "0",
+    "id": "13279"
+  },
+  "_cachedAt": 1779932400429
+}

@@ -1,0 +1,40 @@
+{
+  "title": "raw karambwanji",
+  "fetchedAt": 1779921397716,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw karambwanji",
+    "examine": "Small brightly coloured tropical fish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.14,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "14 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw karambwanji",
+    "image": "File:Raw karambwanji.png",
+    "release": "14 September 2004",
+    "update": "Tai Bwo Wannai Trio",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Grind",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Small brightly coloured tropical fish.",
+    "weight": "0.14",
+    "id": "3150"
+  },
+  "_cachedAt": 1779921397716
+}

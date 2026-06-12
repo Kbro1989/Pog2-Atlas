@@ -1,0 +1,42 @@
+{
+  "title": "attacker horn",
+  "fetchedAt": 1779929529892,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Attacker horn",
+    "examine": "A horn for communicating with your team members.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Attacker horn",
+    "image": "File:Attacker horn.png",
+    "release": "4 January 2007",
+    "update": "Barbarian Assault",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Tell red, Tell green, Tell blue, Medic",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "safe",
+    "restriction": "minigame",
+    "examine": "A horn for communicating with your team members.",
+    "weight": "0.001",
+    "id": "10516,10517,10518,10519,10520",
+    "disassembly": "Restricted"
+  },
+  "_cachedAt": 1779929529892
+}

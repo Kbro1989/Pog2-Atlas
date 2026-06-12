@@ -1,0 +1,43 @@
+{
+  "title": "tortoise shell",
+  "fetchedAt": 1779925584040,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tortoise shell",
+    "examine": "A word in your shell-like.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 6.803,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30288,
+    "quest": "No",
+    "release": "24 April 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779925584039
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tortoise shell",
+    "image": "File:Tortoise shell.png",
+    "release": "24 April 2006",
+    "update": "Wilderness graphical update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A word in your shell-like.",
+    "weight": "6.803",
+    "id": "7939"
+  },
+  "_cachedAt": 1779925584040
+}

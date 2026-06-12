@@ -1,0 +1,43 @@
+{
+  "title": "mole claw",
+  "fetchedAt": 1779925089290,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mole claw",
+    "examine": "A mole claw.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 608,
+    "quest": "No",
+    "release": "7 March 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779925089290
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mole claw",
+    "image": "File:Mole claw.png",
+    "release": "7 March 2006",
+    "update": "Canoeing, Zygomites and a Mole!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "600",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A mole claw.",
+    "weight": "0.001",
+    "disassembly": "Yes",
+    "id": "7416"
+  },
+  "_cachedAt": 1779925089290
+}

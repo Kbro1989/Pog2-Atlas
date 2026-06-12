@@ -1,0 +1,40 @@
+{
+  "title": "prototype dart tip",
+  "fetchedAt": 1779920311855,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Prototype dart tip",
+    "examine": "A prototype dart tip - it looks deadly.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Prototype dart tip",
+    "image": "File:Prototype dart tip.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "The Tourist Trap",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A prototype dart tip - it looks deadly.",
+    "weight": "0",
+    "id": "1853"
+  },
+  "_cachedAt": 1779920311855
+}

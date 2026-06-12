@@ -1,0 +1,226 @@
+{
+  "title": "bloodveld",
+  "fetchedAt": 1779922207013,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Bloodveld",
+    "combatLevel": 52,
+    "lifePoints": 10250,
+    "maxHit": 0,
+    "weakness": "Fire",
+    "slayerLevel": 50,
+    "slayerCategory": "Bloodveld",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "melee",
+    "members": true,
+    "experience": 0,
+    "defence": 0,
+    "armour": 0,
+    "affinityMelee": 60,
+    "affinityRanged": 50,
+    "affinityMagic": 70,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Black boots",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Rune arrow",
+          "quantity": "40",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy kwuarm",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wergali seed",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Luminite stone spirit",
+          "quantity": "4",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Runite stone spirit",
+          "quantity": "2",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Acadia wood spirit",
+          "quantity": "2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Large bladed steel salvage",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Huge plated steel salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated mithril salvage",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "600-1000",
+          "rarity": "18/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1200-1800",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "3000-3800",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Meat pizza",
+          "quantity": "1",
+          "rarity": "14/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Big bones",
+          "quantity": "4 (noted)",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Congealed blood",
+          "quantity": "3-11",
+          "rarity": "1/2",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Normal",
+    "version2": "Smaller",
+    "name": "Bloodveld",
+    "image": "200px",
+    "release": "26 January 2005",
+    "update": "Slayer Skill",
+    "members": "Yes",
+    "race": "Bloodveld",
+    "actions": "Attack",
+    "examine": "The tongue of evil.",
+    "level1": "52",
+    "level2": "47",
+    "lifepoints1": "10250",
+    "lifepoints2": "9050",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "50",
+    "slayxp1": "151.0",
+    "slayxp2": "133.0",
+    "slayercat": "Bloodveld",
+    "max_melee1": "680",
+    "max_melee2": "620",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "melee",
+    "primarystyle": "melee",
+    "speed": "4",
+    "attack1": "34",
+    "attack2": "31",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "acc_melee1": "419",
+    "acc_melee2": "370",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "acc_necromancy": "0",
+    "armour1": "628",
+    "armour2": "571",
+    "defence1": "40",
+    "defence2": "37",
+    "weakness": "Fire",
+    "aff_weakness": "90",
+    "aff_melee": "60",
+    "aff_ranged": "50",
+    "aff_magic": "70",
+    "immune_to_poison": "No",
+    "immune_to_stun": "No",
+    "immune_to_deflect": "No",
+    "immune_to_drain": "No",
+    "id1": "1618",
+    "id2": "1619"
+  },
+  "_cachedAt": 1779922207013
+}

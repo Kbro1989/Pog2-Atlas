@@ -1,0 +1,41 @@
+{
+  "title": "large ornate key",
+  "fetchedAt": 1779927971352,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Large ornate key",
+    "examine": "A key to some large, strange door. (Darkness of Hallowvale)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Darkness of Hallowvale",
+    "release": "4 September 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Large ornate key",
+    "image": "File:Large ornate key.png",
+    "release": "4 September 2006",
+    "update": "Myreque Pt III - Darkness of Hallowvale",
+    "members": "Yes",
+    "quest": "The Darkness of Hallowvale",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You found this key in a painting in Meiyerditch, north of the Myreque hideout.",
+    "kept": "always",
+    "examine": "A key to some large, strange door. (Darkness of Hallowvale)",
+    "weight": "2",
+    "id": "9651"
+  },
+  "_cachedAt": 1779927971352
+}

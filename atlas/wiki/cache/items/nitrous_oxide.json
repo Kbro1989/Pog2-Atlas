@@ -1,0 +1,43 @@
+{
+  "title": "nitrous oxide",
+  "fetchedAt": 1779923344498,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nitrous oxide",
+    "examine": "A vial of something labelled 'Nitrous Oxide'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nitrous oxide",
+    "image": "File:Nitrous oxide.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Open",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A vial of something labelled 'Nitrous Oxide'.",
+    "weight": "0.056",
+    "id": "5581"
+  },
+  "_cachedAt": 1779923344498
+}

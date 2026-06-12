@@ -1,0 +1,42 @@
+{
+  "title": "bagged nice tree",
+  "fetchedAt": 1779926804432,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bagged nice tree",
+    "examine": "You can plant this in your garden.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bagged nice tree",
+    "image": "File:Bagged nice tree.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "2000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "You can plant this in your garden.",
+    "weight": "10",
+    "id": "8419",
+    "estvalue": "2000"
+  },
+  "_cachedAt": 1779926804432
+}

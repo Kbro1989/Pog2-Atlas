@@ -1,0 +1,43 @@
+{
+  "title": "white pearl",
+  "fetchedAt": 1779922496497,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White pearl",
+    "examine": "This fruit is known as White Pearl. Should taste good.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.75,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White pearl",
+    "image": "File:White pearl.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "actions": "Eat",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This fruit is known as White Pearl. Should taste good.",
+    "exchange": "",
+    "weight": "0.75",
+    "id": "4485"
+  },
+  "_cachedAt": 1779922496497
+}

@@ -1,0 +1,43 @@
+{
+  "title": "spider on shaft",
+  "fetchedAt": 1779924092622,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spider on shaft",
+    "examine": "A nicely roasted spider threaded onto an arrow shaft.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.9,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "9 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spider on shaft",
+    "image": "File:Spider on shaft.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A nicely roasted spider threaded onto an arrow shaft.",
+    "weight": "0.9",
+    "id": "6299"
+  },
+  "_cachedAt": 1779924092622
+}

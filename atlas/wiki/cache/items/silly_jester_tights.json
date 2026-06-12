@@ -1,0 +1,53 @@
+{
+  "title": "silly jester tights",
+  "fetchedAt": 1779929733672,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Silly jester tights",
+    "examine": "Silly jester tights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silly jester tights",
+    "image": "File:Silly jester tights.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "Fremennik Isles",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "Are you sure? You can find another in King Sorvott's chest.",
+    "kept": "always",
+    "examine": "Silly jester tights.",
+    "weight": "0.907",
+    "id": "10838"
+  },
+  "_cachedAt": 1779929733672
+}

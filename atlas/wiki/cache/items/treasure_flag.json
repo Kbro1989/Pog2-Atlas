@@ -1,0 +1,51 @@
+{
+  "title": "treasure flag",
+  "fetchedAt": 1779927476238,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Slash",
+    "damage": 114,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Treasure flag",
+    "examine": "The flag of The Treasure Trove.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Treasure flag",
+    "image": "File:Treasure flag.png",
+    "release": "4 July 2006",
+    "update": "Trouble Brewing",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "options": "Wield",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The flag of The Treasure Trove.",
+    "weight": "2.267",
+    "id": "8970",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779927476238
+}

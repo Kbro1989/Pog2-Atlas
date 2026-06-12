@@ -1,0 +1,53 @@
+{
+  "title": "ice gloves",
+  "fetchedAt": 1779920086717,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Ice gloves",
+    "examine": "These will keep my hands cold!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.226,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6,
+    "quest": "Heroes' Quest",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ice gloves",
+    "image": "File:Ice gloves.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "Heroes' Quest",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "6",
+    "alchable": "No",
+    "destroy": "You can reclaim them from the high priest of Entrana, or defeat the ice queen again. You can also reclaim it from the quest storage chest.",
+    "kept": "reclaimable",
+    "examine": "These will keep my hands cold!",
+    "weight": "0.226",
+    "id": "1580"
+  },
+  "_cachedAt": 1779920086717
+}

@@ -1,0 +1,41 @@
+{
+  "title": "mixed blizzard",
+  "fetchedAt": 1779927870371,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mixed blizzard",
+    "examine": "This Wizzard Blizzard needs pouring, a lime slice and pineapple chunks.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mixed blizzard",
+    "image": "File:Mixed blizzard.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Pour",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This Wizzard Blizzard needs pouring, a lime slice and pineapple chunks.",
+    "weight": "0.15",
+    "calcvalue": "{GETotalqty¦name1=Vodka¦qty1=2¦name2=Gin¦qty2=1¦name3=Lime¦qty3=1¦name4=Lemon¦qty4=1¦name5=Orange¦qty5=1}",
+    "id": "9566"
+  },
+  "_cachedAt": 1779927870371
+}

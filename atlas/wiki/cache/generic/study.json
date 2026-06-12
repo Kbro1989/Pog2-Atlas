@@ -1,0 +1,12 @@
+{
+  "title": "study",
+  "fetchedAt": 1779926762271,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Study</b> in a player-owned house is a room where the player can create magic tablets or enchant tablets by using soft clay on a lectern (providing you have the runes for the tablet).\n</p><p>It also holds the crystal ball that can be used to change the element of staves and battlestaves, and spy on Shooting Stars with the telescope.\n</p><p>The study has three entrances/exits. This allows the player to use it as a straight room or a corner room.\n</p><p>Building a study requires level 40 Construction and 50,000 coins.\n</p>",
+  "_cachedAt": 1779926763759
+}

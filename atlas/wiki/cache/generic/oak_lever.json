@@ -1,0 +1,12 @@
+{
+  "title": "oak lever",
+  "fetchedAt": 1779926673230,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak lever</b> is a lever which may be built in the throne room of a player-owned house. It is used to operate the trap in your throne room (if there is one), and also controls challenge mode in the dungeon. Left clicking on the lever will activate the trap in the throne room, while right clicking on the lever gives you the option to activate challenge or PvP challenge mode. The challenge or PvP challenge mode will end if you right click on the lever again. If you do not have a fiendish mechanism to activate, then the lever is useless on the trap.\n</p><p>Building an oak lever requires 68 Construction and 5 oak planks. It will give you 300 Construction experience.\n</p>",
+  "_cachedAt": 1779926674724
+}

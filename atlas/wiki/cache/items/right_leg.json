@@ -1,0 +1,42 @@
+{
+  "title": "right leg",
+  "fetchedAt": 1779930738725,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Right leg",
+    "examine": "A wizard's severed leg. You can tell by the robes.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "One Foot in the Grave (miniquest)",
+    "release": "9 October 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Right leg",
+    "image": "File:Right leg.png",
+    "release": "9 October 2007",
+    "update": "Back to my Roots quest",
+    "members": "Yes",
+    "quest": "One Foot in the Grave (miniquest)",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get the leg again from the creatures in the Jade Vine.",
+    "kept": "always",
+    "examine": "A wizard's severed leg. You can tell by the robes.",
+    "weight": "0.001",
+    "id": "11769"
+  },
+  "_cachedAt": 1779930738725
+}

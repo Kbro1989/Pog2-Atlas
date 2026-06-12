@@ -1,0 +1,51 @@
+{
+  "title": "a jester stick",
+  "fetchedAt": 1779929737971,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "none",
+    "damage": 22,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "A jester stick",
+    "examine": "A jester stick.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A jester stick",
+    "image": "File:A jester stick.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wield",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A jester stick.",
+    "weight": "2.721",
+    "id": "10840"
+  },
+  "_cachedAt": 1779929737972
+}

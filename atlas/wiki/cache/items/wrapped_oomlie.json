@@ -1,0 +1,43 @@
+{
+  "title": "wrapped oomlie",
+  "fetchedAt": 1779920643466,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wrapped oomlie",
+    "examine": "Oomlie meat in a palm leaf pouch.  It just needs to be cooked.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.325,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 7862,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920643465
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wrapped oomlie",
+    "image": "File:Wrapped oomlie.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "16",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Oomlie meat in a palm leaf pouch.  It just needs to be cooked.",
+    "weight": "0.325",
+    "id": "2341"
+  },
+  "_cachedAt": 1779920643466
+}

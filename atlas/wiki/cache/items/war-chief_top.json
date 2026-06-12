@@ -1,0 +1,51 @@
+{
+  "title": "war-chief top",
+  "fetchedAt": 1779934116974,
+  "bonuses": {
+    "tier": 0,
+    "slot": "body",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "War-chief top",
+    "examine": "This is my shirt, there are many like it, but this is my own.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 16150,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "War-chief top",
+    "image": "File:War-chief top.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "16150",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "This is my shirt, there are many like it, but this is my own.",
+    "weight": "0.5",
+    "id": "15034"
+  },
+  "_cachedAt": 1779934116974
+}

@@ -1,0 +1,52 @@
+{
+  "title": "clown hat",
+  "fetchedAt": 1779932663096,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Clown hat",
+    "examine": "A clown hat!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "2 September 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clown hat",
+    "image": "File:Clown hat.png",
+    "release": "2 September 2008",
+    "update": "Distractions and Diversions",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to speak to the ringmaster to get another.",
+    "kept": "always",
+    "examine": "A clown hat!",
+    "weight": "0.5",
+    "id": "13667"
+  },
+  "_cachedAt": 1779932663096
+}

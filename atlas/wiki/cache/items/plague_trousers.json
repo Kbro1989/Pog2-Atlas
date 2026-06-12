@@ -1,0 +1,52 @@
+{
+  "title": "plague trousers",
+  "fetchedAt": 1779918920232,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Plague trousers",
+    "examine": "These should protect me from the plague, I hope!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "Sheep Herder",
+    "release": "15 August 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plague trousers",
+    "image": "File:Plague trousers.png",
+    "release": "15 August 2002",
+    "update": "Sheep and cults",
+    "members": "Yes",
+    "quest": "Sheep Herder",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "These should protect me from the plague, I hope!",
+    "weight": "2.267",
+    "id": "285"
+  },
+  "_cachedAt": 1779918920232
+}

@@ -1,0 +1,40 @@
+{
+  "title": "goblin skull",
+  "fetchedAt": 1779925460733,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goblin skull",
+    "examine": "This needs a good polish.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rag and Bone Man",
+    "release": "10 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goblin skull",
+    "image": "File:Goblin skull.png",
+    "release": "10 April 2006",
+    "update": "Rag and Bone Man",
+    "members": "Yes",
+    "quest": "Rag and Bone Man",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "This needs a good polish.",
+    "weight": "0.003",
+    "id": "7812"
+  },
+  "_cachedAt": 1779925460733
+}

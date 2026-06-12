@@ -1,0 +1,41 @@
+{
+  "title": "truth serum",
+  "fetchedAt": 1779924708503,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Truth serum",
+    "examine": "Fluid sloshes innocently in this vial.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand   While Guthix Sleeps",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Truth serum",
+    "image": "File:Truth serum.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand   While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Speak to Betty in Port Sarim to get another bottle of truth serum.",
+    "kept": "always",
+    "examine": "Fluid sloshes innocently in this vial.",
+    "weight": "0.05",
+    "id": "6952"
+  },
+  "_cachedAt": 1779924708503
+}

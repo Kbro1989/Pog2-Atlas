@@ -1,0 +1,51 @@
+{
+  "title": "mouth grip",
+  "fetchedAt": 1779922235057,
+  "bonuses": {
+    "tier": 0,
+    "slot": "weapon",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Mouth grip",
+    "examine": "A holding thingy for the zip line.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mouth grip",
+    "image": "File:Mouth grip.png",
+    "update": "Creature of Fenkenstrain",
+    "release": "31 January 2005",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A holding thingy for the zip line.",
+    "weight": "0.001",
+    "id": "4181"
+  },
+  "_cachedAt": 1779922235057
+}

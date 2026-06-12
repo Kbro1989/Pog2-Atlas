@@ -1,0 +1,41 @@
+{
+  "title": "plain of mud sphere",
+  "fetchedAt": 1779930756497,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Plain of mud sphere",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Land of the Goblins",
+    "release": "12 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Plain of mud sphere",
+    "image": "File:Plain of mud sphere.png",
+    "release": "12 November 2007",
+    "update": "Land of the Goblins",
+    "members": "Yes",
+    "quest": "Land of the Goblins",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Break",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Oldak's Marvellous Moving-Over-Distance Sphere.",
+    "weight": "0",
+    "id": "11794"
+  },
+  "_cachedAt": 1779930756497
+}

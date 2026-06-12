@@ -1,0 +1,40 @@
+{
+  "title": "toxic powder",
+  "fetchedAt": 1779923921031,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toxic powder",
+    "examine": "A pile of toxic powder.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toxic powder",
+    "image": "File:Toxic powder.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pile of toxic powder.",
+    "weight": "0.056",
+    "id": "6098"
+  },
+  "_cachedAt": 1779923921031
+}

@@ -1,0 +1,42 @@
+{
+  "title": "bravery potion",
+  "fetchedAt": 1779919312855,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bravery potion",
+    "examine": "A bravery potion for which Gujuo gave you the details, let's hope it works.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bravery potion",
+    "image": "File:Bravery potion.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A bravery potion for which Gujuo gave you the details, let's hope it works.",
+    "weight": "0.025",
+    "id": "739"
+  },
+  "_cachedAt": 1779919312855
+}

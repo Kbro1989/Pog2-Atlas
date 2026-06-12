@@ -1,0 +1,43 @@
+{
+  "title": "willow stock",
+  "fetchedAt": 1779927815163,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Willow stock",
+    "examine": "A willow crossbow stock.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 124,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927815162
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Willow stock",
+    "image": "File:Willow stock.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "53",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A willow crossbow stock.",
+    "weight": "3",
+    "id": "9444"
+  },
+  "_cachedAt": 1779927815163
+}

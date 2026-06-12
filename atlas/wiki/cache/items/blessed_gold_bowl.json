@@ -1,0 +1,41 @@
+{
+  "title": "blessed gold bowl",
+  "fetchedAt": 1779919296774,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Blessed gold bowl",
+    "examine": "A specially made bowl constructed out of pure gold and blessed.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 700,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Blessed gold bowl",
+    "image": "File:Blessed gold bowl.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "700",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A specially made bowl constructed out of pure gold and blessed.",
+    "weight": "0.8",
+    "calcvalue": "{CVP¦Gold bowl}",
+    "id": "722"
+  },
+  "_cachedAt": 1779919296774
+}

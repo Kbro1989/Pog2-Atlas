@@ -1,0 +1,42 @@
+{
+  "title": "inky quill",
+  "fetchedAt": 1779932472902,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Inky quill",
+    "examine": "From a bird - can be used for writing. It has some ink on the tip.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Inky quill",
+    "image": "File:Inky quill.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this quill, then you will need to call the guards for a replacement.",
+    "kept": "always",
+    "examine": "From a bird - can be used for writing. It has some ink on the tip.",
+    "weight": "0.001",
+    "id": "13328"
+  },
+  "_cachedAt": 1779932472902
+}

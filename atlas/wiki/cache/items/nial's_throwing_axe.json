@@ -1,0 +1,41 @@
+{
+  "title": "nial's throwing axe",
+  "fetchedAt": 1779933843163,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nial's throwing axe",
+    "examine": "It has 'N.S.' etched into the runite.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Glorious Memories",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nial's throwing axe",
+    "image": "File:Nial's throwing axe.png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "If you throw this away, you will need to look in the icy cave where you found it.",
+    "kept": "always",
+    "examine": "It has 'N.S.' etched into the runite.",
+    "weight": "1.36",
+    "id": "14698"
+  },
+  "_cachedAt": 1779933843163
+}

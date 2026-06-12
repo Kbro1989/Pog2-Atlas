@@ -1,0 +1,42 @@
+{
+  "title": "dwarf remains",
+  "fetchedAt": 1779917315489,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dwarf remains",
+    "examine": "The body of a Dwarf savaged by Goblins.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dwarf remains",
+    "image": "File:Dwarf remains.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "These are the remains of the dwarf who was stationed in the Guard Tower.",
+    "kept": "always",
+    "examine": "The body of a Dwarf savaged by Goblins.",
+    "exchange": "",
+    "weight": "0.453",
+    "id": "0"
+  },
+  "_cachedAt": 1779917315489
+}

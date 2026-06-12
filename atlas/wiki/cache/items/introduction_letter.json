@@ -1,0 +1,42 @@
+{
+  "title": "introduction letter",
+  "fetchedAt": 1779932509955,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Introduction letter",
+    "examine": "Note from Teach to Brass Hand Harry.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Introduction letter",
+    "image": "File:Introduction letter.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop the letter, it will be destroyed and you'll need to see Bill Teach for another.",
+    "kept": "always",
+    "examine": "Note from Teach to Brass Hand Harry.",
+    "weight": "0.005",
+    "id": "13380"
+  },
+  "_cachedAt": 1779932509955
+}

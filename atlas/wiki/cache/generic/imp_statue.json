@@ -1,0 +1,12 @@
+{
+  "title": "imp statue",
+  "fetchedAt": 1779926169921,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>imp statue</b> is a decoration that can be constructed in the garden area of a player-owned house. The statue is of an imp shooting water into a pool at its feet.\n</p><p>Like the dungeon entrance, the garden needs to be rotated 180 degrees before construction for the imp statue to be facing the doorway from which the garden was created. \n</p>",
+  "_cachedAt": 1779926171430
+}

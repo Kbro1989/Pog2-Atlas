@@ -1,0 +1,12 @@
+{
+  "title": "exit portal",
+  "fetchedAt": 1779926160877,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>exit portal</b> is an important part of a player-owned house, in which players may enter and exit a player's house. It is mandatory to have an exit portal, and it cannot be removed unless the player has an exit portal somewhere else in their house.\n</p><p>The player always appears to the north of the portal, regardless of how the garden is oriented. A player can also have more than one portal in a house at one time. A player always appears next to the most recent exit portal created.\n</p>",
+  "_cachedAt": 1779926162375
+}

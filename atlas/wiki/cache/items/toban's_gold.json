@@ -1,0 +1,41 @@
+{
+  "title": "toban's gold",
+  "fetchedAt": 1779920688730,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toban's gold",
+    "examine": "It's a stolen bar of gold.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toban's gold",
+    "image": "File:Toban's gold.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "300",
+    "destroy": "This item will likely break if you put it down here, and you will have to go looking for another.",
+    "kept": "always",
+    "examine": "It's a stolen bar of gold.",
+    "weight": "1.814",
+    "id": "2393"
+  },
+  "_cachedAt": 1779920688730
+}

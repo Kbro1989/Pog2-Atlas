@@ -1,0 +1,41 @@
+{
+  "title": "cannon barrels",
+  "fetchedAt": 1779917329948,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cannon barrels",
+    "examine": "The barrels of the multicannon.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Dwarf Cannon",
+    "release": "27 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cannon barrels",
+    "image": "File:Cannon barrels.png",
+    "release": "27 May 2003",
+    "update": "New Dwarf Cannon Quest",
+    "members": "Yes",
+    "quest": "Dwarf Cannon",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The barrels of the multicannon.",
+    "weight": "15",
+    "id": "10"
+  },
+  "_cachedAt": 1779917329948
+}

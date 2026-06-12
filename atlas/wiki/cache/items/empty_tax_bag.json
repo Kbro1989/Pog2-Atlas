@@ -1,0 +1,42 @@
+{
+  "title": "empty tax bag",
+  "fetchedAt": 1779929722495,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Empty tax bag",
+    "examine": "An empty tax bag.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Isles",
+    "release": "6 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Empty tax bag",
+    "image": "File:Empty tax bag.png",
+    "release": "6 February 2007",
+    "update": "Fremennik Isles",
+    "members": "Yes",
+    "quest": "The Fremennik Isles",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Check tax, Destroy",
+    "value": "1",
+    "destroy": "Are you sure? You can replace it by talking to King Sorvott.",
+    "kept": "always",
+    "examine": "An empty tax bag.",
+    "weight": "0.453",
+    "id": "10831"
+  },
+  "_cachedAt": 1779929722495
+}

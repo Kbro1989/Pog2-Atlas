@@ -1,0 +1,40 @@
+{
+  "title": "giant pen",
+  "fetchedAt": 1779921979828,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Giant pen",
+    "examine": "The King should be able to use this.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.035,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Throne of Miscellania",
+    "release": "29 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Giant pen",
+    "image": "File:Giant pen.png",
+    "release": "29 November 2004",
+    "update": "Throne Of Miscellania",
+    "members": "Yes",
+    "quest": "Throne of Miscellania",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The King should be able to use this.",
+    "weight": "0.035",
+    "id": "3898"
+  },
+  "_cachedAt": 1779921979828
+}

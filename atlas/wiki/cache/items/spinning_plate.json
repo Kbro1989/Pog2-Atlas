@@ -1,0 +1,42 @@
+{
+  "title": "spinning plate",
+  "fetchedAt": 1779922621289,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Spinning plate",
+    "examine": "It has a picture of a dragon on it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 75,
+    "quest": "No",
+    "release": "4 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Spinning plate",
+    "image": "File:Spinning plate.png",
+    "aka": "Dragon plate",
+    "release": "4 April 2005",
+    "update": "Ali Morrisane and Pollnivneach",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "options": "Spin",
+    "disassembly": "Yes",
+    "value": "75",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It has a picture of a dragon on it.",
+    "exchange": "",
+    "weight": "0.05",
+    "id": "4613"
+  },
+  "_cachedAt": 1779922621289
+}

@@ -1,0 +1,53 @@
+{
+  "title": "grapple",
+  "fetchedAt": 1779927791561,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ammo",
+    "class": "none",
+    "style": "None",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Mithril grapple",
+    "examine": "A mithril grapple tipped bolt with a rope.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mithril grapple",
+    "image": "File:Mithril grapple.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A mithril grapple tipped bolt with a rope.",
+    "weight": "0.001",
+    "id": "9419"
+  },
+  "_cachedAt": 1779927791561
+}

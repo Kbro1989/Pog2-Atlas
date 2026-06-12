@@ -1,0 +1,40 @@
+{
+  "title": "hunk of crystal",
+  "fetchedAt": 1779919315723,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Hunk of crystal",
+    "examine": "It looks like it's been snapped off of something.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Legends' Quest",
+    "release": "20 August 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Hunk of crystal",
+    "image": "File:Hunk of crystal.png",
+    "release": "20 August 2003",
+    "update": "New - Legends Quest!",
+    "members": "Yes",
+    "quest": "Legends' Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It looks like it's been snapped off of something.",
+    "weight": "0.05",
+    "id": "742"
+  },
+  "_cachedAt": 1779919315723
+}

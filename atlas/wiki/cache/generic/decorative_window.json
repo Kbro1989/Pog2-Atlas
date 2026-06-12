@@ -1,0 +1,12 @@
+{
+  "title": "decorative window",
+  "fetchedAt": 1779925869490,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>decorative window </b>is a window that can be made with a Construction on the window hotspot in the chapel. When built, it will take the shape of the god the chapel is dedicated to. In total, all of the molten glass needed to construct the window will cost 3,312 coins.\n</p>",
+  "_cachedAt": 1779925870938
+}

@@ -1,0 +1,53 @@
+{
+  "title": "flippers",
+  "fetchedAt": 1779924393658,
+  "bonuses": {
+    "tier": 0,
+    "slot": "feet",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Flippers",
+    "examine": "Strangely uncomfortable flippers.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.34,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "24 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flippers",
+    "image": "File:Flippers.png",
+    "release": "24 October 2005",
+    "update": "Mogres, Lizards, Pet Fish, Potions and Potatoes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Use, Drop, Examine",
+    "actions_equipped": "Remove, Examine",
+    "actions_bank": "Wear",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Strangely uncomfortable flippers.",
+    "weight": "0.34",
+    "id": "6666"
+  },
+  "_cachedAt": 1779924393658
+}

@@ -1,0 +1,42 @@
+{
+  "title": "frogspawn gumbo",
+  "fetchedAt": 1779929889159,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Frogspawn gumbo",
+    "examine": "A big bowl of frogspawn gumbo.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Frogspawn gumbo",
+    "image": "File:Frogspawn gumbo.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Eat",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A big bowl of frogspawn gumbo.",
+    "weight": "0.001",
+    "id": "10961"
+  },
+  "_cachedAt": 1779929889159
+}

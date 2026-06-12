@@ -1,0 +1,43 @@
+{
+  "title": "uncooked curry",
+  "fetchedAt": 1779920450849,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Uncooked curry",
+    "examine": "I need to cook this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6373,
+    "quest": "No",
+    "release": "8 May 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920450848
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Uncooked curry",
+    "image": "File:Uncooked curry.png",
+    "release": "8 May 2002",
+    "update": "Latest RuneScape News (8 May 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "I need to cook this.",
+    "weight": "1.5",
+    "id": "2009"
+  },
+  "_cachedAt": 1779920450849
+}

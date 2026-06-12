@@ -1,0 +1,42 @@
+{
+  "title": "cooking apple",
+  "fetchedAt": 1779920413086,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cooking apple",
+    "examine": "Keeps the doctor away.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "17 March 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cooking apple",
+    "image": "File:Cooking apple.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "edible": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "36",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Keeps the doctor away.",
+    "weight": "0.085",
+    "id": "1955"
+  },
+  "_cachedAt": 1779920413086
+}

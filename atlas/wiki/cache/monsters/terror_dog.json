@@ -1,0 +1,229 @@
+{
+  "title": "terror dog",
+  "fetchedAt": 1779929606641,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Terror dog",
+    "combatLevel": 65,
+    "lifePoints": 4700,
+    "maxHit": 0,
+    "weakness": "Slashing",
+    "slayerLevel": 40,
+    "slayerCategory": "Terror dogs",
+    "aggressive": true,
+    "poisonous": false,
+    "attackStyle": "ranged",
+    "members": true,
+    "experience": 0,
+    "defence": 0,
+    "armour": 0,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Big bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Granite helm",
+          "quantity": "1",
+          "rarity": "1/256",
+          "isMembers": false,
+          "notes": "{{DropNote|Drop rate is increased to 1/248 with at least tier 1 luck}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Medium plated mithril salvage",
+          "quantity": "1",
+          "rarity": "10/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Small plated adamant salvage",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny spiky rune salvage",
+          "quantity": "1",
+          "rarity": "4/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "800-1200",
+          "rarity": "16/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1200-2000",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nothing",
+          "quantity": "1",
+          "rarity": "12/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Swamp tar",
+          "quantity": "4",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coal stone spirit",
+          "quantity": "6",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Congealed blood",
+          "quantity": "3-11",
+          "rarity": "1/15",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Long bone",
+          "quantity": "1",
+          "rarity": "1/400",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Curved bone",
+          "quantity": "1",
+          "rarity": "1/5012.5",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Starved ancient effigy",
+          "quantity": "1",
+          "rarity": "1/134733",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Level 65",
+    "version2": "Level 61",
+    "name": "Terror dog",
+    "image": "200px",
+    "image2": "125px",
+    "release": "22 January 2007",
+    "update": "The Lair of Tarn Razorlor",
+    "members": "Yes",
+    "actions": "Attack, Examine",
+    "examine": "A terrifying dog beast.",
+    "level1": "65",
+    "level2": "61",
+    "lifepoints1": "4700",
+    "lifepoints2": "4400",
+    "experience1": "235",
+    "experience2": "220",
+    "aggressive": "Yes",
+    "poisonous": "No",
+    "slaylvl": "40",
+    "slayxp1": "75.4",
+    "slayxp2": "65.2",
+    "slayercat": "Terror dogs",
+    "assigned_by": "Sumona,Kuradal",
+    "max_melee1": "188",
+    "max_melee2": "176",
+    "max_ranged": "0",
+    "max_magic": "0",
+    "max_spec": "0",
+    "style": "ranged",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack1": "47",
+    "attack2": "44",
+    "ranged": "1",
+    "magic": "1",
+    "necromancy": "1",
+    "max_necromancy": "0",
+    "acc_necromancy": "0",
+    "acc_melee1": "778",
+    "acc_melee2": "710",
+    "acc_ranged": "0",
+    "acc_magic": "0",
+    "armour1": "778",
+    "armour2": "710",
+    "defence1": "47",
+    "defence2": "44",
+    "weakness": "Slash",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "5417",
+    "id2": "5418"
+  },
+  "_cachedAt": 1779929606641
+}

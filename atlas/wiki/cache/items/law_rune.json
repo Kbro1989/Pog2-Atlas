@@ -1,0 +1,41 @@
+{
+  "title": "law rune",
+  "fetchedAt": 1779919112758,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Law rune",
+    "examine": "Used for teleport spells.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "24 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Law rune",
+    "image": "File:Law rune.png",
+    "release": "24 May 2001",
+    "update": "New magic system online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "378",
+    "alchmultiplier": "0.2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used for teleport spells.",
+    "weight": "0",
+    "id": "563"
+  },
+  "_cachedAt": 1779919112758
+}

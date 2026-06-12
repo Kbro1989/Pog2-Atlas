@@ -1,0 +1,41 @@
+{
+  "title": "chores",
+  "fetchedAt": 1779924270323,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Chores",
+    "examine": "A list of chores that Bob gave you to do.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.005,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Tail of Two Cats",
+    "release": "26 September 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chores",
+    "image": "File:Chores.png",
+    "release": "26 September 2005",
+    "update": "A Tail of Two Cats",
+    "members": "Yes",
+    "quest": "A Tail of Two Cats",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "When list isn't completed: You can get a replacement list of chores by speaking to your kitten or cat.  When list is completed: You have completed the chores; you can safely destroy the list.",
+    "kept": "always",
+    "examine": "A list of chores that Bob gave you to do.",
+    "weight": "0.005",
+    "id": "6545"
+  },
+  "_cachedAt": 1779924270323
+}

@@ -1,0 +1,53 @@
+{
+  "title": "good locator",
+  "fetchedAt": 1779934078002,
+  "bonuses": {
+    "tier": 1,
+    "slot": "weapon",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 48,
+    "accuracy": 110,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Good locator",
+    "examine": "Helps me to get to useful resources.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9250,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Good locator",
+    "image": "File:Good locator.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "stacksinbank": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "9250",
+    "options": "Locate, Wield, Check-Charges, Charge, Destroy",
+    "options_equipped": "Locate",
+    "destroy": "You can craft another using divination.",
+    "kept": "reclaimable",
+    "examine": "Helps me to get to useful resources.",
+    "weight": "0.1",
+    "id": "15007"
+  },
+  "_cachedAt": 1779934078002
+}

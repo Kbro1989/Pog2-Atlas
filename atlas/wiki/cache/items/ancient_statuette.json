@@ -1,0 +1,42 @@
+{
+  "title": "ancient statuette",
+  "fetchedAt": 1779934041498,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancient statuette",
+    "examine": "A mysterious statuette of ancient times.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.65,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": null,
+    "quest": "No",
+    "release": "16 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancient statuette",
+    "image": "File:Ancient statuette.png",
+    "aka": "Zaros statuette",
+    "release": "16 June 2009",
+    "update": "Changes to PvP and Bounty Worlds, and gravestones",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "5000000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A mysterious statuette of ancient times.",
+    "weight": "0.65",
+    "id": "14876"
+  },
+  "_cachedAt": 1779934041498
+}

@@ -1,0 +1,12 @@
+{
+  "title": "bonemeal",
+  "fetchedAt": 1779922295999,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Bonemeal</b> is an item that is used to worship the Ectofuntus. It consists of a pot filled with any kind of bones that have been crushed in the bone grinder at the Ectofuntus.\n</p><p>Along with a bucket of slime, players may use a pot of bonemeal to make 5 ecto-tokens. The bones used in the bonemeal give 4 times the Prayer experience when used to worship the Ectofuntus.\n</p>",
+  "_cachedAt": 1779922297506
+}

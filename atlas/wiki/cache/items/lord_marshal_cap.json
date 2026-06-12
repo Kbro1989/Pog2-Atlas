@@ -1,0 +1,51 @@
+{
+  "title": "lord marshal cap",
+  "fetchedAt": 1779934123174,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Lord marshal cap",
+    "examine": "A cap displaying a high rank.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 16150,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lord marshal cap",
+    "image": "File:Lord marshal cap.png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear, Destroy",
+    "value": "16150",
+    "destroy": "You'll have to buy another using Thaler.",
+    "kept": "always",
+    "examine": "A cap displaying a high rank.",
+    "weight": "0.5",
+    "id": "15039"
+  },
+  "_cachedAt": 1779934123174
+}

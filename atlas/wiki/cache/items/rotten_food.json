@@ -1,0 +1,41 @@
+{
+  "title": "rotten food",
+  "fetchedAt": 1779921187041,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rotten food",
+    "examine": "Erhhh! It stinks.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "13 July 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rotten food",
+    "image": "File:Rotten food.png",
+    "release": "13 July 2004",
+    "update": "Nature Spirit Quest",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "Erhhh! It stinks.",
+    "weight": "0.453",
+    "id": "2959"
+  },
+  "_cachedAt": 1779921187041
+}

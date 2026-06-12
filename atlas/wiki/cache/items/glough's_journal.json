@@ -1,0 +1,40 @@
+{
+  "title": "glough's journal",
+  "fetchedAt": 1779919375524,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Glough's journal",
+    "examine": "Perhaps I should read it and see what Glough is up to!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Glough's journal",
+    "image": "File:Glough's journal.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "2",
+    "destroy": "{{*}} Search Glough's cupboard to find another copy of his journal.   {{*}} Search a bookcase in your player-owned house after completing the quest to find another copy.   {{*}} Search a bookcase in your player-owned house to find another copy.",
+    "kept": "always",
+    "examine": "Perhaps I should read it and see what Glough is up to!",
+    "weight": "0.51",
+    "id": "785"
+  },
+  "_cachedAt": 1779919375524
+}

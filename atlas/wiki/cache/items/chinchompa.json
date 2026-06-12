@@ -1,0 +1,53 @@
+{
+  "title": "chinchompa",
+  "fetchedAt": 1779928393805,
+  "bonuses": {
+    "tier": 45,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 551,
+    "accuracy": 732,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "5"
+  },
+  "itemMeta": {
+    "name": "Chinchompa",
+    "examine": "Handle with care.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Chinchompa",
+    "image": "File:Chinchompa.png",
+    "aka": "Grey chinchompa",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "No",
+    "actions": "Wield, Release",
+    "value": "140",
+    "destroy": "Release",
+    "kept": "Always",
+    "exchange": "gemw",
+    "examine": "Handle with care.",
+    "weight": "0",
+    "id": "10033"
+  },
+  "_cachedAt": 1779928393805
+}

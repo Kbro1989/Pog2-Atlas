@@ -1,0 +1,42 @@
+{
+  "title": "wimpy feather",
+  "fetchedAt": 1779930616345,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Wimpy feather",
+    "examine": "More fluff than feather.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 473,
+    "quest": "No",
+    "release": "29 January 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930616344
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Wimpy feather",
+    "image": "File:Wimpy feather.png",
+    "release": "29 January 2008",
+    "update": "As a First Resort...",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "25",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "More fluff than feather.",
+    "weight": "0",
+    "id": "11525"
+  },
+  "_cachedAt": 1779930616345
+}

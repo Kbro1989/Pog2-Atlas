@@ -1,0 +1,40 @@
+{
+  "title": "ex-parrot in a magic cage",
+  "fetchedAt": 1779932478504,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ex-parrot in a magic cage",
+    "examine": "A very dead rotten parrot in a magical cage.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 11.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ex-parrot in a magic cage",
+    "image": "File:Ex-parrot in a magic cage.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Remove, Destroy",
+    "value": "0",
+    "destroy": "If you drop this dead parrot in a cage (and who wouldn't) then you will need to see 50 Ships Mufassah and Bill Teach for replacements.",
+    "kept": "always",
+    "examine": "A very dead rotten parrot in a magical cage.",
+    "weight": "11.5",
+    "id": "13333"
+  },
+  "_cachedAt": 1779932478504
+}

@@ -1,0 +1,40 @@
+{
+  "title": "golden key",
+  "fetchedAt": 1779921166911,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Golden key",
+    "examine": "A replica key made of solid gold. (Priest in Peril)",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 300,
+    "quest": "Priest in Peril",
+    "release": "29 June 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Golden key",
+    "image": "File:Golden key.png",
+    "release": "29 June 2004",
+    "update": "Priest In Peril Quest",
+    "members": "No",
+    "quest": "Priest in Peril",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "300",
+    "destroy": "To get another you will need to kill a Monk of Zamorak at Paterdomus.",
+    "kept": "always",
+    "examine": "A replica key made of solid gold. (Priest in Peril)",
+    "weight": "0.01",
+    "id": "2944"
+  },
+  "_cachedAt": 1779921166911
+}

@@ -1,0 +1,41 @@
+{
+  "title": "bolt pouch",
+  "fetchedAt": 1779927806700,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bolt pouch",
+    "examine": "A pouch for storing crossbow bolts.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5000,
+    "quest": "No",
+    "release": "31 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bolt pouch",
+    "image": "File:Bolt pouch.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open, Destroy",
+    "value": "5000",
+    "alchable": "No",
+    "destroy": "WARNING: {{Contrast|c=#000080|t=If the pouch contains any bolts they will be dropped on the floor.}} You can get another pouch from Hirko in Keldagrim.",
+    "kept": "reclaimable",
+    "examine": "A pouch for storing crossbow bolts.",
+    "weight": "1",
+    "id": "9433"
+  },
+  "_cachedAt": 1779927806700
+}

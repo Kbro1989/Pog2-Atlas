@@ -1,0 +1,41 @@
+{
+  "title": "bark sample",
+  "fetchedAt": 1779919373236,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bark sample",
+    "examine": "A sample of the bark from the Grand Tree.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bark sample",
+    "image": "File:Bark sample.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "2",
+    "destroy": "King Narnode will give you another sample.",
+    "kept": "always",
+    "examine": "A sample of the bark from the Grand Tree.",
+    "weight": "0.015",
+    "id": "783"
+  },
+  "_cachedAt": 1779919373236
+}

@@ -1,0 +1,40 @@
+{
+  "title": "strange implement",
+  "fetchedAt": 1779922629210,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Strange implement",
+    "examine": "It's pretty, but you wish you knew what it was.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Golem, Shadow of the Storm",
+    "release": "11 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Strange implement",
+    "image": "File:Strange implement.png",
+    "release": "11 April 2005",
+    "update": "The Golem",
+    "members": "Yes",
+    "quest": "The Golem, Shadow of the Storm",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's pretty, but you wish you knew what it was.",
+    "weight": "0.01",
+    "id": "4619"
+  },
+  "_cachedAt": 1779922629210
+}

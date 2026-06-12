@@ -1,0 +1,12 @@
+{
+  "title": "bone cage",
+  "fetchedAt": 1779926479472,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>bone cage</b> can be built in the prison hotspot of the Oubliette in a player-owned house. Successfully forcing the cage open will grant 20 strength experience, while successfully picking the cage lock will grant 20 thieving experience.\n</p>",
+  "_cachedAt": 1779926480982
+}

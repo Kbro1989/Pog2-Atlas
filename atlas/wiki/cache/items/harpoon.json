@@ -1,0 +1,42 @@
+{
+  "title": "harpoon",
+  "fetchedAt": 1779918945832,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Harpoon",
+    "examine": "Useful for catching really big fish.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 June 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Harpoon",
+    "image": "File:Harpoon.png",
+    "release": "11 June 2001",
+    "update": "New fishing skill and more cooking",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Add to tool belt",
+    "value": "45",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Useful for catching really big fish.",
+    "weight": "1.36",
+    "id": "311"
+  },
+  "_cachedAt": 1779918945832
+}

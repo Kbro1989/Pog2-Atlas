@@ -1,0 +1,40 @@
+{
+  "title": "rod clay mould",
+  "fetchedAt": 1779925334182,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rod clay mould",
+    "examine": "Rod of Ivandis mould.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "In Aid of the Myreque",
+    "release": "22 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rod clay mould",
+    "image": "File:Rod clay mould.png",
+    "release": "22 March 2006",
+    "update": "In Aid of the Myreque",
+    "members": "Yes",
+    "quest": "In Aid of the Myreque",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Add to tool belt, Destroy",
+    "value": "100",
+    "destroy": "You can make another one of these by using clay on Ivandis' coffin.",
+    "kept": "reclaimable",
+    "examine": "Rod of Ivandis mould.",
+    "weight": "0.05",
+    "id": "7649"
+  },
+  "_cachedAt": 1779925334182
+}

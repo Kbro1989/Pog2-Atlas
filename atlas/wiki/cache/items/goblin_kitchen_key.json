@@ -1,0 +1,41 @@
+{
+  "title": "goblin kitchen key",
+  "fetchedAt": 1779919149311,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goblin kitchen key",
+    "examine": "A small key for a large door. (Observatory Quest)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Observatory Quest",
+    "release": "17 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goblin kitchen key",
+    "image": "File:Goblin kitchen key.png",
+    "release": "17 March 2003",
+    "update": "Observatory Quest online!",
+    "members": "Yes",
+    "quest": "Observatory Quest",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "actions": "Destroy",
+    "destroy": "You'll have to find another, down in the dungeon.",
+    "kept": "always",
+    "examine": "A small key for a large door. (Observatory Quest)",
+    "weight": "0.01",
+    "id": "601"
+  },
+  "_cachedAt": 1779919149311
+}

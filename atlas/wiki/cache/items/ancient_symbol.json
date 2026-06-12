@@ -1,0 +1,40 @@
+{
+  "title": "ancient symbol",
+  "fetchedAt": 1779930133694,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ancient symbol",
+    "examine": "A very old symbol of Saradomin.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "29 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ancient symbol",
+    "image": "File:Ancient symbol.png",
+    "release": "29 May 2007",
+    "update": "Varrock's New Look",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A very old symbol of Saradomin.",
+    "weight": "0.001",
+    "id": "11181",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779930133694
+}

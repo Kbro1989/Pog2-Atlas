@@ -1,0 +1,43 @@
+{
+  "title": "pie dish",
+  "fetchedAt": 1779920617805,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pie dish",
+    "examine": "Deceptively pie shaped.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 74,
+    "quest": "No",
+    "release": "17 March 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920617804
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pie dish",
+    "image": "File:Pie dish.png",
+    "release": "17 March 2001",
+    "update": "This weeks update",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "3",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Deceptively pie shaped.",
+    "weight": "0.1",
+    "id": "2313"
+  },
+  "_cachedAt": 1779920617805
+}

@@ -1,0 +1,42 @@
+{
+  "title": "cadava potion",
+  "fetchedAt": 1779919337476,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Cadava potion",
+    "examine": "This potion will almost certainly almost kill you.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Cadava potion",
+    "image": "File:Cadava potion.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This potion will almost certainly almost kill you.",
+    "weight": "0.025",
+    "id": "756"
+  },
+  "_cachedAt": 1779919337476
+}

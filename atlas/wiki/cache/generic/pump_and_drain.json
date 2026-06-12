@@ -1,0 +1,12 @@
+{
+  "title": "pump and drain",
+  "fetchedAt": 1779926330061,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>pump and drain</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill.\n</p><p>It is the most primitive form of sink in the kitchen. Players can use a bucket, kettle, etc. to receive water from the pump and drain.\n</p>",
+  "_cachedAt": 1779926331559
+}

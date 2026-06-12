@@ -1,0 +1,53 @@
+{
+  "title": "diving apparatus",
+  "fetchedAt": 1779925227378,
+  "bonuses": {
+    "tier": 0,
+    "slot": "cape",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Diving apparatus",
+    "examine": "I'll need a helmet to make this work.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "<nowiki />\n* A Clockwork Syringe\n* The Great Brain Robbery\n* Recipe for Disaster\n* Rocking Out",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Diving apparatus",
+    "image": "File:Diving apparatus.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "<nowiki />\n* A Clockwork Syringe\n* The Great Brain Robbery\n* Recipe for Disaster\n* Rocking Out",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "alchable": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I'll need a helmet to make this work.",
+    "weight": "10",
+    "id": "7535"
+  },
+  "_cachedAt": 1779925227378
+}

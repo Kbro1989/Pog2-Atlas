@@ -1,0 +1,42 @@
+{
+  "title": "disk of returning",
+  "fetchedAt": 1779919537247,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Disk of returning",
+    "examine": "Used to get out of Thordur's blackhole.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 July 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Disk of returning",
+    "image": "File:Disk of returning.png",
+    "release": "12 July 2001",
+    "update": "Improved prayer system and more!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "No",
+    "value": "12",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Used to get out of Thordur's blackhole.",
+    "weight": "0.453",
+    "restriction": "limited",
+    "id": "981"
+  },
+  "_cachedAt": 1779919537247
+}

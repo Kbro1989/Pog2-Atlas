@@ -1,0 +1,43 @@
+{
+  "title": "oak pyre logs",
+  "fetchedAt": 1779921619592,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Oak pyre logs",
+    "examine": "Oak logs prepared with sacred oil for a funeral pyre.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5775,
+    "quest": "No",
+    "release": "18 October 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921619591
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Oak pyre logs",
+    "image": "File:Oak pyre logs.png",
+    "release": "18 October 2004",
+    "update": "Mortton Shades and Mage Armour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Oak logs prepared with sacred oil for a funeral pyre.",
+    "weight": "1.814",
+    "id": "3440"
+  },
+  "_cachedAt": 1779921619592
+}

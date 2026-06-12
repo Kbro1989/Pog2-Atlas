@@ -1,0 +1,41 @@
+{
+  "title": "raw bird meat",
+  "fetchedAt": 1779928396835,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw bird meat",
+    "examine": "This certainly needs cooking!",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw bird meat",
+    "image": "File:Raw bird meat.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "63",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "This certainly needs cooking!",
+    "weight": "0.15",
+    "id": "9978"
+  },
+  "_cachedAt": 1779928396835
+}

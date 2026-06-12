@@ -1,0 +1,40 @@
+{
+  "title": "iban's shadow",
+  "fetchedAt": 1779920017478,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Iban's shadow",
+    "examine": "A strange dark liquid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.025,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "Underground Pass",
+    "release": "3 March 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iban's shadow",
+    "image": "File:Iban's shadow.png",
+    "release": "3 March 2003",
+    "update": "New Quest Online - Part Three",
+    "members": "Yes",
+    "quest": "Underground Pass",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A strange dark liquid.",
+    "weight": "0.025",
+    "id": "1500"
+  },
+  "_cachedAt": 1779920017478
+}

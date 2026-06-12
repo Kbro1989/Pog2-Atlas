@@ -1,0 +1,43 @@
+{
+  "title": "sapphire bolt tips",
+  "fetchedAt": 1779927683750,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sapphire bolt tips",
+    "examine": "Sapphire bolt tips.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 29,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927683750
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sapphire bolt tips",
+    "image": "File:Sapphire bolt tips 1.png File:Sapphire bolt tips 2.png File:Sapphire bolt tips 3.png File:Sapphire bolt tips 4.png File:Sapphire bolt tips 5.png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Tip",
+    "value": "17",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Sapphire bolt tips.",
+    "weight": "0",
+    "id": "9189"
+  },
+  "_cachedAt": 1779927683751
+}

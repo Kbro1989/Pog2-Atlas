@@ -1,0 +1,12 @@
+{
+  "title": "small oven",
+  "fetchedAt": 1779926308938,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>small oven</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill.\n</p><p>Players can prepare food in the oven using the Cooking skill. It is not considered a proper range for some items like pies so they cannot be cooked in it, but an exception is bread which can be cooked in it.\n</p><p>Building a small oven requires at least 24 Construction. When made, it gives 80 experience.\n</p>",
+  "_cachedAt": 1779926310442
+}

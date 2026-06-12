@@ -1,0 +1,41 @@
+{
+  "title": "water key",
+  "fetchedAt": 1779933702000,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Water key",
+    "examine": "An elemental key of water. (While Guthix Sleeps)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Water key",
+    "image": "File:Water key.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You found this in the Chasm of Tears by using an{{sic}} water-orb on an etched wall section.",
+    "kept": "always",
+    "examine": "An elemental key of water. (While Guthix Sleeps)",
+    "weight": "1",
+    "id": "14518"
+  },
+  "_cachedAt": 1779933702000
+}

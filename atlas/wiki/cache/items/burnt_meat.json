@@ -1,0 +1,41 @@
+{
+  "title": "burnt meat",
+  "fetchedAt": 1779920519959,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt meat",
+    "examine": "Oh dear, it's totally burnt!",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt meat",
+    "image": "File:Burnt meat.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Eat",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Oh dear, it's totally burnt!",
+    "weight": "0",
+    "id": "2146"
+  },
+  "_cachedAt": 1779920519959
+}

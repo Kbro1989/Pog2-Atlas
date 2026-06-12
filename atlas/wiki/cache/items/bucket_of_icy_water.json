@@ -1,0 +1,43 @@
+{
+  "title": "bucket of icy water",
+  "fetchedAt": 1779934708800,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bucket of icy water",
+    "examine": "It's a bucket of ice-cold water.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Christmas Warble",
+    "release": "21 December 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bucket of icy water",
+    "image": "File:Bucket of icy water.png",
+    "release": "21 December 2009",
+    "update": "A Christmas Warble (Christmas 2009)",
+    "removal": "11 January 2010",
+    "removalupdate": "Nomad's Requiem",
+    "members": "No",
+    "quest": "A Christmas Warble",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "N/A",
+    "actions": "Empty, Destroy",
+    "value": "1",
+    "destroy": "You can get another by filling a bucket at the fountain in the Land of Snow.",
+    "kept": "never",
+    "examine": "It's a bucket of ice-cold water.",
+    "weight": "3",
+    "restriction": "removed",
+    "id": "15427"
+  },
+  "_cachedAt": 1779934708800
+}

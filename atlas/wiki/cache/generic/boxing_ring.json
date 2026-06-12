@@ -1,0 +1,12 @@
+{
+  "title": "boxing ring",
+  "fetchedAt": 1779925685258,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>boxing ring</b> is a combat ring located in the Combat Room of a player-owned house. Players may use it to fight other players in a boxing match. The weapon choice in a boxing ring is between boxing gloves and unarmed fighting. Combat magic, armour, and jewellery are not allowed in the fight. However, the player may cast non-combat spells in the ring, but this only applies to a lunar spellbook, as all the Lunar spells relate to either non-combat or teleportation. A boxing ring may be used after a player has built a glove rack and has an opponent to play with.\n</p>",
+  "_cachedAt": 1779925686801
+}

@@ -1,0 +1,53 @@
+{
+  "title": "omni-tiara",
+  "fetchedAt": 1779932648097,
+  "bonuses": {
+    "tier": 0,
+    "slot": "head",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Omni-tiara",
+    "examine": "A tiara infused with the properties of all talismans.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 100,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Omni-tiara",
+    "image": "File:Omni-tiara.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "100",
+    "alchable": "No",
+    "destroy": "You will have to speak to Wizard Elriss to get another omni-talisman.",
+    "kept": "reclaimable",
+    "examine": "A tiara infused with the properties of all talismans.",
+    "weight": "1",
+    "id": "13655"
+  },
+  "_cachedAt": 1779932648097
+}

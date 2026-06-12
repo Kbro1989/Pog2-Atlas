@@ -1,0 +1,43 @@
+{
+  "title": "reptile",
+  "fetchedAt": 1779933087706,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Reptile",
+    "examine": "Desert dweller.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "28 October 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Reptile",
+    "image": "File:Reptile.png",
+    "release": "28 October 2008",
+    "update": "Hallowe'en Event and Quest",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you release this creature, you will have to restart the puzzle in Betty's basement.",
+    "kept": "never",
+    "examine": "Desert dweller.",
+    "exchange": "",
+    "weight": "0.907",
+    "id": "14070"
+  },
+  "_cachedAt": 1779933087706
+}

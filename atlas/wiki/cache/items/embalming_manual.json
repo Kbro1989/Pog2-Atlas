@@ -1,0 +1,42 @@
+{
+  "title": "embalming manual",
+  "fetchedAt": 1779922708917,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Embalming manual",
+    "examine": "Little book of embalming by Bod E. Wrapper.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Icthlarin's Little Helper",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Embalming manual",
+    "image": "File:Embalming manual.png",
+    "aka": "The Little Book of Embalming",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "disassembly": "Yes",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Little book of embalming by Bod E. Wrapper.",
+    "exchange": "",
+    "weight": "0.51",
+    "id": "4686"
+  },
+  "_cachedAt": 1779922708917
+}

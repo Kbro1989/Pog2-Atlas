@@ -1,0 +1,41 @@
+{
+  "title": "monkey talisman",
+  "fetchedAt": 1779922087644,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Monkey talisman",
+    "examine": "A magical talisman in the shape of a monkey head.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "Monkey Madness",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkey talisman",
+    "image": "File:Monkey talisman.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "Monkey Madness",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A magical talisman in the shape of a monkey head.",
+    "weight": "0.085",
+    "calcvalue": "1000",
+    "id": "4023"
+  },
+  "_cachedAt": 1779922087644
+}

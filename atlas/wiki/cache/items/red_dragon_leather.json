@@ -1,0 +1,42 @@
+{
+  "title": "red dragon leather",
+  "fetchedAt": 1779920791636,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red dragon leather",
+    "examine": "It's a piece of prepared red dragonhide.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "22 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red dragon leather",
+    "image": "File:Red dragon leather.png",
+    "release": "22 March 2004",
+    "update": "RS2 Tweaks and Fixes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Craft",
+    "value": "90",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "It's a piece of prepared red dragonhide.",
+    "weight": "3.175",
+    "id": "2507"
+  },
+  "_cachedAt": 1779920791636
+}

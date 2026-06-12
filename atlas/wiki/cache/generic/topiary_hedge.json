@@ -1,0 +1,12 @@
+{
+  "title": "topiary hedge",
+  "fetchedAt": 1779926275749,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>topiary hedge</b> is a hedge that can be planted in the formal garden of a player-owned house with the Construction skill. Planting one will grant the player 141 experience in both Farming and Construction.\n</p>",
+  "_cachedAt": 1779926277246
+}

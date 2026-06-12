@@ -1,0 +1,40 @@
+{
+  "title": "indigo circle",
+  "fetchedAt": 1779927932866,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Indigo circle",
+    "examine": "An indigo circular crystalline disc.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Eyes of Glouphrie   The Path of Glouphrie",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Indigo circle",
+    "image": "File:Indigo circle.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "The Eyes of Glouphrie   The Path of Glouphrie",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An indigo circular crystalline disc.",
+    "weight": "0",
+    "id": "9617"
+  },
+  "_cachedAt": 1779927932866
+}

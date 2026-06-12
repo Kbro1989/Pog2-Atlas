@@ -1,0 +1,41 @@
+{
+  "title": "crystal saw",
+  "fetchedAt": 1779927944958,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crystal saw",
+    "examine": "A magical saw.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "The Eyes of Glouphrie",
+    "release": "15 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crystal saw",
+    "image": "File:Crystal saw.png",
+    "release": "15 August 2006",
+    "update": "The Eyes of Glouphrie",
+    "members": "Yes",
+    "quest": "The Eyes of Glouphrie",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Check-charges, Destroy",
+    "value": "10",
+    "destroy": "Maybe Brimstail will have another...",
+    "kept": "reclaimable",
+    "examine": "A magical saw.",
+    "weight": "1",
+    "id": "9625"
+  },
+  "_cachedAt": 1779927944958
+}

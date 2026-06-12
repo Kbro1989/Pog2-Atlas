@@ -1,0 +1,41 @@
+{
+  "title": "nuff's certificate",
+  "fetchedAt": 1779927538578,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nuff's certificate",
+    "examine": "A scroll that says she's a healer, that's Fairy Nuff.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "release": "11 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nuff's certificate",
+    "image": "File:Nuff's certificate.png",
+    "release": "11 July 2006",
+    "update": "Fairy Tale II - Cure a Queen",
+    "members": "Yes",
+    "quest": "A Fairy Tale II - Cure a Queen",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Study, Destroy",
+    "value": "1",
+    "destroy": "Maybe I can find another in Fairy Nuff's grotto.",
+    "kept": "always",
+    "examine": "A scroll that says she's a healer, that's Fairy Nuff.",
+    "weight": "0.01",
+    "id": "9025"
+  },
+  "_cachedAt": 1779927538578
+}

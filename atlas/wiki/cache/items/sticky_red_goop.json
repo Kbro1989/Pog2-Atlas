@@ -1,0 +1,43 @@
+{
+  "title": "sticky red goop",
+  "fetchedAt": 1779921876148,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sticky red goop",
+    "examine": "Yup, it's sticky, it's red and it's goop.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sticky red goop",
+    "image": "File:Sticky red goop.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "No",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "Yes",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "Yup, it's sticky, it's red and it's goop.",
+    "weight": "0.001",
+    "id": "3746"
+  },
+  "_cachedAt": 1779921876148
+}

@@ -1,0 +1,40 @@
+{
+  "title": "branch",
+  "fetchedAt": 1779921788842,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Branch",
+    "examine": "I can use this to make a lyre.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Branch",
+    "image": "File:Branch.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Craft",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I can use this to make a lyre.",
+    "weight": "1.814",
+    "id": "3692"
+  },
+  "_cachedAt": 1779921788842
+}

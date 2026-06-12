@@ -1,0 +1,40 @@
+{
+  "title": "linen",
+  "fetchedAt": 1779922707081,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Linen",
+    "examine": "One sheet of mummy wrap.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Icthlarin's Little Helper",
+    "release": "26 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Linen",
+    "image": "File:Linen.png",
+    "release": "26 April 2005",
+    "update": "Desert Month Finale",
+    "members": "Yes",
+    "quest": "Icthlarin's Little Helper",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "One sheet of mummy wrap.",
+    "weight": "0.907",
+    "id": "4684"
+  },
+  "_cachedAt": 1779922707081
+}

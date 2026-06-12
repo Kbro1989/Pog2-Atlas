@@ -1,0 +1,41 @@
+{
+  "title": "farming manual",
+  "fetchedAt": 1779928315906,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Farming manual",
+    "examine": "Farmer Gricoller's Farming Manual.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "My Arm's Big Adventure",
+    "release": "23 October 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Farming manual",
+    "image": "File:Farming manual.png",
+    "aka": "Farmer Gricoller's Farming Manual",
+    "release": "23 October 2006",
+    "update": "Would you like to see My Arm?",
+    "members": "Yes",
+    "quest": "My Arm's Big Adventure",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "20",
+    "destroy": "My Arm will probably have a spare copy.",
+    "kept": "always",
+    "examine": "Farmer Gricoller's Farming Manual.",
+    "weight": "0.5",
+    "id": "9903"
+  },
+  "_cachedAt": 1779928315906
+}

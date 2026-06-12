@@ -1,0 +1,43 @@
+{
+  "title": "pitta bread",
+  "fetchedAt": 1779920327833,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pitta bread",
+    "examine": "Nicely baked pitta bread. Needs more ingredients to make a kebab.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 28,
+    "quest": "No",
+    "release": "14 April 2003",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779920327832
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pitta bread",
+    "image": "File:Pitta bread.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Nicely baked pitta bread. Needs more ingredients to make a kebab.",
+    "weight": "0.1",
+    "disassembly": "Yes",
+    "id": "1865"
+  },
+  "_cachedAt": 1779920327833
+}

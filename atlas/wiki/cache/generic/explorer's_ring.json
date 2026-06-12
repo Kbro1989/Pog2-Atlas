@@ -1,0 +1,12 @@
+{
+  "title": "explorer's ring",
+  "fetchedAt": 1779932546502,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Explorer's rings</b> are several rings given as rewards for completing Lumbridge achievements:\n</p>\n<ul><li>Explorer's ring 1, for completing the Beginner Lumbridge achievements.</li>\n<li>Explorer's ring 2, for completing the Easy Lumbridge achievements.</li>\n<li>Explorer's ring 3, for completing the Medium Lumbridge achievements.</li>\n<li>Explorer's ring 4, for completing the Hard Lumbridge achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Explorer's ring 2 is required to get Explorer's ring 3.\n</p>",
+  "_cachedAt": 1779932548010
+}

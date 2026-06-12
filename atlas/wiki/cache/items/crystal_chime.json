@@ -1,0 +1,41 @@
+{
+  "title": "crystal chime",
+  "fetchedAt": 1779930715801,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Crystal chime",
+    "examine": "It makes a sound.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "The Path of Glouphrie",
+    "release": "3 September 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Crystal chime",
+    "image": "File:Crystal chime.png",
+    "release": "3 September 2007",
+    "update": "The Path of Glouphrie",
+    "members": "Yes",
+    "quest": "The Path of Glouphrie",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Ring, Add to tool belt, Destroy",
+    "value": "10",
+    "destroy": "Maybe Brimstail will have another crystal seed you could grow into a chime.",
+    "kept": "never",
+    "examine": "It makes a sound.",
+    "weight": "1",
+    "id": "11749"
+  },
+  "_cachedAt": 1779930715802
+}

@@ -1,0 +1,41 @@
+{
+  "title": "mixed punch",
+  "fetchedAt": 1779927874686,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mixed punch",
+    "examine": "This Pineapple Punch needs pouring, lime and pineapple chunks and an orange slice.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2,
+    "quest": "No",
+    "release": "7 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mixed punch",
+    "image": "File:Mixed punch.png",
+    "release": "7 August 2006",
+    "update": "Gnome Cuisine",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Pour",
+    "value": "2",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "This Pineapple Punch needs pouring, lime and pineapple chunks and an orange slice.",
+    "weight": "0.15",
+    "calcvalue": "{GETotalqty¦name1=Pineapple¦qty1=2¦name2=Lemon¦qty2=1¦name3=Orange¦qty3=1}",
+    "id": "9569"
+  },
+  "_cachedAt": 1779927874686
+}

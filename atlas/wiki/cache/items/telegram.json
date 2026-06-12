@@ -1,0 +1,42 @@
+{
+  "title": "telegram",
+  "fetchedAt": 1779933963593,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Telegram",
+    "examine": "Contains information about the submarine.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Hunt for Red Raktuber",
+    "release": "2 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Telegram",
+    "image": "File:Telegram.png",
+    "release": "2 June 2009",
+    "update": "The Hunt for Red Raktuber",
+    "members": "Yes",
+    "quest": "Hunt for Red Raktuber",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Read, Destroy",
+    "value": "10",
+    "alchable": "No",
+    "destroy": "You will need to return to the Penguin Outpost to get another.",
+    "kept": "always",
+    "examine": "Contains information about the submarine.",
+    "weight": "1",
+    "id": "14819"
+  },
+  "_cachedAt": 1779933963593
+}

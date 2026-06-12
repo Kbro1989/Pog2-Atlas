@@ -1,0 +1,40 @@
+{
+  "title": "sluglings",
+  "fetchedAt": 1779924450015,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sluglings",
+    "examine": "They look at you balefully. 'Feed us...'",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rum Deal",
+    "release": "31 October 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sluglings",
+    "image": "File:Sluglings.png",
+    "release": "31 October 2005",
+    "update": "Rum Deal",
+    "members": "Yes",
+    "quest": "Rum Deal",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "They look at you balefully. 'Feed us...'",
+    "weight": "3",
+    "id": "6715"
+  },
+  "_cachedAt": 1779924450015
+}

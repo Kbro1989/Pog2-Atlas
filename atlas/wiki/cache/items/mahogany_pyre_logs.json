@@ -1,0 +1,43 @@
+{
+  "title": "mahogany pyre logs",
+  "fetchedAt": 1779924023269,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Mahogany pyre logs",
+    "examine": "Mahogany logs prepared with sacred oil for a funeral pyre.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 27106,
+    "quest": "No",
+    "release": "9 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779924023268
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Mahogany pyre logs",
+    "image": "File:Mahogany pyre logs.png",
+    "release": "9 August 2005",
+    "update": "Tai Bwo Wannai Clean-Up",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "200",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Mahogany logs prepared with sacred oil for a funeral pyre.",
+    "weight": "1.36",
+    "id": "6213"
+  },
+  "_cachedAt": 1779924023269
+}

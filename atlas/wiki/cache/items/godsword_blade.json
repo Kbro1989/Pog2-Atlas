@@ -1,0 +1,43 @@
+{
+  "title": "godsword blade",
+  "fetchedAt": 1779930672682,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Godsword blade",
+    "examine": "The blade for the ultimate weapon.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 7.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 565917,
+    "quest": "No",
+    "release": "28 August 2007",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779930672682
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Godsword blade",
+    "image": "File:Godsword blade.png",
+    "release": "28 August 2007",
+    "update": "God Wars Dungeon",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "750000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "The blade for the ultimate weapon.",
+    "weight": "7.5",
+    "id": "11690"
+  },
+  "_cachedAt": 1779930672683
+}

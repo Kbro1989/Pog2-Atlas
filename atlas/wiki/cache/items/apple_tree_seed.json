@@ -1,0 +1,40 @@
+{
+  "title": "apple tree seed",
+  "fetchedAt": 1779922973000,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Apple tree seed",
+    "examine": "Plant in a plantpot of soil to grow a sapling. Used in Farming (27).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Apple tree seed",
+    "image": "File:Apple tree seed 1.png File:Apple tree seed 2.png File:Apple tree seed 3.png File:Apple tree seed 4.png File:Apple tree seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "13",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Plant in a plantpot of soil to grow a sapling. Used in Farming (27).",
+    "weight": "0",
+    "id": "5283"
+  },
+  "_cachedAt": 1779922973000
+}

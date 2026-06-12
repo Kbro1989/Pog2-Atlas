@@ -1,0 +1,232 @@
+{
+  "title": "jungle strykewyrm",
+  "fetchedAt": 1779934828803,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Jungle strykewyrm",
+    "combatLevel": 93,
+    "lifePoints": 8500,
+    "maxHit": 0,
+    "weakness": "Stabbing",
+    "slayerLevel": 73,
+    "slayerCategory": "Jungle strykewyrms",
+    "aggressive": false,
+    "poisonous": true,
+    "attackStyle": "magic, melee",
+    "members": true,
+    "experience": 425,
+    "defence": 67,
+    "armour": 1372,
+    "affinityMelee": 70,
+    "affinityRanged": 60,
+    "affinityMagic": 50,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Hexcrest",
+          "quantity": "1",
+          "rarity": "1/512",
+          "isMembers": false,
+          "notes": "{{DropNote|1/256 when on a Slayer assignment and 1/512 otherwise. Both rates are improved by 1% with tier 2 or higher luck.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Death rune",
+          "quantity": "10",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grimy cadantine",
+          "quantity": "1 (noted)",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Toadflax seed",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Super defence (1)",
+          "quantity": "1",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Lobster",
+          "quantity": "1",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Lobster",
+          "quantity": "2",
+          "rarity": "1/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "2",
+          "rarity": "5/101",
+          "isMembers": false,
+          "notes": "{{DropNote|When two mithril stone spirits are dropped, they drop alongside a seed.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mithril stone spirit",
+          "quantity": "5",
+          "rarity": "4/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Teak wood spirit",
+          "quantity": "8",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "{{DropNote|Teak wood spirits are always dropped alongside 200 coins.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "200",
+          "rarity": "11/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "220",
+          "rarity": "13/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1000-2499",
+          "rarity": "3/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Papaya fruit",
+          "quantity": "5-9 (noted)",
+          "rarity": "6/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Tiny bladed adamant salvage",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Spirit weed seed",
+          "quantity": "1",
+          "rarity": "2/101",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (hard)",
+          "quantity": "1",
+          "rarity": "10/1280",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (elite)",
+          "quantity": "1",
+          "rarity": "297/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite|There's a 1% chance an elite clue scroll will be upgraded to a master clue scroll.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Sealed clue scroll (master)",
+          "quantity": "1",
+          "rarity": "3/128000",
+          "isMembers": false,
+          "notes": "{{DropNote|name=elite}}",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Jungle strykewyrm",
+    "image": "200px|A Jungle strykewyrm",
+    "release": "8 February 2010",
+    "update": "Strykewyrms",
+    "members": "Yes",
+    "options": "Investigate, Attack",
+    "examine": "Who said worms were small and harmless?",
+    "level": "93",
+    "lifepoints": "8500",
+    "experience": "425.0",
+    "aggressive": "No",
+    "poisonous": "42",
+    "slaylvl": "73",
+    "slayxp": "249.8",
+    "slayercat": "Jungle strykewyrms, Strykewyrms",
+    "assigned_by": "Chaeldar, Sumona, Duradel, Kuradal",
+    "max_melee": "643",
+    "max_ranged": "643",
+    "max_magic": "643",
+    "max_necromancy": "0",
+    "max_spec": "1800",
+    "style": "magic, melee",
+    "primarystyle": "ranged",
+    "speed": "4",
+    "attack": "67",
+    "ranged": "67",
+    "magic": "67",
+    "necromancy": "1",
+    "acc_melee": "1486",
+    "acc_ranged": "1486",
+    "acc_magic": "1486",
+    "acc_necromancy": "0",
+    "armour": "1372",
+    "defence": "67",
+    "weakness": "Stab",
+    "aff_weakness": "90",
+    "aff_melee": "70",
+    "aff_ranged": "60",
+    "aff_magic": "50",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "9467"
+  },
+  "_cachedAt": 1779934828803
+}

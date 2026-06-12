@@ -1,0 +1,12 @@
+{
+  "title": "teak bed",
+  "fetchedAt": 1779925718492,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teak bed</b> can be built in the bed hotspot of the bedroom in a player-owned house. It requires 40 Construction, 3 teak planks, and 2 bolts of cloth to build. When built, it earns the player 300 experience.\n</p>",
+  "_cachedAt": 1779925719971
+}

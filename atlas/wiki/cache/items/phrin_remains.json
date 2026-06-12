@@ -1,0 +1,42 @@
+{
+  "title": "phrin remains",
+  "fetchedAt": 1779921559040,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Phrin remains",
+    "examine": "The remains of a deadly shade.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 800,
+    "quest": "No",
+    "release": "18 October 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921559039
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Phrin remains",
+    "image": "File:Phrin remains.png",
+    "release": "18 October 2004",
+    "update": "Mortton Shades and Mage Armour",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "The remains of a deadly shade.",
+    "weight": "0",
+    "id": "3398"
+  },
+  "_cachedAt": 1779921559040
+}

@@ -1,0 +1,12 @@
+{
+  "title": "pawya",
+  "fetchedAt": 1779931870120,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Pawya</b> are small burrowing creatures that can be captured by players with a Hunter level of 66, gaining 400 experience per pawya, or 500 if using protean traps. They can be found in Isafdar and Anachronia, or the Gorajo resource dungeon with 95 Dungeoneering and access to Prifddinas. The bait, a papaya, is required in order to catch these creatures in a box trap, but using protean traps or electrified traps bypasses this requirement.\n</p><p>When caught, the pawya will yield raw pawya meat and bones. The papaya bait will be consumed when a trap fails to catch a pawya, but it can rarely be recovered on a successful catch. A papaya seed can occasionally be gained from catching these creatures. The message \"As you empty the trap a papaya seed rolls out. You put it in your inventory.\" appears in the chatbox when obtaining a seed. No loot is obtained when using protean traps.\n</p><p>Due to the magical influence of Isafdar, pawya are not fooled by the use of hunter gear.\n</p>",
+  "_cachedAt": 1779931871627
+}

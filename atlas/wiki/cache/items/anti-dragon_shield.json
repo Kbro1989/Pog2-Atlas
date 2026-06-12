@@ -1,0 +1,53 @@
+{
+  "title": "anti-dragon shield",
+  "fetchedAt": 1779920065683,
+  "bonuses": {
+    "tier": 5,
+    "slot": "off-hand",
+    "class": "hybrid",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 30,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Anti-dragon shield",
+    "examine": "This provides partial protection from dragonbreath attacks.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 5.443,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Dragon Slayer",
+    "release": "23 September 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Anti-dragon shield",
+    "image": "File:Anti-dragon shield.png",
+    "release": "23 September 2001",
+    "update": "Dragon quest online!",
+    "members": "No",
+    "quest": "Dragon Slayer",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Wear",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "This provides partial protection from dragonbreath attacks.",
+    "weight": "5.443",
+    "id": "1540"
+  },
+  "_cachedAt": 1779920065683
+}

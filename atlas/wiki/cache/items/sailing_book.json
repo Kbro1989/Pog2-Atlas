@@ -1,0 +1,39 @@
+{
+  "title": "sailing book",
+  "fetchedAt": 1779928317511,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Sailing book",
+    "examine": "A book for sailors.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Tourist Trap",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sailing book",
+    "image": "File:Sailing book.png",
+    "release": "14 April 2003",
+    "update": "New Throwing Weapons!",
+    "members": "No",
+    "quest": "The Tourist Trap",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A book for sailors.",
+    "weight": "0.001",
+    "id": "9904"
+  },
+  "_cachedAt": 1779928317511
+}

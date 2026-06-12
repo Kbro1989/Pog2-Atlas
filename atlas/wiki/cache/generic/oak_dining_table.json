@@ -1,0 +1,12 @@
+{
+  "title": "oak dining table",
+  "fetchedAt": 1779926023437,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>An <b>oak dining table</b> can be built in the table hotspot of the Dining Room in a player-owned house. It requires level 22 Construction and 4 oak planks to build. When built, it earns the player 240 experience. This equals <span>23.55</span> coins/XP. This is a common training method for players who train Construction as it only uses oak planks and are able to build them fairly quickly.\n</p>",
+  "_cachedAt": 1779926024950
+}

@@ -1,0 +1,43 @@
+{
+  "title": "adamant crossbow (unstrung)",
+  "fetchedAt": 1779927830234,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamant crossbow (unstrung)",
+    "examine": "An unstrung adamantite crossbow.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 12944,
+    "quest": "No",
+    "release": "31 July 2006",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779927830233
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamant crossbow (unstrung)",
+    "image": "File:Adamant crossbow (unstrung).png",
+    "release": "31 July 2006",
+    "update": "Crossbows",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "1733",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An unstrung adamantite crossbow.",
+    "weight": "8",
+    "id": "9463"
+  },
+  "_cachedAt": 1779927830234
+}

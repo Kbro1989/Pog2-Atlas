@@ -1,0 +1,40 @@
+{
+  "title": "grimy snake weed",
+  "fetchedAt": 1779920048127,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Grimy snake weed",
+    "examine": "I need to clean this herb before I can use it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "* Jungle Potion\n* Legends' Quest",
+    "release": "23 October 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Grimy snake weed",
+    "image": "File:Grimy snake weed.png",
+    "release": "23 October 2002",
+    "update": "Updates galore!",
+    "members": "Yes",
+    "quest": "* Jungle Potion\n* Legends' Quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Clean, Use, Drop, Examine",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "I need to clean this herb before I can use it.",
+    "weight": "0.007",
+    "id": "1525"
+  },
+  "_cachedAt": 1779920048127
+}

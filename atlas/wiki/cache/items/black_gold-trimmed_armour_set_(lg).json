@@ -1,0 +1,43 @@
+{
+  "title": "black gold-trimmed armour set (lg)",
+  "fetchedAt": 1779930847124,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black gold-trimmed armour set (lg)",
+    "examine": "Grand Exchange set containing a full helm, platebody, legs and kiteshield.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black gold-trimmed armour set (lg)",
+    "image": "File:Black gold-trimmed armour set (lg).png",
+    "release": "26 November 2007",
+    "update": "The Grand Exchange",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "noteable": "Yes",
+    "actions": "Drop",
+    "value": "20",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "Grand Exchange set containing a full helm, platebody, legs and kiteshield.",
+    "weight": "2.267",
+    "id": "11882"
+  },
+  "_cachedAt": 1779930847124
+}

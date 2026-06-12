@@ -1,0 +1,39 @@
+{
+  "title": "yellow dye bellows",
+  "fetchedAt": 1779923903286,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yellow dye bellows",
+    "examine": "A large pair of ogre bellows filled with yellow dye.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.538,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yellow dye bellows",
+    "image": "File:Yellow dye bellows.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A large pair of ogre bellows filled with yellow dye.",
+    "weight": "0.538",
+    "id": "6087"
+  },
+  "_cachedAt": 1779923903286
+}

@@ -1,0 +1,43 @@
+{
+  "title": "ribcage piece",
+  "fetchedAt": 1779923991413,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ribcage piece",
+    "examine": "A slightly damaged ribcage.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3837,
+    "quest": "No",
+    "release": "1 August 2005",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779923991412
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ribcage piece",
+    "image": "File:Ribcage piece.png",
+    "release": "1 August 2005",
+    "update": "Waterbirth Island",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "60",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A slightly damaged ribcage.",
+    "weight": "3.175",
+    "id": "6165"
+  },
+  "_cachedAt": 1779923991413
+}

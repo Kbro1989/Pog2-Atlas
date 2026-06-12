@@ -1,0 +1,53 @@
+{
+  "title": "dagon'hai hat",
+  "fetchedAt": 1779933685422,
+  "bonuses": {
+    "tier": 40,
+    "slot": "head",
+    "class": "magic",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 107,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Dagon'hai hat",
+    "examine": "A hat worn by members of the Dagon'hai.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.25,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dagon'hai hat",
+    "image": "File:Dagon'hai hat.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wear",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "15000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A hat worn by members of the Dagon'hai.",
+    "weight": "0.25",
+    "id": "14499"
+  },
+  "_cachedAt": 1779933685422
+}

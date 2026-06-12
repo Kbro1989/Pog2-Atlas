@@ -1,0 +1,12 @@
+{
+  "title": "crude wooden chair",
+  "fetchedAt": 1779926499609,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>crude wooden chair</b> can be built in the chair space hotspot of the parlour in a player-owned house. It requires level 1 Construction, 2 planks and 2 nails to build. When built, it earns the player 58 experience.\n</p><p>Constructing crude wooden chairs from 1 to 99 Construction, without any experience multipliers, using iron nails would cost <span>185,628,632 coins</span>.\n</p>",
+  "_cachedAt": 1779926501116
+}

@@ -1,0 +1,12 @@
+{
+  "title": "gold candlesticks",
+  "fetchedAt": 1779925849790,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Gold candlesticks</b> are pieces of furniture that can be built in the chapel of a player-owned house with the Construction skill. Gold candlesticks do not improve Prayer experience gained and are purely cosmetic. This is the only item that uses gold bars in Construction.\n</p>",
+  "_cachedAt": 1779925851310
+}

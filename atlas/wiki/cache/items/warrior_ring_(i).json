@@ -1,0 +1,52 @@
+{
+  "title": "warrior ring (i)",
+  "fetchedAt": 1779934096023,
+  "bonuses": {
+    "tier": null,
+    "slot": "ring",
+    "class": "melee",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Warrior ring (i)",
+    "examine": "Once worn by Fremennik warriors. This has been imbued.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10000,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Warrior ring (i)",
+    "image": "File:Warrior ring (i).png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "10000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "Once worn by Fremennik warriors. This has been imbued.",
+    "weight": "0.004",
+    "id": "15020"
+  },
+  "_cachedAt": 1779934096023
+}

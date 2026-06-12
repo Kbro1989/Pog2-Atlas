@@ -1,0 +1,12 @@
+{
+  "title": "treasure room",
+  "fetchedAt": 1779926793954,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Treasure room</b> is a room in player-owned house that can be used to contain a reward for players who reach it and kill the guardian. It can be built at level 75 Construction for 250,000 coins.\n</p>",
+  "_cachedAt": 1779926795442
+}

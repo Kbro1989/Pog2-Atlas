@@ -1,0 +1,43 @@
+{
+  "title": "ruined dragon armour lump",
+  "fetchedAt": 1779933665866,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ruined dragon armour lump",
+    "examine": "A badly damaged lump of dragon metal.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 10,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 219611,
+    "quest": "While Guthix Sleeps",
+    "release": "26 November 2008",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779933665866
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ruined dragon armour lump",
+    "image": "File:Ruined dragon armour lump.png",
+    "release": "26 November 2008",
+    "update": "While Guthix Sleeps",
+    "members": "Yes",
+    "quest": "While Guthix Sleeps",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "30000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A badly damaged lump of dragon metal.",
+    "weight": "10",
+    "id": "14472"
+  },
+  "_cachedAt": 1779933665866
+}

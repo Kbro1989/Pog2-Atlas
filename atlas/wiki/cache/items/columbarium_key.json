@@ -1,0 +1,40 @@
+{
+  "title": "columbarium key",
+  "fetchedAt": 1779932356518,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Columbarium key",
+    "examine": "An ornate key: precise workmanship and an ethereal glow. (Legacy of Seergaze)",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 3,
+    "quest": "No",
+    "release": "22 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Columbarium key",
+    "image": "File:Columbarium key.png",
+    "release": "22 April 2008",
+    "update": "Myreque Part IV - Legacy of Seergaze",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "3",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An ornate key: precise workmanship and an ethereal glow. (Legacy of Seergaze)",
+    "weight": "0",
+    "id": "13158"
+  },
+  "_cachedAt": 1779932356518
+}

@@ -1,0 +1,12 @@
+{
+  "title": "cider barrel",
+  "fetchedAt": 1779926360238,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>cider barrel</b> is a piece of furniture that can be built in the kitchen of a player-owned house with the Construction skill. It requires level 12 Construction and level 14 Cooking, 3 planks, 3 nails, and 8 ciders to build. When built it earns the player 91 Construction experience.\n</p><p>The barrel, used with an empty beer glass, supplies the player with an unlimited amount of cider. The cider cannot be taken outside of a player-owned house. The cider from a barrel cannot be used to build another cider barrel in the workshop.\n</p>",
+  "_cachedAt": 1779926361748
+}

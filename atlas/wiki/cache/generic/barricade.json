@@ -1,0 +1,12 @@
+{
+  "title": "barricade",
+  "fetchedAt": 1779922128756,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p><b>Barricade</b> is an ultimate Defence ability that requires level 81 Defence and a shield to activate. For up to 10 seconds, the user is immune to all damage, including all typeless damage (both soft and hard), unless the player receives an attack that disables defensive abilities. It does not prevent stuns, but the damage associated with the stunning attacks is negated.\n</p><p>There are a few sources of damage that can bypass Barricade. The initial hit from challenging Vorago, as well as the damage dealt to the player when failing one of TzKal-Zuk's three challenges will ignore Barricade and still hit the player.\n</p><p>The amount of time Barricade is active scales with the level of the shield or defender equipped; this duration varies from 4.8 seconds (8 game ticks) with a level 1 shield to 10.2 seconds (17 game ticks) with a level 90 shield. For every 10 levels of shield, one extra tick is added to the duration. \n</p><p>If activated with a defender, the defender's level in regard to calculating Barricade's duration is halved. For example, the Kalphite defender is a level 90 defender but acts like a level 45 shield and it is the level 45 that is used to determine the length of Barricade's duration.\n</p><p>If the shield or defender is unequipped or switched to a different shield or defender (even to a second copy of the same item) while Barricade is still active, the ability is cancelled immediately.\n</p><p>The Turtling perk extends the duration of this ability in exchange for increasing its cooldown, up to a 13.8 second duration and a 84 second cooldown.\n</p><p>The Malletops perk from the Anachronia Dinosaur Farm extends the duration of Barricade by 1.8 seconds per tier, and stacks with the Turtling perk, offering an additional 3.6 seconds at the maximum tier of 2. Activating this requires a Farming level of 117 and two large dinosaur pens with at least one elder Malletops each. Both these pens should have a farm totem on them. The dinosaurs can be obtained from the Grand Exchange by purchasing an unchecked malletops egg or through Big Game Hunter.\n</p>",
+  "_cachedAt": 1779922130257
+}

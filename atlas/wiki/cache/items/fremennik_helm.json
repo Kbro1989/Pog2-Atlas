@@ -1,0 +1,52 @@
+{
+  "title": "fremennik helm",
+  "fetchedAt": 1779921878619,
+  "bonuses": {
+    "tier": 30,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 90,
+    "lifeBonus": 300,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fremennik helm",
+    "examine": "A sturdy helm worn only by Fremennik clan members.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 6500,
+    "quest": "No",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fremennik helm",
+    "image": "File:Fremennik helm.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "6500",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A sturdy helm worn only by Fremennik clan members.",
+    "weight": "2.721",
+    "id": "3748"
+  },
+  "_cachedAt": 1779921878619
+}

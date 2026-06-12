@@ -1,0 +1,12 @@
+{
+  "title": "wooden bookcase",
+  "fetchedAt": 1779926529796,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>wooden bookcase</b> can be built in the bookcase space hotspot of the parlour, quest hall, and study in a player-owned house. It requires level 4 Construction, 4 planks and 4 nails to build. When built, it earns the player 115 experience.\n</p><p>As with all POH bookcases, most tomes encountered in the course of play will appear in a list when the bookcase is searched. For a complete list of books in the game, and whether they will appear in the house collection, visit the list of texts and tomes.\n</p>",
+  "_cachedAt": 1779926531297
+}

@@ -1,0 +1,41 @@
+{
+  "title": "guam-marr vial",
+  "fetchedAt": 1779927616781,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Guam-marr vial",
+    "examine": "A vessel with water, Guam and Marrentill inside.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Guam-marr vial",
+    "image": "File:Guam-marr vial.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You'll have to get an empty one from Baba Yaga.",
+    "kept": "never",
+    "examine": "A vessel with water, Guam and Marrentill inside.",
+    "weight": "0.5",
+    "id": "9090"
+  },
+  "_cachedAt": 1779927616781
+}

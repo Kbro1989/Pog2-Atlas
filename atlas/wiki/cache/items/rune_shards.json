@@ -1,0 +1,40 @@
+{
+  "title": "rune shards",
+  "fetchedAt": 1779924185668,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rune shards",
+    "examine": "A rune essence chip that has been broken into shards.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Garden of Tranquillity",
+    "release": "30 August 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rune shards",
+    "image": "File:Rune shards.png",
+    "release": "30 August 2005",
+    "update": "Garden Of Tranquillity",
+    "members": "Yes",
+    "quest": "Garden of Tranquillity",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Grind",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A rune essence chip that has been broken into shards.",
+    "weight": "0.453",
+    "id": "6466"
+  },
+  "_cachedAt": 1779924185668
+}

@@ -1,0 +1,41 @@
+{
+  "title": "omni-talisman",
+  "fetchedAt": 1779932645654,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Omni-talisman",
+    "examine": "Many mysterious powers emanate from the talisman.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "12 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Omni-talisman",
+    "image": "File:Omni-talisman.png",
+    "release": "12 August 2008",
+    "update": "Runecrafting Guild and Game - For All Players!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "4",
+    "destroy": "You will have to speak to Wizard Elriss to get another omni-talisman.",
+    "kept": "reclaimable",
+    "examine": "Many mysterious powers emanate from the talisman.",
+    "weight": "0.015",
+    "id": "13649"
+  },
+  "_cachedAt": 1779932645654
+}

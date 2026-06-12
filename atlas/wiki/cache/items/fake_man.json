@@ -1,0 +1,40 @@
+{
+  "title": "fake man",
+  "fetchedAt": 1779921498738,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Fake man",
+    "examine": "It's good enough to fool a troll.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eadgar's Ruse",
+    "release": "5 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fake man",
+    "image": "File:Fake man.png",
+    "release": "5 October 2004",
+    "update": "Eadgars Ruse",
+    "members": "Yes",
+    "quest": "Eadgar's Ruse",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "It's good enough to fool a troll.",
+    "weight": "0.001",
+    "id": "3268"
+  },
+  "_cachedAt": 1779921498738
+}

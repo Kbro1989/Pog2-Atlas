@@ -1,0 +1,51 @@
+{
+  "title": "moonclan gloves",
+  "fetchedAt": 1779927590169,
+  "bonuses": {
+    "tier": 0,
+    "slot": "hands",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Moonclan gloves",
+    "examine": "These should keep my hands safe.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 900,
+    "quest": "No",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Moonclan gloves",
+    "image": "File:Moonclan gloves.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "900",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "These should keep my hands safe.",
+    "weight": "0.907",
+    "id": "9072"
+  },
+  "_cachedAt": 1779927590169
+}

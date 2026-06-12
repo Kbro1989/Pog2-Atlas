@@ -1,0 +1,41 @@
+{
+  "title": "h.a.m. prison key",
+  "fetchedAt": 1779933825333,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "H.a.m. prison key",
+    "examine": "You found this key in Sigmund's H.A.M. base. (The Chosen Commander)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Chosen Commander",
+    "release": "17 March 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "H.a.m. prison key",
+    "image": "File:H.a.m. prison key.png",
+    "release": "17 March 2009",
+    "update": "The Chosen Commander",
+    "members": "Yes",
+    "quest": "The Chosen Commander",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can find another one in Sigmund's H.A.M. base beneath the windmill north of Ardougne.",
+    "kept": "always",
+    "examine": "You found this key in Sigmund's H.A.M. base. (The Chosen Commander)",
+    "weight": "0.01",
+    "id": "14678"
+  },
+  "_cachedAt": 1779933825333
+}

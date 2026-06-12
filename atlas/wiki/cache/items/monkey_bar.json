@@ -1,0 +1,41 @@
+{
+  "title": "monkey bar",
+  "fetchedAt": 1779922078576,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Monkey bar",
+    "examine": "It's a monkey bar. It looks highly nutritious.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.15,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "6 December 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Monkey bar",
+    "image": "File:Monkey bar.png",
+    "release": "6 December 2004",
+    "update": "Monkey Madness",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "options": "Eat",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a monkey bar. It looks highly nutritious.",
+    "weight": "0.15",
+    "id": "4014",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779922078576
+}

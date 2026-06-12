@@ -1,0 +1,52 @@
+{
+  "title": "iron javelin (p+)",
+  "fetchedAt": 1779923412347,
+  "bonuses": {
+    "tier": 10,
+    "slot": "weapon",
+    "class": "ranged",
+    "style": "Thrown",
+    "damage": 149,
+    "accuracy": 202,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "6"
+  },
+  "itemMeta": {
+    "name": "Iron javelin",
+    "examine": "An iron tipped javelin.",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "29 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Iron javelin",
+    "image": "File:Iron javelin.png",
+    "release": "29 March 2004",
+    "update": "RS2 Launched!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Wield",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "An iron tipped javelin.",
+    "weight": "0",
+    "id": "826"
+  },
+  "_cachedAt": 1779923412347
+}

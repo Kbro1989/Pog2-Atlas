@@ -1,0 +1,40 @@
+{
+  "title": "ground sulphur",
+  "fetchedAt": 1779921461937,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ground sulphur",
+    "examine": "A pile of ground sulphur.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Regicide",
+    "release": "20 September 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ground sulphur",
+    "image": "File:Ground sulphur.png",
+    "release": "20 September 2004",
+    "update": "Plague City Part 4 Released",
+    "members": "Yes",
+    "quest": "Regicide",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A pile of ground sulphur.",
+    "weight": "0.056",
+    "id": "3215"
+  },
+  "_cachedAt": 1779921461937
+}

@@ -1,0 +1,40 @@
+{
+  "title": "conductor mould",
+  "fetchedAt": 1779922261701,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Conductor mould",
+    "examine": "A mould for making silver lightning conductors.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Creature of Fenkenstrain",
+    "release": "31 January 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Conductor mould",
+    "image": "File:Conductor mould.png",
+    "release": "31 January 2005",
+    "update": "Creature of Fenkenstrain",
+    "members": "Yes",
+    "quest": "Creature of Fenkenstrain",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A mould for making silver lightning conductors.",
+    "weight": "0.05",
+    "id": "4200"
+  },
+  "_cachedAt": 1779922261701
+}

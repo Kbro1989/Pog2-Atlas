@@ -1,0 +1,12 @@
+{
+  "title": "teleport trap",
+  "fetchedAt": 1779926102035,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>teleport trap</b> is a trap in a player-owned house's dungeon. The trap takes up 2 spots. Players who fail to dodge the teleport trap will be teleported to the oubliette; if the dungeon does not contain an oubliette, players will be teleported to a random tile within the dungeon.\n</p><p>If you have multiple oubliettes then players who fail to dodge the trap will be sent to the one you built first. Players who succeed in dodging the teleport trap will gain 20 Agility experience points.\n</p><p>By pausing immediately before it, and then running to the other side, players may pass the trap in one tick and therefore avoid it. This requires knowing the location of the trap. Initially the trap is undetectable, but after it is triggered it will have an \"examine pitfall\" right-click option. Moreover it may only be placed on a square adjacent to the central 2×2 squares of a room, as shown. Therefore players may traverse the room safely by always using running over squares which may potentially hold a trap.\n</p>",
+  "_cachedAt": 1779926103540
+}

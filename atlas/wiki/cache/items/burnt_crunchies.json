@@ -1,0 +1,41 @@
+{
+  "title": "burnt crunchies",
+  "fetchedAt": 1779920548334,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt crunchies",
+    "examine": "These crunchies have been burnt to a cinder.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt crunchies",
+    "image": "File:Burnt crunchies.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty Tray",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "These crunchies have been burnt to a cinder.",
+    "weight": "0",
+    "id": "2199"
+  },
+  "_cachedAt": 1779920548334
+}

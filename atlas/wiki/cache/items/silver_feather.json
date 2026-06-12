@@ -1,0 +1,41 @@
+{
+  "title": "silver feather",
+  "fetchedAt": 1779929210764,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Silver feather",
+    "examine": "An intricate feather crafted from a silver-coloured metal of some sort.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Eagles' Peak",
+    "release": "28 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Silver feather",
+    "image": "File:Silver feather.png",
+    "release": "28 November 2006",
+    "update": "Eagles' Peak",
+    "members": "Yes",
+    "quest": "Eagles' Peak",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Destroy",
+    "value": "1",
+    "destroy": "You can obtain another silver feather from the kebbit's lair in Eagles' Peak.",
+    "kept": "always",
+    "examine": "An intricate feather crafted from a silver-coloured metal of some sort.",
+    "weight": "0.001",
+    "id": "10176"
+  },
+  "_cachedAt": 1779929210764
+}

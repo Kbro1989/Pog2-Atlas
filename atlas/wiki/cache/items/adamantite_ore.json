@@ -1,0 +1,42 @@
+{
+  "title": "adamantite ore",
+  "fetchedAt": 1779919064652,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Adamantite ore",
+    "examine": "Used in Smithing (40).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.721,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Adamantite ore",
+    "image": "File:Adamantite ore.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Drop",
+    "value": "84",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Used in Smithing (40).",
+    "weight": "2.721",
+    "id": "449"
+  },
+  "_cachedAt": 1779919064652
+}

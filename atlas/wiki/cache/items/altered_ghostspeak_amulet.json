@@ -1,0 +1,41 @@
+{
+  "title": "altered ghostspeak amulet",
+  "fetchedAt": 1779929517325,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Altered ghostspeak amulet",
+    "examine": "Allows the ghost farmer to talk to Alice - a breakthrough!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Altered ghostspeak amulet",
+    "image": "File:Altered ghostspeak amulet.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "Yes",
+    "quest": "Animal Magnetism",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear, Destroy",
+    "value": "20",
+    "destroy": "I can obtain a replacement for this from the crone who lives west of the Port Phasmatys farm.",
+    "kept": "always",
+    "examine": "Allows the ghost farmer to talk to Alice - a breakthrough!",
+    "weight": "0.01",
+    "id": "10500"
+  },
+  "_cachedAt": 1779929517325
+}

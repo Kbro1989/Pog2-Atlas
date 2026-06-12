@@ -1,0 +1,41 @@
+{
+  "title": "the ratpits manual",
+  "fetchedAt": 1779924499344,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "The ratpits manual",
+    "examine": "The rules of the ratpits.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.04,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "The ratpits manual",
+    "image": "File:The ratpits manual.png",
+    "aka": "The Ratpits Manual",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "The rules of the ratpits.",
+    "weight": "0.04",
+    "id": "6767"
+  },
+  "_cachedAt": 1779924499344
+}

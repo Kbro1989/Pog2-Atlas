@@ -1,0 +1,42 @@
+{
+  "title": "candles",
+  "fetchedAt": 1779926060860,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Candles",
+    "examine": "A shipment of candles, alone and abandoned.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "23 March 2026"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Candles",
+    "image": "File:Candles.png",
+    "release": "23 March 2026",
+    "update": "Havenhythe Out Now",
+    "members": "No",
+    "quest": "No",
+    "restriction": "surface",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can get another by searching the abandoned crate.",
+    "options": "Use, Destroy, Examine",
+    "kept": "alwaysinclwild",
+    "examine": "A shipment of candles, alone and abandoned.",
+    "weight": "0.500",
+    "id": "60358"
+  },
+  "_cachedAt": 1779926060860
+}

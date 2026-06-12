@@ -1,0 +1,41 @@
+{
+  "title": "exquisite boots",
+  "fetchedAt": 1779922925585,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Exquisite boots",
+    "examine": "A lovely pair of boots.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Giant Dwarf",
+    "release": "31 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Exquisite boots",
+    "image": "File:Exquisite boots.png",
+    "release": "31 May 2005",
+    "update": "Keldagrim - The Dwarven City",
+    "members": "Yes",
+    "quest": "The Giant Dwarf",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear",
+    "value": "1",
+    "destroy": "You drop one boot, but then the other shoe falls... you've lost them both!",
+    "kept": "always",
+    "examine": "A lovely pair of boots.",
+    "weight": "1",
+    "id": "5064"
+  },
+  "_cachedAt": 1779922925585
+}

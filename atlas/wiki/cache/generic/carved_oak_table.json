@@ -1,0 +1,12 @@
+{
+  "title": "carved oak table",
+  "fetchedAt": 1779926026469,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>carved oak table</b> can be built in the table hotspot of the Dining Room in a player-owned house. It requires 31 Construction, and 6 oak planks to build. When built, it earns the player 360 Construction experience.\n</p><p>After completing the hard Fremennik Tasks, hey can also be traded to Advisor Ghrim in exchange for 168 coins being added to your kingdom's coffers in Miscellania. See Flatpack: Miscellania reselling for details.\n</p>",
+  "_cachedAt": 1779926027966
+}

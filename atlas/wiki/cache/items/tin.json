@@ -1,0 +1,41 @@
+{
+  "title": "tin",
+  "fetchedAt": 1779923357910,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tin ore",
+    "examine": "Used in Smithing (1).",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tin ore",
+    "image": "File:Tin ore.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "17",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "Used in Smithing (1).",
+    "weight": "2.267",
+    "id": "438"
+  },
+  "_cachedAt": 1779923357910
+}

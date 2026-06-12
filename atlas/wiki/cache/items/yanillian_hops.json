@@ -1,0 +1,41 @@
+{
+  "title": "yanillian hops",
+  "fetchedAt": 1779923805973,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yanillian hops",
+    "examine": "A handful of Yanillian Hops.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "11 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yanillian hops",
+    "image": "File:Yanillian hops.png",
+    "release": "11 July 2005",
+    "update": "Farming",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "disassembly": "Yes",
+    "value": "7",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "A handful of Yanillian Hops.",
+    "weight": "0.028",
+    "id": "5998"
+  },
+  "_cachedAt": 1779923805973
+}

@@ -1,0 +1,43 @@
+{
+  "title": "flash powder",
+  "fetchedAt": 1779923327278,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Flash powder",
+    "examine": "A small satchel of bright powder!",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "22 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Flash powder",
+    "image": "File:Flash powder.png",
+    "release": "22 June 2005",
+    "update": "Rogues Den + Tweaks",
+    "removal": "13 December 2011",
+    "removalupdate": "The Flash Powder Factory",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "N/A",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A small satchel of bright powder!",
+    "weight": "0",
+    "restriction": "removed",
+    "id": "5559"
+  },
+  "_cachedAt": 1779923327278
+}

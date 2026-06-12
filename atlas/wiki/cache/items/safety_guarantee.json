@@ -1,0 +1,40 @@
+{
+  "title": "safety guarantee",
+  "fetchedAt": 1779922495735,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Safety guarantee",
+    "examine": "The strange characters supposedly grant Svidi safe passage into Rellekka.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Mountain Daughter",
+    "release": "7 March 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Safety guarantee",
+    "image": "File:Safety guarantee.png",
+    "release": "7 March 2005",
+    "update": "Mountain Daughter and Changes",
+    "members": "Yes",
+    "quest": "Mountain Daughter",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The strange characters supposedly grant Svidi safe passage into Rellekka.",
+    "weight": "0.3",
+    "id": "4484"
+  },
+  "_cachedAt": 1779922495735
+}

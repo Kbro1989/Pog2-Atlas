@@ -1,0 +1,42 @@
+{
+  "title": "black dragon leather",
+  "fetchedAt": 1779920793038,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Black dragon leather",
+    "examine": "It's a piece of prepared black dragonhide.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 3.175,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "22 March 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black dragon leather",
+    "image": "File:Black dragon leather.png",
+    "release": "22 March 2004",
+    "update": "RS2 Tweaks and Fixes",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Craft",
+    "value": "110",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "It's a piece of prepared black dragonhide.",
+    "weight": "3.175",
+    "id": "2509"
+  },
+  "_cachedAt": 1779920793038
+}

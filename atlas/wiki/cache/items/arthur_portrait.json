@@ -1,0 +1,39 @@
+{
+  "title": "arthur portrait",
+  "fetchedAt": 1779925633060,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Arthur portrait",
+    "examine": "A portrait of King Arthur.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1000,
+    "quest": "No",
+    "release": "31 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Arthur portrait",
+    "image": "File:Arthur portrait.png",
+    "release": "31 May 2006",
+    "update": "PLAYER-OWNED HOUSES!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A portrait of King Arthur.",
+    "weight": "1",
+    "id": "7995"
+  },
+  "_cachedAt": 1779925633060
+}

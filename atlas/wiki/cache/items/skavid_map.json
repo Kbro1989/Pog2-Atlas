@@ -1,0 +1,40 @@
+{
+  "title": "skavid map",
+  "fetchedAt": 1779920672037,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Skavid map",
+    "examine": "It's a map.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Watchtower",
+    "release": "7 May 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Skavid map",
+    "image": "File:Skavid map.png",
+    "release": "7 May 2003",
+    "update": "New - Watch Tower Quest!",
+    "members": "Yes",
+    "quest": "Watchtower",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "This item will likely break if you put it down here, and you will have to go looking for another.",
+    "kept": "always",
+    "examine": "It's a map.",
+    "weight": "0.01",
+    "id": "2376"
+  },
+  "_cachedAt": 1779920672037
+}

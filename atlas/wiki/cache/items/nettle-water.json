@@ -1,0 +1,41 @@
+{
+  "title": "nettle-water",
+  "fetchedAt": 1779922279832,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Nettle-water",
+    "examine": "It's a bowl of water, with some nettles in it.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 4,
+    "quest": "No",
+    "release": "15 February 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Nettle-water",
+    "image": "File:Nettle-water.png",
+    "release": "15 February 2005",
+    "update": "Ghosts Ahoy and Slayer Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Drink, Empty",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "It's a bowl of water, with some nettles in it.",
+    "weight": "0.907",
+    "id": "4237"
+  },
+  "_cachedAt": 1779922279832
+}

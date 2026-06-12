@@ -1,0 +1,40 @@
+{
+  "title": "vulture egg",
+  "fetchedAt": 1779930908205,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vulture egg",
+    "examine": "I can hatch this in an incubator.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "18 December 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vulture egg",
+    "image": "File:Vulture egg.png",
+    "release": "18 December 2007",
+    "update": "Christmas Event",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "I can hatch this in an incubator.",
+    "weight": "0.015",
+    "id": "11965"
+  },
+  "_cachedAt": 1779930908205
+}

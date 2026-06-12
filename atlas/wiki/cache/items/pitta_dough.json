@@ -1,0 +1,41 @@
+{
+  "title": "pitta dough",
+  "fetchedAt": 1779920325428,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Pitta dough",
+    "examine": "I need to cook this.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.12,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "14 April 2003"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Pitta dough",
+    "image": "File:Pitta dough.png",
+    "release": "14 April 2003",
+    "update": "Tourist Trap Quest Online!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "I need to cook this.",
+    "disassembly": "Yes",
+    "weight": "0.12",
+    "id": "1863"
+  },
+  "_cachedAt": 1779920325428
+}

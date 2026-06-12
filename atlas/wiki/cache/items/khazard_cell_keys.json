@@ -1,0 +1,41 @@
+{
+  "title": "khazard cell keys",
+  "fetchedAt": 1779917404032,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Khazard cell keys",
+    "examine": "These keys open the cells at the Khazard Fight Arena. (Fight Arena)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Fight Arena",
+    "release": "23 July 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Khazard cell keys",
+    "image": "File:Khazard cell keys.png",
+    "release": "23 July 2002",
+    "update": "Members' quests",
+    "members": "Yes",
+    "quest": "Fight Arena",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "The lazy guard probably has a spare set. You can also reclaim it from the quest storage chest.",
+    "kept": "never",
+    "examine": "These keys open the cells at the Khazard Fight Arena. (Fight Arena)",
+    "weight": "0.01",
+    "id": "76"
+  },
+  "_cachedAt": 1779917404032
+}

@@ -1,0 +1,42 @@
+{
+  "title": "dream vial (empty)",
+  "fetchedAt": 1779930104287,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dream vial (empty)",
+    "examine": "A vessel for holding liquid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.015,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Dream Mentor",
+    "release": "15 May 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dream vial (empty)",
+    "image": "File:Dream vial (empty).png",
+    "release": "15 May 2007",
+    "update": "Dream Mentor",
+    "members": "Yes",
+    "quest": "Dream Mentor",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "You can get another from the Oneiromancer on Lunar Isle.",
+    "kept": "always",
+    "examine": "A vessel for holding liquid.",
+    "exchange": "",
+    "weight": "0.015",
+    "id": "11151"
+  },
+  "_cachedAt": 1779930104287
+}

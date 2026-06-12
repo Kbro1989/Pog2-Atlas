@@ -1,0 +1,41 @@
+{
+  "title": "emerald lantern",
+  "fetchedAt": 1779927578329,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Emerald lantern",
+    "examine": "A mystical lantern.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.36,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 20,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Emerald lantern",
+    "image": "File:Emerald lantern.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Light",
+    "value": "20",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A mystical lantern.",
+    "weight": "1.36",
+    "id": "9064"
+  },
+  "_cachedAt": 1779927578329
+}

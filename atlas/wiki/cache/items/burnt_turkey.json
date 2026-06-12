@@ -1,0 +1,41 @@
+{
+  "title": "burnt turkey",
+  "fetchedAt": 1779933718985,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt turkey",
+    "examine": "Oh dear, it's totally burnt!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.17,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt turkey",
+    "image": "File:Burnt turkey.png",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "never",
+    "exchange": "No",
+    "examine": "Oh dear, it's totally burnt!",
+    "weight": "0.17",
+    "id": "14541",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779933718985
+}

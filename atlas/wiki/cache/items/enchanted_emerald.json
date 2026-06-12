@@ -1,0 +1,41 @@
+{
+  "title": "enchanted emerald",
+  "fetchedAt": 1779934809291,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Enchanted emerald",
+    "examine": "An enchanted emerald.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 500,
+    "quest": "Rune Mechanics",
+    "release": "1 February 2010"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Enchanted emerald",
+    "image": "File:Enchanted emerald.png",
+    "release": "1 February 2010",
+    "update": "Rune Mechanics",
+    "members": "Yes",
+    "quest": "Rune Mechanics",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "500",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "An enchanted emerald.",
+    "weight": "0.002",
+    "id": "15477"
+  },
+  "_cachedAt": 1779934809291
+}

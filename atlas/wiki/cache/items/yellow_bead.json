@@ -1,0 +1,43 @@
+{
+  "title": "yellow bead",
+  "fetchedAt": 1779919989661,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Yellow bead",
+    "examine": "A small round yellow bead.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.003,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 718,
+    "quest": "No",
+    "release": "16 February 2001",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779919989661
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Yellow bead",
+    "image": "File:Yellow bead.png",
+    "release": "16 February 2001",
+    "update": "New quest, and more fixes",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "noteable": "Yes",
+    "value": "4",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A small round yellow bead.",
+    "weight": "0.003",
+    "id": "1472",
+    "disassembly": "Yes"
+  },
+  "_cachedAt": 1779919989661
+}

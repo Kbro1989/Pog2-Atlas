@@ -1,0 +1,52 @@
+{
+  "title": "void knight robes",
+  "fetchedAt": 1779927320103,
+  "bonuses": {
+    "tier": 42,
+    "slot": "legs",
+    "class": "all",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 89,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Void knight robes",
+    "examine": "Leg armour from the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 8.164,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 45000,
+    "quest": "No",
+    "release": "6 June 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight robes",
+    "image": "File:Void knight robes.png",
+    "release": "6 June 2006",
+    "update": "Pest Control update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "45000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "2500000",
+    "examine": "Leg armour from the order of the Void Knights.",
+    "weight": "8.164",
+    "id": "8840"
+  },
+  "_cachedAt": 1779927320103
+}

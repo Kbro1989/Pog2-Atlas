@@ -1,0 +1,40 @@
+{
+  "title": "rivets",
+  "fetchedAt": 1779929784541,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rivets",
+    "examine": "Used to bolt things together.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Tower of Life",
+    "release": "19 February 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rivets",
+    "image": "File:Rivets 1.png File:Rivets 2.png File:Rivets 3.png File:Rivets 4.png",
+    "release": "19 February 2007",
+    "update": "The Tower of Life",
+    "members": "Yes",
+    "quest": "Tower of Life",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "0",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Used to bolt things together.",
+    "weight": "0",
+    "id": "10866"
+  },
+  "_cachedAt": 1779929784541
+}

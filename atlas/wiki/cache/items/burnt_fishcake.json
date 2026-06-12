@@ -1,0 +1,41 @@
+{
+  "title": "burnt fishcake",
+  "fetchedAt": 1779925223103,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt fishcake",
+    "examine": "Darn thing's all burnt!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Recipe for Disaster",
+    "release": "15 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt fishcake",
+    "image": "File:Burnt fishcake.png",
+    "release": "15 March 2006",
+    "update": "Hundredth Quest - Recipe for Disaster!",
+    "members": "Yes",
+    "quest": "Recipe for Disaster",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Eat, Drop",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "No",
+    "examine": "Darn thing's all burnt!",
+    "weight": "0.907",
+    "id": "7531",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779925223103
+}

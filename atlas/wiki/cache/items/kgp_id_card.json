@@ -1,0 +1,41 @@
+{
+  "title": "kgp id card",
+  "fetchedAt": 1779929616021,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kgp id card",
+    "examine": "So you can be a penguin too!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Cold War",
+    "release": "29 January 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kgp id card",
+    "image": "File:Kgp id card.png",
+    "release": "29 January 2007",
+    "update": "What's black and white and goes green when it's finished?",
+    "members": "Yes",
+    "quest": "Cold War",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another from Noodle.",
+    "kept": "always",
+    "examine": "So you can be a penguin too!",
+    "weight": "0.001",
+    "id": "10600"
+  },
+  "_cachedAt": 1779929616021
+}

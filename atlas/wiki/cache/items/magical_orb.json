@@ -1,0 +1,41 @@
+{
+  "title": "magical orb",
+  "fetchedAt": 1779924704943,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Magical orb",
+    "examine": "An ordinary looking magical scrying orb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Magical orb",
+    "image": "File:Magical orb.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Activate, Destroy",
+    "value": "1",
+    "destroy": "Speak to Zavistic Rarve to replace your magical orb.",
+    "kept": "always",
+    "examine": "An ordinary looking magical scrying orb.",
+    "weight": "0.02",
+    "id": "6950"
+  },
+  "_cachedAt": 1779924704943
+}

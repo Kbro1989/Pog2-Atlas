@@ -1,0 +1,40 @@
+{
+  "title": "snapdragon seed",
+  "fetchedAt": 1779922998911,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Snapdragon seed",
+    "examine": "A snapdragon seed - plant in a herb patch. Used in Farming (62).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Snapdragon seed",
+    "image": "File:Snapdragon seed 1.png File:Snapdragon seed 2.png File:Snapdragon seed 3.png File:Snapdragon seed 4.png File:Snapdragon seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "64",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A snapdragon seed - plant in a herb patch. Used in Farming (62).",
+    "weight": "0",
+    "id": "5300"
+  },
+  "_cachedAt": 1779922998911
+}

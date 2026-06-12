@@ -1,0 +1,41 @@
+{
+  "title": "temple library key",
+  "fetchedAt": 1779925292821,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Temple library key",
+    "examine": "A key for the Temple Library. (In Aid of the Myreque)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "In Aid of the Myreque",
+    "release": "22 March 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Temple library key",
+    "image": "File:Temple library key.png",
+    "release": "22 March 2006",
+    "update": "In Aid of the Myreque",
+    "members": "Yes",
+    "quest": "In Aid of the Myreque",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You can get another temple key by talking to Drezel.",
+    "kept": "always",
+    "examine": "A key for the Temple Library. (In Aid of the Myreque)",
+    "weight": "0.01",
+    "id": "7632"
+  },
+  "_cachedAt": 1779925292821
+}

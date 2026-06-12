@@ -1,0 +1,42 @@
+{
+  "title": "ink bottle",
+  "fetchedAt": 1779932451370,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ink bottle",
+    "examine": "This is full of ink.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.02,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ink bottle",
+    "image": "File:Ink bottle.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this ink, you will need to call to the guards for a replacement.",
+    "kept": "always",
+    "examine": "This is full of ink.",
+    "weight": "0.02",
+    "id": "13312"
+  },
+  "_cachedAt": 1779932451370
+}

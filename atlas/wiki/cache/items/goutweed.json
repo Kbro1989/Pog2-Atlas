@@ -1,0 +1,39 @@
+{
+  "title": "goutweed",
+  "fetchedAt": 1779921488834,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Goutweed",
+    "examine": "A pale, tough looking herb.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "5 October 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Goutweed",
+    "image": "File:Goutweed.png",
+    "release": "5 October 2004",
+    "update": "Eadgars Ruse",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pale, tough looking herb.",
+    "weight": "0.007",
+    "id": "3261"
+  },
+  "_cachedAt": 1779921488834
+}

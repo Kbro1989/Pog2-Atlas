@@ -1,0 +1,39 @@
+{
+  "title": "raw turkey drumstick",
+  "fetchedAt": 1779933720999,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Raw turkey drumstick",
+    "examine": "I need to cook this first.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.17,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9,
+    "quest": "No",
+    "release": "26 November 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Raw turkey drumstick",
+    "image": "File:Raw turkey drumstick.png",
+    "release": "26 November 2008",
+    "update": "Thanksgiving 2008 Event",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "9",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "I need to cook this first.",
+    "weight": "0.17",
+    "id": "14542"
+  },
+  "_cachedAt": 1779933720999
+}

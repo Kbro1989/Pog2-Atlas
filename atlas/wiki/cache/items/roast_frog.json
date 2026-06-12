@@ -1,0 +1,42 @@
+{
+  "title": "roast frog",
+  "fetchedAt": 1779929899133,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Roast frog",
+    "examine": "A whole roasted frog.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "20 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Roast frog",
+    "image": "File:Roast frog.png",
+    "release": "20 March 2007",
+    "update": "Dorgesh-Kaan",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "edible": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Eat",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A whole roasted frog.",
+    "weight": "0.001",
+    "id": "10967"
+  },
+  "_cachedAt": 1779929899133
+}

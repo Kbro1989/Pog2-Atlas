@@ -1,0 +1,310 @@
+{
+  "title": "wizard",
+  "fetchedAt": 1779918059949,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Wizard",
+    "combatLevel": 18,
+    "lifePoints": 650,
+    "maxHit": 0,
+    "weakness": "Arrow",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "magic",
+    "members": false,
+    "experience": 32,
+    "defence": 13,
+    "armour": 234,
+    "affinityMelee": 45,
+    "affinityRanged": 65,
+    "affinityMagic": 55,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Staff",
+          "quantity": "1",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard wand",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard book",
+          "quantity": "1",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard hat",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard robe top",
+          "quantity": "1",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard gloves",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Wizard boots",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Air rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Earth rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Fire rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Body rune",
+          "quantity": "5",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Body rune",
+          "quantity": "12",
+          "rarity": "2/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Chaos rune",
+          "quantity": "2",
+          "rarity": "8/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Nature rune",
+          "quantity": "2",
+          "rarity": "6/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Law rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Blood rune",
+          "quantity": "2",
+          "rarity": "1/128",
+          "isMembers": true,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "1",
+          "rarity": "23/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "2",
+          "rarity": "9/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "18",
+          "rarity": "7/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Coins",
+          "quantity": "30",
+          "rarity": "1/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Mind talisman",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "{{DropNote|3/128 in members' worlds; 4/128 in free-to-play worlds.}}",
+          "geValue": 0
+        },
+        {
+          "itemName": "Water talisman",
+          "quantity": "1",
+          "rarity": "3/128",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "name": "Wizard",
+    "image": "x280px",
+    "release": "21 January 2001",
+    "update": "Newsletter 1",
+    "members": "Yes",
+    "options": "Attack, Examine",
+    "race": "Human",
+    "examine": "Slightly magical.",
+    "level": "18",
+    "lifepoints": "650",
+    "experience": "32.5",
+    "aggressive": "No",
+    "poisonous": "No",
+    "max_melee": "0",
+    "max_ranged": "0",
+    "max_magic": "104",
+    "style": "magic",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "1",
+    "magic": "13",
+    "acc_melee": "0",
+    "acc_ranged": "0",
+    "acc_magic": "234",
+    "armour": "234",
+    "defence": "13",
+    "weakness": "Arrows",
+    "aff_weakness": "90",
+    "aff_melee": "45",
+    "aff_ranged": "65",
+    "aff_magic": "55",
+    "immune_to_poison": "No",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id": "13"
+  },
+  "_cachedAt": 1779918059949
+}

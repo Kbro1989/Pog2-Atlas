@@ -1,0 +1,12 @@
+{
+  "title": "steel cage",
+  "fetchedAt": 1779926473438,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>steel cage</b> is a trap that can be constructed in the throne room of a player-owned house. It requires level 68 Construction to build. When it is activated by a lever, it simply comes down on the floorspace, trapping people that happen to stand on the floor mat. Anyone can release the prisoner from the cage. Unlike the trapdoor, the person trapped can not escape.\n</p>",
+  "_cachedAt": 1779926474943
+}

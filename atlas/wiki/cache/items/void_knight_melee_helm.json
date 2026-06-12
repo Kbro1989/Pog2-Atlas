@@ -1,0 +1,52 @@
+{
+  "title": "void knight melee helm",
+  "fetchedAt": 1779930624461,
+  "bonuses": {
+    "tier": 42,
+    "slot": "head",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 133,
+    "lifeBonus": 420,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Void knight melee helm",
+    "examine": "A melee helm from the order of the Void Knights.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 9851,
+    "quest": "No",
+    "release": "17 July 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Void knight melee helm",
+    "image": "File:Void knight melee helm.png",
+    "release": "17 July 2007",
+    "update": "Pest Control Update",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "options": "Wear",
+    "value": "9851",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "ikod": "2000000",
+    "examine": "A melee helm from the order of the Void Knights.",
+    "weight": "0.453",
+    "id": "11665"
+  },
+  "_cachedAt": 1779930624461
+}

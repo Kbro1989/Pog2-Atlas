@@ -1,0 +1,43 @@
+{
+  "title": "clean toadflax",
+  "fetchedAt": 1779921232790,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Clean toadflax",
+    "examine": "A fresh herb.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 2839,
+    "quest": "No",
+    "release": "27 July 2004",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779921232790
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Clean toadflax",
+    "image": "File:Clean toadflax.png",
+    "release": "27 July 2004",
+    "update": "Agility, Potions and Parties!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "48",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A fresh herb.",
+    "weight": "0.007",
+    "id": "2998"
+  },
+  "_cachedAt": 1779921232790
+}

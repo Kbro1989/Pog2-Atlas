@@ -1,0 +1,41 @@
+{
+  "title": "glough's key",
+  "fetchedAt": 1779919380163,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Glough's key",
+    "examine": "The key to Glough's chest. (The Grand Tree)",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Grand Tree",
+    "release": "12 December 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Glough's key",
+    "image": "File:Glough's key.png",
+    "release": "12 December 2002",
+    "update": "Agility skill online",
+    "members": "Yes",
+    "quest": "The Grand Tree",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Before speaking to King Narnode: You can get another key from Anita, in the Gnome Stronghold.   After speaking to King Narnode: You can also reclaim this from the quest storage chest.",
+    "kept": "always",
+    "examine": "The key to Glough's chest. (The Grand Tree)",
+    "weight": "0.01",
+    "id": "788"
+  },
+  "_cachedAt": 1779919380163
+}

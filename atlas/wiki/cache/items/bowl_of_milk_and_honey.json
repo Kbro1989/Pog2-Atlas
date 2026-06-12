@@ -1,0 +1,42 @@
+{
+  "title": "bowl of milk and honey",
+  "fetchedAt": 1779932560895,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bowl of milk and honey",
+    "examine": "A bowlful of milk and honey.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.453,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Partial completion of Meeting History",
+    "release": "5 August 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bowl of milk and honey",
+    "image": "File:Bowl of milk and honey.png",
+    "release": "5 August 2008",
+    "update": "Meeting History",
+    "members": "Yes",
+    "quest": "Partial completion of Meeting History",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You'll have to start again from stratch.",
+    "kept": "never",
+    "examine": "A bowlful of milk and honey.",
+    "weight": "0.453",
+    "id": "13574",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779932560895
+}

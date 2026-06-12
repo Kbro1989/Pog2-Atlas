@@ -1,0 +1,41 @@
+{
+  "title": "special cup",
+  "fetchedAt": 1779919217997,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Special cup",
+    "examine": "A special cup.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.085,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Dig Site",
+    "release": "22 August 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Special cup",
+    "image": "File:Special cup.png",
+    "release": "22 August 2006",
+    "update": "New f2p prayers, port to port transport and improved dragon axe",
+    "members": "Yes",
+    "quest": "The Dig Site",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Pan in the river near Varrock Dig Site to obtain another.",
+    "kept": "always",
+    "examine": "A special cup.",
+    "weight": "0.085",
+    "id": "672"
+  },
+  "_cachedAt": 1779919217998
+}

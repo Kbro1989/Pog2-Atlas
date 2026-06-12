@@ -1,0 +1,41 @@
+{
+  "title": "rupert's helmet",
+  "fetchedAt": 1779930166070,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Rupert's helmet",
+    "examine": "A sturdy helmet belonging to Rupert the Beard.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.9,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Grim Tales",
+    "release": "4 June 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Rupert's helmet",
+    "image": "File:Rupert's helmet.png",
+    "release": "4 June 2007",
+    "update": "Grim Tales",
+    "members": "Yes",
+    "quest": "Grim Tales",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "You will need to obtain another helmet from Rupert the Beard if you destroy this.",
+    "kept": "always",
+    "examine": "A sturdy helmet belonging to Rupert the Beard.",
+    "weight": "1.9",
+    "id": "11199"
+  },
+  "_cachedAt": 1779930166070
+}

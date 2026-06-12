@@ -1,0 +1,42 @@
+{
+  "title": "bat bones",
+  "fetchedAt": 1779919077306,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bat bones",
+    "examine": "Ew, it's a pile of bones.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.3,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bat bones",
+    "image": "File:Bat bones.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Bury, Grind",
+    "value": "40",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Ew, it's a pile of bones.",
+    "weight": "0.3",
+    "id": "530"
+  },
+  "_cachedAt": 1779919077306
+}

@@ -1,0 +1,12 @@
+{
+  "title": "zamorak symbol",
+  "fetchedAt": 1779925801398,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>Zamorak symbol</b> is used in a player-owned house chapel. It aligns your chapel toward Zamorak. Two oak planks are needed to build this symbol. It requires level 48 Construction to place, and it is not stackable.\n</p><p>Construction of this symbol in a chapel will prevent the altar in that chapel from blessing extra fine sand into blessed sand for use in crafting a blessed flask.\n</p>",
+  "_cachedAt": 1779925803040
+}

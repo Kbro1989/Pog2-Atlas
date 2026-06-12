@@ -1,0 +1,52 @@
+{
+  "title": "long kebbit bolts",
+  "fetchedAt": 1779929193553,
+  "bonuses": {
+    "tier": 50,
+    "slot": "ammo",
+    "class": "ranged",
+    "style": "Bolt",
+    "damage": 480,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Long kebbit bolts",
+    "examine": "Bolts made from the spikes of a razor-backed kebbit.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "21 November 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Long kebbit bolts",
+    "image": "File:Long kebbit bolts.png",
+    "release": "21 November 2006",
+    "update": "HUNTER SKILL!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "actions": "Wield",
+    "value": "31",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "GEMW",
+    "examine": "Bolts made from the spikes of a razor-backed kebbit.",
+    "weight": "0",
+    "id": "10159"
+  },
+  "_cachedAt": 1779929193553
+}

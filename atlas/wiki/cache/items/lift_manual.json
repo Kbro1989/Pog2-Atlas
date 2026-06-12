@@ -1,0 +1,41 @@
+{
+  "title": "lift manual",
+  "fetchedAt": 1779925609794,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Lift manual",
+    "examine": "The manual for an AMCE Lift-In-A-Box™.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 5,
+    "quest": "Royal Trouble",
+    "release": "22 May 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Lift manual",
+    "image": "File:Lift manual.png",
+    "aka": "AMCE Lift-In-A-Box User Manual",
+    "release": "22 May 2006",
+    "update": "Royal Trouble",
+    "members": "Yes",
+    "quest": "Royal Trouble",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "The manual for an AMCE Lift-In-A-Box™.",
+    "weight": "0.01",
+    "id": "7972"
+  },
+  "_cachedAt": 1779925609794
+}

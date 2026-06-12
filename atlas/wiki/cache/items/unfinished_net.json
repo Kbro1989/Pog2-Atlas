@@ -1,0 +1,39 @@
+{
+  "title": "unfinished net",
+  "fetchedAt": 1779934012428,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Unfinished net",
+    "examine": "A strong net with no closing wire.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.623,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 50,
+    "quest": "No",
+    "release": "9 June 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Unfinished net",
+    "image": "File:Unfinished net.png",
+    "release": "9 June 2009",
+    "update": "Run energy upgrade",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "50",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A strong net with no closing wire.",
+    "weight": "0.623",
+    "id": "14858"
+  },
+  "_cachedAt": 1779934012428
+}

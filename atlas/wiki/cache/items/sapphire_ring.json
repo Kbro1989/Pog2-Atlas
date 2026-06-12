@@ -1,0 +1,53 @@
+{
+  "title": "sapphire ring",
+  "fetchedAt": 1779920131448,
+  "bonuses": {
+    "tier": 0,
+    "slot": "ring",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Sapphire ring",
+    "examine": "A valuable ring.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 0.006,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "8 May 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Sapphire ring",
+    "image": "File:Sapphire ring.png",
+    "release": "8 May 2001",
+    "update": "Runescape updated (8 May 2001)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "options": "Wear",
+    "value": "900",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A valuable ring.",
+    "weight": "0.006",
+    "id": "1637"
+  },
+  "_cachedAt": 1779920131448
+}

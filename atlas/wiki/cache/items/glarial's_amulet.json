@@ -1,0 +1,52 @@
+{
+  "title": "glarial's amulet",
+  "fetchedAt": 1779918931843,
+  "bonuses": {
+    "tier": 0,
+    "slot": "neck",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Glarial's amulet",
+    "examine": "A bright green gem set in a necklace.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Waterfall Quest Roving Elves The Light Within",
+    "release": "24 September 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Glarial's amulet",
+    "image": "File:Glarial's amulet.png",
+    "release": "24 September 2002",
+    "update": "Tutorial island",
+    "members": "Yes",
+    "quest": "Waterfall Quest Roving Elves The Light Within",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A bright green gem set in a necklace.",
+    "weight": "0.01",
+    "id": "295"
+  },
+  "_cachedAt": 1779918931843
+}

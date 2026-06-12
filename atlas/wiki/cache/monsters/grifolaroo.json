@@ -1,0 +1,159 @@
+{
+  "title": "grifolaroo",
+  "fetchedAt": 1779921483625,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": {
+    "name": "Grifolaroo",
+    "combatLevel": 107,
+    "lifePoints": 7700,
+    "maxHit": 0,
+    "weakness": "Earth",
+    "slayerLevel": 82,
+    "slayerCategory": "Grifolaroos",
+    "aggressive": false,
+    "poisonous": false,
+    "attackStyle": "magic, ranged",
+    "members": true,
+    "experience": 385,
+    "defence": 77,
+    "armour": 1566,
+    "affinityMelee": 50,
+    "affinityRanged": 70,
+    "affinityMagic": 60,
+    "affinityNecromancy": 55
+  },
+  "dropTables": [
+    {
+      "section": "Main",
+      "entries": [
+        {
+          "itemName": "Bones",
+          "quantity": "1",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Neem drupe",
+          "quantity": "1-3",
+          "rarity": "Always",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic orb",
+          "quantity": "1",
+          "rarity": "1/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic gloves",
+          "quantity": "1",
+          "rarity": "1/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Morchella mushroom spore",
+          "quantity": "3",
+          "rarity": "4/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Gorajian mushroom",
+          "quantity": "3 (noted)",
+          "rarity": "16/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Grifolic flake",
+          "quantity": "1-75",
+          "rarity": "12/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Polypore spore",
+          "quantity": "1-300",
+          "rarity": "10/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        },
+        {
+          "itemName": "Snape grass",
+          "quantity": "10-19 (noted)",
+          "rarity": "8/60",
+          "isMembers": false,
+          "notes": "",
+          "geValue": 0
+        }
+      ]
+    }
+  ],
+  "rawVariables": {
+    "version1": "Normal",
+    "version2": "Neem oil",
+    "name": "Grifolaroo",
+    "image1": "250px",
+    "image2": "250px",
+    "release": "28 November 2011",
+    "update": "Polypore Dungeon",
+    "members": "Yes",
+    "options": "Attack",
+    "examine1": "A bouncy creature covered in grifolic fungus.",
+    "examine2": "This grifolaroo has been weakened slightly.",
+    "level": "107",
+    "lifepoints": "7700",
+    "experience": "385.0",
+    "aggressive": "No",
+    "poisonous": "No",
+    "slaylvl": "82",
+    "slayxp": "323.2",
+    "slayercat": "Grifolaroos, Polypore creatures",
+    "assigned_by": "Kuradal, chaeldar, duradel, sumona,",
+    "max_melee": "0",
+    "max_ranged1": "308",
+    "max_ranged2": "154",
+    "max_magic1": "308",
+    "max_magic2": "154",
+    "max_necromancy": "0",
+    "max_spec": "0",
+    "style": "magic, ranged",
+    "primarystyle": "magic",
+    "speed": "4",
+    "attack": "1",
+    "ranged": "77",
+    "magic": "77",
+    "necromancy": "1",
+    "acc_melee": "0",
+    "acc_ranged": "1783",
+    "acc_magic": "1783",
+    "acc_necromancy": "0",
+    "armour": "1566",
+    "defence": "77",
+    "weakness": "Earth",
+    "aff_weakness": "90",
+    "aff_melee": "50",
+    "aff_ranged": "70",
+    "aff_magic": "60",
+    "immune_to_poison": "Yes",
+    "immune_to_deflect": "No",
+    "immune_to_stun": "No",
+    "immune_to_drain": "No",
+    "id1": "14700",
+    "id2": "14701"
+  },
+  "_cachedAt": 1779921483625
+}

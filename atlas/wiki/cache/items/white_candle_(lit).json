@@ -1,0 +1,43 @@
+{
+  "title": "white candle (lit)",
+  "fetchedAt": 1779917359898,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "White candle (lit)",
+    "examine": "A lit candle.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.028,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "27 February 2002"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "White candle (lit)",
+    "image": "File:White candle (lit).png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "options": "Extinguish",
+    "value": "3",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A lit candle.",
+    "weight": "0.028",
+    "id": "33",
+    "calcvalue": "{GEP¦White candle}"
+  },
+  "_cachedAt": 1779917359898
+}

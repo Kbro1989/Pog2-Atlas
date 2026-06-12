@@ -1,0 +1,40 @@
+{
+  "title": "smouldering pot",
+  "fetchedAt": 1779924507037,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Smouldering pot",
+    "examine": "Contains slowly burning garden weeds.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Rat Catchers",
+    "release": "28 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Smouldering pot",
+    "image": "File:Smouldering pot.png",
+    "release": "28 November 2005",
+    "update": "Rat Catchers and Rat Pits!",
+    "members": "Yes",
+    "quest": "Rat Catchers",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Contains slowly burning garden weeds.",
+    "weight": "0.5",
+    "id": "6772"
+  },
+  "_cachedAt": 1779924507037
+}

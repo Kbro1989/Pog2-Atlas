@@ -1,0 +1,40 @@
+{
+  "title": "tegid's soap",
+  "fetchedAt": 1779923875412,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Tegid's soap",
+    "examine": "A bar of soap taken from Tegid.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.113,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "Mourning's End Part I",
+    "release": "19 July 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Tegid's soap",
+    "image": "File:Tegid's soap.png",
+    "release": "19 July 2005",
+    "update": "Plague City Series Continued",
+    "members": "Yes",
+    "quest": "Mourning's End Part I",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "10",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A bar of soap taken from Tegid.",
+    "weight": "0.113",
+    "id": "6072"
+  },
+  "_cachedAt": 1779923875412
+}

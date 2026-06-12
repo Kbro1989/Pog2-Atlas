@@ -1,0 +1,42 @@
+{
+  "title": "translation",
+  "fetchedAt": 1779922647117,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Translation",
+    "examine": "A rough translation made from archaeological etchings.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.51,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "Desert Treasure",
+    "release": "18 April 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Translation",
+    "image": "File:Translation.png",
+    "aka": "Four Diamonds translation, Translation Primer",
+    "release": "18 April 2005",
+    "update": "Desert Treasure",
+    "members": "Yes",
+    "quest": "Desert Treasure",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Read",
+    "disassembly": "Yes",
+    "value": "250",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "A rough translation made from archaeological etchings.",
+    "exchange": "",
+    "weight": "0.51",
+    "id": "4655"
+  },
+  "_cachedAt": 1779922647117
+}

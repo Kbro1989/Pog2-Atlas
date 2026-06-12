@@ -1,0 +1,52 @@
+{
+  "title": "seers' ring (i)",
+  "fetchedAt": 1779934093254,
+  "bonuses": {
+    "tier": null,
+    "slot": "ring",
+    "class": "magic",
+    "style": null,
+    "damage": null,
+    "accuracy": null,
+    "armour": null,
+    "lifeBonus": null,
+    "prayerBonus": null,
+    "attackSpeed": null
+  },
+  "itemMeta": {
+    "name": "Seers' ring (i)",
+    "examine": "A mysterious ring that has been imbued at Soul Wars.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.004,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10000,
+    "quest": "No",
+    "release": "8 July 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Seers' ring (i)",
+    "image": "File:Seers' ring (i).png",
+    "release": "8 July 2009",
+    "update": "Mobilising Armies",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "gimstorage": "Yes",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Wear",
+    "value": "10000",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A mysterious ring that has been imbued at Soul Wars.",
+    "weight": "0.004",
+    "id": "15018"
+  },
+  "_cachedAt": 1779934093254
+}

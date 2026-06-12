@@ -1,0 +1,42 @@
+{
+  "title": "herb pouch",
+  "fetchedAt": 1779933848561,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Herb pouch",
+    "examine": "It looks to be of Mountain Clan design.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Glorious Memories",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Herb pouch",
+    "image": "File:Herb pouch.png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "Glorious Memories",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "actions": "Open, Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "If you throw this away, you will need to look in the icy cave where you found it.",
+    "kept": "always",
+    "examine": "It looks to be of Mountain Clan design.",
+    "weight": "0.5",
+    "id": "14701"
+  },
+  "_cachedAt": 1779933848561
+}

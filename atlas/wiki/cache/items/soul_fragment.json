@@ -1,0 +1,42 @@
+{
+  "title": "soul fragment",
+  "fetchedAt": 1779933788031,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Soul fragment",
+    "examine": "Lightly pulsing with energy.",
+    "tradeable": false,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "10 February 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Soul fragment",
+    "image": "File:Soul fragment.png",
+    "release": "10 February 2009",
+    "update": "Soul Wars",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Restricted",
+    "actions": "Destroy",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "You can find more by slaying the creatures in the ruins.",
+    "kept": "reclaimable",
+    "examine": "Lightly pulsing with energy.",
+    "weight": "0",
+    "id": "14639"
+  },
+  "_cachedAt": 1779933788031
+}

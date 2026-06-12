@@ -1,0 +1,41 @@
+{
+  "title": "acetic acid",
+  "fetchedAt": 1779923339611,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Acetic acid",
+    "examine": "A vial of something labelled 'Acetic Acid'.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.056,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Recruitment Drive",
+    "release": "27 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Acetic acid",
+    "image": "File:Acetic acid.png",
+    "release": "27 June 2005",
+    "update": "Recruitment Drive",
+    "members": "Yes",
+    "quest": "Recruitment Drive",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A vial of something labelled 'Acetic Acid'.",
+    "weight": "0.056",
+    "disassembly": "yes",
+    "id": "5578"
+  },
+  "_cachedAt": 1779923339611
+}

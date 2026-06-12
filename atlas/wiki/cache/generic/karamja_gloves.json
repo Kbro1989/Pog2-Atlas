@@ -1,0 +1,12 @@
+{
+  "title": "karamja gloves",
+  "fetchedAt": 1779930098706,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>The <b>Karamja gloves</b> are several pairs of gloves given as rewards for completing Karamja achievements:\n</p>\n<ul><li>Karamja gloves 1, for completing the Easy Karamja achievements.</li>\n<li>Karamja gloves 2, for completing the Medium Karamja achievements.</li>\n<li>Karamja gloves 3, for completing the Hard Karamja achievements.</li>\n<li>Karamja gloves 4, for completing the Elite Karamja achievements.</li></ul>\n<p>To claim the next one, players need to claim the previous one(s), e.g. Karamja gloves 2 is required to get Karamja gloves 3.\n</p>",
+  "_cachedAt": 1779930100213
+}

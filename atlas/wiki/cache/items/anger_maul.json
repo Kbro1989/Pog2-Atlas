@@ -1,0 +1,53 @@
+{
+  "title": "anger maul",
+  "fetchedAt": 1779925452956,
+  "bonuses": {
+    "tier": 1,
+    "slot": "2h",
+    "class": "melee",
+    "style": "Crush",
+    "damage": 9,
+    "accuracy": 110,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Anger maul",
+    "examine": "A heavy duty mace.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 1.814,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 18,
+    "quest": "A Soul's Bane",
+    "release": "3 April 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Anger maul",
+    "image": "File:Anger maul.png",
+    "release": "3 April 2006",
+    "update": "A Soul's Bane",
+    "members": "No",
+    "quest": "A Soul's Bane",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "actions": "Wield",
+    "value": "18",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "A heavy duty mace.",
+    "weight": "1.814",
+    "id": "7808",
+    "disassembly": "No"
+  },
+  "_cachedAt": 1779925452956
+}

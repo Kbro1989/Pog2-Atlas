@@ -1,0 +1,41 @@
+{
+  "title": "ourg bonemeal",
+  "fetchedAt": 1779922840192,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Ourg bonemeal",
+    "examine": "A pot of crushed ourg bones.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 1.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "17 May 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Ourg bonemeal",
+    "image": "File:Ourg bonemeal.png",
+    "release": "17 May 2005",
+    "update": "Zogre Flesh Eaters",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "actions": "Empty",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A pot of crushed ourg bones.",
+    "weight": "1.5",
+    "id": "4855"
+  },
+  "_cachedAt": 1779922840192
+}

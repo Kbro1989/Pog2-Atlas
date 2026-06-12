@@ -1,0 +1,42 @@
+{
+  "title": "gold ore",
+  "fetchedAt": 1779919060121,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Gold ore",
+    "examine": "This needs refining.",
+    "tradeable": true,
+    "stackable": false,
+    "members": false,
+    "weight": 2.267,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "4 January 2001"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Gold ore",
+    "image": "File:Gold ore.png",
+    "release": "4 January 2001",
+    "update": "Runescape beta is now online!",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "150",
+    "convert": "10",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "This needs refining.",
+    "weight": "2.267",
+    "id": "444"
+  },
+  "_cachedAt": 1779919060121
+}

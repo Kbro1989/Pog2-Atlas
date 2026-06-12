@@ -1,0 +1,41 @@
+{
+  "title": "dagon'hai history",
+  "fetchedAt": 1779929940927,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dagon'hai history",
+    "examine": "The History of the Dagon'hai.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 10,
+    "quest": "What Lies Below",
+    "release": "27 March 2007"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dagon'hai history",
+    "image": "File:Dagon'hai history.png",
+    "aka": "The Fall of the Dagon'hai",
+    "release": "27 March 2007",
+    "update": "What Lies Below",
+    "members": "Yes",
+    "quest": "What Lies Below",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "10",
+    "destroy": "You will need to get another copy from the Varrock Palace Library if you destroy this one.",
+    "kept": "always",
+    "examine": "The History of the Dagon'hai.",
+    "weight": "0.01",
+    "id": "11001"
+  },
+  "_cachedAt": 1779929940927
+}

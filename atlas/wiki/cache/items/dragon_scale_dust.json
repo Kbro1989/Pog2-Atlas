@@ -1,0 +1,43 @@
+{
+  "title": "dragon scale dust",
+  "fetchedAt": 1779918863470,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Dragon scale dust",
+    "examine": "Finely ground scale of Dragon.",
+    "tradeable": true,
+    "stackable": false,
+    "members": true,
+    "weight": 0.007,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 250,
+    "quest": "No",
+    "release": "27 February 2002",
+    "_geSource": "weirdgloop",
+    "_geTimestamp": 1779918863470
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Dragon scale dust",
+    "image": "File:Dragon scale dust.png",
+    "release": "27 February 2002",
+    "update": "Latest RuneScape News (27 February 2002)",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "noteable": "Yes",
+    "value": "52",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "Finely ground scale of Dragon.",
+    "weight": "0.007",
+    "id": "241"
+  },
+  "_cachedAt": 1779918863470
+}

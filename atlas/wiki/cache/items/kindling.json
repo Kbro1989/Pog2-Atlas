@@ -1,0 +1,40 @@
+{
+  "title": "kindling",
+  "fetchedAt": 1779927630235,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Kindling",
+    "examine": "Small bits of wood from the first magic tree!",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Lunar Diplomacy",
+    "release": "24 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Kindling",
+    "image": "File:Kindling.png",
+    "release": "24 July 2006",
+    "update": "Lunar Diplomacy",
+    "members": "Yes",
+    "quest": "Lunar Diplomacy",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "No",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Small bits of wood from the first magic tree!",
+    "weight": "0.5",
+    "id": "9094"
+  },
+  "_cachedAt": 1779927630235
+}

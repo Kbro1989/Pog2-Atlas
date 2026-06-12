@@ -1,0 +1,4 @@
+{
+  "wikitext": "{{External|rsc=Bedobin Copy Key|os}}\n{{Infobox Item\n|name = Bedabin key\n|image = [[File:Bedabin key.png]]\n|release = [[14 April]] [[2003]]\n|update = Tourist Trap Quest Online!\n|members = Yes\n|quest = [[The Tourist Trap]]\n|restriction = quest\n|tradeable = No\n|equipable = No\n|stackable = No\n|value = 1\n|destroy = Drop\n|kept = always\n|examine = A key to the chest in Captain Siad's room. (Tourist Trap)\n|weight = 0.01\n|id = 1852\n|disassembly = Yes\n}}\n[[File:Bedabin key detail.png|left|100px]]The '''Bedabin key''' is a key used during [[The Tourist Trap]] [[quest]] to open a chest in [[Captain Siad]]'s room. It can be obtained from the [[Bedabin Camp]] northwest of [[Pollnivneach]].\n\n==Disassembly==\n{{Disassembly|category=default|level=1}}\n\n==Update history==\n{{UH|\n* {{UL|type=update|update=Tourist Trap Quest Online!|date=14 April 2003}}\n** Added to game.\n}}\n\n{{The Tourist Trap}}\n{{Keys}}",
+  "_cachedAt": 1779920309449
+}

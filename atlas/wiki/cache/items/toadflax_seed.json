@@ -1,0 +1,41 @@
+{
+  "title": "toadflax seed",
+  "fetchedAt": 1779922992744,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Toadflax seed",
+    "examine": "A toadflax seed - plant in a herb patch. Used in Farming (38).",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Toadflax seed",
+    "image": "File:Toadflax seed 1.png File:Toadflax seed 2.png File:Toadflax seed 3.png File:Toadflax seed 4.png File:Toadflax seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "34",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "gemw",
+    "examine": "A toadflax seed - plant in a herb patch. Used in Farming (38).",
+    "options": "Use, Drop, Examine",
+    "weight": "0",
+    "id": "5296"
+  },
+  "_cachedAt": 1779922992744
+}

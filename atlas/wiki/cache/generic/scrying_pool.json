@@ -1,0 +1,12 @@
+{
+  "title": "scrying pool",
+  "fetchedAt": 1779926575079,
+  "bonuses": null,
+  "itemMeta": null,
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {},
+  "pageType": "lore",
+  "extract": "<p>A <b>scrying pool</b> can be built as the centrepiece of the portal chamber in a player-owned house. It requires 80 Construction and four marble blocks, and earns the player 2000 experience. It is the last centrepiece able to be built in the portal chamber, the first being the teleport focus and the second being the greater teleport focus. Like the teleport focus, it can still be used to direct portals to teleportation locations.\nThe scrying pool can be used to see the areas where players portals would take them. Moving the camera angle is possible in this mode.\n</p>",
+  "_cachedAt": 1779926576779
+}

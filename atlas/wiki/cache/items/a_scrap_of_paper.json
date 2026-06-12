@@ -1,0 +1,40 @@
+{
+  "title": "a scrap of paper",
+  "fetchedAt": 1779933847056,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "A scrap of paper",
+    "examine": "A loose page written in an unsteady hand.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.002,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "1 April 2009"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "A scrap of paper",
+    "image": "File:A scrap of paper.png",
+    "release": "1 April 2009",
+    "update": "Glorious Memories",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Read, Destroy",
+    "value": "1",
+    "destroy": "If you destroy the scrap of paper, you will need to look on the icy cave floor where you originally found it.",
+    "kept": "always",
+    "examine": "A loose page written in an unsteady hand.",
+    "weight": "0.002",
+    "id": "14700"
+  },
+  "_cachedAt": 1779933847056
+}

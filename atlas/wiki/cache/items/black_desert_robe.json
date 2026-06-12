@@ -1,0 +1,51 @@
+{
+  "title": "black desert robe",
+  "fetchedAt": 1779924482639,
+  "bonuses": {
+    "tier": 0,
+    "slot": "legs",
+    "class": "none",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Black desert robe",
+    "examine": "A desert robe stained black with mushroom ink.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.907,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 30,
+    "quest": "Shadow of the Storm",
+    "release": "14 November 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Black desert robe",
+    "image": "File:Black desert robe.png",
+    "release": "14 November 2005",
+    "update": "Shadow of the Storm",
+    "members": "Yes",
+    "quest": "Shadow of the Storm",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "yes",
+    "actions": "Wear",
+    "value": "30",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "examine": "A desert robe stained black with mushroom ink.",
+    "weight": "0.907",
+    "id": "6752"
+  },
+  "_cachedAt": 1779924482639
+}

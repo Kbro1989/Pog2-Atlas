@@ -1,0 +1,42 @@
+{
+  "title": "red herring",
+  "fetchedAt": 1779921870655,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Red herring",
+    "examine": "The colouring on it seems to be some kind of sticky goop...",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.5,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Fremennik Trials",
+    "release": "2 November 2004"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Red herring",
+    "image": "File:Red herring.png",
+    "release": "2 November 2004",
+    "update": "The Fremennik Trials",
+    "members": "Yes",
+    "quest": "The Fremennik Trials",
+    "restriction": "quest",
+    "tradeable": "No",
+    "bankable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "alchable": "No",
+    "destroy": "Drop",
+    "kept": "never",
+    "examine": "The colouring on it seems to be some kind of sticky goop...",
+    "weight": "0.5",
+    "id": "3742"
+  },
+  "_cachedAt": 1779921870655
+}

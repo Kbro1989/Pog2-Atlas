@@ -1,0 +1,40 @@
+{
+  "title": "potato seed",
+  "fetchedAt": 1779923025898,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Potato seed",
+    "examine": "A potato seed - plant in an allotment. Used in Farming (1).",
+    "tradeable": true,
+    "stackable": true,
+    "members": false,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "6 June 2005"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Potato seed",
+    "image": "File:Potato seed 1.png File:Potato seed 2.png File:Potato seed 3.png File:Potato seed 4.png File:Potato seed 5.png",
+    "release": "6 June 2005",
+    "update": "Seeds, Bankspace And Advisors",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "value": "8",
+    "destroy": "Drop",
+    "kept": "always",
+    "exchange": "gemw",
+    "examine": "A potato seed - plant in an allotment. Used in Farming (1).",
+    "weight": "0",
+    "id": "5318"
+  },
+  "_cachedAt": 1779923025898
+}

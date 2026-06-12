@@ -1,0 +1,41 @@
+{
+  "title": "burnt mushroom",
+  "fetchedAt": 1779924821477,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Burnt mushroom",
+    "examine": "A bowl of burnt sliced mushroom.",
+    "tradeable": true,
+    "stackable": true,
+    "members": true,
+    "weight": 0,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "No",
+    "release": "30 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Burnt mushroom",
+    "image": "File:Burnt mushroom.png",
+    "release": "30 January 2006",
+    "update": "Runesquares, Harpie Bugs and new potato recipes!",
+    "members": "Yes",
+    "quest": "No",
+    "tradeable": "Yes",
+    "equipable": "No",
+    "stackable": "Yes",
+    "disassembly": "Yes",
+    "options": "Empty",
+    "value": "5",
+    "destroy": "Drop",
+    "kept": "reclaimable",
+    "exchange": "No",
+    "examine": "A bowl of burnt sliced mushroom.",
+    "weight": "0",
+    "id": "7094"
+  },
+  "_cachedAt": 1779924821477
+}

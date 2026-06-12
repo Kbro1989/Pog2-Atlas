@@ -1,0 +1,52 @@
+{
+  "title": "stone of power",
+  "fetchedAt": 1779932236872,
+  "bonuses": {
+    "tier": 0,
+    "slot": "2h",
+    "class": "none",
+    "style": "n/a",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 0,
+    "lifeBonus": 0,
+    "prayerBonus": 0,
+    "attackSpeed": "4"
+  },
+  "itemMeta": {
+    "name": "Stone of power",
+    "examine": "A stone used to gather energy.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 30,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "9 April 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Stone of power",
+    "image": "File:Stone of power.png",
+    "release": "9 April 2008",
+    "update": "Fist of Guthix",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Restricted",
+    "high": "0",
+    "low": "0",
+    "actions": "Wield, Destroy",
+    "value": "1",
+    "destroy": "You can get a new stone from one of the dispensers at the edge of the arena.",
+    "examine": "A stone used to gather energy.",
+    "weight": "30",
+    "id": "12845"
+  },
+  "_cachedAt": 1779932236872
+}

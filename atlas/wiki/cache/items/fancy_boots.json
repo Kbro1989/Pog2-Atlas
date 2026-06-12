@@ -1,0 +1,51 @@
+{
+  "title": "fancy boots",
+  "fetchedAt": 1779927506474,
+  "bonuses": {
+    "tier": 5,
+    "slot": "feet",
+    "class": "melee",
+    "style": "none",
+    "damage": 0,
+    "accuracy": 0,
+    "armour": 7,
+    "lifeBonus": 25,
+    "prayerBonus": 0,
+    "attackSpeed": "average"
+  },
+  "itemMeta": {
+    "name": "Fancy boots",
+    "examine": "Very nice boots from the Stronghold of Security.",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.01,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "No",
+    "release": "4 July 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Fancy boots",
+    "image": "File:Fancy boots.png",
+    "release": "4 July 2006",
+    "update": "Security and free-to-play update - the Stronghold of Security",
+    "members": "No",
+    "quest": "No",
+    "tradeable": "No",
+    "equipable": "Yes",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Wear, Destroy",
+    "value": "1",
+    "destroy": "You can get another pair of Fancy boots from the Stronghold of Security.",
+    "kept": "never",
+    "examine": "Very nice boots from the Stronghold of Security.",
+    "weight": "0.01",
+    "id": "9005"
+  },
+  "_cachedAt": 1779927506474
+}

@@ -1,0 +1,42 @@
+{
+  "title": "vacuum pump and gull",
+  "fetchedAt": 1779932468083,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Vacuum pump and gull",
+    "examine": "It sounds like a law firm.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 8,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 0,
+    "quest": "Rocking Out",
+    "release": "11 June 2008"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Vacuum pump and gull",
+    "image": "File:Vacuum pump and gull.png",
+    "release": "11 June 2008",
+    "update": "Rocking Out",
+    "members": "Yes",
+    "quest": "Rocking Out",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "actions": "Play, Destroy",
+    "value": "0",
+    "alchable": "No",
+    "destroy": "If you drop this, you will lose all the items you put in it, as well as the seagull.",
+    "kept": "always",
+    "examine": "It sounds like a law firm.",
+    "weight": "8",
+    "id": "13326"
+  },
+  "_cachedAt": 1779932468083
+}

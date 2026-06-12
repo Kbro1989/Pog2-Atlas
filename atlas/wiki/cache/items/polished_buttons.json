@@ -1,0 +1,39 @@
+{
+  "title": "polished buttons",
+  "fetchedAt": 1779929512971,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Polished buttons",
+    "examine": "Shiny!",
+    "tradeable": false,
+    "stackable": false,
+    "members": false,
+    "weight": 0.001,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "Animal Magnetism",
+    "release": "12 December 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Polished buttons",
+    "image": "File:Polished buttons.png",
+    "release": "12 December 2006",
+    "update": "Animal Magnetism",
+    "members": "No",
+    "quest": "Animal Magnetism",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "disassembly": "Yes",
+    "value": "1",
+    "destroy": "Drop",
+    "kept": "always",
+    "examine": "Shiny!",
+    "weight": "0.001",
+    "id": "10496"
+  },
+  "_cachedAt": 1779929512971
+}

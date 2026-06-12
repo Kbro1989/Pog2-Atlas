@@ -1,0 +1,41 @@
+{
+  "title": "bottled water",
+  "fetchedAt": 1779924709853,
+  "bonuses": null,
+  "itemMeta": {
+    "name": "Bottled water",
+    "examine": "A bottle of water.",
+    "tradeable": false,
+    "stackable": false,
+    "members": true,
+    "weight": 0.05,
+    "highAlch": 0,
+    "lowAlch": 0,
+    "geValue": 1,
+    "quest": "The Hand in the Sand",
+    "release": "10 January 2006"
+  },
+  "monsterMeta": null,
+  "dropTables": [],
+  "rawVariables": {
+    "name": "Bottled water",
+    "image": "File:Bottled water.png",
+    "release": "10 January 2006",
+    "update": "The Hand in the Sand",
+    "members": "Yes",
+    "quest": "The Hand in the Sand",
+    "restriction": "quest",
+    "tradeable": "No",
+    "equipable": "No",
+    "stackable": "No",
+    "actions": "Destroy",
+    "value": "1",
+    "destroy": "Speak to Betty in Port Sarim to get another bottle.",
+    "kept": "always",
+    "examine": "A bottle of water.",
+    "weight": "0.05",
+    "id": "6953",
+    "disassembly": "yes"
+  },
+  "_cachedAt": 1779924709854
+}
